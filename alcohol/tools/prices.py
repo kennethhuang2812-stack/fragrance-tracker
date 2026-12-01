@@ -11,6 +11,12 @@ without running JavaScript:
   boccaccio    Boccaccio Cellars (Balwyn)              Shopify product JSON
   liquorloot   Liquor Loot (online)                    Shopify product JSON
   ourcellar    OurCellar (online)                      product page schema.org data
+  legends      Liquor Legends (online)                 product page schema.org data
+  blackbullnz  Black Bull Liquor (NZ)                  Shopify product JSON, NZD converted to AUD
+  thirstynz    Thirsty Liquor (NZ)                     Shopify product JSON, NZD converted to AUD
+  whiskymorenz Whisky & More (NZ)                      Shopify product JSON, NZD converted to AUD
+NZ prices are stored in NZD (price, cur="NZD") with aud and the history in AUD, using meta.fx.NZD
+(copied from the fragrance tracker's rates). Requests say who they are (no browser disguise).
 Dan Murphy's and BWS allow bots but only show prices after JavaScript runs, so their prices
 come from search snapshots added by the daily check (via "snapshot"), or are typed in by hand.
 Liquorland, First Choice and Vintage Cellars allow AI agents in robots.txt but sit behind bot protection,
@@ -25,7 +31,7 @@ Usage:
 import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request, datetime, gzip
 from zoneinfo import ZoneInfo
 
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+UA = "Mozilla/5.0 (compatible; Claude-User; personal price tracker)"  # honest: never disguise as a browser
 TODAY = datetime.datetime.now(ZoneInfo("Australia/Melbourne")).date().isoformat()
 PAUSE = 0.6
 _cache = {}
@@ -178,7 +184,29 @@ SHOPIFY = {
     "purvis": "https://www.purvisbeer.com.au",        # Purvis Beer, Richmond
     "boccaccio": "https://www.boccaccio.com.au",      # Boccaccio Cellars, Balwyn
     "liquorloot": "https://liquorloot.com",           # Liquor Loot, online
+    "blackbullnz": "https://blackbullliquor.co.nz",    # Black Bull Liquor (NZ), prices in NZD
+    "thirstynz": "https://www.thirstyliquor.co.nz",    # Thirsty Liquor (NZ), prices in NZD
+    "whiskymorenz": "https://www.whiskyandmore.co.nz", # Whisky & More (NZ), prices in NZD
 }
+CUR = {"blackbullnz": "NZD", "thirstynz": "NZD", "whiskymorenz": "NZD"}  # every other store is AUD
+FX = {}
+
+
+def load_fx(data):
+    """AUD per unit of each currency. Uses the fragrance tracker's rates (refreshed by its daily check)."""
+    fx = dict(data.get("meta", {}).get("fx") or {})
+    try:
+        root = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data.json")))
+        fx.update(root.get("meta", {}).get("fx") or {})
+    except Exception:
+        pass
+    data.setdefault("meta", {})["fx"] = {k: fx[k] for k in ("NZD",) if k in fx}
+    FX.update(fx)
+
+
+def to_aud(rid, price):
+    cur = CUR.get(rid, "AUD")
+    return round(price * FX[cur], 2) if cur != "AUD" else price
 
 
 def _bs_variants(prod):
@@ -251,7 +279,11 @@ _sm = {}
 
 def sitemap(rid):
     if rid not in _sm:
-        if rid == "ourcellar":
+        if rid == "legends":
+            idx = get("https://liquorlegends.com.au/sitemap.xml")
+            _sm[rid] = [u for sm in re.findall(r"<loc>\s*([^<\s]+)", idx) if "sitemap-products" in sm
+                        for u in re.findall(r"<loc>\s*([^<\s]+)", get(sm))]
+        elif rid == "ourcellar":
             _sm[rid] = re.findall(r"<loc>\s*([^<\s]+)", get("https://www.ourcellar.com.au/content/sitemap_products.xml"))
         else:
             url = {"bhs": "https://www.blackheartsandsparrows.com.au/products/sitemap.xml", "thirsty": "https://www.thirstycamel.com.au/api/sitemap-products.xml"}[rid]
@@ -296,6 +328,7 @@ STORES = {
     "bhs": dict(search=lambda p: sitemap_search("bhs", p), check=lambda l, p: page_read(l["url"])),
     "thirsty": dict(search=lambda p: sitemap_search("thirsty", p), check=lambda l, p: page_read(l["url"])),
     "ourcellar": dict(search=lambda p: sitemap_search("ourcellar", p), check=lambda l, p: page_read(l["url"])),
+    "legends": dict(search=lambda p: sitemap_search("legends", p), check=lambda l, p: page_read(l["url"])),
 }
 
 
@@ -324,14 +357,14 @@ def find(data, only=None):
             for r in sorted(res, key=lambda r: (extra_words(p, r["title"]), len(r["title"]))):
                 if r["size"] in p["sizes"] and r["size"] not in have and matches(p, r["title"]):
                     lid = f"{p['id']}-{rid}-{r['size'].lower()}"
-                    l = dict(pid=p["id"], rid=rid, size=r["size"], url=r["url"], cur="AUD", price=r["price"], aud=r["price"],
+                    l = dict(pid=p["id"], rid=rid, size=r["size"], url=r["url"], cur=CUR.get(rid, "AUD"), price=r["price"], aud=to_aud(rid, r["price"]),
                              stock=r.get("stock", "unknown"), checked=TODAY, via="page", title=r["title"], hist=[])
                     for f in ("key", "variant"):
                         if r.get(f):
                             l[f] = r[f]
                     if r.get("was"):
                         l["was"] = float(r["was"])
-                    add_hist(l, r["price"])
+                    add_hist(l, l["aud"])
                     data["listings"][lid] = l
                     have.add(r["size"])
                     added += 1
@@ -352,7 +385,7 @@ def check(data):
             r = None
             print("  !", lid, e, file=sys.stderr)
         if r and r.get("price"):
-            l.update(price=r["price"], aud=r["price"], checked=TODAY, via="page")
+            l.update(price=r["price"], aud=to_aud(l["rid"], r["price"]), cur=CUR.get(l["rid"], "AUD"), checked=TODAY, via="page")
             if r.get("stock"):
                 l["stock"] = r["stock"]
             if r.get("was"):
@@ -360,7 +393,7 @@ def check(data):
             else:
                 l.pop("was", None)
             l.pop("note", None)
-            add_hist(l, r["price"])
+            add_hist(l, l["aud"])
             ok += 1
         else:
             d = datetime.date.fromisoformat(TODAY)
@@ -372,6 +405,7 @@ def check(data):
 if __name__ == "__main__":
     cmd, path = sys.argv[1], sys.argv[2]
     data = json.load(open(path))
+    load_fx(data)
     if cmd == "find":
         n = find(data, set(sys.argv[3:]) or None)
         print(f"added {n} listings")
