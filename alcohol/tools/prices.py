@@ -171,8 +171,30 @@ def coles_search(q):
     return out
 
 
+def coles_page(url):
+    """Price from a Coles product page's embedded data (Coles sometimes sends a page without it; retry)."""
+    for i in range(3):
+        m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', get(url), re.S)
+        pr = (json.loads(m.group(1))["props"]["pageProps"].get("product") or {}) if m else {}
+        now = (pr.get("pricing") or {}).get("now")
+        if now:
+            break
+        _cache.pop(url, None)
+        time.sleep(8 * (i + 1))
+    else:
+        return None
+    title = f"{pr.get('brand','')} {pr.get('name','')} {pr.get('size','')}"
+    return dict(title=title, price=float(now), was=(pr.get("pricing") or {}).get("was") or None, stock="unknown")
+
+
 def coles_check(l, p):
-    for r in coles_search(p["q"]) + coles_search(p["brand"] + " " + p["name"]):
+    try:
+        r = coles_page(l["url"])
+        if r:
+            return r
+    except Exception:
+        pass
+    for r in coles_search(p["q"]) + coles_search(p["brand"] + " " + p["name"]) + (coles_search(re.sub(r"\s+1 Each$", "", l["title"])) if l.get("title") else []):
         if r["key"] == l.get("key"):
             return r
     return None
@@ -354,7 +376,7 @@ def find(data, only=None):
             except Exception as e:
                 print("  !", rid, p["id"], e, file=sys.stderr)
                 continue
-            for r in sorted(res, key=lambda r: (extra_words(p, r["title"]), len(r["title"]))):
+            for r in sorted(res, key=lambda r: (extra_words(p, r["title"]), r["price"], len(r["title"]))):
                 if r["size"] in p["sizes"] and r["size"] not in have and matches(p, r["title"]):
                     lid = f"{p['id']}-{rid}-{r['size'].lower()}"
                     l = dict(pid=p["id"], rid=rid, size=r["size"], url=r["url"], cur=CUR.get(rid, "AUD"), price=r["price"], aud=to_aud(rid, r["price"]),
@@ -372,15 +394,19 @@ def find(data, only=None):
     return added
 
 
-def check(data):
+def check(data, only=None):
     ok = bad = 0
     for lid, l in data["listings"].items():
         st = STORES.get(l["rid"])
-        if not st or l.get("via") == "manual":
+        if not st or l.get("via") == "manual" or (only and lid not in only):
             continue
         p = data["products"].get(l["pid"])
+        gone = False
         try:
             r = st["check"](l, p)
+        except urllib.error.HTTPError as e:
+            r, gone = None, e.code in (404, 410)
+            print("  !", lid, e, file=sys.stderr)
         except Exception as e:
             r = None
             print("  !", lid, e, file=sys.stderr)
@@ -397,7 +423,11 @@ def check(data):
             ok += 1
         else:
             d = datetime.date.fromisoformat(TODAY)
-            l["note"] = f"Couldn't read the price on {d.day} {d.strftime('%b')}"
+            if gone:  # the store took the page down: don't keep offering its old price as the best one
+                l["stock"] = "out"
+                l["note"] = f"No longer listed on the store's site ({d.day} {d.strftime('%b')})"
+            else:
+                l["note"] = f"Couldn't read the price on {d.day} {d.strftime('%b')}"
             bad += 1
     return ok, bad
 
@@ -419,6 +449,6 @@ if __name__ == "__main__":
                 q[k] = p[k]
         print(f"{len(data['products'])} drinks")
     elif cmd == "check":
-        ok, bad = check(data)
+        ok, bad = check(data, set(sys.argv[3:]) or None)
         print(f"checked {ok} prices, {bad} couldn't be read")
     json.dump(data, open(path, "w"), ensure_ascii=False, separators=(",", ":"))
