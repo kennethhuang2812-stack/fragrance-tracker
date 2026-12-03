@@ -26,3 +26,8 @@ test('airlineUrl', () => {
   assert.equal(airlineUrl('Qantas and JAL'), airlineUrl('Qantas'));
   assert.equal(airlineUrl('Some Unknown Air'), null);
 });
+
+test('airlineUrl knows the long airline names too', () => {
+  assert.equal(airlineUrl('Japan Airlines'), airlineUrl('JAL'));
+  assert.equal(airlineUrl('All Nippon Airways'), airlineUrl('ANA'));
+});

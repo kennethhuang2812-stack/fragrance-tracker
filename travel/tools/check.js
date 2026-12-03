@@ -1,13 +1,23 @@
 // The daily flight price check: works down today's search plan, records what it finds in
 // travel/data.json and prints a short summary for the scheduled task's notification.
-// Usage: node travel/tools/check.js travel/data.json [--budget N] [--minutes M]
+//
+// Two ways to run it:
+// - In Ken's browser (normal): Google Flights returns "No results" to cloud servers, so the daily
+//   task reads the pages in Claude's browser on Ken's computer, the way his other trackers read shops
+//   that block cloud servers.
+//     node travel/tools/check.js plan travel/data.json [--budget 90] > plan.json   (the searches, with URLs)
+//     node travel/tools/check.js script                                            (the page script to run on each)
+//     node travel/tools/check.js apply travel/data.json results.jsonl --planned N  (merge, save, summary)
+// - In this container's headless browser (fallback):
+//     node travel/tools/check.js travel/data.json [--budget N] [--minutes M]
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { planSearches } from '../lib/plan.js';
 import { emptyData, applyDay, applyRoundTrip, prune } from '../lib/merge.js';
 import { bestPairs } from '../lib/pairs.js';
 import { notable } from '../lib/notable.js';
-import { robotsAllowsFlights } from './google.js';
+import { googleUrl } from '../lib/links.js';
+import { robotsAllowsFlights, pageResult } from './google.js';
 
 const MAX_BLANKS_IN_A_ROW = 6;
 
@@ -32,30 +42,40 @@ const STOPPED = {
   bot: "stopped by Google's bot check",
   blanks: `stopped after ${MAX_BLANKS_IN_A_ROW} blank searches in a row`,
   robots: "Google's robots.txt no longer allows these pages, so nothing was searched",
+  'robots-unreadable': "couldn't read Google's robots.txt, so nothing was searched",
+  browser: "Ken's browser stopped before every planned search",
   null: 'finished every planned search',
 };
 
+/** The airport words a search's results must show (guards against a stale page for other airports). */
+export const expectFor = (routes, fromQ, toQ) => ({ from: (routes.airportWords || {})[fromQ], to: (routes.airportWords || {})[toQ] });
+
+/** One key per search, used to match browser results to the plan. */
+export const resultKey = s => [s.fromQ, s.toQ, s.date, s.back || ''].join('|');
+
 /** Run one daily check. Returns the updated data and the summary lines. */
 export async function runCheck({ data, routes, today, budget = 140, minutes = 70, searchFn, salesFn, sleepFn,
-  robotsFn = robotsAllowsFlights }) {
+  robotsFn = robotsAllowsFlights, maxBlanks = MAX_BLANKS_IN_A_ROW, roundTripSearches = null, run = null, stoppedHint = null }) {
   const before = structuredClone(data);
   prune(before, today);
   prune(data, today);
+  const runId = run || melbourneIso();
   const started = Date.now();
   const [a, b] = routes.main;
   const mainDirs = [`${a}-${b}`, `${b}-${a}`];
   let searches = 0, blanks = 0, inARow = 0, stoppedBy = null;
+  const SKIP = 'skip';
 
-  const run = async (fromQ, toQ, date, backDate) => {
+  const search = async (fromQ, toQ, date, backDate) => {
     if (searches >= budget) { stoppedBy = 'budget'; return null; }
     if (Date.now() - started > minutes * 60000) { stoppedBy = 'time'; return null; }
-    if (searches > 0) await sleepFn(4000 + Math.random() * 4000);
+    const r = await searchFn(fromQ, toQ, date, backDate, searches > 0 ? sleepFn : null);
+    if (r.status === SKIP) return SKIP; // not part of this run (browser mode)
     searches++;
-    const r = await searchFn(fromQ, toQ, date, backDate);
     if (r.status === 'bot') { stoppedBy = 'bot'; return null; }
     if (r.status !== 'ok') {
       blanks++; inARow++;
-      if (inARow >= MAX_BLANKS_IN_A_ROW) stoppedBy = 'blanks';
+      if (inARow >= maxBlanks) stoppedBy = 'blanks';
       return [];
     }
     inARow = 0;
@@ -63,7 +83,7 @@ export async function runCheck({ data, routes, today, budget = 140, minutes = 70
   };
 
   const robots = await robotsFn();
-  if (!robots.ok) stoppedBy = 'robots';
+  if (!robots.ok) stoppedBy = /disallows/.test(robots.why || '') ? 'robots' : 'robots-unreadable';
   const plan = stoppedBy ? [] : planSearches(routes, data, today);
   const firstBlock = plan.filter(s => s.block === 'main' || s.block === 'main2');
   const later = plan.filter(s => s.block !== 'main' && s.block !== 'main2');
@@ -71,30 +91,35 @@ export async function runCheck({ data, routes, today, budget = 140, minutes = 70
   // Each stored flight remembers which airport search found it (Sydney vs Western Sydney), so the
   // app's links open the search that has it.
   const apply = (s, flights) => applyDay(data, s.dir, s.date,
-    flights && flights.map(f => ({ ...f, fromQ: s.fromQ, toQ: s.toQ })), today, routes.budgetAirlines);
+    flights && flights.map(f => ({ ...f, fromQ: s.fromQ, toQ: s.toQ })), today, routes.budgetAirlines, runId);
 
   for (const s of firstBlock) {
-    const flights = await run(s.fromQ, s.toQ, s.date);
+    const flights = await search(s.fromQ, s.toQ, s.date);
+    if (flights === SKIP) continue;
     if (flights === null || stoppedBy) { if (flights) apply(s, flights); break; }
     apply(s, flights);
   }
   if (!stoppedBy) {
-    const pairs = bestPairs(data.days[mainDirs[0]], data.days[mainDirs[1]],
-      { limit: 3, after: today, roundTrips: data.roundTrips[mainDirs[0]] || [] });
+    const pairs = roundTripSearches || bestPairs(data.days[mainDirs[0]], data.days[mainDirs[1]],
+      { limit: 3, after: today, roundTrips: data.roundTrips[mainDirs[0]] || [] })
+      .map(p => ({ fromQ: routes.places[a].q, toQ: routes.places[b].q, date: p.out, back: p.back }));
     for (const p of pairs) {
-      const flights = await run(routes.places[a].q, routes.places[b].q, p.out, p.back);
+      const flights = await search(p.fromQ, p.toQ, p.date, p.back);
+      if (flights === SKIP) continue;
       if (flights === null || stoppedBy) break;
-      applyRoundTrip(data, mainDirs[0], p.out, p.back, flights, today, routes.budgetAirlines, routes.roundTripUnsafe || []);
+      applyRoundTrip(data, mainDirs[0], p.date, p.back, flights, today, routes.budgetAirlines, routes.roundTripUnsafe || []);
     }
   }
   if (!stoppedBy) {
     for (const s of later) {
-      const flights = await run(s.fromQ, s.toQ, s.date);
+      const flights = await search(s.fromQ, s.toQ, s.date);
+      if (flights === SKIP) continue;
       if (flights === null) break;
       apply(s, flights);
       if (stoppedBy) break;
     }
   }
+  if (!stoppedBy && stoppedHint) stoppedBy = stoppedHint;
 
   try {
     const items = await salesFn(routes, today);
@@ -117,24 +142,129 @@ export async function runCheck({ data, routes, today, budget = 140, minutes = 70
   return { data, summary };
 }
 
+/** Today's searches for Ken's browser, most important first: Melbourne ⇄ Auckland, then up to 3
+ * return tickets for the best pairs so far, then the other routes. */
+export function planRun(routes, data, today, budget = 90) {
+  const copy = structuredClone(data);
+  prune(copy, today);
+  const plan = planSearches(routes, copy, today);
+  const first = plan.filter(s => s.block === 'main' || s.block === 'main2');
+  const rest = plan.filter(s => s.block !== 'main' && s.block !== 'main2');
+  const [a, b] = routes.main;
+  const o = `${a}-${b}`, r = `${b}-${a}`;
+  const rts = bestPairs(copy.days[o], copy.days[r], { limit: 3, after: today, roundTrips: copy.roundTrips[o] || [] })
+    .map(p => ({ dir: o, fromQ: routes.places[a].q, toQ: routes.places[b].q, date: p.out, back: p.back }));
+  return [...first, ...rts, ...rest].slice(0, budget).map(s => ({
+    dir: s.dir, fromQ: s.fromQ, toQ: s.toQ, date: s.date, ...(s.back ? { back: s.back } : {}),
+    url: googleUrl(s.fromQ, s.toQ, s.date, s.back),
+  }));
+}
+
+/** Merge the results Ken's browser collected ({fromQ, toQ, date, back?, url, status, labels}). */
+export async function applyResults({ data, routes, today, results, planned, salesFn }) {
+  const byKey = new Map(results.map(r => [resultKey(r), r]));
+  const searchFn = async (fromQ, toQ, date, back) => {
+    const r = byKey.get(resultKey({ fromQ, toQ, date, back }));
+    if (!r) return { status: 'skip', flights: [] };
+    if (r.status === 'bot') return { status: 'bot', flights: [] };
+    if (r.status !== 'ok') return { status: 'blank', flights: [] };
+    return pageResult(r.labels || [], date, back, r.url || googleUrl(fromQ, toQ, date, back), expectFor(routes, fromQ, toQ));
+  };
+  const roundTripSearches = results.filter(r => r.back).map(r => ({ fromQ: r.fromQ, toQ: r.toQ, date: r.date, back: r.back }));
+  return runCheck({
+    data, routes, today, budget: Infinity, minutes: Infinity, searchFn, salesFn, sleepFn: async () => {},
+    robotsFn: async () => ({ ok: true }), maxBlanks: Infinity, roundTripSearches,
+    stoppedHint: results.length < (planned || 0) ? 'browser' : null,
+  });
+}
+
+/** The script Ken's browser runs on each Google Flights page. It waits for the results, then
+ * returns the cheapest 3 non-stop and 3 one-stop fares on decent airlines (labels only), so the
+ * task's context stays small. An async expression, so it can be awaited. */
+export function pageScript(budgetAirlines) {
+  return `(async () => {
+  const BUDGET = ${JSON.stringify(budgetAirlines)};
+  const norm = s => String(s).toLowerCase().replace(/[\\u2018\\u2019\`]/g, "'");
+  let status = '', labels = [];
+  for (let i = 0; i < 40; i++) {
+    const t = document.body ? document.body.innerText : '';
+    if (/unusual traffic|not a robot|recaptcha/i.test(t.slice(0, 3000)) || location.pathname.startsWith('/sorry')) { status = 'bot'; break; }
+    if (/No results returned/i.test(t)) { status = 'blank'; break; }
+    const all = [...new Set([...document.querySelectorAll('[aria-label^="From "]')].map(e => e.getAttribute('aria-label')))];
+    if (all.length && /results returned/.test(t)) { labels = all; status = 'ok'; break; }
+    await new Promise(r => setTimeout(r, 500));
+  }
+  const price = l => +((l.match(/^From ([\\d,]+)/) || [0, '0'])[1].replace(/,/g, ''));
+  const stops = l => (/Non-stop/.test(l) ? 0 : +((l.match(/(\\d+) stops? flight/) || [0, 9])[1]));
+  const who = l => norm(((l.match(/flight with ([^.]+)\\./) || [])[1] || '') + ' ' + [...l.matchAll(/Operated by ([^.]+)\\./g)].map(m => m[1]).join(' '));
+  const ok = labels.filter(l => stops(l) <= 1 && !BUDGET.some(b => who(l).includes(norm(b)))).sort((a, b) => price(a) - price(b));
+  const pick = [...ok.filter(l => stops(l) === 0).slice(0, 3), ...ok.filter(l => stops(l) === 1).slice(0, 3)];
+  return { url: location.href, status: status || 'blank', labels: pick };
+})()`;
+}
+
+/** Command-line arguments; throws on a bad number rather than running without limits. */
+export function parseArgs(argv) {
+  const cmd = ['plan', 'apply', 'script'].includes(argv[0]) ? argv[0] : 'run';
+  const args = cmd === 'run' ? argv : argv.slice(1);
+  const out = { cmd, file: undefined, budget: undefined, minutes: undefined, planned: undefined, rest: [] };
+  for (let i = 0; i < args.length; i++) {
+    const m = args[i].match(/^--(budget|minutes|planned)$/);
+    if (m) {
+      const v = args[i + 1];
+      if (v === undefined || !/^\d+$/.test(v)) throw new Error(`--${m[1]} needs a number`);
+      out[m[1]] = +v; i++;
+    } else if (args[i].startsWith('--')) throw new Error(`unknown option ${args[i]}`);
+    else if (!out.file) out.file = args[i];
+    else out.rest.push(args[i]);
+  }
+  return out;
+}
+
+const USAGE = `Usage:
+  node travel/tools/check.js plan travel/data.json [--budget 90]
+  node travel/tools/check.js script
+  node travel/tools/check.js apply travel/data.json results.jsonl --planned N
+  node travel/tools/check.js travel/data.json [--budget N] [--minutes M]`;
+
 async function main(argv) {
-  const file = argv[0];
-  if (!file) { console.error('Usage: node travel/tools/check.js travel/data.json [--budget N] [--minutes M]'); process.exit(2); }
-  const opt = name => { const i = argv.indexOf(`--${name}`); return i >= 0 ? +argv[i + 1] : undefined; };
+  let opts;
+  try { opts = parseArgs(argv); } catch (e) { console.error(`${e.message}\n${USAGE}`); process.exit(2); }
   const routes = JSON.parse(readFileSync(new URL('../routes.json', import.meta.url), 'utf8'));
-  const data = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : emptyData();
-  const { openBrowser, search } = await import('./google.js');
+  if (opts.cmd === 'script') { console.log('await ' + pageScript(routes.budgetAirlines)); return; }
+  if (!opts.file) { console.error(USAGE); process.exit(2); }
+  const data = existsSync(opts.file) ? JSON.parse(readFileSync(opts.file, 'utf8')) : emptyData();
+  const today = melbourneToday();
   const { fetchSales } = await import('./sales.js');
+
+  if (opts.cmd === 'plan') {
+    const searches = planRun(routes, data, today, opts.budget ?? 90);
+    console.log(JSON.stringify({ today, planned: searches.length, searches }, null, 1));
+    return;
+  }
+  if (opts.cmd === 'apply') {
+    if (!opts.rest[0]) { console.error(USAGE); process.exit(2); }
+    const results = readFileSync(opts.rest[0], 'utf8').split('\n').filter(l => l.trim()).map(l => JSON.parse(l));
+    const { data: out, summary } = await applyResults({ data, routes, today, results, planned: opts.planned, salesFn: fetchSales });
+    writeFileSync(opts.file, JSON.stringify(out), 'utf8');
+    console.log(summary.join('\n'));
+    return;
+  }
+
+  const { openBrowser, search } = await import('./google.js');
   const { browser, ctx } = await openBrowser();
   try {
     const { data: out, summary } = await runCheck({
-      data, routes, today: melbourneToday(),
-      budget: opt('budget'), minutes: opt('minutes'),
-      searchFn: (f, t, d, back) => search(ctx, f, t, d, back),
+      data, routes, today,
+      budget: opts.budget, minutes: opts.minutes,
+      searchFn: async (f, t, d, back, pause) => {
+        if (pause) await pause(4000 + Math.random() * 4000);
+        return search(ctx, f, t, d, back, expectFor(routes, f, t));
+      },
       salesFn: fetchSales,
       sleepFn: ms => new Promise(r => setTimeout(r, ms)),
     });
-    writeFileSync(file, JSON.stringify(out), 'utf8');
+    writeFileSync(opts.file, JSON.stringify(out), 'utf8');
     console.log(summary.join('\n'));
   } finally {
     await browser.close();

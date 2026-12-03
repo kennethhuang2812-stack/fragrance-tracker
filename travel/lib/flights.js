@@ -35,14 +35,14 @@ export function parseLabel(label, searchDate) {
   const depDate = dateNear(lm[3], lm[4], searchDate);
   const arrDate = depDate && dateNear(lm[7], lm[8], depDate);
   if (!depDate || !arrDate) return null;
-  const dm = t.match(/Total duration (?:(\d+) hrs?)?\s*(?:(\d+) min)?\./);
-  const mins = dm ? (+(dm[1] || 0)) * 60 + (+(dm[2] || 0)) : null;
+  const dm = t.match(/Total duration (?:(\d+) days?\s*)?(?:(\d+) hrs?)?\s*(?:(\d+) min)?\./);
+  const mins = dm && (dm[1] || dm[2] || dm[3]) ? (+(dm[1] || 0)) * 1440 + (+(dm[2] || 0)) * 60 + (+(dm[3] || 0)) : null;
   return {
     price: +pm[1].replace(/,/g, ''),
     roundTrip: !!pm[2],
     stops,
     airlines: (t.match(/flight with ([^.]+)\./) || [])[1] || '',
-    operated: (t.match(/Operated by ([^.]+)\./) || [])[1] || '',
+    operated: [...t.matchAll(/Operated by ([^.]+)\./g)].map(m => m[1]).join(', '),
     dep: lm[2], depDate,
     arr: lm[6], arrDate,
     fromAirport: lm[1], toAirport: lm[5],
@@ -74,7 +74,8 @@ export function bestOptions(flights, budgetAirlines) {
 export function shown(day) {
   const { nonstop, onestop } = day || {};
   if (!nonstop) return onestop || null;
-  if (onestop && onestop.price <= 0.85 * nonstop.price && onestop.mins <= 1.5 * nonstop.mins) return onestop;
+  const known = onestop && onestop.mins != null && nonstop.mins != null;
+  if (known && onestop.price <= 0.85 * nonstop.price && onestop.mins <= 1.5 * nonstop.mins) return onestop;
   return nonstop;
 }
 

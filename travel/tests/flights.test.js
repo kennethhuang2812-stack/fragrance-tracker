@@ -100,3 +100,19 @@ test('budget list covers Japan and China budget airlines', () => {
     assert.equal(isBudget({ ...base, airlines: name }, BUDGET), true, name);
   assert.equal(isBudget({ ...base, airlines: 'Air China' }, BUDGET), false);
 });
+
+test('reads every "Operated by" airline', () => {
+  const l = L3.replace('Leaves', 'Operated by Qantaslink. Operated by Jetstar Airways. Leaves');
+  assert.equal(parseLabel(l, '2026-12-14').operated, 'Qantaslink, Jetstar Airways');
+  assert.equal(isBudget(parseLabel(l, '2026-12-14'), BUDGET), true);
+});
+
+test('parses a duration given in days', () => {
+  const l = L3.replace('Total duration 19 hrs 45 min.', 'Total duration 1 day 2 hrs 5 min.');
+  assert.equal(parseLabel(l, '2026-12-14').mins, 1565);
+});
+
+test('shown keeps the non-stop when either duration is unknown', () => {
+  assert.equal(shown({ nonstop: { price: 517, mins: null }, onestop: { price: 300, mins: 400 } }).price, 517);
+  assert.equal(shown({ nonstop: { price: 517, mins: 215 }, onestop: { price: 300, mins: null } }).price, 517);
+});

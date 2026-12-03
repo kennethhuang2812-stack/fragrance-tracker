@@ -63,17 +63,20 @@ const disallowed = url => { const p = new URL(url).pathname; return DISALLOWED.s
 
 /** Turn a results page's labels into a search result, rejecting anything that isn't exactly
  * what was searched: another date, one-way vs round trip, a disallowed page, or Google's bot page. */
-export function pageResult(labels, date, backDate, finalUrl) {
+export function pageResult(labels, date, backDate, finalUrl, expect = null) {
   if (new URL(finalUrl).pathname.startsWith('/sorry')) return { status: 'bot', flights: [] };
   if (disallowed(finalUrl)) return { status: 'blank', flights: [] };
   const flights = labels.map(l => parseLabel(l, date)).filter(Boolean);
   if (!labelsMatchDate(flights, date)) return { status: 'blank', flights: [] };
   if (flights.some(f => f.roundTrip !== !!backDate)) return { status: 'blank', flights: [] };
+  // The airports must be the ones searched (guards against a stale page from the other direction).
+  const has = (name, words) => !words || !words.length || words.some(w => name.includes(w));
+  if (expect && flights.some(f => !has(f.fromAirport, expect.from) || !has(f.toAirport, expect.to))) return { status: 'blank', flights: [] };
   return { status: 'ok', flights };
 }
 
 /** One Google Flights search in a fresh tab: {status: 'ok'|'blank'|'bot', flights}. */
-export async function search(ctx, fromQ, toQ, date, backDate) {
+export async function search(ctx, fromQ, toQ, date, backDate, expect = null) {
   let page = null;
   try {
     page = await ctx.newPage();
@@ -94,7 +97,7 @@ export async function search(ctx, fromQ, toQ, date, backDate) {
     const more = await page.$('button[aria-label*="more flights"], button:has-text("more flights")');
     if (more) { await more.click().catch(() => {}); await page.waitForTimeout(3000); }
     const labels = await page.$$eval('[aria-label^="From "]', es => [...new Set(es.map(e => e.getAttribute('aria-label')))]);
-    return pageResult(labels, date, backDate, page.url());
+    return pageResult(labels, date, backDate, page.url(), expect);
   } catch (e) {
     return { status: 'blank', flights: [], error: String(e).slice(0, 160) };
   } finally {

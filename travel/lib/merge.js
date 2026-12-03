@@ -19,18 +19,21 @@ const strip = f => {
 };
 const cheaper = (a, b) => (!a ? b : !b ? a : b.price < a.price ? b : a);
 
-/** Record one search's flights for a direction and departure date. A blank (null or []) changes nothing. */
-export function applyDay(data, dir, date, flights, today, budgetAirlines) {
+/** Record one search's flights for a direction and departure date. A blank (null or []) changes nothing.
+ * Within one run (same `run` id) a second search for the day (e.g. Western Sydney) keeps the cheaper
+ * option; a later run replaces the day, so a fare that has gone doesn't linger. */
+export function applyDay(data, dir, date, flights, today, budgetAirlines, run = null) {
   if (!flights || !flights.length) return;
   const days = (data.days[dir] ||= {});
   const old = days[date];
   const best = bestOptions(flights, budgetAirlines);
   let nonstop = strip(best.nonstop), onestop = strip(best.onestop);
-  if (old && old.checked === today) {
+  if (old && old.checked === today && (old.run || null) === run) {
     nonstop = cheaper(old.nonstop, nonstop);
     onestop = cheaper(old.onestop, onestop);
   }
   const day = { checked: today, nonstop, onestop, hist: (old && old.hist) ? [...old.hist] : [] };
+  if (run) day.run = run;
   const s = shown(day);
   day.hist = day.hist.filter(h => h.d !== today);
   if (s) day.hist.push({ d: today, a: s.price });

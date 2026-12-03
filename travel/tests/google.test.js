@@ -33,3 +33,9 @@ test('search treats a browser failure as a blank, not a crash', async () => {
   const r = await search(ctx, 'MEL', 'AKL', D);
   assert.equal(r.status, 'blank');
 });
+
+test('pageResult rejects a page for other airports (a stale page from the opposite direction)', () => {
+  const expect = { from: ['Melbourne'], to: ['Auckland'] };
+  assert.equal(pageResult([L1], D, undefined, OK_URL, expect).status, 'ok');
+  assert.equal(pageResult([L1], D, undefined, OK_URL, { from: ['Auckland'], to: ['Melbourne'] }).status, 'blank');
+});

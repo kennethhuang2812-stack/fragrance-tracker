@@ -36,5 +36,17 @@
     {"a": "SYD", "b": "SZX"}
   ],
   "budgetAirlines": ["Jetstar", "Scoot", "AirAsia", "Zipair", "Peach", "Spring Airlines", "Cebu Pacific", "Tigerair", "Bonza", "Lion Air", "Batik Air", "VietJet", "Jeju Air", "T'way", "Jin Air", "HK Express", "Air Busan", "Spring Japan", "Lucky Air", "9 Air", "West Air", "China United"],
-  "roundTripUnsafe": ["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"]
+  "airportWords": {
+    "MEL": ["Melbourne", "Tullamarine", "Avalon"],
+    "SYD": ["Sydney"],
+    "WSI": ["Western Sydney"],
+    "AKL": ["Auckland"],
+    "Tokyo": ["Tokyo", "Narita", "Haneda"],
+    "Osaka": ["Osaka", "Kansai", "Itami", "Kobe"],
+    "Shanghai": ["Shanghai", "Pudong", "Hongqiao"],
+    "Beijing": ["Beijing", "Capital", "Daxing"],
+    "Guangzhou": ["Guangzhou", "Baiyun"],
+    "Shenzhen": ["Shenzhen", "Bao'an", "Bao’an"]
+  },
+  "roundTripUnsafe":["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"]
 }
