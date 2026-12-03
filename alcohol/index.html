@@ -43,7 +43,7 @@ h1{font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:0
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;border:0;border-radius:999px;background:var(--card);color:var(--ink);padding:0 16px;min-height:36px;font-size:15px;font-weight:500;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.sortbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-4px 2px 10px;color:var(--muted);font-size:13px}
+.sortbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;margin:-4px 2px 10px;color:var(--muted);font-size:13px}
 .sortbar label{display:flex;align-items:center;gap:6px}
 .sortbar select{font:inherit;font-size:15px;font-weight:600;color:var(--accent);background:var(--card);border:0;border-radius:999px;min-height:36px;padding:0 30px 0 14px;-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 17px) 16px,calc(100% - 12px) 16px;background-size:5px 5px;background-repeat:no-repeat;max-width:62vw}
 .label{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:26px 16px 8px}
@@ -117,7 +117,7 @@ const fmtD=d=>{const x=new Date(typeof d==='number'?d:tOf(d));return isNaN(x)?''
 const LINE=['#0b84a5','#e8590c','#7950f2','#d4a017','#d6336c','#2b8a3e','#868e96','#15aabf'];
 const S={products:{},retailers:{},listings:{},meta:{},size:null,sizeFor:null,loaded:false,err:null,offline:false,tmsg:'',mmsg:'',pending:false,series:[],q:'',base:{}};
 const ls$=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
-S.tab=ls$('lpt-tab');S.sort=ls$('lpt-sort')||'default';
+S.tab=ls$('lpt-tab');S.sort=ls$('lpt-sort')||'default';const REG=[['all','All stores'],['AU','Australian stores'],['NZ','NZ stores']];S.region=REG.some(c=>c[0]===ls$('lpt-reg'))?ls$('lpt-reg'):'all';
 let SEEN={};try{SEEN=JSON.parse(ls$('lpt-seen')||'{}')||{}}catch(e){SEEN={}}
 /* Watchlist and targets set on this phone sit on top of the shared data. */
 let LOCAL={};try{LOCAL=JSON.parse(ls$('lpt-local')||'{}')||{}}catch(e){LOCAL={}}
@@ -147,7 +147,7 @@ function stdOf(p,k){const v=vol(k),abv=num(p.abv);return v&&abv?v.total*abv/100*
 const rname=id=>S.retailers[id]?.name||id;
 function aud(l){return num(l.aud)!=null?l.aud:num(l.price)}
 function hist(l){return(Array.isArray(l.hist)?l.hist:[]).filter(x=>x&&typeof x.d==='string'&&num(x.a)!=null).slice().sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0)}
-function listingsOf(pid){return Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&okSize(l.size)).map(([id,l])=>Object.assign({id},l))}
+function inRegion(l){const g=S.region;if(!g||g==='all'||l.mine)return true;const nz=(S.retailers[l.rid]||{}).country==='NZ';return g==='NZ'?nz:!nz} function listingsOf(pid){return Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&okSize(l.size)&&inRegion(l)).map(([id,l])=>Object.assign({id},l))}
 function sizesOf(p,ls){return[...new Set([...(Array.isArray(p.sizes)?p.sizes.filter(okSize):[]),...ls.map(l=>l.size)])].sort((a,b)=>sizeKey(a)-sizeKey(b))}
 function mainSize(p,ls){if(okSize(p.main))return p.main;return sizesOf(p,ls)[0]}
 function best(ls){let b=null;for(const l of ls){if(l.stock==='out')continue;const a=aud(l);if(a!=null&&(!b||a<b.v))b={l,v:a}}return b}
@@ -156,8 +156,8 @@ function bestSeries(ls){const hs=ls.map(l=>hist(l));const ds=[...new Set(hs.flat
   return ds.map(d=>{let m=null;for(const h of hs){let x=null;for(const y of h){if(y.d<=d)x=y;else break}if(x&&(m==null||x.a<m))m=x.a}return m==null?null:{t:tOf(d),v:m}}).filter(Boolean)}
 function lowOf(l){const s=seriesOf(l);return s.length?Math.min(...s.map(p=>p.v)):null}
 function perStd(pid){const p=S.products[pid];let m=null;for(const l of listingsOf(pid)){if(l.stock==='out')continue;const a=aud(l),sd=stdOf(p,l.size);if(a==null||!sd)continue;const v=a/sd;if(m==null||v<m.v)m={v,l,a,sd}}return m}
-function drops(){const out=[],now=Date.now();for(const[,l]of Object.entries(S.listings)){if(!l||!S.products[l.pid])continue;const h=hist(l);if(h.length<2)continue;const a=h[h.length-2],b=h[h.length-1];if(b.a<a.a&&now-tOf(b.d)<15*864e5)out.push({l,from:a.a,to:b.a,d:b.d})}return out.sort((x,y)=>y.d<x.d?-1:1).slice(0,10)}
-function specials(){const out=[];for(const[,l]of Object.entries(S.listings)){if(!l||!S.products[l.pid]||l.stock==='out')continue;const a=aud(l),w=num(l.was);if(a!=null&&w&&w>a+.004)out.push({l,a,w,pct:(w-a)/w})}return out.sort((x,y)=>y.pct-x.pct).slice(0,10)}
+function drops(){const out=[],now=Date.now();for(const[,l]of Object.entries(S.listings)){if(!l||!S.products[l.pid]||!inRegion(l))continue;const h=hist(l);if(h.length<2)continue;const a=h[h.length-2],b=h[h.length-1];if(b.a<a.a&&now-tOf(b.d)<15*864e5)out.push({l,from:a.a,to:b.a,d:b.d})}return out.sort((x,y)=>y.d<x.d?-1:1).slice(0,10)}
+function specials(){const out=[];for(const[,l]of Object.entries(S.listings)){if(!l||!S.products[l.pid]||l.stock==='out'||!inRegion(l))continue;const a=aud(l),w=num(l.was);if(a!=null&&w&&w>a+.004)out.push({l,a,w,pct:(w-a)/w})}return out.sort((x,y)=>y.pct-x.pct).slice(0,10)}
 function targetHit(p,ls){const t=p.target;if(!t||num(t.price)==null||!okSize(t.size))return null;const b=best(ls.filter(l=>l.size===t.size));return{t,b,hit:!!(b&&b.v<=t.price)}}
 
 /* ---------- drawing ---------- */
@@ -180,7 +180,7 @@ const ro=new ResizeObserver(()=>drawChart());
 
 /* ---------- views ---------- */
 function statusLine(){const m=S.meta;const d=m.lastRun?new Date(m.lastRun):null;const t=d&&!isNaN(d)?'Updated '+d.toLocaleString('en-AU',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):'Checked every morning';return t+' · '+Object.keys(S.products).length+' drinks · '+Object.values(S.listings).filter(l=>num(aud(l))!=null).length+' prices'}
-function row(pid,p){const ls=listingsOf(pid),k=mainSize(p,ls),main=ls.filter(l=>l.size===k),b=best(main),ser=bestSeries(main),tg=targetHit(p,ls);
+function row(pid,p){const ls=listingsOf(pid),k=mainSize(p,ls),main=ls.filter(l=>l.size===k),b=best(main),ser=bestSeries((()=>{const lt=main.reduce((m,l)=>{const h=hist(l);return h.length&&h[h.length-1].d>m?h[h.length-1].d:m},'');return main.filter(l=>{const h=hist(l);return h.length&&h[0].d<lt})})()),tg=targetHit(p,ls);
   let tag='';if(tg&&tg.hit)tag=`<span class="tag hit">Target hit</span>`;
   else if(ser.length>1){const d=ser[ser.length-1].v-ser[ser.length-2].v;if(d<-.004)tag=`<span class="tag drop">▼ ${money(-d)}</span>`}
   if(!tag&&b&&num(b.l.was)&&b.l.was>b.v)tag=`<span class="tag drop">On special</span>`;
@@ -213,7 +213,7 @@ function home(){const ps=Object.entries(S.products).filter(([id])=>okId(id));con
   return`<div class="wrap">${top}
   <div class="search"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="find" id="find" type="search" placeholder="Search drinks, brands or types" aria-label="Search drinks" value="${esc(S.q)}"></div>
   <div class="tabs" role="group" aria-label="Show">${tabs().map(([k,l])=>`<button data-tab="${esc(k)}" aria-pressed="${S.tab===k}">${esc(l)}</button>`).join('')}</div>
-  <div class="sortbar"><span id="count">${visible().length} shown</span><label for="sort">Sort<select id="sort" aria-label="Sort by">${SORTS.map(([k,l])=>`<option value="${k}"${S.sort===k?' selected':''}>${l}</option>`).join('')}</select></label></div>
+  <div class="sortbar"><span id="count">${visible().length} shown</span><label for="sort">Sort<select id="sort" aria-label="Sort by">${SORTS.map(([k,l])=>`<option value="${k}"${S.sort===k?' selected':''}>${l}</option>`).join('')}</select></label>${Object.values(S.retailers).some(x=>x&&x.country==='NZ')?`<label for="reg">Stores<select id="reg" aria-label="Which stores">${REG.map(([k,n])=>`<option value="${k}"${S.region===k?' selected':''}>${n.replace(' stores','').replace('All','All')}</option>`).join('')}</select></label>`:''}</div>
   <div id="grid">${gridHtml()}</div>
   ${sp.length?`<div class="label">On special now</div><div class="group plain">${sp.map(x=>`<a class="row" href="#${esc(x.l.pid)}"><div class="main"><div class="t">${esc(S.products[x.l.pid].name)}</div><div class="s">${esc(sizeLabel(x.l.size))} · ${esc(rname(x.l.rid))}</div></div><div class="end"><div class="p" style="color:var(--drop)">${money(x.a)}</div><div class="s"><s>${money(x.w)}</s> · ${Math.round(x.pct*100)}% off</div></div></a>`).join('')}</div>`:''}
   ${dr.length?`<div class="label">Recent drops</div><div class="group plain">${dr.map(x=>`<a class="row" href="#${esc(x.l.pid)}"><div class="main"><div class="t">${esc(S.products[x.l.pid].name)}</div><div class="s">${esc(sizeLabel(x.l.size))} · ${esc(rname(x.l.rid))} · ${esc(fmtD(x.d))}</div></div><div class="end"><div class="p" style="color:var(--drop)">${money(x.to)}</div><div class="s"><s>${money(x.from)}</s></div></div></a>`).join('')}</div>`:''}
@@ -228,7 +228,7 @@ function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap"><div
   const opts=sizes.map(k=>`<option value="${esc(k)}"${(okSize(tg.size)?tg.size:S.size)===k?' selected':''}>${esc(sizeLabel(k))}</option>`).join('');
   const bi=rows.findIndex(x=>x.a!=null&&x.l.stock!=='out');
   const offers=rows.map((x,i)=>{const u=okUrl(x.l.url),lo=lowOf(x.l);
-    const bits=[];if(num(x.l.was)&&x.a!=null&&x.l.was>x.a)bits.push('Was '+money(x.l.was));if(lo!=null&&x.a!=null&&lo<x.a-.004)bits.push('Low '+money(lo));if(x.l.checked)bits.push(fmtD(x.l.checked)+(x.l.via==='snapshot'?' ≈':''));
+    const bits=[];if(x.l.cur&&x.l.cur!=='AUD'&&num(x.l.price)!=null)bits.push(x.l.cur.slice(0,2)+'$'+Number(x.l.price).toFixed(2));if(num(x.l.was)&&x.a!=null&&x.l.was>x.a)bits.push('Was '+money(x.l.was));if(lo!=null&&x.a!=null&&lo<x.a-.004)bits.push('Low '+money(lo));if(x.l.checked)bits.push(fmtD(x.l.checked)+(x.l.via==='snapshot'?' ≈':''));
     const st=x.l.mine?'Added by you':x.l.note?x.l.note:x.a==null?'Not checked yet':x.l.stock==='out'?'Out of stock':'';
     const inner=`<div class="main"><div class="t">${esc(rname(x.l.rid))}${x.l.mine?' <span class="tag info">Yours</span>':''}</div><div class="s">${st?esc(st)+' · ':''}${bits.join(' · ')}</div></div><div class="end"><div class="p">${money(x.a)}</div>${i===bi?'<div class="best">Best price</div>':sd&&x.a!=null?`<div class="s">${money(x.a/sd)}/std</div>`:''}</div>${u?CHEV:''}`;
     return u?`<a class="row" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="row">${inner}</div>`}).join('');
@@ -273,7 +273,7 @@ document.addEventListener('submit',e=>{if(e.target.id!=='mform')return;e.prevent
   MAN.push({id:String(Date.now()),pid,store,size,price,date,url:url||null});saveManual();document.activeElement?.blur();S.mmsg=`Saved ${money(price)} at ${store} for ${sizeLabel(size)}.`;S.size=size;render()});
 document.addEventListener('submit',e=>{if(e.target.id!=='tform')return;e.preventDefault();const size=e.target.size.value,pr=Number(e.target.price.value);
   if(!(pr>0)){$('#tmsg').textContent='Enter a price above $0.';return}saveTarget({size,price:Math.round(pr*100)/100})});
-document.addEventListener('change',e=>{if(e.target.id==='sort'){S.sort=e.target.value;ls$('lpt-sort',S.sort);$('#grid').innerHTML=gridHtml()}});
+document.addEventListener('change',e=>{if(e.target.id==='sort'){S.sort=e.target.value;ls$('lpt-sort',S.sort);$('#grid').innerHTML=gridHtml()}if(e.target.id==='reg'){S.region=e.target.value;ls$('lpt-reg',S.region);render()}});
 document.addEventListener('input',e=>{if(e.target.id==='find'){S.q=e.target.value;$('#grid').innerHTML=gridHtml()}});
 document.addEventListener('focusout',()=>setTimeout(()=>{if(S.pending)render()},0));
 function saveTarget(t){const id=decodeURIComponent(location.hash.slice(1));if(!okId(id)||!S.products[id])return;document.activeElement?.blur();
