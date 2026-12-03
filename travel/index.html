@@ -234,7 +234,12 @@ function calHtml(dir) {
   for (const d of dates) {
     const day = days[d], f = shown(day);
     const dn = +d.slice(8, 10) === 1 || d === dates[0] ? `${+d.slice(8, 10)} ${fmtDate(d).slice(-3)}` : +d.slice(8, 10);
-    if (!f) { cells.push(`<div class="cell none" aria-label="${esc(fmtDate(d))}: no price yet"><span class="dn">${dn}</span><span class="pr">–</span></div>`); continue; }
+    if (!f) {
+      // A day that was checked but only had budget-airline (or 2+ stop) flights says so.
+      const why = day ? 'no decent-airline flight' : 'no price yet';
+      cells.push(`<div class="cell none" aria-label="${esc(fmtDate(d))}: ${why}" title="${why}"><span class="dn">${dn}</span><span class="pr">–</span></div>`);
+      continue;
+    }
     const stale = epoch(today()) - epoch(day.checked) > 2 ? ' stale' : '';
     cells.push(`<button class="cell ${q(f.price)}${stale}" data-dir="${esc(dir)}" data-date="${esc(d)}" aria-label="${esc(fmtDate(d))}: ${money(f.price)} on ${esc(f.airlines)}, checked ${esc(ago(day.checked))}"><span class="dn">${dn}</span><span class="pr">${money(f.price)}</span></button>`);
   }
@@ -311,7 +316,10 @@ function render() {
   if (!S.data || !S.routes) { app.innerHTML = '<div class="wrap"><div class="hdr"><h1>Flights</h1></div><p class="sub offline">Couldn’t load prices. Check your connection and try again.</p></div>'; return; }
   const meta = S.data.meta || {};
   const when = meta.lastRun ? `Checked ${ago(meta.lastRun.slice(0, 10))}${meta.lastRun.slice(0, 10) === today() ? ' at ' + esc(new Date(meta.lastRun).toLocaleTimeString('en-AU', { hour: 'numeric', minute: '2-digit', timeZone: 'Australia/Melbourne' })) : ''}` : 'Not checked yet';
-  const sub = S.offline ? `<span class="offline">Offline: showing prices from ${esc(meta.lastRun ? fmtDate(meta.lastRun.slice(0, 10)) : 'earlier')}</span>` : when;
+  const cov = meta.coverage || {};
+  const nothingNew = meta.searches > 0 && !cov.mainDaysFresh && !cov.otherDaysFresh;
+  const sub = S.offline ? `<span class="offline">Offline: showing prices from ${esc(meta.lastRun ? fmtDate(meta.lastRun.slice(0, 10)) : 'earlier')}</span>`
+    : nothingNew ? `${when} · <span class="offline">found no new prices</span>` : when;
   const pair = currentPair();
   const [a, b] = pair || S.routes.main;
   const body = pair
@@ -321,8 +329,8 @@ function render() {
   app.innerHTML = `<div class="wrap"><div class="hdr"><div class="brand">${logo}<h1>Flights</h1></div></div><p class="sub">${sub}</p>${body}
     <p class="note">${esc(meta.note || '')}</p>
     <details class="how"><summary>How this works</summary><div class="body">
-      <p>Each morning a cloud check reads Google Flights one route and date at a time and keeps the cheapest fare on a decent airline: no Jetstar, Scoot or other budget airlines, including Jetstar flights sold as Qantas.</p>
-      <p>Melbourne ⇄ Auckland is checked first, every day for the next 8 weeks. Other routes get a rotating sample, so their prices can be a few days old (faded days are more than 2 days old).</p>
+      <p>Each morning a check reads Google Flights one route and date at a time, in Claude’s browser on your computer, and keeps the cheapest fare on a decent airline: no Jetstar, Scoot or other budget airlines, including Jetstar flights sold as Qantas.</p>
+      <p>Melbourne ⇄ Auckland is checked first: the next 4 weeks every day and weeks 5–8 every other day, as far as the day’s searches go. Other routes get a rotating sample, so their prices can be a few days old (faded days are more than 2 days old).</p>
       <p>Prices are one adult, economy, in AUD, and may not include a checked bag. Always confirm on the airline’s site before you book.</p>
     </div></details></div>`;
   if (S.sheet) openSheet(S.sheet.dir, S.sheet.date);

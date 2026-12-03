@@ -92,3 +92,13 @@ test('a round trip whose airline also runs a budget airline is not stored', () =
   assert.deepEqual(data.roundTrips['MEL-AKL'] || [], []);
   assert.ok(UNSAFE.includes('Qantas') && UNSAFE.includes('Singapore Airlines'));
 });
+
+test('a second run on the same day replaces the first run\'s prices', () => {
+  const data = emptyData();
+  applyDay(data, 'MEL-AKL', D, flights(), '2026-11-27', BUDGET, 'run-1');
+  applyDay(data, 'MEL-AKL', D, [{ ...parseLabel(L1, D), price: 500 }], '2026-11-27', BUDGET, 'run-2');
+  assert.equal(data.days['MEL-AKL'][D].nonstop.price, 500);
+  assert.deepEqual(data.days['MEL-AKL'][D].hist, [{ d: '2026-11-27', a: 500 }]);
+  applyDay(data, 'MEL-AKL', D, [{ ...parseLabel(L1, D), price: 600 }], '2026-11-27', BUDGET, 'run-2');
+  assert.equal(data.days['MEL-AKL'][D].nonstop.price, 500, 'within one run the cheaper search still wins');
+});

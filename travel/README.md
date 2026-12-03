@@ -47,12 +47,23 @@ for airlines that also run a budget airline (Qantas, Singapore Airlines, JAL, AN
 least as recently as the one-way prices it beats.
 
 ## The daily check
-A scheduled Claude task ("Flight price check") runs early each morning Melbourne time:
+A scheduled Claude task ("Flight price check", in Ken's "Price tracker" project) runs each morning
+Melbourne time. Google Flights returns "No results" to most searches from cloud servers, so the task
+reads the pages in Claude's browser on Ken's computer, the way his fragrance and liquor checks read
+shops that block cloud servers:
 
-    node travel/tools/check.js travel/data.json [--budget 140] [--minutes 70]
+    node travel/tools/check.js plan travel/data.json --budget 90 > plan.json   # today's searches, with URLs
+    node travel/tools/check.js script > script.js                              # the page script
+    # in Ken's browser: open each URL, run the script, save one JSON line per search to results.jsonl
+    node travel/tools/check.js apply travel/data.json results.jsonl --planned N
 
-It works down a priority list until it reaches the search budget or time limit, or Google shows a
-bot check (or 6 blank results in a row):
+The page script waits for the results and returns only the cheapest 3 non-stop and 3 one-stop fares
+on decent airlines. If Ken's browser isn't reachable, the task falls back to this container's
+headless browser (`node travel/tools/check.js travel/data.json --budget 40`), which Google mostly
+answers with "No results".
+
+Either way it works down a priority list until it reaches the search budget or time limit, or Google
+shows a bot check (or 6 blank results in a row):
 1. Melbourne ⇄ Auckland, every day for the next 4 weeks, both ways;
 2. weeks 5–8 every other day;
 3. return-ticket prices for the 3 best pairs;

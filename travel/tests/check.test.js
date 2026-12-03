@@ -49,7 +49,7 @@ test('six blanks stop the run', async () => {
 
 test('robots.txt refusal stops before any search', async () => {
   const { calls, searchFn } = recorder();
-  const { data } = await runCheck({ ...common, data: emptyData(), searchFn, robotsFn: async () => ({ ok: false, why: 'x' }) });
+  const { data } = await runCheck({ ...common, data: emptyData(), searchFn, robotsFn: async () => ({ ok: false, why: 'robots.txt disallows /travel/flights' }) });
   assert.equal(calls.length, 0);
   assert.equal(data.meta.stoppedBy, 'robots');
 });
@@ -87,4 +87,11 @@ test('stored options remember which airport search found them', async () => {
   const day = data.days['MEL-AKL']['2026-11-28'];
   assert.equal(day.nonstop.fromQ, 'MEL');
   assert.equal(day.nonstop.toQ, 'AKL');
+});
+
+test('an unreadable robots.txt is reported as unreadable, not as a refusal', async () => {
+  const { searchFn } = recorder();
+  const { data } = await runCheck({ ...common, data: emptyData(), searchFn, robotsFn: async () => ({ ok: false, why: 'robots.txt could not be read' }) });
+  assert.equal(data.meta.stoppedBy, 'robots-unreadable');
+  assert.match(data.meta.note, /couldn't read Google's robots\.txt/);
 });

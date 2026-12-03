@@ -126,3 +126,35 @@ test("the fragrance app's offline worker leaves /travel/ to its own worker", asy
   assert.match(sw, /const CACHE = 'fpt-v24';/);
   assert.doesNotMatch(sw, /<<<<<<<|>>>>>>>/);
 });
+
+test('a day with only budget-airline flights says so', async () => {
+  const srv = await serve();
+  const { browser, page } = await openApp(srv.base);
+  try {
+    await page.waitForSelector('.cal');
+    const cell = page.locator('.cal [aria-label^="Sat 12 Dec"]');
+    assert.match(await cell.getAttribute('aria-label'), /no decent-airline flight/);
+  } finally {
+    await browser.close();
+    srv.stop();
+  }
+});
+
+test('the header says when the latest check found no prices', async () => {
+  const srv = await serve();
+  const { browser, page } = await openApp(srv.base, '/travel/?data=tests/fixtures/app-data-no-prices.json');
+  try {
+    await page.waitForSelector('.cal');
+    assert.match(await page.locator('.sub').first().innerText(), /found no new prices/);
+  } finally {
+    await browser.close();
+    srv.stop();
+  }
+});
+
+test("the flights app's offline worker caches each file once, not once per load", async () => {
+  const { readFileSync } = await import('node:fs');
+  const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
+  assert.match(sw, /const key = url\.origin \+ url\.pathname;/);
+  assert.match(sw, /const CACHE = 'tvl-v2';/);
+});

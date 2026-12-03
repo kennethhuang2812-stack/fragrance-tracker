@@ -33,10 +33,13 @@ const AIRLINES = {
   'Air China': 'https://www.airchina.com.au/',
 };
 
+const ALIASES = { 'Japan Airlines': 'JAL', 'All Nippon Airways': 'ANA', 'Air New Zealand Limited': 'Air New Zealand' };
+
 /** The booking site of the first airline named ("Qantas and JAL" → Qantas), or null. */
 export function airlineUrl(name) {
   for (const part of String(name || '').split(/ and |, /)) {
-    if (AIRLINES[part.trim()]) return AIRLINES[part.trim()];
+    const n = ALIASES[part.trim()] || part.trim();
+    if (AIRLINES[n]) return AIRLINES[n];
   }
   return null;
 }
