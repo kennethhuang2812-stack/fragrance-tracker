@@ -146,15 +146,16 @@ def ld_offer(html):
 
 
 # ---------------------------------------------------------------- Coles
-def coles_search(q):
+def coles_search(q, tries=3):
     url = "https://www.coles.com.au/search/products?q=" + urllib.parse.quote(q)
-    for i in range(3):
+    for i in range(tries):
         h = get(url)
         m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
         if m:
             break
         _cache.pop(url, None)
-        time.sleep(10 * (i + 1))
+        if i < tries - 1:
+            time.sleep(10 * (i + 1))
     else:
         raise RuntimeError("Coles search page had no product data")
     res = (json.loads(m.group(1))["props"]["pageProps"].get("searchResults") or {}).get("results") or []
@@ -171,17 +172,26 @@ def coles_search(q):
     return out
 
 
+_coles_misses = [0, 0]  # Coles product pages / searches in a row that came back without data
+
+
 def coles_page(url):
-    """Price from a Coles product page's embedded data (Coles sometimes sends a page without it; retry)."""
-    for i in range(3):
+    """Price from a Coles product page's embedded data. Coles sometimes sends a page without it when
+    it is busy: retry once, and after several misses in a row stop trying pages (search still works)."""
+    if _coles_misses[0] >= 4:
+        return None
+    for i in range(2):
         m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', get(url), re.S)
         pr = (json.loads(m.group(1))["props"]["pageProps"].get("product") or {}) if m else {}
         now = (pr.get("pricing") or {}).get("now")
         if now:
+            _coles_misses[0] = 0
             break
         _cache.pop(url, None)
-        time.sleep(8 * (i + 1))
+        if i == 0:
+            time.sleep(4)
     else:
+        _coles_misses[0] += 1
         return None
     title = f"{pr.get('brand','')} {pr.get('name','')} {pr.get('size','')}"
     return dict(title=title, price=float(now), was=(pr.get("pricing") or {}).get("was") or None, stock="unknown")
@@ -194,9 +204,21 @@ def coles_check(l, p):
             return r
     except Exception:
         pass
-    for r in coles_search(p["q"]) + coles_search(p["brand"] + " " + p["name"]) + (coles_search(re.sub(r"\s+1 Each$", "", l["title"])) if l.get("title") else []):
-        if r["key"] == l.get("key"):
-            return r
+    # Fall back to search (one quick try per query, stopping at the first match). If Coles keeps
+    # refusing searches too, give up on Coles for this run rather than slowing the whole check.
+    queries = [p["q"], p["brand"] + " " + p["name"]] + ([re.sub(r"\s+1 Each$", "", l["title"])] if l.get("title") else [])
+    for q in queries:
+        if _coles_misses[1] >= 4:
+            return None
+        try:
+            res = coles_search(q, tries=1)
+            _coles_misses[1] = 0
+        except Exception:
+            _coles_misses[1] += 1
+            continue
+        for r in res:
+            if r["key"] == l.get("key"):
+                return r
     return None
 
 
