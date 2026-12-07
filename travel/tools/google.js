@@ -66,10 +66,14 @@ const disallowed = url => { const p = new URL(url).pathname; return DISALLOWED.s
 export function pageResult(labels, date, backDate, finalUrl, expect = null) {
   if (new URL(finalUrl).pathname.startsWith('/sorry')) return { status: 'bot', flights: [] };
   if (disallowed(finalUrl)) return { status: 'blank', flights: [] };
-  const flights = labels.map(l => parseLabel(l, date)).filter(Boolean);
+  return checkFlights(labels.map(l => parseLabel(l, date)).filter(Boolean), date, backDate, expect);
+}
+
+/** Accept a set of flights only if they are exactly what was searched: that date, one-way vs
+ * round trip, and the airports searched (guards against a stale page from the other direction). */
+export function checkFlights(flights, date, backDate, expect = null) {
   if (!labelsMatchDate(flights, date)) return { status: 'blank', flights: [] };
   if (flights.some(f => f.roundTrip !== !!backDate)) return { status: 'blank', flights: [] };
-  // The airports must be the ones searched (guards against a stale page from the other direction).
   const has = (name, words) => !words || !words.length || words.some(w => name.includes(w));
   if (expect && flights.some(f => !has(f.fromAirport, expect.from) || !has(f.toAirport, expect.to))) return { status: 'blank', flights: [] };
   return { status: 'ok', flights };
