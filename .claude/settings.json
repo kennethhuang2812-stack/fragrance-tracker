@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/prices.py *)",
+      "Bash(python3 alcohol/tools/prices.py *)",
+      "Bash(python3 ~/ft/alcohol/tools/prices.py *)",
+      "Bash(python3 /root/ft/alcohol/tools/prices.py *)"
+    ]
+  }
+}
