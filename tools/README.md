@@ -8,6 +8,11 @@ Helpers the daily price check can run in its cloud session.
 - `cc_history.py` finds past prices for tracked listings in Common Crawl's public web archive
   (data.commoncrawl.org). It prints `{listing id: {date: AUD price}}`.
   `python3 tools/cc_history.py data.json out.json CC-MAIN-2026-43 [more crawls]`
+- `apify_prices.py` reads Big W and Kmart prices through Apify, since Big W drops cloud
+  connections and Kmart has a bot check. Big W uses `axlymxp/bigw-product-scraper` (about
+  US$4 per 1,000 products) and Kmart uses `omkar-cloud/kmart-scraper` (first 5,000 products a
+  month free). Needs `APIFY_TOKEN` in the environment. A full run costs about US$0.03.
+  `python3 tools/apify_prices.py data.json [--only bigw|kmart] [--dry-run] [--save-raw DIR]`
 
 Puppeteer and Selenium do the same job as Playwright, and Scrapy is a crawler framework, so
 they are not added. Chrome DevTools is a browser panel rather than something to install.
