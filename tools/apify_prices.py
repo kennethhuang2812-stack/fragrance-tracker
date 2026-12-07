@@ -31,8 +31,11 @@ API = "https://api.apify.com/v2"
 ACTORS = {
     # Reads Big W's own product JSON API from product URLs; pay per result (~US$4 / 1,000).
     "bigw": "axlymxp~bigw-product-scraper",
-    # Free Actor, billed only for Apify platform usage; takes Kmart product URLs.
-    "kmart": "ecomscrape~kmart-product-details-scraper",
+    # Reads Kmart's own catalogue API from product URLs; US$1 / 1,000 products after the
+    # first 5,000 free each month. (ecomscrape~kmart-product-details-scraper was tried on
+    # 2026-12-07 and failed every page, even its own example; memo23's reads only one URL
+    # per run on the free Apify plan.)
+    "kmart": "omkar-cloud~kmart-scraper",
 }
 
 
@@ -49,11 +52,7 @@ def actor_input(rid, urls):
             "includeReviews": False,
             "proxyConfiguration": {"useApifyProxy": True},
         }
-    return {
-        "urls": urls,
-        "max_retries_per_url": 3,
-        "proxy": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "AU"},
-    }
+    return {"products": urls, "searchQueries": [], "includeDetails": False}
 
 
 def call(method, path, body=None, params=None, timeout=60):
@@ -129,7 +128,7 @@ def num(v):
 
 PRICE_KEYS = ("price", "currentPrice", "current_price", "salePrice", "sale_price", "finalPrice",
               "final_price", "priceValue", "offerPrice", "promoPrice", "promo_price", "now_price")
-URL_KEYS = ("url", "productUrl", "product_url", "input_url", "inputUrl", "source_url", "link", "canonicalUrl")
+URL_KEYS = ("source_input", "url", "productUrl", "product_url", "input_url", "inputUrl", "source_url", "link", "canonicalUrl")
 CODE_KEYS = ("code", "articleId", "article_id", "id", "productId", "product_id", "sku", "keycode", "key_code")
 
 
@@ -155,6 +154,11 @@ def item_price(item):
 
 
 def item_stock(item):
+    if isinstance(item.get("in_stock_states"), list):
+        if item["in_stock_states"]:
+            return "in"
+        if item.get("out_of_stock_states"):
+            return "out"
     vals = []
     for k in ("inStock", "in_stock", "isInStock", "available", "availability", "stock", "stockStatus",
               "stock_status", "isAvailable", "purchasable"):
@@ -227,6 +231,9 @@ def main():
             cur = l.get("cur") or "AUD"
             aud = round(p * (fx.get(cur, 1) if cur != "AUD" else 1), 2)
             l.update(price=round(p, 2), aud=aud, stock=item_stock(it), checked=today, via="page")
+            seller = it.get("seller") if rid == "kmart" else None
+            if seller and seller != "Marketplace" and (l.get("note") or "").startswith("Sold by "):
+                l["note"] = re.sub(r"^Sold by [^.]*\.", f"Sold by {seller}.", l["note"])
             if l.get("note") and "Couldn't read" in l["note"]:
                 l["note"] = re.sub(r"\s*Couldn't read the price on [^.]*\.?", "", l["note"]).strip() or None
             h = [x for x in (l.get("hist") or []) if x.get("d") != today]
