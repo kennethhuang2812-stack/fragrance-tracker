@@ -8,6 +8,11 @@ Helpers the daily price check can run in its cloud session.
 - `cc_history.py` finds past prices for tracked listings in Common Crawl's public web archive
   (data.commoncrawl.org). It prints `{listing id: {date: AUD price}}`.
   `python3 tools/cc_history.py data.json out.json CC-MAIN-2026-43 [more crawls]`
+- `dutyfree.py` reads airport duty free prices. Melbourne Airport Duty Free (rid `dfmel`, the
+  Laneway pre-order site) is read from its product pages: `python3 tools/dutyfree.py check data.json`.
+  `catalogue out.json` lists every fragrance and liquor product there, for finding new listings.
+  Auckland Airport Duty Free (rid `dfakl`, The Mall, NZD) refuses cloud servers, so its prices are
+  added by hand for now.
 
 Puppeteer and Selenium do the same job as Playwright, and Scrapy is a crawler framework, so
 they are not added. Chrome DevTools is a browser panel rather than something to install.
