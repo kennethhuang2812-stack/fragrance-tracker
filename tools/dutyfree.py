@@ -9,11 +9,15 @@ Stores:
          Free). Its CloudFront firewall refuses cloud servers (403 even for robots.txt, checked
          2026-12-09), so it is not read here. Prices go in by hand, or are read in Ken's browser if
          its robots.txt allows it. Prices in NZD (aud = price x meta.fx.NZD).
+  akldf  Auckland Duty Free (www.aucklanddutyfree.co.nz, Magento, NZD). Ken shops here as well as The Mall.
+         robots.txt allows it and category pages carry prices without JavaScript, so it is read from the cloud.
+         Every tracked fragrance it sells is matched by name rules (ADF_RULES) and refreshed with `adf`.
 
 The liquor tracker reads the same Melbourne store through alcohol/tools/prices.py (rid dfmel).
 
 Usage:
   python3 tools/dutyfree.py check data.json        re-read every dfmel listing, add today's price to hist
+  python3 tools/dutyfree.py adf data.json          read Auckland Duty Free's fragrance list, add/refresh akldf listings
   python3 tools/dutyfree.py catalogue out.json [CAT] list every fragrance and liquor product on Laneway
                                                    (name, price, url; about 55 page reads) to find new listings
 Requests say who they are (no browser disguise), one at a time with a pause.
@@ -105,6 +109,129 @@ def check(data):
     return ok, bad
 
 
+# ---------- Auckland Duty Free (akldf) ----------
+ADF = "https://www.aucklanddutyfree.co.nz"
+ADF_SKIP = re.compile(r'(gift|set|duo|coffret|candle|body|lotion|shower|deodor|deo |balm|soap|travel|refill|diffuser|pre pack|mini|miniature|discovery|after ?shave|hair|wash|cream|soap|kit|\+)', re.I)
+ADF_RULES = {
+ 'tobacco':(r'tom ford.*tobacco vanill?e',r'oud'),
+ 'oudwood':(r'tom ford.*\boud wood\b',r'intense|eau de oud'),
+ 'neroli':(r'tom ford.*neroli portofino',r'acqua|forte|eau de neroli'),
+ 'lostcherry':(r'tom ford.*lost cherry',r''),
+ 'ombre':(r'tom ford.*ombr[eé] leather',r'eau de ombr|parfum \d|\bparfum$'),
+ 'jmcg':(r'cypress (&|and) grapevine',r''),
+ 'woodsage':(r'wood sage (&|and) sea salt',r'intense'),
+ 'pear':(r'english pear (&|and) freesia',r'intense|sweet'),
+ 'limebasil':(r'lime basil (&|and) mandarin',r'intense'),
+ 'lebeau':(r'gaultier.*le beau\b',r'eau de parfum|narcisse|paradise|le parfum|parfum intense|flower|elixir'),
+ 'lemale':(r'gaultier.*le male\b',r'ultra|elixir|le parfum|parfum|lover|pride|essence'),
+ 'lmelixir':(r'gaultier.*le male elixir',r'absolu'),
+ 'invictus':(r'invictus',r're 20|victory|platinum|parfum|aqua|legend|intense|elixir|absolu'),
+ 'legend':(r'montblanc legend',r'red|spirit|night|blue|parfum|elixir|intense|signature'),
+ 'explorer':(r'montblanc explorer',r'platinum|ultra|extreme|parfum'),
+ 'bottled':(r'boss bottled',r'parfum|elixir|intense|night|united|tonic|absolute|infinite|beyond|marine'),
+ 'eros':(r'versace eros',r'flame|energy|parfum|najim|pour femme|intense'),
+ 'dylanblue':(r'versace.*dylan blue',r'femme|parfum'),
+ 'vef':(r'versace.*eau fra[iî]che',r''),
+ 'bornroma':(r'valentino.*uomo born in roma',r'intense|coral|gold|yellow|green|purple|extradose|parfum'),
+ 'adg':(r'(giorgio )?armani.*acqua di gi[oò]',r'profumo|profondo|parfum|elixir|absolu|femme|donna|eau de parfum'),
+ 'swyi':(r'stronger with you intensely',r''),
+ 'fireplace':(r'by the fireplace',r''),
+ 'jazzclub':(r'jazz club',r''),
+ 'lazysunday':(r'lazy sunday morning',r''),
+ 'ckone':(r'calvin klein ck one\b',r'essence|reflection|summer|shock|gold|platinum|collector'),
+ 'ysly':(r'(saint laurent|ysl) y eau de parfum',r'intense|elixir|le parfum|men'),
+ 'sauvage':(r'dior sauvage eau de toilette',r''),
+ 'sauvelix':(r'dior sauvage elixir',r''),
+ 'bleuchanel':(r'bleu de chanel eau de parfum',r''),
+ 'allure':(r'allure homme sport\b',r'eau extr|cologne|superleggera'),
+ 'terre':(r"terre d.herm[eè]s eau de toilette",r'givr|intense|parfum|fra[iî]che'),
+ 'onemillion':(r'(paco )?rabanne.*1 million (for men )?(eau de toilette|edt)',r'lucky|prive|royal|elixir|parfum|golden'),
+ 'lightblue':(r'light blue pour homme',r'intense|forever|summer|eau intense'),
+ 'badboy':(r'bad boy eau de toilette',r'cobalt|extreme|le parfum|elixir'),
+ 'mostwanted':(r'most wanted (eau de parfum )?intense',r''),
+ 'lunarossa':(r'luna rossa carbon',r''),
+ 'coach':(r'coach (man )?green',r''),
+ 'hero':(r'burberry hero eau de toilette',r''),
+ 'lanuit':(r"la nuit de l.homme eau de toilette",r'bleu|electrique|parfum'),
+ 'diorhomme':(r'dior homme intense',r''),
+ 'aventus':(r'creed aventus',r'her|cologne|absolu'),
+ 'smw':(r'silver mountain water',r''),
+ 'layton':(r'marly layton',r'exclusif'),
+ 'br540':(r'baccarat rouge 540 eau de parfum',r'extrait'),
+ 'tamdao':(r'diptyque tam dao eau de toilette',r''),
+ 'philosykos':(r'diptyque philosykos eau de toilette',r''),
+ 'santal33':(r'santal 33',r''),
+ 'thenoir':(r'th[eé] noir 29',r''),
+ 'another13':(r'another 13',r''),
+ 'gypsy':(r'gypsy water',r''),
+ 'mojave':(r'mojave ghost',r''),
+ 'angels':(r"angels.? share",r''),
+ 'molecule01':(r'molecule 01',r'\+|patchouli|mandarin|iris|ginger|lemon'),
+ 'colonia':(r'acqua di parma colonia\b',r'essenza|intensa|pura|club|futura|ebano|quercia|sandalo|leather'),
+ 'naxos':(r'naxos',r''),
+}
+
+
+def adf_catalogue():
+    """every fragrance on aucklanddutyfree.co.nz: name, url, final price and old price (NZD)."""
+    out = {}
+    for page in range(1, 80):
+        h = get(f"{ADF}/beauty/fragrance.html?product_list_limit=36&p={page}")
+        got = 0
+        for blk in h.split('class="item product product-item"')[1:]:
+            a = re.search(r'class="product-item-link"[^>]*href="([^"]+)"[^>]*>\s*([^<]+)<', blk) or \
+                re.search(r'href="([^"]+)"[^>]*class="product-item-link"[^>]*>\s*([^<]+)<', blk)
+            fp = re.search(r'data-price-amount="([\d.]+)"\s+data-price-type="finalPrice"', blk)
+            op = re.search(r'data-price-amount="([\d.]+)"\s+data-price-type="oldPrice"', blk)
+            if a and fp and a.group(1) not in out:
+                got += 1
+                out[a.group(1)] = dict(url=a.group(1), name=html.unescape(a.group(2)).strip(), price=float(fp.group(1)),
+                                       was=float(op.group(1)) if op else None)
+        print("akldf page", page, got, file=sys.stderr)
+        if not got:
+            break
+    return list(out.values())
+
+
+def adf_match(items):
+    """(pid, ml, item) for each item that is one of Ken's fragrances in a plain bottle (no sets, minis, refills)."""
+    for i in items:
+        n = i["name"]
+        m = re.search(r"(\d+)\s?ml", n, re.I)
+        if ADF_SKIP.search(n) or not m:
+            continue
+        for pid, (inc, exc) in ADF_RULES.items():
+            if re.search(inc, n, re.I) and not (exc and re.search(exc, n, re.I)):
+                yield pid, int(m.group(1)), i
+                break
+
+
+def adf(data):
+    fx = data["meta"]["fx"]["NZD"]
+    items = adf_catalogue()
+    if len(items) < 200:
+        raise SystemExit(f"akldf: only {len(items)} products read, not touching data")
+    seen = set()
+    for pid, ml, i in adf_match(items):
+        lid = f"{pid}-akldf-{ml}"
+        if lid in seen or pid not in data["products"]:
+            continue
+        seen.add(lid)
+        p = data["products"][pid]
+        if ml not in p.get("sizes", []):
+            p["sizes"] = sorted(set(p.get("sizes", [])) | {ml})
+        l = data["listings"].setdefault(lid, dict(pid=pid, rid="akldf", ml=ml, cur="NZD", hist=[]))
+        aud = round(i["price"] * fx, 2)
+        was = i["was"] if i["was"] and i["was"] > i["price"] else None
+        l.update(url=i["url"], price=i["price"], aud=aud, stock="in", checked=TODAY, via="page",
+                 note=f"On sale, was NZ${was:g}" if was else "")
+        add_hist(l, aud)
+    for lid, l in data["listings"].items():  # gone from the site
+        if l.get("rid") == "akldf" and lid not in seen:
+            l.update(stock="out", note="Not on the store's site today")
+    return len(seen)
+
+
 if __name__ == "__main__":
     cmd, path = sys.argv[1], sys.argv[2]
     if cmd == "catalogue":
@@ -114,3 +241,8 @@ if __name__ == "__main__":
         ok, bad = check(data)
         json.dump(data, open(path, "w"), ensure_ascii=False, separators=(",", ":"))
         print(f"duty free: {ok} read, {bad} couldn't be read")
+    elif cmd == "adf":
+        data = json.load(open(path))
+        n = adf(data)
+        json.dump(data, open(path, "w"), ensure_ascii=False, separators=(",", ":"))
+        print(f"Auckland Duty Free: {n} listings")
