@@ -203,6 +203,38 @@ a.addphoto{text-decoration:none}
 .sale-empty{background:var(--card);border-radius:18px;padding:32px 20px;text-align:center;color:var(--muted)}
 .sale-empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
 .tag.sale{background:var(--good-soft);color:var(--good)}
+
+/* best deals tab */
+.dsum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+.dsum div{background:var(--card);border-radius:14px;padding:10px 12px 9px}
+.dsum b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
+.dsum span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.dsum .g b{color:var(--good)}.dsum .o b{color:var(--drop)}
+a.dhero{display:block;color:#fff;border-radius:22px;padding:18px 18px 16px;margin:0 0 20px;background:radial-gradient(120% 140% at 100% 0%,#1fb0a6 0%,transparent 55%),linear-gradient(150deg,#073b45 0%,#0b6070 50%,#0f8090 100%);box-shadow:0 12px 32px #073b4547;position:relative;overflow:hidden}
+a.dhero:active{transform:scale(.985)}
+a.dhero{transition:transform .15s}
+.dhero .eyebrow{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.dhero .top{display:flex;align-items:flex-start;gap:12px;margin-top:10px}
+.dhero .who{flex:1}
+.dhero h2{font-size:24px;line-height:1.15;font-weight:700;letter-spacing:-.02em;margin:0}
+.dhero .brand{font-size:14px;color:#ffffffbf;margin-top:3px}
+.dhero .pct{flex:none;text-align:center;background:#ffffff26;border-radius:16px;padding:10px 10px 8px;min-width:78px;font-weight:800;font-size:26px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.dhero .pct small{display:block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:4px;opacity:.85}
+.dhero .now{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-top:16px}
+.dhero .now b{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.dhero .now s{font-size:16px;color:#ffffffa6}
+.dhero .now .save{font-size:13px;font-weight:700;background:#fff;color:#0b6070;border-radius:999px;padding:3px 9px}
+.dhero .at{font-size:14px;color:#ffffffcc;margin-top:8px}
+.dhero .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px}
+.dhero .tag{background:#ffffff26;color:#fff;margin:0}
+.dhero .go{margin-left:auto;display:inline-flex;align-items:center;gap:4px;background:#fff;color:#0b6070;font-weight:600;font-size:15px;border-radius:999px;padding:0 14px;min-height:36px;white-space:nowrap}
+.drow .main .st{font-size:13px;color:var(--accent);font-weight:600;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.drow .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.drow .tags .tag{margin:0}
+.drow .was{font-size:13px;color:var(--faint);text-decoration:line-through;font-variant-numeric:tabular-nums}
+.dpct{display:inline-block;vertical-align:1px;margin-right:2px;background:var(--good);color:var(--card);border-radius:6px;padding:1px 6px;font-weight:800;font-size:12px;line-height:1.5;font-variant-numeric:tabular-nums}
+.drow .t{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.drow{align-items:center;padding-top:12px;padding-bottom:12px}
+.group .row.drow+.row.drow::before{left:58px}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".18"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
@@ -232,7 +264,7 @@ const fmtD=d=>{const x=new Date(typeof d==='number'?d:tOf(d));return isNaN(x)?''
 const LINE=['#0b84a5','#e8590c','#7950f2','#d4a017','#d6336c','#2b8a3e','#868e96','#15aabf'];
 const S={products:{},retailers:{},listings:{},meta:{},mode:'del',size:null,sizeFor:null,loaded:false,err:null,offline:false,tmsg:'',pending:false,series:[],tab:null,q:'',base:{}};
 const ls$=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
-S.mode=ls$('fpt-mode')==='list'?'list':'del';S.cur=CURS.some(c=>c[0]===ls$('fpt-cur'))?ls$('fpt-cur'):'AUD';S.region=REG.some(c=>c[0]===ls$('fpt-reg'))?ls$('fpt-reg'):'all';S.tab=ls$('fpt-tab');S.ssort=ls$('fpt-ssort')||'top';S.sec=['dupes','sales'].includes(ls$('fpt-sec'))?ls$('fpt-sec'):'frag';S.dtab=ls$('fpt-dtab')||'all';S.sort={frag:ls$('fpt-sort-frag')||'default',dupes:ls$('fpt-sort-dupes')||'default'};
+S.mode=ls$('fpt-mode')==='list'?'list':'del';S.cur=CURS.some(c=>c[0]===ls$('fpt-cur'))?ls$('fpt-cur'):'AUD';S.region=REG.some(c=>c[0]===ls$('fpt-reg'))?ls$('fpt-reg'):'all';S.tab=ls$('fpt-tab');S.ssort=ls$('fpt-ssort')||'top';S.sec=['deals','frag','dupes','sales'].includes(ls$('fpt-sec'))?ls$('fpt-sec'):'deals';S.dkind=ls$('fpt-dkind')||'all';S.dsort=ls$('fpt-dsort')||'pct';S.dtab=ls$('fpt-dtab')||'all';S.sort={frag:ls$('fpt-sort-frag')||'default',dupes:ls$('fpt-sort-dupes')||'default'};
 let ORDER=[];try{ORDER=JSON.parse(ls$('fpt-order')||'[]')||[]}catch(e){ORDER=[]}
 let SEEN={};try{SEEN=JSON.parse(ls$('fpt-seen')||'{}')||{}}catch(e){SEEN={}}
 /* Watchlist and targets set on this phone sit on top of the shared data. */
@@ -368,10 +400,56 @@ function salesPage(){const sl=S.meta.sales||{};const all=saleItems();const it=al
   const body=it.length?bar+so.map((x,i)=>dealCard(x,i===0&&eyeb?eyeb:'')).join(''):`<div class="sale-empty"><b>No sales right now</b>${all.length?'None at these stores. Try All stores.':'Nothing on at your stores at the moment. They\'re checked about every 5 days.'}</div>`;
   return`<div class="wrap home"><div class="hdr"><h1>Sales</h1></div><p class="sale-sub">${S.offline?'<span class="offline">Offline · </span>':''}${it.length?it.length+' store'+(it.length>1?'s':'')+' with offers':'Sales &amp; events'}${sl.checked?' · checked '+esc(fmtD(sl.checked)):''}${esc(next)}</p>${regs}${body}
   <p class="sale-note">Offers come from each store's public website and are checked about every 5 days. Members-only prices aren't included. Check the store's terms before you buy.</p></div>${tabbar()}`}
+/* ---------- best deals ---------- */
+const DKINDS=[['all','All'],['frag','Fragrances'],['dupes','Dupes'],['watch','Watchlist']];
+const DSORTS=[['pct','Biggest saving'],['amt','Most money off'],['low','New lows first'],['price','Price: low to high']];
+const median=a=>{const s=a.slice().sort((x,y)=>x-y),n=s.length;return n?(n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2):null};
+/* A deal is a bottle's best price today against its usual price: the middle of what each store charged for that size over the last 60 days (each store counts once). */
+function dealList(){const now=Date.now(),g={},byP={};
+  for(const[id,l]of Object.entries(S.listings)){if(!l||!okId(l.pid)||!S.products[l.pid]||num(l.ml)==null||!inRegion(l))continue;const k=l.pid+'|'+l.ml;(g[k]||(g[k]=[])).push(Object.assign({id},l))}
+  for(const ls of Object.values(g)){const pid=ls[0].pid,p=S.products[pid],ml=ls[0].ml,b=best(ls.filter(l=>l.mine||(l.checked&&now-tOf(l.checked)<=14*864e5)));if(!b)continue;
+    const meds=[];let pts=0,first=Infinity;
+    for(const l of ls){const h=hist(l);if(h.length)first=Math.min(first,tOf(h[0].d));const r=h.filter(x=>now-tOf(x.d)<=60*864e5).map(x=>priceOf(l,x.a)).filter(Boolean).map(x=>x.k);pts+=r.length;if(r.length)meds.push(median(r))}
+    if(pts<3||!meds.length)continue;
+    const usual=median(meds),cur=b.p.k,off=usual-cur,pct=off/usual,bh=hist(b.l),lastD=bh.length?bh[bh.length-1].d:null;
+    let prev=null;for(const l of ls)for(const x of hist(l)){if(lastD&&x.d>=lastD)continue;const q=priceOf(l,x.a);if(q&&(prev==null||q.k<prev))prev=q.k}
+    const low=prev!=null&&cur<prev-.5&&now-first>=14*864e5;
+    let drop=null;if(bh.length>1){const a=priceOf(b.l,bh[bh.length-2].a),c=priceOf(b.l,bh[bh.length-1].a);if(a&&c&&c.k<a.k-.5&&now-tOf(lastD)<=7*864e5)drop=a.k-c.k}
+    const t=p.target,hit=!!(t&&num(t.price)!=null&&t.ml===ml&&b.p.v<=t.price);
+    if(!(pct>=.05||low||hit))continue;
+    const d={pid,p,ml,b,usual:usual-(b.p.k-b.p.v),off:Math.max(0,off),pct:Math.max(0,pct),low,drop,hit,sale:!!saleOf(b.l.rid)};
+    const o=byP[pid];if(!o||d.pct>o.pct)byP[pid]=d}
+  return Object.values(byP)}
+function dealsShown(all){const k=S.dkind,s=S.dsort;const r=all.filter(d=>k==='all'||(k==='watch'?d.p.fav:k==='dupes'?isDupe(d.p):!isDupe(d.p)));
+  r.sort((a,b)=>s==='amt'?b.off-a.off:s==='low'?(b.low-a.low)||(b.hit-a.hit)||(b.pct-a.pct):s==='price'?a.b.p.k-b.b.p.k:(b.pct-a.pct)||(b.off-a.off));return r}
+function dealTags(d){const t=[];if(d.hit)t.push('<span class="tag hit">Target hit</span>');if(d.low)t.push('<span class="tag drop">New low</span>');else if(d.drop)t.push(`<span class="tag drop">▼ ${money(d.drop)} this week</span>`);if(d.sale)t.push('<span class="tag sale">Store sale</span>');return t.join('')}
+const dealSub=d=>isDupe(d.p)?esc(d.p.dupeName)+' · '+esc(d.p.house):esc(d.p.brand);
+const pctOff=d=>Math.round(d.pct*100);
+function dealHero(d,eyebrow){const pc=pctOff(d),ck=d.b.l.checked?fmtD(d.b.l.checked):'';
+  return`<a class="dhero" href="#${esc(d.pid)}" data-pid="${esc(d.pid)}" data-dml="${esc(d.ml)}" aria-label="${esc(eyebrow+': '+d.p.name+', '+money(d.b.p.v)+' at '+rname(d.b.l.rid))}"><div class="eyebrow"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.6 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z"/></svg>${esc(eyebrow)}</div>
+  <div class="top"><div class="who"><h2>${esc(d.p.name)}</h2><div class="brand">${dealSub(d)}</div></div>${pc>=1?`<div class="pct">−${pc}%<small>vs usual</small></div>`:''}</div>
+  <div class="now"><b>${money(d.b.p.v)}</b>${d.b.p.unk?'<span>+ delivery</span>':''}${d.off>=1?`<s>${money(d.usual)}</s><span class="save">Save ${money(d.off)}</span>`:''}</div>
+  <div class="at">${esc(d.ml)}ml at ${esc(rname(d.b.l.rid))}${ck?' · checked '+esc(ck):''}</div>
+  <div class="foot"><span class="tags" style="display:flex;flex-wrap:wrap;gap:4px">${dealTags(d)}</span><span class="go">All prices<svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>`}
+function dealRow(d){const pc=pctOff(d),tg=dealTags(d);
+  return`<a class="row drow" href="#${esc(d.pid)}" data-pid="${esc(d.pid)}" data-dml="${esc(d.ml)}">${dot(d.p.color)}<div class="main"><div class="t">${d.p.fav?'<span class="star-on" aria-label="Watchlist">★</span> ':''}${esc(d.p.name)}</div><div class="s">${dealSub(d)} · ${esc(d.ml)}ml</div><div class="st">${pc>=1?`<span class="dpct" aria-label="${pc}% below usual">−${pc}%</span> `:''}${esc(rname(d.b.l.rid))}</div>${tg?`<div class="tags">${tg}</div>`:''}</div>
+  <div class="end"><div class="p">${money(d.b.p.v)}</div>${d.b.p.unk?'<div class="was" style="text-decoration:none">+ delivery</div>':''}${d.off>=1?`<div class="was" aria-label="usually ${esc(money(d.usual))}">${money(d.usual)}</div>`:''}</div>${CHEV}</a>`}
+function dealsPage(){const ps=Object.keys(S.products).length;
+  const top=`<div class="hdr"><h1>Best deals</h1>${modeSeg()}</div><p class="sub">${S.offline?'<span class="offline">Offline · </span>':''}${ps?esc(statusLine()):'Loading prices…'}</p>${ps?curPick():''}`;
+  if(!ps)return`<div class="wrap home">${top}<div class="group"><div class="empty">${S.err?'Can\'t load prices. Connect to the internet and try again.':'Loading…'}</div></div></div>${tabbar()}`;
+  const all=dealList(),hasFav=all.some(d=>d.p.fav);if(!DKINDS.some(c=>c[0]===S.dkind)||(S.dkind==='watch'&&!hasFav))S.dkind='all';if(!DSORTS.some(c=>c[0]===S.dsort))S.dsort='pct';
+  const r=dealsShown(all),lows=r.filter(d=>d.low).length,big=r.reduce((m,d)=>Math.max(m,pctOff(d)),0);
+  const chips=`<div class="tabs" role="group" aria-label="Show">${DKINDS.filter(([k])=>k!=='watch'||hasFav).map(([k,l])=>`<button data-dk="${k}" aria-pressed="${S.dkind===k}">${esc(l)}</button>`).join('')}</div>`;
+  const sum=r.length?`<div class="dsum"><div><b>${r.length}</b><span>deal${r.length>1?'s':''} now</span></div><div class="g"><b>${big?'−'+big+'%':'—'}</b><span>biggest saving</span></div><div class="o"><b>${lows}</b><span>new low${lows===1?'':'s'}</span></div></div>`:'';
+  const eyeb={pct:'Best deal right now',amt:'Most money off',low:r[0]&&r[0].low?'Lowest price yet':'Best deal right now',price:'Cheapest deal'}[S.dsort];
+  const bar=`<div class="sortbar"><span>${r.length?r.length-1?'More deals':'':''}</span><label for="dsort">Sort<select id="dsort" aria-label="Sort deals by">${DSORTS.map(([v,l])=>`<option value="${v}"${S.dsort===v?' selected':''}>${l}</option>`).join('')}</select></label></div>`;
+  const body=r.length?dealHero(r[0],eyeb)+bar+(r.length>1?`<div class="group">${r.slice(1).map(dealRow).join('')}</div>`:''):`<div class="sale-empty"><b>No deals right now</b>${all.length?'Nothing here matches. Try All.':'Nothing is below its usual price at the moment. Prices are checked every morning.'}</div>`;
+  return`<div class="wrap home">${top}${chips}${sum}${body}
+  <p class="sale-note">A deal is a bottle's best price today compared with its usual price: the middle of what each store charged for that size over the last 60 days. "New low" means cheaper than any price seen before. Prices follow your Delivered or Listed choice.</p></div>${tabbar()}`}
 function curPick(){const known=c=>c==='AUD'||(S.meta.fx&&Number(S.meta.fx[c])>0);return`<label class="curpick">Prices in <select id="cur" aria-label="Currency">${CURS.filter(([c])=>known(c)).map(([c,n])=>`<option value="${c}"${c===curNow()?' selected':''}>${c} · ${esc(n)}</option>`).join('')}</select>${Object.values(S.retailers).some(x=>x&&x.country==='NZ')?` · <select id="reg" aria-label="Which stores">${REG.map(([k,n])=>`<option value="${k}"${(S.region||'all')===k?' selected':''}>${n}</option>`).join('')}</select>`:''}</label>`}
 function tabbar(){const b=(k,l,ic,n)=>`<button data-sec="${k}" ${S.sec===k?'aria-current="page"':''}>${ic}<span>${l}</span>${n?`<span class="badge" aria-label="${n} offers">${n}</span>`:''}</button>`;const sn=saleItems().filter(x=>inRegion({rid:x.rid})).length;
-  return`<nav class="tabbar" aria-label="Sections">${b('frag','Fragrances','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="8" width="12" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8V5h4v3M9 3h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>')}${b('dupes','Dupes','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="9" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="12" y="9" width="9" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 9V6h3v3M15 9V6h3v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>')}${b('sales','Sales','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.1 8.1a1 1 0 0 1-1.4 0l-7.4-7.4a1 1 0 0 1-.3-.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor"/></svg>',sn)}</nav>`}
-function home(){if(S.sec==='sales')return salesPage();const ps=Object.entries(S.products).filter(([id])=>okId(id));const D=S.sec==='dupes';const dr=drops().filter(x=>isDupe(S.products[x.l.pid])===D);visible();
+  return`<nav class="tabbar" aria-label="Sections">${b('deals','Best deals','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.2 1.6 2.7-.2.9 2.6 2.3 1.4-.7 2.6.9 2.6-2.2 1.5-.8 2.6-2.7-.1L12 21.2l-2.2-1.6-2.7.1-.8-2.6-2.2-1.5.9-2.6-.7-2.6 2.3-1.4.9-2.6 2.7.2z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.2 14.8l5.6-5.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="9.6" cy="9.6" r="1.25" fill="currentColor"/><circle cx="14.4" cy="14.4" r="1.25" fill="currentColor"/></svg>')}${b('frag','Fragrances','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="8" width="12" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8V5h4v3M9 3h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>')}${b('dupes','Dupes','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="9" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="12" y="9" width="9" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 9V6h3v3M15 9V6h3v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>')}${b('sales','Sales','<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.1 8.1a1 1 0 0 1-1.4 0l-7.4-7.4a1 1 0 0 1-.3-.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor"/></svg>',sn)}</nav>`}
+function home(){if(S.sec==='sales')return salesPage();if(S.sec==='deals')return dealsPage();const ps=Object.entries(S.products).filter(([id])=>okId(id));const D=S.sec==='dupes';const dr=drops().filter(x=>isDupe(S.products[x.l.pid])===D);visible();
   const top=`<div class="hdr"><h1>${D?'Dupes':'Fragrances'}</h1>${modeSeg()}</div><p class="sub">${S.offline?'<span class="offline">Offline · </span>':''}${ps.length?esc(statusLine()):'Loading prices…'}</p>${ps.length?curPick():''}`;
   if(!ps.length)return`<div class="wrap">${top}<div class="group"><div class="empty">${S.err?'Can\'t load prices. Connect to the internet and try again.':S.loaded?'Nothing tracked yet.':'Loading…'}</div></div></div>`;
   return`<div class="wrap home">${top}
@@ -394,7 +472,7 @@ function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap"><div
     const st=x.l.mine?'Added by you':x.l.price==null?'Not checked yet':x.l.stock==='out'?'Out of stock':isDF(x.l.rid)?'Collect when you fly out':'';
     const inner=`<div class="main"><div class="t">${esc(rname(x.l.rid))}${x.l.mine?' <span class="tag info">Yours</span>':''}${saleOf(x.l.rid)?' <span class="tag sale">Sale</span>':''}${dfTag(x.l.rid)}</div><div class="s">${st?esc(st)+' · ':''}${bits.join(' · ')}</div></div><div class="end"><div class="p">${x.p?(x.p.unk?money(x.p.v)+'<span class="s"> +del</span>':money(x.p.v)):'—'}</div>${isBest?'<div class="best">Best price</div>':''}</div>${u?CHEV:''}`;
     return u?`<a class="row" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="row">${inner}</div>`}).join('');
-  return`<div class="wrap"><div class="nav"><a href="#"><svg width="11" height="18" viewBox="0 0 11 18" aria-hidden="true"><path d="M9 1L2 9l7 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> ${S.sec==='dupes'?'Dupes':'Fragrances'}</a>
+  return`<div class="wrap"><div class="nav"><a href="#"><svg width="11" height="18" viewBox="0 0 11 18" aria-hidden="true"><path d="M9 1L2 9l7 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> ${S.sec==='dupes'?'Dupes':S.sec==='deals'?'Best deals':'Fragrances'}</a>
   <button id="fav" aria-pressed="${!!p.fav}" aria-label="${p.fav?'Remove from watchlist':'Add to watchlist'}">${p.fav?'<span class="star-on" style="font-size:22px">★</span>':'<span style="font-size:22px">☆</span>'}</button></div>
   <div class="hero">${dot(p.color)}<h1>${esc(p.name)}</h1><div class="brand">${isDupe(p)?esc(p.dupeName)+' by '+esc(p.house)+(p.conc?' · '+esc(p.conc):''):esc(p.brand)+' · '+esc(p.conc)}</div>
   <div class="big">${b?money(b.p.v):'—'}</div><div class="s">${b?`Best ${S.mode==='list'?'listed':'delivered'} price for ${esc(S.size)}ml at ${esc(rname(b.l.rid))}`:`No ${esc(S.size)}ml price yet`}</div>${bv?`<button class="pmlbest" data-size="${esc(bv.l.ml)}">Best value at any size: <b>${perMl(bv.p.k,bv.l.ml)}</b> for ${esc(bv.l.ml)}ml at ${esc(rname(bv.l.rid))}${bv.l.ml===S.size?'':' ›'}</button>`:''}</div>
@@ -519,7 +597,7 @@ const my=e.target.closest('[data-my]');if(my){const id=decodeURIComponent(locati
 const rg=e.target.closest('[data-reg]');if(rg){S.region=REG.some(c=>c[0]===rg.dataset.reg)?rg.dataset.reg:'all';ls$('fpt-reg',S.region);render();return}
   const cd=e.target.closest('[data-code]');if(cd){const c=cd.querySelector('.c');const done=t=>{if(c){c.textContent=t;setTimeout(()=>{c.textContent='Copy'},1600)}};try{navigator.clipboard.writeText(cd.dataset.code).then(()=>done('Copied ✓'),()=>done('Hold to copy'))}catch(_){done('Hold to copy')}return}
 const m=e.target.closest('[data-mode]');if(m){S.mode=m.dataset.mode==='list'?'list':'del';ls$('fpt-mode',S.mode);render();return}
-  const sc=e.target.closest('[data-sec]');if(sc){if(S.sec===sc.dataset.sec){scrollTo(0,0);return}S.edit=false;S.sec=['dupes','sales'].includes(sc.dataset.sec)?sc.dataset.sec:'frag';ls$('fpt-sec',S.sec);S.q='';render();scrollTo(0,0);return}
+  const sc=e.target.closest('[data-sec]');if(sc){if(S.sec===sc.dataset.sec){scrollTo(0,0);return}S.edit=false;S.sec=['deals','dupes','sales'].includes(sc.dataset.sec)?sc.dataset.sec:'frag';ls$('fpt-sec',S.sec);S.q='';render();scrollTo(0,0);return}
   const t=e.target.closest('[data-tab]');if(t){if(S.sec==='dupes'){S.dtab=t.dataset.tab;ls$('fpt-dtab',S.dtab)}else{S.tab=t.dataset.tab;ls$('fpt-tab',S.tab)}render();return}
   if(e.target.closest('#fav')){const id=decodeURIComponent(location.hash.slice(1));if(S.products[id]){setLocal(id,{fav:!S.products[id].fav});render()}return}
   const z=e.target.closest('[data-size]');if(z){S.size=Number(z.dataset.size);render();return}
@@ -542,6 +620,8 @@ document.addEventListener('submit',e=>{const sid=e.target.dataset&&e.target.data
 document.addEventListener('submit',e=>{if(e.target.id!=='tform')return;e.preventDefault();const ml=Number(e.target.ml.value),pr=Number(e.target.price.value);
   if(!(pr>0)){$('#tmsg').textContent='Enter a price above $0.';return}saveTarget({ml,price:toAud(pr)})});
 document.addEventListener('click',e=>{
+  const dm=e.target.closest('[data-dml]');if(dm){S.sizeFor=dm.dataset.pid;S.size=Number(dm.dataset.dml)}
+  const dk=e.target.closest('[data-dk]');if(dk){S.dkind=dk.dataset.dk;ls$('fpt-dkind',S.dkind);render();return}
   if(e.target.closest('#oedit')){S.edit=true;S.sort.frag='default';ls$('fpt-sort-frag','default');render();return}
   if(e.target.closest('#odone')){S.edit=false;render();return}
   if(e.target.closest('#oreset')){ORDER=[];ls$('fpt-order','[]');render();return}
@@ -557,7 +637,7 @@ document.addEventListener('pointermove',e=>{if(!DRAG)return;e.preventDefault();c
   const vh=innerHeight;if(e.clientY<80)scrollBy(0,-8);else if(e.clientY>vh-110)scrollBy(0,8)},{passive:false});
 function endDrag(){if(!DRAG)return;const {r}=DRAG;r.style.transform='';r.classList.remove('drag');DRAG=null;setOrder([...document.querySelectorAll('#elist .erow')].map(x=>x.dataset.id));$('#grid').innerHTML=gridHtml()}
 document.addEventListener('pointerup',endDrag);document.addEventListener('pointercancel',endDrag);
-document.addEventListener('change',e=>{if(e.target.id==='sfile'){addFiles([...e.target.files]);e.target.value='';return}if(e.target.dataset&&e.target.dataset.sf==='pid'){const it=SCAN.items.find(x=>x.id===e.target.dataset.sid),x=it&&it.e[+e.target.dataset.ei];if(x){x.pid=e.target.value;x.on=true;const p=S.products[x.pid];if(p&&!x.ml)x.sc=(p.sizes||[]).slice(0,6);document.activeElement?.blur();render()}return}if(e.target.id==='ssort'){S.ssort=e.target.value;ls$('fpt-ssort',S.ssort);render();return}if(e.target.id==='reg'){S.region=e.target.value;ls$('fpt-reg',S.region);render();return}if(e.target.id==='cur'){S.cur=e.target.value;ls$('fpt-cur',S.cur);render();return}if(e.target.id==='sort'){S.sort[S.sec]=e.target.value;if(e.target.value!=='default')S.edit=false;ls$('fpt-sort-'+S.sec,e.target.value);$('#grid').innerHTML=gridHtml()}});
+document.addEventListener('change',e=>{if(e.target.id==='sfile'){addFiles([...e.target.files]);e.target.value='';return}if(e.target.dataset&&e.target.dataset.sf==='pid'){const it=SCAN.items.find(x=>x.id===e.target.dataset.sid),x=it&&it.e[+e.target.dataset.ei];if(x){x.pid=e.target.value;x.on=true;const p=S.products[x.pid];if(p&&!x.ml)x.sc=(p.sizes||[]).slice(0,6);document.activeElement?.blur();render()}return}if(e.target.id==='ssort'){S.ssort=e.target.value;ls$('fpt-ssort',S.ssort);render();return}if(e.target.id==='dsort'){S.dsort=e.target.value;ls$('fpt-dsort',S.dsort);render();return}if(e.target.id==='reg'){S.region=e.target.value;ls$('fpt-reg',S.region);render();return}if(e.target.id==='cur'){S.cur=e.target.value;ls$('fpt-cur',S.cur);render();return}if(e.target.id==='sort'){S.sort[S.sec]=e.target.value;if(e.target.value!=='default')S.edit=false;ls$('fpt-sort-'+S.sec,e.target.value);$('#grid').innerHTML=gridHtml()}});
 document.addEventListener('input',e=>{if(e.target.id==='find'){S.q=e.target.value;$('#grid').innerHTML=gridHtml()}});
 document.addEventListener('focusout',()=>setTimeout(()=>{if(S.pending)render()},0));
 function saveTarget(t){const id=decodeURIComponent(location.hash.slice(1));if(!okId(id)||!S.products[id])return;document.activeElement?.blur();
