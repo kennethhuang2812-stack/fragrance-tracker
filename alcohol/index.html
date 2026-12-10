@@ -207,10 +207,30 @@ function visible(){const all=Object.entries(S.products).filter(([id])=>okId(id))
   if(S.tab==='deals'&&S.sort==='default'){const v=new Map(r.map(([id])=>[id,Math.max(dealPct(id),dropPct(id))]));return r.sort((a,b)=>v.get(b[0])-v.get(a[0]))}
   return sortList(r)}
 function gridHtml(){const ps=visible();const c=$('#count');if(c)c.textContent=ps.length+' shown';return ps.length?`<div class="group">${ps.map(([id,p])=>row(id,p)).join('')}</div>`:`<div class="group"><div class="empty">${S.tab==='deals'?'No specials or price drops right now.':'No drinks match.'}</div></div>`}
+function dutyItems(){const D=S.duty;if(!D||!Array.isArray(D.items))return[];const fx=num((S.meta.fx||{}).NZD);if(!fx)return[];
+  return D.items.filter(it=>it&&okId(it.pid)&&S.products[it.pid]&&okSize(it.size)&&num(it.price)!=null).map(it=>{const L=vol(it.size).total/1000,each=it.price*fx,dl=it.deal&&num(it.deal.price)&&num(it.deal.n)>1?it.deal:null,pair=dl?dl.price/dl.n*fx:null,use=pair??each;
+    let m=null;for(const[,l]of Object.entries(S.listings)){if(!l||l.pid!==it.pid||l.stock==='out'||(S.retailers[l.rid]||{}).country==='NZ')continue;const a=aud(l),lv=vol(l.size);if(a==null||!lv)continue;const pl=a/(lv.total/1000);if(!m||pl<m.pl)m={pl,l}}
+    const melb=m?m.pl*L:null;return Object.assign({},it,{L,each,pair,use,dl,m,melb,save:melb!=null?melb-use:null,pct:melb?(melb-use)/melb:null})}).sort((a,b)=>(b.pct??-9)-(a.pct??-9))}
+function dutyRow(x){const same=x.m&&x.m.l.size===x.size;
+  const sub=[x.pair!=null?`${esc(x.dl.label)} · ${money(x.each)} for one`:num(x.was)?`Was NZ$${Number(x.was).toFixed(2)}`:'',x.m?`Melbourne ${money(x.melb)}${same?'':' for the same amount'} at ${esc(rname(x.m.l.rid))}${same?'':' ('+esc(sizeLabel(x.m.l.size))+')'}`:'No Melbourne price to compare'].filter(Boolean).join(' · ');
+  return`<a class="row" href="#${esc(x.pid)}"><div class="main"><div class="t">${esc(x.title||S.products[x.pid].name)}</div><div class="s" style="white-space:normal">${sub}</div>${x.pct!=null&&x.pct>=.2?'<span class="tag hit">Big saving</span>':''}</div><div class="end"><div class="p" style="color:var(--good)">${money(x.use)}</div><div class="s">${x.pair!=null?'each, buying 2':'NZ$'+Number(x.price).toFixed(2)}</div>${x.save!=null?`<div class="s" style="color:${x.save>0?'var(--good)':'var(--drop)'}">${x.save>0?'Save '+money(x.save):'Dearer by '+money(-x.save)}${x.pct!=null?' ('+Math.round(Math.abs(x.pct)*100)+'%)':''}</div>`:''}</div>${CHEV}</a>`}
+function dutyPicks(xs){const g={};for(const x of xs)if(x.dl&&x.dl.group){(g[x.dl.group]=g[x.dl.group]||[]).push(x)}
+  const out=[];for(const k in g){const a=g[k].filter(x=>x.save!=null).sort((p,q)=>q.save-p.save);if(a.length<1)continue;const two=a.length>1?a[0].save+a[1].save:a[0].save*2,L=a[0].L*2;if(L>S.duty.allowanceL+1e-9)continue;out.push({k,names:g[k].map(x=>(x.title||'').replace(/ 1L$| 1\.125L$/,'')),cost:a[0].pair*2,L,two,label:a[0].dl.label})}
+  for(const x of xs)if(x.pair==null&&x.L<=S.duty.allowanceL&&x.L>=1.5&&x.save!=null)out.push({names:[x.title],cost:x.use,L:x.L,two:x.save});
+  return out.sort((p,q)=>q.two-p.two).slice(0,3)}
+function dutyHome(){const xs=dutyItems();if(!xs.length)return'';const D=S.duty,pk=dutyPicks(xs),top=xs.slice(0,6),rest=xs.slice(6);
+  return`<div class="label">Duty free · ${esc(D.store)}</div>
+  ${pk.length?`<div class="group plain">${pk.map((p,i)=>`<div class="row"><div class="main"><div class="t" style="white-space:normal">${i===0?'★ Best buy: ':''}${p.names.length>1?'Any 2 of '+esc(p.names.join(', ')):esc(p.names[0])}</div><div class="s" style="white-space:normal">${esc(String(p.L).replace(/\.0+$/,''))} L for ${money(p.cost)} · up to ${money(p.two)} less than Melbourne</div></div></div>`).join('')}</div>`:''}
+  <div class="group plain" style="margin-top:10px">${top.map(dutyRow).join('')}</div>
+  ${rest.length?`<details class="how" style="margin-top:6px"><summary>${rest.length} more duty-free prices</summary><div class="group plain">${rest.map(dutyRow).join('')}</div></details>`:''}
+  <p class="note">${esc(D.note||'')} NZ$1 = A$${Number(num((S.meta.fx||{}).NZD)).toFixed(3)}.</p>`}
+function dutyDetail(pid){const xs=dutyItems().filter(x=>x.pid===pid);return xs.length?`<div class="label">Duty free · ${esc(S.duty.store)}</div><div class="group plain">${xs.map(dutyRow).join('')}</div>`:''}
 function home(){const ps=Object.entries(S.products).filter(([id])=>okId(id));const dr=drops(),sp=specials();visible();
   const top=`<div class="hdr"><h1>Liquor</h1></div><p class="sub">${S.offline?'<span class="offline">Offline · </span>':''}${ps.length?esc(statusLine()):'Loading prices…'}</p>`;
   if(!ps.length)return`<div class="wrap">${top}<div class="group"><div class="empty">${S.err?'Can\'t load prices. Connect to the internet and try again.':S.loaded?'Nothing tracked yet.':'Loading…'}</div></div></div>`;
   return`<div class="wrap">${top}
+  ${dutyHome()}
+  <div class="label" style="margin-top:26px">Melbourne prices</div>
   <div class="search"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input class="find" id="find" type="search" placeholder="Search drinks, brands or types" aria-label="Search drinks" value="${esc(S.q)}"></div>
   <div class="tabs" role="group" aria-label="Show">${tabs().map(([k,l])=>`<button data-tab="${esc(k)}" aria-pressed="${S.tab===k}">${esc(l)}</button>`).join('')}</div>
   <div class="sortbar"><span id="count">${visible().length} shown</span><label for="sort">Sort<select id="sort" aria-label="Sort by">${SORTS.map(([k,l])=>`<option value="${k}"${S.sort===k?' selected':''}>${l}</option>`).join('')}</select></label>${Object.values(S.retailers).some(x=>x&&x.country==='NZ')?`<label for="reg">Stores<select id="reg" aria-label="Which stores">${REG.map(([k,n])=>`<option value="${k}"${S.region===k?' selected':''}>${n.replace(' stores','').replace('All','All')}</option>`).join('')}</select></label>`:''}</div>
@@ -241,6 +261,7 @@ function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap"><div
   ${S.series.length>1?`<div class="legend">${S.series.map(x=>`<span><i style="background:${x.c}"></i>${esc(x.name)}</span>`).join('')}</div>`:''}
   ${one&&S.series.length?`<p class="note">A new point is added each morning, so the lines fill in over the coming days.</p>`:''}
   <div class="label">Stores · ${esc(sizeLabel(S.size))}</div>${sel.length?`<div class="group plain">${offers}</div>`:`<div class="group"><div class="empty">No store found for ${esc(sizeLabel(S.size))} yet.</div></div>`}
+  ${dutyDetail(pid)}
   <div class="label">Best price by size</div><div class="group plain">${perSize.map(x=>`<div class="row"><div class="main"><div class="t">${esc(sizeLabel(x.k))}</div><div class="s">${x.b?esc(rname(x.b.l.rid))+(x.sd?' · '+money(x.b.v/x.sd)+' per std drink':''):'Not found yet'}</div></div><div class="end"><div class="p${x.b?'':' none'}">${x.b?money(x.b.v):'—'}</div></div></div>`).join('')}</div>
   <div class="label">Price alert</div><form class="f group plain" id="tform"><div class="row"><div class="main"><div class="t">Size</div></div><select name="size" aria-label="Size">${opts}</select></div><div class="row"><div class="main"><div class="t">At or under</div></div><input name="price" type="number" inputmode="decimal" min="1" step="0.01" placeholder="$0.00" aria-label="Target price" value="${num(tg.price)!=null?tg.price:''}"></div><div class="row"><button class="btn" type="submit">Save target</button>${num(tg.price)!=null?'<button class="btn link" type="button" id="tclear">Clear</button>':''}</div></form>
   <p class="tmsg" id="tmsg">${esc(S.tmsg)}</p>
@@ -281,7 +302,7 @@ function saveTarget(t){const id=decodeURIComponent(location.hash.slice(1));if(!o
 addEventListener('hashchange',()=>{S.tmsg='';S.mmsg='';document.activeElement?.blur();render();scrollTo(0,0)});
 
 /* ---------- data ---------- */
-function take(d){if(!d||typeof d!=='object')return;S.base=d.products||{};S.baseR=d.retailers||{};S.baseL=d.listings||{};applyManual();S.meta=d.meta||{};applyLocal();S.loaded=true}
+function take(d){if(!d||typeof d!=='object')return;S.base=d.products||{};S.baseR=d.retailers||{};S.baseL=d.listings||{};applyManual();S.meta=d.meta||{};S.duty=d.duty||null;applyLocal();S.loaded=true}
 async function load(){try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();take(d);S.offline=false;S.err=null;ls$('lpt-data',JSON.stringify(d))}
   catch(e){S.offline=true;if(!S.loaded){try{take(JSON.parse(ls$('lpt-data')||'null'))}catch(x){}if(!S.loaded)S.err='load'}}render()}
 try{take(JSON.parse(ls$('lpt-data')||'null'))}catch(e){}
