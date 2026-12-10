@@ -16,13 +16,13 @@
 <style>
 :root{color-scheme:light dark;
   --bg:#f2f2f7;--card:#fff;--ink:#111114;--muted:#6e6e73;--faint:#aeaeb2;--line:#e5e5ea;--fill:#e9e9ee;
-  --accent:#9a5b00;--accent-soft:#f7ecdc;--drop:#c2410c;--drop-soft:#fdeee6;--good:#1f7a4d;--good-soft:#e5f4ec}
+  --accent:#9a5b00;--accent-soft:#f7ecdc;--drop:#c2410c;--drop-soft:#fdeee6;--good:#1f7a4d;--good-soft:#e5f4ec;--df:#0a6fd6;--df-soft:#e6f0fc}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
   --bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--muted:#98989f;--faint:#636366;--line:#2c2c2e;--fill:#2c2c2e;
-  --accent:#f0b35a;--accent-soft:#3a2a12;--drop:#ff8a5c;--drop-soft:#3a1d12;--good:#4cc38a;--good-soft:#11301f}}
+  --accent:#f0b35a;--accent-soft:#3a2a12;--drop:#ff8a5c;--drop-soft:#3a1d12;--good:#4cc38a;--good-soft:#11301f;--df:#64aaff;--df-soft:#10253d}}
 :root[data-theme=dark]{color-scheme:dark;
   --bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--muted:#98989f;--faint:#636366;--line:#2c2c2e;--fill:#2c2c2e;
-  --accent:#f0b35a;--accent-soft:#3a2a12;--drop:#ff8a5c;--drop-soft:#3a1d12;--good:#4cc38a;--good-soft:#11301f}
+  --accent:#f0b35a;--accent-soft:#3a2a12;--drop:#ff8a5c;--drop-soft:#3a1d12;--good:#4cc38a;--good-soft:#11301f;--df:#64aaff;--df-soft:#10253d}
 :root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{background:var(--bg)}
@@ -64,7 +64,7 @@ a.row:active{background:var(--fill)}
 .tag{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:1px 6px;margin-top:3px;white-space:nowrap}
 .tag.drop{background:var(--drop-soft);color:var(--drop)}
 .tag.hit{background:var(--good-soft);color:var(--good)}
-.tag.info{background:var(--fill);color:var(--muted)}
+.tag.info{background:var(--fill);color:var(--muted)} .tag.df{background:var(--df-soft);color:var(--df);display:inline-flex;align-items:center;gap:3px;vertical-align:1px} .tag.df .pl{transform:rotate(45deg)}
 .empty{padding:28px 16px;text-align:center;color:var(--muted);font-size:15px}
 .note{color:var(--muted);font-size:13px;line-height:1.45;margin:8px 16px 0}
 .star-on{color:#e0a100}
@@ -117,7 +117,7 @@ const fmtD=d=>{const x=new Date(typeof d==='number'?d:tOf(d));return isNaN(x)?''
 const LINE=['#0b84a5','#e8590c','#7950f2','#d4a017','#d6336c','#2b8a3e','#868e96','#15aabf'];
 const S={products:{},retailers:{},listings:{},meta:{},size:null,sizeFor:null,loaded:false,err:null,offline:false,tmsg:'',mmsg:'',pending:false,series:[],q:'',base:{}};
 const ls$=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
-S.tab=ls$('lpt-tab');S.sort=ls$('lpt-sort')||'default';const REG=[['all','All stores'],['AU','Australian stores'],['NZ','NZ stores']];S.region=REG.some(c=>c[0]===ls$('lpt-reg'))?ls$('lpt-reg'):'all';
+S.tab=ls$('lpt-tab');S.sort=ls$('lpt-sort')||'default';const REG=[['all','All stores'],['AU','Australian stores'],['NZ','NZ stores'],['DF','Airport duty free'],['ND','Shops only (no duty free)']];const PLANE='<svg class="pl" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>';S.region=REG.some(c=>c[0]===ls$('lpt-reg'))?ls$('lpt-reg'):'all';
 let SEEN={};try{SEEN=JSON.parse(ls$('lpt-seen')||'{}')||{}}catch(e){SEEN={}}
 /* Watchlist and targets set on this phone sit on top of the shared data. */
 let LOCAL={};try{LOCAL=JSON.parse(ls$('lpt-local')||'{}')||{}}catch(e){LOCAL={}}
@@ -138,7 +138,7 @@ function setLocal(id,patch){LOCAL[id]=Object.assign({},LOCAL[id],patch);ls$('lpt
 
 /* ---------- sizes and standard drinks ---------- */
 function vol(k){const m=/^(?:(\d+)x)?(\d+)ml$/.exec(k);if(k==='1L')return{n:1,ml:1000,total:1000};if(!m)return null;const n=+(m[1]||1),ml=+m[2];return{n,ml,total:n*ml}}
-function sizeLabel(k){const v=vol(k);if(!v)return String(k);const one=v.ml===1000?'1L':v.ml+'ml';return v.n>1?v.n+' × '+one:one}
+function sizeLabel(k){const v=vol(k);if(!v)return String(k);const one=v.ml>=1000?(v.ml/1000)+'L':v.ml+'ml';return v.n>1?v.n+' × '+one:one}
 const sizeKey=k=>{const v=vol(k);return v?v.total*100+v.n:0};
 /* Australian standard drink = 10 g of alcohol; ethanol weighs 0.789 g per ml. */
 function stdOf(p,k){const v=vol(k),abv=num(p.abv);return v&&abv?v.total*abv/100*0.789/10:null}
@@ -147,7 +147,8 @@ function stdOf(p,k){const v=vol(k),abv=num(p.abv);return v&&abv?v.total*abv/100*
 const rname=id=>S.retailers[id]?.name||id;
 function aud(l){return num(l.aud)!=null?l.aud:num(l.price)}
 function hist(l){return(Array.isArray(l.hist)?l.hist:[]).filter(x=>x&&typeof x.d==='string'&&num(x.a)!=null).slice().sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0)}
-function inRegion(l){const g=S.region;if(!g||g==='all'||l.mine)return true;const nz=(S.retailers[l.rid]||{}).country==='NZ';return g==='NZ'?nz:!nz} function listingsOf(pid){return Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&okSize(l.size)&&inRegion(l)).map(([id,l])=>Object.assign({id},l))}
+function inRegion(l){const g=S.region;if(!g||g==='all'||l.mine)return true;const r=S.retailers[l.rid]||{},nz=r.country==='NZ';if(g==='DF')return!!r.dutyFree;if(g==='ND')return!r.dutyFree;return g==='NZ'?nz:!nz}
+const isDF=rid=>!!(S.retailers[rid]&&S.retailers[rid].dutyFree);const dfTag=rid=>isDF(rid)?' <span class="tag df">'+PLANE+'Duty free</span>':''; function listingsOf(pid){return Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&okSize(l.size)&&inRegion(l)).map(([id,l])=>Object.assign({id},l))}
 function sizesOf(p,ls){return[...new Set([...(Array.isArray(p.sizes)?p.sizes.filter(okSize):[]),...ls.map(l=>l.size)])].sort((a,b)=>sizeKey(a)-sizeKey(b))}
 function mainSize(p,ls){if(okSize(p.main))return p.main;return sizesOf(p,ls)[0]}
 function best(ls){let b=null;for(const l of ls){if(l.stock==='out')continue;const a=aud(l);if(a!=null&&(!b||a<b.v))b={l,v:a}}return b}
@@ -229,8 +230,8 @@ function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap"><div
   const bi=rows.findIndex(x=>x.a!=null&&x.l.stock!=='out');
   const offers=rows.map((x,i)=>{const u=okUrl(x.l.url),lo=lowOf(x.l);
     const bits=[];if(x.l.cur&&x.l.cur!=='AUD'&&num(x.l.price)!=null)bits.push(x.l.cur.slice(0,2)+'$'+Number(x.l.price).toFixed(2));if(num(x.l.was)&&x.a!=null&&x.l.was>x.a)bits.push('Was '+money(x.l.was));if(lo!=null&&x.a!=null&&lo<x.a-.004)bits.push('Low '+money(lo));if(x.l.checked)bits.push(fmtD(x.l.checked)+(x.l.via==='snapshot'?' ≈':''));
-    const st=x.l.mine?'Added by you':x.l.note?x.l.note:x.a==null?'Not checked yet':x.l.stock==='out'?'Out of stock':'';
-    const inner=`<div class="main"><div class="t">${esc(rname(x.l.rid))}${x.l.mine?' <span class="tag info">Yours</span>':''}</div><div class="s">${st?esc(st)+' · ':''}${bits.join(' · ')}</div></div><div class="end"><div class="p">${money(x.a)}</div>${i===bi?'<div class="best">Best price</div>':sd&&x.a!=null?`<div class="s">${money(x.a/sd)}/std</div>`:''}</div>${u?CHEV:''}`;
+    const st=x.l.mine?'Added by you':x.l.note?x.l.note:x.a==null?'Not checked yet':x.l.stock==='out'?'Out of stock':isDF(x.l.rid)?'Collect when you fly out':'';
+    const inner=`<div class="main"><div class="t">${esc(rname(x.l.rid))}${x.l.mine?' <span class="tag info">Yours</span>':''}${dfTag(x.l.rid)}</div><div class="s">${st?esc(st)+' · ':''}${bits.join(' · ')}</div></div><div class="end"><div class="p">${money(x.a)}</div>${i===bi?'<div class="best">Best price</div>':sd&&x.a!=null?`<div class="s">${money(x.a/sd)}/std</div>`:''}</div>${u?CHEV:''}`;
     return u?`<a class="row" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="row">${inner}</div>`}).join('');
   return`<div class="wrap"><div class="nav"><a href="#"><svg width="11" height="18" viewBox="0 0 11 18" aria-hidden="true"><path d="M9 1L2 9l7 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Liquor</a>
   <button id="fav" aria-pressed="${!!p.fav}" aria-label="${p.fav?'Remove from watchlist':'Add to watchlist'}">${p.fav?'<span class="star-on" style="font-size:22px">★</span>':'<span style="font-size:22px">☆</span>'}</button></div>
