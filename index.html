@@ -318,6 +318,27 @@ body.scrolled .tbar .tt{opacity:1}
 #toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 #toast button{border:0;background:none;color:#7fd8e4;font-weight:700;font-size:15px;padding:0;cursor:pointer}
 @media (prefers-color-scheme:dark){#toast{background:color-mix(in srgb,#3a3a3c 94%,transparent)}}
+/* product photo on the fragrance page: an Apple-style product tile, skeleton while it loads, colour dot if it fails */
+.pic{display:block;position:relative;width:min(100%,300px);aspect-ratio:1;margin:0 auto 16px;padding:0;border:0;border-radius:28px;background:#fff;overflow:hidden;cursor:zoom-in;-webkit-tap-highlight-color:transparent;box-shadow:0 1px 2px #0000000d,0 12px 34px color-mix(in srgb,var(--c) 26%,#0000001f);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.pic:active{transform:scale(.97)}
+.pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 .5px #0000001a;pointer-events:none}
+.pic img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain;mix-blend-mode:multiply;opacity:0;transform:scale(.96);transition:opacity .35s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.pic.on img{opacity:1;transform:none}
+.pic:not(.on){background:linear-gradient(100deg,#f2f2f5 30%,#fafafa 50%,#f2f2f5 70%) 0 0/300% 100%;animation:shimmer 1.3s linear infinite}
+@keyframes shimmer{to{background-position:-150% 0}}
+.hero .pic+.dot{display:none}
+.hero.nopic .pic{display:none}.hero.nopic .pic+.dot{display:block}
+@media (prefers-color-scheme:dark){.pic{background:#f5f5f7;box-shadow:0 12px 34px color-mix(in srgb,var(--c) 30%,transparent)}.pic img{filter:brightness(.97)}.pic:not(.on){background:linear-gradient(100deg,#2c2c2e 30%,#3a3a3c 50%,#2c2c2e 70%) 0 0/300% 100%}}
+@media (prefers-reduced-motion:reduce){.pic,.pic img{transition:none}.pic:not(.on){animation:none}}
+.zoom{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:calc(env(safe-area-inset-top) + 20px) 18px calc(env(safe-area-inset-bottom) + 20px);background:color-mix(in srgb,var(--bg) 70%,transparent);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);animation:zin .22s ease;cursor:zoom-out}
+.zoom .tile{width:min(100%,560px);aspect-ratio:1;max-height:72vh;border-radius:30px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 60px #0000003d;animation:zup .32s cubic-bezier(.2,.8,.2,1)}
+.zoom img{width:88%;height:88%;object-fit:contain;mix-blend-mode:multiply}
+.zoom .cap{font-size:13px;color:var(--muted);text-align:center}
+.zoom .cap b{display:block;font-size:17px;color:var(--ink);font-weight:600;margin-bottom:2px}
+.zoom .x{position:absolute;top:calc(env(safe-area-inset-top) + 12px);right:14px;width:34px;height:34px;border-radius:50%;border:0;background:var(--fill);color:var(--ink);font-size:20px;line-height:34px}
+.pic.tint img{inset:0;width:100%;height:100%;mix-blend-mode:normal;filter:none}
+.zoom .tile.tint{overflow:hidden}.zoom .tile.tint img{width:100%;height:100%;mix-blend-mode:normal}
+@keyframes zin{from{opacity:0}}@keyframes zup{from{opacity:0;transform:scale(.92)}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".18"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
@@ -395,6 +416,19 @@ let TOAST=null;function toast(msg,undo){let t=document.getElementById('toast');i
 
 /* ---------- pricing ---------- */
 const rname=id=>S.retailers[id]?.name||id;
+const PIC={ok:new Set(),bad:new Set()};
+function pic(p){const u=okUrl(p.img);if(!u||PIC.bad.has(u))return'';const nm=isDupe(p)&&p.house?p.dupeName+' by '+p.house:p.name;
+  const bg=/^#[0-9a-f]{6}$/i.test(p.imgBg||'')?p.imgBg:'';
+  return`<button type="button" class="pic${PIC.ok.has(u)?' on':''}${bg?' tint':''}"${bg?` style="background:${bg}"`:''} data-zoom aria-label="${esc('View photo of '+nm)}"><img src="${esc(u)}" alt="" referrerpolicy="no-referrer" decoding="async" fetchpriority="high"></button>`}
+document.addEventListener('load',e=>{const i=e.target;if(i.tagName==='IMG'&&i.parentNode&&i.parentNode.classList&&i.parentNode.classList.contains('pic')){if(i.naturalWidth<40){i.dispatchEvent(new Event('error'));return}PIC.ok.add(i.getAttribute('src'));i.parentNode.classList.add('on')}},true);
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.parentNode&&i.parentNode.classList&&i.parentNode.classList.contains('pic')){PIC.bad.add(i.getAttribute('src'));const h=i.closest('.hero');if(h)h.classList.add('nopic')}},true);
+document.addEventListener('click',e=>{if(e.target.closest('.zoom')){closeZoom();return}const b=e.target.closest('[data-zoom]');if(!b)return;const id=decodeURIComponent(location.hash.slice(1)),p=S.products[id];if(!p||!okUrl(p.img))return;
+  const z=document.createElement('div');z.className='zoom';z.setAttribute('role','dialog');z.setAttribute('aria-modal','true');z.setAttribute('aria-label','Photo');
+  z.innerHTML=`<button class="x" aria-label="Close">×</button><div class="tile${/^#[0-9a-f]{6}$/i.test(p.imgBg||'')?' tint':''}"${/^#[0-9a-f]{6}$/i.test(p.imgBg||'')?` style="background:${p.imgBg}"`:''}><img src="${esc(p.img)}" alt="${esc(p.name)}" referrerpolicy="no-referrer"></div><div class="cap"><b>${esc(isDupe(p)&&p.house?p.dupeName:p.name)}</b>${esc(isDupe(p)&&p.house?p.house:p.brand||'')}${p.imgFrom?' · Photo from '+esc(rname(p.imgFrom)):''}</div>`;
+  document.body.appendChild(z);document.body.style.overflow='hidden';z.querySelector('.x').focus({preventScroll:true})});
+function closeZoom(){const z=document.querySelector('.zoom');if(z){z.remove();document.body.style.overflow='';const b=document.querySelector('[data-zoom]');if(b)b.focus({preventScroll:true})}}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeZoom()});
+addEventListener('hashchange',closeZoom);
 function fx(cur){if(!cur||cur==='AUD')return 1;return num(S.meta.fx&&S.meta.fx[cur])}
 function aud(l){if(num(l.aud)!=null)return l.aud;const f=fx(l.cur),p=num(l.price);return p!=null&&f?Math.round(p*f*100)/100:null}
 function ship(l,a){const r=S.retailers[l.rid]||{};if(num(l.ship)!=null)return l.ship;if(num(r.freeOver)!=null&&a>=r.freeOver)return 0;return num(r.shipFee)}
@@ -615,7 +649,7 @@ function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap"><div
     return u?`<a class="row" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="row">${inner}</div>`}).join('');
   return`<div class="wrap"><div class="nav"><a href="#"><svg width="11" height="18" viewBox="0 0 11 18" aria-hidden="true"><path d="M9 1L2 9l7 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> ${S.sec==='dupes'?'Dupes':S.sec==='deals'?'Best deals':S.sec==='mine'?'Collection':'Fragrances'}</a>
   <a href="#add" aria-label="Quick add">${PLUS}</a></div>
-  <div class="hero" style="--c:${okHex(p.color)}">${dot(p.color)}<h1>${esc(p.name)}</h1><div class="brand">${isDupe(p)?esc(p.dupeName)+' by '+esc(p.house)+(p.conc?' · '+esc(p.conc):''):esc(p.brand)+' · '+esc(p.conc)}</div>
+  <div class="hero${okUrl(p.img)&&!PIC.bad.has(p.img)?'':' nopic'}" style="--c:${okHex(p.color)}">${pic(p)}${dot(p.color)}<h1>${esc(p.name)}</h1><div class="brand">${isDupe(p)?esc(p.dupeName)+' by '+esc(p.house)+(p.conc?' · '+esc(p.conc):''):esc(p.brand)+' · '+esc(p.conc)}</div>
   <div class="big">${b?money(b.p.v):'—'}</div><div class="s">${b?`Best ${S.mode==='list'?'listed':'delivered'} price for ${esc(S.size)}ml at ${esc(rname(b.l.rid))}`:`No ${esc(S.size)}ml price yet`}</div>${actPills(pid,p)}${bv?`<button class="pmlbest" data-size="${esc(bv.l.ml)}">Best value at any size: <b>${perMl(bv.p.k,bv.l.ml)}</b> for ${esc(bv.l.ml)}ml at ${esc(rname(bv.l.rid))}${bv.l.ml===S.size?'':' ›'}</button>`:''}</div>
   <div class="ctrls"><div class="sizes" role="group" aria-label="Bottle size">${sizes.map(ml=>`<button data-size="${ml}" aria-pressed="${ml===S.size}">${ml}ml</button>`).join('')}</div>${modeSeg()}</div>
   <div class="chart" id="fig"><svg id="chart" role="img" aria-label="${esc(S.size)}ml price history by store"></svg></div>
