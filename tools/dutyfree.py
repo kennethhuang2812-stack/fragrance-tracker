@@ -228,8 +228,20 @@ def adf(data):
         l.update(url=i["url"], price=i["price"], aud=aud, stock="in", checked=TODAY, via="page",
                  note=f"On sale, was NZ${was:g}" if was else "")
         add_hist(l, aud)
-    for lid, l in data["listings"].items():  # gone from the site
-        if l.get("rid") == "akldf" and lid not in seen:
+    # listings added another way (e.g. from Ken's screenshots) have no name rule: refresh them by their url
+    by_url = {i["url"].split("?")[0].rstrip("/"): i for i in items}
+    for lid, l in data["listings"].items():
+        if l.get("rid") != "akldf" or lid in seen:
+            continue
+        i = by_url.get(str(l.get("url") or "").split("?")[0].rstrip("/"))
+        if i:
+            seen.add(lid)
+            aud = round(i["price"] * fx, 2)
+            was = i["was"] if i["was"] and i["was"] > i["price"] else None
+            l.update(price=i["price"], aud=aud, stock="in", checked=TODAY, via="page",
+                     note=f"On sale, was NZ${was:g}" if was else "")
+            add_hist(l, aud)
+        else:  # gone from the site
             l.update(stock="out", note="Not on the store's site today")
     return len(seen)
 
