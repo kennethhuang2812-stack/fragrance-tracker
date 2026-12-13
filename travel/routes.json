@@ -48,5 +48,13 @@
     "Guangzhou": ["Guangzhou", "Baiyun"],
     "Shenzhen": ["Shenzhen", "Bao'an", "Bao’an"]
   },
-  "roundTripUnsafe":["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"]
+  "apify": {
+    "actor": "memo23~google-flights-scraper",
+    "days": 28,
+    "perDay": 2,
+    "monthlyCreditUsd": 5,
+    "maxMonthlyUsd": 4.0,
+    "excludeCodes": ["JQ", "GK", "3K", "TR", "AK", "D7", "FD", "QZ", "Z2", "ZG", "MM", "9C", "IJ", "5J", "TT", "IT", "AB", "JT", "OD", "VJ", "7C", "TW", "LJ", "UO", "BX", "8L", "AQ", "PN", "KN"]
+  },
+  "roundTripUnsafe": ["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"]
 }

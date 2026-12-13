@@ -15,6 +15,7 @@ without running JavaScript:
   blackbullnz  Black Bull Liquor (NZ)                  Shopify product JSON, NZD converted to AUD
   thirstynz    Thirsty Liquor (NZ)                     Shopify product JSON, NZD converted to AUD
   whiskymorenz Whisky & More (NZ)                      Shopify product JSON, NZD converted to AUD
+  dfmel        Melbourne Airport duty free (Laneway)   product page price meta; liquor category pages for finding
 NZ prices are stored in NZD (price, cur="NZD") with aud and the history in AUD, using meta.fx.NZD
 (copied from the fragrance tracker's rates). Requests say who they are (no browser disguise).
 Dan Murphy's and BWS allow bots but only show prices after JavaScript runs, so their prices
@@ -232,7 +233,7 @@ SHOPIFY = {
     "thirstynz": "https://www.thirstyliquor.co.nz",    # Thirsty Liquor (NZ), prices in NZD
     "whiskymorenz": "https://www.whiskyandmore.co.nz", # Whisky & More (NZ), prices in NZD
 }
-CUR = {"blackbullnz": "NZD", "thirstynz": "NZD", "whiskymorenz": "NZD"}  # every other store is AUD
+CUR = {"blackbullnz": "NZD", "thirstynz": "NZD", "whiskymorenz": "NZD", "dfakl": "NZD"}  # every other store is AUD
 FX = {}
 
 
@@ -366,6 +367,60 @@ def sitemap_search(rid, p):
     return res
 
 
+# ---------------------------------------------------------------- Melbourne Airport duty free (Laneway)
+# laneway.melbourneairport.com.au (run with Lotte Duty Free): robots.txt is empty and pages carry the price
+# without JavaScript. Its search page sits behind a firewall rule, so new listings come from the liquor
+# category pages (36 products a page, about 17 pages). Duty free sizes are mostly 1L and 1.125L.
+LANEWAY = "https://laneway.melbourneairport.com.au"
+_lw = []
+
+
+def laneway_catalogue():
+    if not _lw:
+        for page in range(1, 40):
+            h = get(f"{LANEWAY}/liquor.html?product_list_limit=36&p={page}")
+            got = 0
+            for m in re.finditer(r'<a href="([^"]+)"[^>]*data-event="productClick" data-id="[^"]+" data-name="([^"]*)" data-price="([^"]*)"', h):
+                url, name, price = m.groups()
+                if price and url.startswith("http") and not any(x["url"] == url for x in _lw):
+                    _lw.append(dict(url=url, title=html_unescape(name), price=float(price.replace(",", "")), stock="in"))
+                    got += 1
+            if not got:
+                break
+            time.sleep(1)
+    return _lw
+
+
+def html_unescape(t):
+    import html
+    return html.unescape(t).strip()
+
+
+def laneway_page(url):
+    h = get(url)
+    m = re.search(r'property="product:price:amount" content="([\d.,]+)"', h)
+    t = re.search(r'property="og:title" content="([^"]*)"', h)
+    if not m:
+        return None
+    st = re.search(r'"dimension10":"([^"]+)"', h)
+    stock = "unknown" if not st else "in" if st.group(1).lower() == "in stock" else "out"
+    title = html_unescape(t.group(1)) if t else ""
+    return dict(title=title, size=parse_size(title), price=float(m.group(1).replace(",", "")), url=url, stock=stock)
+
+
+def laneway_search(p):
+    res = []
+    for x in laneway_catalogue():
+        if re.search(r"\b\d\s*x\s*1|twin|tri-pack|\bpack\b|travel retail exclusive", x["title"], re.I):
+            continue  # multi-bottle packs and travel-only editions
+        if matches(p, x["title"]):
+            res.append(dict(x, size=parse_size(x["title"])))
+    return res
+
+
+DUTY_FREE = {"dfmel"}  # airport stores sell litre bottles even of drinks that are 700ml in town
+
+
 STORES = {
     "coles": dict(search=lambda p: coles_search(p["q"]), check=coles_check),
     **{rid: dict(search=lambda p, rid=rid: shopify_search(rid, p), check=shopify_check) for rid in SHOPIFY},
@@ -373,6 +428,7 @@ STORES = {
     "thirsty": dict(search=lambda p: sitemap_search("thirsty", p), check=lambda l, p: page_read(l["url"])),
     "ourcellar": dict(search=lambda p: sitemap_search("ourcellar", p), check=lambda l, p: page_read(l["url"])),
     "legends": dict(search=lambda p: sitemap_search("legends", p), check=lambda l, p: page_read(l["url"])),
+    "dfmel": dict(search=laneway_search, check=lambda l, p: laneway_page(l["url"])),
 }
 
 
@@ -399,7 +455,8 @@ def find(data, only=None):
                 print("  !", rid, p["id"], e, file=sys.stderr)
                 continue
             for r in sorted(res, key=lambda r: (extra_words(p, r["title"]), r["price"], len(r["title"]))):
-                if r["size"] in p["sizes"] and r["size"] not in have and matches(p, r["title"]):
+                ok_size = r["size"] in p["sizes"] or (rid in DUTY_FREE and r["size"] in ("1L", "1125ml"))
+                if ok_size and r["size"] not in have and matches(p, r["title"]):
                     lid = f"{p['id']}-{rid}-{r['size'].lower()}"
                     l = dict(pid=p["id"], rid=rid, size=r["size"], url=r["url"], cur=CUR.get(rid, "AUD"), price=r["price"], aud=to_aud(rid, r["price"]),
                              stock=r.get("stock", "unknown"), checked=TODAY, via="page", title=r["title"], hist=[])

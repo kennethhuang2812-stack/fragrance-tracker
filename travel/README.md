@@ -47,6 +47,21 @@ for airlines that also run a budget airline (Qantas, Singapore Airlines, JAL, AN
 least as recently as the one-way prices it beats.
 
 ## The daily check
+**Current setup (from 2026-12-07, Ken's choice): Apify.** Google Flights answers cloud servers with
+"No results", so the daily task fetches Google Flights results through Apify's
+`memo23/google-flights-scraper` (Ken's `APIFY_TOKEN`), which reads the pages through Apify's proxies:
+
+    node travel/tools/check.js apify travel/data.json
+
+It makes one run per direction of Melbourne ⇄ Auckland for the next 28 days, keeping the 2 cheapest
+fares per day after leaving out budget airlines (Google's filter, then the app's own check of who
+flies each leg). Days Google answered with an error are retried once. Failed days aren't charged,
+so a day's check costs about US$0.10 (about US$0.9 per 1,000 fares). It skips Apify when the month's
+usage has reached `apify.maxMonthlyUsd` in `routes.json` (US$4 of the free plan's US$5). Other routes
+aren't checked by Apify, to stay within the free credit.
+
+The other modes below still work (Ken's browser, or this container's headless browser).
+
 A scheduled Claude task ("Flight price check", in Ken's "Price tracker" project) runs each morning
 Melbourne time. Google Flights returns "No results" to most searches from cloud servers, so the task
 reads the pages in Claude's browser on Ken's computer, the way his fragrance and liquor checks read

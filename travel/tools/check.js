@@ -17,7 +17,7 @@ import { emptyData, applyDay, applyRoundTrip, prune } from '../lib/merge.js';
 import { bestPairs } from '../lib/pairs.js';
 import { notable } from '../lib/notable.js';
 import { googleUrl } from '../lib/links.js';
-import { robotsAllowsFlights, pageResult } from './google.js';
+import { robotsAllowsFlights, pageResult, checkFlights } from './google.js';
 
 const MAX_BLANKS_IN_A_ROW = 6;
 
@@ -44,6 +44,8 @@ const STOPPED = {
   robots: "Google's robots.txt no longer allows these pages, so nothing was searched",
   'robots-unreadable': "couldn't read Google's robots.txt, so nothing was searched",
   browser: "Ken's browser stopped before every planned search",
+  'apify-budget': "skipped Apify: this month's credit is nearly used up",
+  'apify-error': 'Apify returned an error',
   null: 'finished every planned search',
 };
 
@@ -160,21 +162,23 @@ export function planRun(routes, data, today, budget = 90) {
   }));
 }
 
-/** Merge the results Ken's browser collected ({fromQ, toQ, date, back?, url, status, labels}). */
-export async function applyResults({ data, routes, today, results, planned, salesFn }) {
+/** Merge collected results: {fromQ, toQ, date, back?, url, status, labels} from Ken's browser, or
+ * {..., status, flights} already parsed (Apify). */
+export async function applyResults({ data, routes, today, results, planned, salesFn, stoppedHint = null }) {
   const byKey = new Map(results.map(r => [resultKey(r), r]));
   const searchFn = async (fromQ, toQ, date, back) => {
     const r = byKey.get(resultKey({ fromQ, toQ, date, back }));
     if (!r) return { status: 'skip', flights: [] };
     if (r.status === 'bot') return { status: 'bot', flights: [] };
     if (r.status !== 'ok') return { status: 'blank', flights: [] };
+    if (r.flights) return checkFlights(r.flights, date, back, expectFor(routes, fromQ, toQ));
     return pageResult(r.labels || [], date, back, r.url || googleUrl(fromQ, toQ, date, back), expectFor(routes, fromQ, toQ));
   };
   const roundTripSearches = results.filter(r => r.back).map(r => ({ fromQ: r.fromQ, toQ: r.toQ, date: r.date, back: r.back }));
   return runCheck({
     data, routes, today, budget: Infinity, minutes: Infinity, searchFn, salesFn, sleepFn: async () => {},
     robotsFn: async () => ({ ok: true }), maxBlanks: Infinity, roundTripSearches,
-    stoppedHint: results.length < (planned || 0) ? 'browser' : null,
+    stoppedHint: stoppedHint || (results.length < (planned || 0) ? 'browser' : null),
   });
 }
 
@@ -205,7 +209,7 @@ export function pageScript(budgetAirlines) {
 
 /** Command-line arguments; throws on a bad number rather than running without limits. */
 export function parseArgs(argv) {
-  const cmd = ['plan', 'apply', 'script'].includes(argv[0]) ? argv[0] : 'run';
+  const cmd = ['plan', 'apply', 'script', 'apify'].includes(argv[0]) ? argv[0] : 'run';
   const args = cmd === 'run' ? argv : argv.slice(1);
   const out = { cmd, file: undefined, budget: undefined, minutes: undefined, planned: undefined, rest: [] };
   for (let i = 0; i < args.length; i++) {
@@ -222,6 +226,7 @@ export function parseArgs(argv) {
 }
 
 const USAGE = `Usage:
+  node travel/tools/check.js apify travel/data.json        (Google Flights via Apify; needs APIFY_TOKEN)
   node travel/tools/check.js plan travel/data.json [--budget 90]
   node travel/tools/check.js script
   node travel/tools/check.js apply travel/data.json results.jsonl --planned N
@@ -240,6 +245,15 @@ async function main(argv) {
   if (opts.cmd === 'plan') {
     const searches = planRun(routes, data, today, opts.budget ?? 90);
     console.log(JSON.stringify({ today, planned: searches.length, searches }, null, 1));
+    return;
+  }
+  if (opts.cmd === 'apify') {
+    const token = process.env.APIFY_TOKEN;
+    if (!token) { console.error('APIFY_TOKEN is not set.'); process.exit(2); }
+    const { runApify } = await import('./apify.js');
+    const { data: out, summary } = await runApify({ data, routes, today, token, salesFn: fetchSales });
+    writeFileSync(opts.file, JSON.stringify(out), 'utf8');
+    console.log(summary.join('\n'));
     return;
   }
   if (opts.cmd === 'apply') {
