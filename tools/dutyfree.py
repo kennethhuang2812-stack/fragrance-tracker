@@ -169,6 +169,8 @@ ADF_RULES = {
  'molecule01':(r'molecule 01',r'\+|patchouli|mandarin|iris|ginger|lemon'),
  'colonia':(r'acqua di parma colonia\b',r'essenza|intensa|pura|club|futura|ebano|quercia|sandalo|leather'),
  'naxos':(r'naxos',r''),
+ 'dg-k-by-dolce-and-gabbana':(r'dolce.*\bk eau de parfum',r'intense'),
+ 'dg-k-by-dolce-and-gabbana-intense':(r'dolce.*\bk (pour homme )?eau de parfum intense',r''),
 }
 
 
