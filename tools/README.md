@@ -13,6 +13,11 @@ Helpers the daily price check can run in its cloud session.
   `catalogue out.json` lists every fragrance and liquor product there, for finding new listings.
   Auckland Airport Duty Free (rid `dfakl`, The Mall, NZD) refuses cloud servers, so its prices are
   added by hand for now.
+- `images.py` finds a product photo for each fragrance from the store pages it is already
+  tracked at (Shopify product JSON, or the page's og:image / JSON-LD image), checking robots.txt
+  first and skipping hand-only stores and bot checks. It saves `img`, `imgFrom` (store id) and,
+  for photos not on plain white, `imgBg` (edge colour) on each product. New fragrances only:
+  `python3 tools/images.py data.json`; redo all: `--all`; one: `--only <pid>`.
 
 Puppeteer and Selenium do the same job as Playwright, and Scrapy is a crawler framework, so
 they are not added. Chrome DevTools is a browser panel rather than something to install.
