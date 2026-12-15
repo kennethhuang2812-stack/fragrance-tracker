@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { apifyRowToFlight, apifyInputs, runApify } from '../tools/apify.js';
+import { apifyRowToFlight, apifyInputs, runApify, runWatchesOnly } from '../tools/apify.js';
 import { isBudget } from '../lib/flights.js';
 import { emptyData } from '../lib/merge.js';
 
@@ -11,6 +11,7 @@ const routes = JSON.parse(readFileSync(new URL('../routes.json', import.meta.url
 // Three rows the memo23/google-flights-scraper actor returned on 2026-12-07 (MEL→AKL, 10 Dec).
 const rows = JSON.parse(readFileSync(new URL('./fixtures/apify-rows.json', import.meta.url)));
 const TODAY = '2026-12-07';
+const mainOnly = { ...routes, watches: [] }; // the main-route tests leave the watched trip out
 
 test('apifyRowToFlight maps a non-stop', () => {
   assert.deepEqual(apifyRowToFlight(rows[0]), {
@@ -83,7 +84,7 @@ test('runApify starts one run per direction, retries the missing dates once, and
     return input.departDateWindowDays ? rows : [redated(rows[0], '2026-12-11')];
   });
   const { data, summary } = await runApify({
-    data: emptyData(), routes, today: TODAY, token: 'test-token', fetchFn, pollMs: 0,
+    data: emptyData(), routes: mainOnly, today: TODAY, token: 'test-token', fetchFn, pollMs: 0,
     usageFn: async () => 0.5, salesFn: async () => [],
   });
   assert.equal(runs.length, 4, 'two first runs and two retries');
@@ -103,10 +104,85 @@ test('runApify skips Apify when the month is nearly used up', async () => {
   let called = 0;
   const fetchFn = async () => { called++; return { ok: true, json: async () => ({ data: {} }) }; };
   const { data, summary } = await runApify({
-    data: emptyData(), routes, today: TODAY, token: 't', fetchFn,
+    data: emptyData(), routes: mainOnly, today: TODAY, token: 't', fetchFn,
     usageFn: async () => routes.apify.maxMonthlyUsd + 0.01, salesFn: async () => [],
   });
   assert.equal(called, 0);
   assert.equal(data.meta.stoppedBy, 'apify-budget');
   assert.ok(summary.some(l => /skipped Apify/.test(l)));
+});
+
+// The watched trip (Tokyo → Auckland, 29 Dec) is checked in the same run, and keeps being checked
+// after the main sweep stops for the month.
+const watchRows = JSON.parse(readFileSync(new URL('./fixtures/apify-watch-rows.json', import.meta.url)));
+const WATCH_TODAY = '2026-12-15';
+
+test('runApify checks the watched trip and leads the summary with it', async () => {
+  const { runs, fetchFn } = fakeApify(input => (input.origin === 'Tokyo' ? watchRows : input.origin === 'MEL' ? rows : []));
+  const { data, summary } = await runApify({
+    data: emptyData(), routes, today: WATCH_TODAY, token: 't', fetchFn, pollMs: 0,
+    usageFn: async () => 1, salesFn: async () => [],
+  });
+  const w = runs.find(r => r.input.origin === 'Tokyo');
+  assert.ok(w, 'a run for the watch');
+  assert.equal(w.input.destination, 'AKL');
+  assert.equal(w.input.departDate, '2026-12-29');
+  assert.equal(w.input.departDateWindowDays, 0);
+  assert.equal(w.input.currency, 'AUD');
+  assert.ok(w.input.excludeAirlines.includes('JQ'));
+  assert.equal(runs.filter(r => r.input.origin === 'Tokyo').length, 1, 'no retry when it worked');
+  assert.deepEqual(Object.values(data.watches)[0].options.map(o => o.price), [1570, 1617]);
+  assert.match(summary[0], /^Wedding flight \(Tokyo → Auckland, Tue 29 Dec\): \$1570/);
+});
+
+test('runApify keeps checking the watched trip after the main sweep stops for the month', async () => {
+  const { runs, fetchFn } = fakeApify(input => (input.origin === 'Tokyo' ? watchRows : rows));
+  const { data, summary } = await runApify({
+    data: emptyData(), routes, today: WATCH_TODAY, token: 't', fetchFn, pollMs: 0,
+    usageFn: async () => routes.apify.maxMonthlyUsd + 0.2, salesFn: async () => [],
+  });
+  assert.deepEqual(runs.map(r => r.input.origin), ['Tokyo'], 'only the watch ran');
+  assert.equal(data.meta.stoppedBy, 'apify-budget');
+  assert.equal(Object.values(data.watches)[0].status, 'ok');
+  assert.match(summary[0], /^Wedding flight/);
+});
+
+test('runApify retries the watched trip once, then reports it could not check', async () => {
+  let tokyo = 0;
+  const { fetchFn } = fakeApify(input => (input.origin === 'Tokyo' ? (tokyo++, []) : rows));
+  const { data, summary } = await runApify({
+    data: emptyData(), routes, today: WATCH_TODAY, token: 't', fetchFn, pollMs: 0,
+    usageFn: async () => 1, salesFn: async () => [],
+  });
+  assert.equal(tokyo, 2);
+  assert.equal(Object.values(data.watches)[0].status, 'error');
+  assert.match(summary[0], /couldn't check today/);
+});
+
+test('runApify stops the watch too just short of the monthly credit', async () => {
+  const { runs, fetchFn } = fakeApify(() => watchRows);
+  const { data, summary } = await runApify({
+    data: emptyData(), routes, today: WATCH_TODAY, token: 't', fetchFn, pollMs: 0,
+    usageFn: async () => routes.apify.watchMaxMonthlyUsd + 0.01, salesFn: async () => [],
+  });
+  assert.equal(runs.length, 0);
+  assert.equal(Object.values(data.watches)[0].status, 'error');
+  assert.match(summary[0], /couldn't check today: this month's Apify credit is nearly used up/);
+});
+
+test('runWatchesOnly checks just the watched trip and leaves the rest of the data alone', async () => {
+  const { runs, fetchFn } = fakeApify(() => watchRows);
+  const start = emptyData();
+  start.meta.lastRun = '2026-12-15T05:47:00+11:00';
+  start.days['MEL-AKL'] = { '2026-12-20': { checked: '2026-12-15', nonstop: { price: 400 }, onestop: null, hist: [] } };
+  const { data, summary } = await runWatchesOnly({
+    data: start, routes, today: WATCH_TODAY, token: 't', fetchFn, pollMs: 0,
+    usageFn: async () => 3.5, run: '2026-12-15T13:10:00+11:00',
+  });
+  assert.deepEqual(runs.map(r => r.input.origin), ['Tokyo']);
+  assert.equal(data.meta.lastRun, '2026-12-15T05:47:00+11:00', 'the main check time is untouched');
+  assert.equal(data.days['MEL-AKL']['2026-12-20'].nonstop.price, 400);
+  assert.equal(data.watches['wedding-2026'].checked, '2026-12-15T13:10:00+11:00');
+  assert.match(summary[0], /^Wedding flight .*\$1570/);
+  assert.ok(summary.some(l => /Apify: US\$3\.50 of US\$5/.test(l)));
 });

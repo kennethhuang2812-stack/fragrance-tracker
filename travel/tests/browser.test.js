@@ -80,6 +80,8 @@ test('the page script returns only decent-airline fares, cheapest first, and spo
 test('parseArgs refuses a budget or time limit that is not a number', () => {
   assert.deepEqual(parseArgs(['travel/data.json', '--budget', '90']), { cmd: 'run', file: 'travel/data.json', budget: 90, minutes: undefined, planned: undefined, rest: [] });
   assert.equal(parseArgs(['plan', 'travel/data.json', '--budget', '90']).cmd, 'plan');
+  assert.equal(parseArgs(['watch', 'travel/data.json']).cmd, 'watch');
+  assert.equal(parseArgs(['watch', 'travel/data.json']).file, 'travel/data.json');
   assert.deepEqual(parseArgs(['apply', 'travel/data.json', 'r.jsonl', '--planned', '90']),
     { cmd: 'apply', file: 'travel/data.json', budget: undefined, minutes: undefined, planned: 90, rest: ['r.jsonl'] });
   assert.throws(() => parseArgs(['travel/data.json', '--budget']), /--budget needs a number/);

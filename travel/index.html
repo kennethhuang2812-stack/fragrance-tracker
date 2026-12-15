@@ -125,6 +125,27 @@ details.how p{margin:0 0 10px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--accent);color:#fff;font-weight:600;font-size:15px}
 .links a.alt{background:var(--card);color:var(--accent)}
 @media (prefers-color-scheme:dark){.links a:not(.alt),.sale .pill{color:#0b1a2b}}
+/* watched trip */
+.watch{background:var(--card);border-radius:18px;padding:16px 16px 14px;margin:6px 0 14px;box-shadow:inset 0 0 0 2px var(--accent)}
+.watch .wk{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:650;color:var(--accent)}
+.watch .pill{font-size:11px;font-weight:750;letter-spacing:.05em;color:#fff;background:var(--accent);border-radius:6px;padding:3px 6px}
+.watch .wt{font-size:22px;font-weight:700;line-height:1.2;margin:8px 0 2px}
+.watch .wd2{font-size:14px;color:var(--muted)}
+.watch .wbig{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:12px 0 2px}
+.watch .amt{font-size:40px;font-weight:750;letter-spacing:-.02em;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--good)}
+.watch .chg{font-size:13px;font-weight:650;border-radius:999px;padding:2px 8px;background:var(--fill);color:var(--muted);white-space:nowrap}
+.watch .chg.down{background:var(--good-soft);color:var(--good)}
+.watch .chg.up{background:var(--q5);color:var(--q5i)}
+.watch .wf{font-size:15px;font-weight:600}
+.watch .warn{font-size:14px;color:#c2410c;margin:10px 0 0}
+.watch .group{background:var(--bg);margin-top:12px}
+.watch .row{min-height:48px;padding:10px 14px}
+.watch .row .t{font-size:15px}
+.watch .cta{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:var(--accent);color:#fff;font-weight:650;font-size:15px;margin-top:12px}
+.watch .foot{font-size:12px;color:var(--muted);margin-top:10px}
+.watch .nw{white-space:nowrap}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .watch .pill,:root:not([data-theme=light]) .watch .cta{color:#0b1a2b}}
+:root[data-theme=dark] .watch .pill,:root[data-theme=dark] .watch .cta{color:#0b1a2b}
 </style></head>
 <body>
 <div id="app"><div class="wrap"><div class="hdr"><h1>Flights</h1></div><p class="sub">Loading prices…</p></div></div>
@@ -199,6 +220,52 @@ const windowLow = dir => {
   }
   return m;
 };
+
+// Watched trips: one exact journey Ken has to make (routes.json "watches"), checked first every morning.
+const short = n => String(n || '').replace(/ International| Airport/g, '').trim();
+const flightLine = o => `${esc(o.airlines)}${o.nums && o.nums.length ? ' ' + esc(o.nums.join(' + ')) : ''}${o.via && o.via.length ? ' via ' + esc(o.via.map(short).join(' and ')) : ''}`;
+const timesLine = o => `${esc(o.dep)} ${esc(short(o.fromAirport))} → ${esc(o.arr)} ${esc(fmtDate(o.arrDate))}${o.mins ? ` · <span class="nw">${hm(o.mins)}</span>` : ''}`;
+
+function watchHtml() {
+  const t = today();
+  return (S.routes.watches || []).filter(w => w.date >= t).map(w => {
+    const rec = (S.data.watches || {})[w.id];
+    const togo = epoch(w.date) - epoch(t);
+    const left = togo === 0 ? 'today' : togo === 1 ? 'tomorrow' : `${togo} days to go`;
+    const head = `<div class="wk"><span class="pill">WATCHING</span>${esc(w.label)}</div>
+      <div class="wt">${esc(label(w.from))} → ${esc(label(w.to))}</div>
+      <div class="wd2">${esc(fmtDate(w.date))} · must land by ${esc(fmtDate(w.arriveBy))} · <span class="nw">${esc(left)}</span></div>`;
+    const link = `<a class="cta" href="${esc(googleUrl(place(w.from).q, place(w.to).q, w.date))}" target="_blank" rel="noopener">Search on Google Flights ›</a>`;
+    if (!rec) return `<section class="watch" aria-label="Watched trip">${head}<p class="warn">First check tomorrow morning.</p>${link}</section>`;
+    const opts = rec.options || [];
+    const low = opts[0];
+    const hist = (rec.hist || []).filter(h => h.low != null);
+    let chg = '';
+    if (rec.status === 'ok' && hist.length >= 2) {
+      const [p, q] = hist.slice(-2);
+      const since = q.d === t && epoch(q.d) - epoch(p.d) === 1 ? 'yesterday' : fmtDate(p.d);
+      const d = q.low - p.low;
+      chg = d === 0 ? `<span class="chg">same as ${esc(since)}</span>`
+        : `<span class="chg ${d < 0 ? 'down' : 'up'}">${d < 0 ? '▼' : '▲'} ${money(Math.abs(d))} since ${esc(since)}</span>`;
+    }
+    const warn = rec.status === 'error'
+      ? `<p class="warn">Couldn’t check ${esc(ago(rec.checked.slice(0, 10)))}: ${esc(rec.reason)}.${rec.lastGood ? ` Prices below are from ${esc(fmtDate(rec.lastGood.slice(0, 10)))}.` : ''}</p>`
+      : rec.status === 'none' ? `<p class="warn">No decent-airline flight landing by ${esc(fmtDate(w.arriveBy))} in the last check.</p>` : '';
+    const top = low && rec.status !== 'none'
+      ? `<div class="wbig"><span class="amt">${money(low.price)}</span>${chg}</div>
+        <div class="wf">${flightLine(low)}</div><div class="s">${timesLine(low)}</div>` : '';
+    const rest = rec.status !== 'none' ? opts.slice(1, 5).map(o => `<div class="row"><div class="main">
+        <div class="t">${money(o.price)} · ${o.stops === 0 ? 'Non-stop' : '1 stop'}</div>
+        <div class="s">${flightLine(o)}<br>${timesLine(o)}</div></div></div>`).join('') : '';
+    const lows = hist.map(h => h.low);
+    const best = lows.length ? Math.min(...lows) : null;
+    const bestDay = best != null ? hist.find(h => h.low === best).d : null;
+    const checked = rec.checked ? `Checked ${ago(rec.checked.slice(0, 10))}` : '';
+    const foot = [checked, best != null && hist.length > 1 ? `lowest seen ${money(best)} on ${fmtDate(bestDay)}` : '', 'decent airlines only, up to 1 stop']
+      .filter(Boolean).map(esc).join(' · ');
+    return `<section class="watch" aria-label="Watched trip">${head}${warn}${top}${rest ? `<div class="group">${rest}</div>` : ''}${link}<div class="foot">${foot}</div></section>`;
+  }).join('');
+}
 
 // The best trip right now, and the cheapest day each way.
 function heroHtml(a, b) {
@@ -324,13 +391,14 @@ function render() {
   const [a, b] = pair || S.routes.main;
   const body = pair
     ? `<div class="nav"><button type="button" id="back">‹ All routes</button></div>${routeHtml(a, b)}`
-    : `${routeHtml(a, b)}${othersHtml()}`;
+    : `${watchHtml()}${routeHtml(a, b)}${othersHtml()}`;
   const logo = '<span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></span>';
   app.innerHTML = `<div class="wrap"><div class="hdr"><div class="brand">${logo}<h1>Flights</h1></div></div><p class="sub">${sub}</p>${body}
     <p class="note">${esc(meta.note || '')}</p>
     <details class="how"><summary>How this works</summary><div class="body">
-      <p>Each morning a check reads Google Flights one route and date at a time, in Claude’s browser on your computer, and keeps the cheapest fare on a decent airline: no Jetstar, Scoot or other budget airlines, including Jetstar flights sold as Qantas.</p>
-      <p>Melbourne ⇄ Auckland is checked first: the next 4 weeks every day and weeks 5–8 every other day, as far as the day’s searches go. Other routes get a rotating sample, so their prices can be a few days old (faded days are more than 2 days old).</p>
+      <p>Each morning a check fetches Google Flights results through Apify, a scraping service paid from your monthly Apify credit, and keeps the cheapest fare on a decent airline: no Jetstar, Scoot or other budget airlines, including Jetstar flights sold as Qantas.</p>
+      <p>A watched trip at the top is checked first, every morning until you fly. It keeps being checked after the month’s credit gets low, when the rest of the check pauses until the credit resets.</p>
+      <p>Melbourne ⇄ Auckland is checked every day for the next 4 weeks. Other routes aren’t checked in this mode, so their prices can be old (faded days are more than 2 days old).</p>
       <p>Prices are one adult, economy, in AUD, and may not include a checked bag. Always confirm on the airline’s site before you book.</p>
     </div></details></div>`;
   if (S.sheet) openSheet(S.sheet.dir, S.sheet.date);

@@ -5,6 +5,7 @@
 import { windowDates } from '../lib/plan.js';
 import { googleUrl } from '../lib/links.js';
 import { applyResults } from './check.js';
+import { liveWatches, applyWatch, watchLines, pruneWatches } from '../lib/watch.js';
 
 const API = 'https://api.apify.com/v2';
 
@@ -39,6 +40,29 @@ export function apifyRowToFlight(row) {
     fromAirport: segs[0].from, toAirport: segs[segs.length - 1].to,
     mins: typeof row['duration-minutes'] === 'number' ? row['duration-minutes'] : null,
     via: segs.slice(0, -1).map(s => s.to),
+  };
+}
+
+/** A row for a watched trip: the flight plus its flight numbers (shown in the app). */
+export function watchFlight(row) {
+  const f = apifyRowToFlight(row);
+  if (!f) return null;
+  const nums = [];
+  for (let i = 0; row[`segments-${i}-from-code`] || row[`segments-${i}-airline`]; i++) {
+    if (row[`segments-${i}-flight-number`]) nums.push(row[`segments-${i}-flight-number`]);
+  }
+  return { ...f, nums };
+}
+
+/** The Apify run for one watched trip: every decent-airline fare on the day, up to one stop. */
+export function watchInput(routes, w) {
+  const cfg = routes.apify;
+  return {
+    origin: routes.places[w.from].q, destination: routes.places[w.to].q,
+    departDate: w.date, departDateWindowDays: 0,
+    currency: 'AUD', market: 'AU', language: 'en', adults: 1, cabinClass: 'economy',
+    maxStops: 1, excludeAirlines: cfg.excludeCodes, sortBy: 'price', maxItems: cfg.watchMaxItems || 20,
+    kayakWhenGoogleEmpty: false, fillMissingPricesFromKayak: false, resolveBookingOptions: false,
   };
 }
 
@@ -90,22 +114,72 @@ async function actorRows({ actor, input, token, fetchFn, pollMs, maxMinutes = 20
   return rows;
 }
 
+// Check every live watched trip (one run each, retried once). Watched trips matter most and cost
+// about 2 US cents each, so they keep going after the main sweep stops for the month, until just
+// short of the credit. Returns one {status, flights | reason} per watch.
+function checkWatches(watches, routes, usage, fetchRows) {
+  const cfg = routes.apify;
+  const watchMax = cfg.watchMaxMonthlyUsd ?? cfg.maxMonthlyUsd;
+  return Promise.all(watches.map(async w => {
+    if (usage !== null && usage >= watchMax) return { status: 'error', reason: "this month's Apify credit is nearly used up" };
+    let last = null;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const flights = (await fetchRows(watchInput(routes, w))).map(watchFlight).filter(Boolean);
+        if (flights.some(f => f.depDate === w.date)) return { status: 'ok', flights };
+        last = 'Google returned no flights';
+      } catch (e) { last = `Apify returned an error (${String(e.message || e).slice(0, 60)})`; }
+    }
+    return { status: 'error', reason: last };
+  }));
+}
+
+// Record the watch results in `data` and return their summary lines (compared with `before`).
+function recordWatches(data, before, watches, results, routes, today, run) {
+  pruneWatches(data, today);
+  pruneWatches(before, today);
+  watches.forEach((w, i) => applyWatch(data, w, routes, results[i], run));
+  return watchLines(before, data, watches);
+}
+
+const costLine = (usage, cfg) => (usage === null ? 'Apify: couldn\'t read this month\'s usage.'
+  : `Apify: US$${usage.toFixed(2)} of US$${cfg.monthlyCreditUsd} used this month before this run.`);
+
+async function readUsage(usageFn, token, fetchFn) {
+  try { return await (usageFn ? usageFn() : monthlyUsage(token, fetchFn)); } catch (e) { return null; }
+}
+
+/** Check only the watched trips (an extra check during the day). The rest of the data is untouched. */
+export async function runWatchesOnly({ data, routes, today, token, fetchFn = fetch, usageFn = null, pollMs = 5000, run }) {
+  const usage = await readUsage(usageFn, token, fetchFn);
+  const fetchRows = async input => actorRows({ actor: routes.apify.actor, input, token, fetchFn, pollMs });
+  const watches = liveWatches(routes, today);
+  const before = structuredClone({ watches: data.watches || {} });
+  const results = await checkWatches(watches, routes, usage, fetchRows);
+  const lines = recordWatches(data, before, watches, results, routes, today, run);
+  return { data, summary: [...(lines.length ? lines : ['No watched trips to check.']), costLine(usage, routes.apify)] };
+}
+
 /** Run the Apify searches, then merge them like any other results. Both directions run at once;
  * dates Google answered with an error are retried once in a single run per direction (failed dates
  * aren't charged, so a retry costs only the run start and the fares it finds). */
 export async function runApify({ data, routes, today, token, fetchFn = fetch, usageFn = null, salesFn, pollMs = 5000 }) {
   const cfg = routes.apify;
-  let usage = null;
-  try { usage = await (usageFn ? usageFn() : monthlyUsage(token, fetchFn)); } catch (e) { usage = null; }
+  const usage = await readUsage(usageFn, token, fetchFn);
   const results = [];
   const notes = [];
   let stoppedHint = null;
   const label = dir => dir.replace('-', ' → ');
+  const fetchRows = async input => actorRows({ actor: cfg.actor, input, token, fetchFn, pollMs });
+
+  // Watched trips first: they matter most (see checkWatches).
+  const watches = liveWatches(routes, today);
+  const watchJob = checkWatches(watches, routes, usage, fetchRows);
+
   if (usage !== null && usage >= cfg.maxMonthlyUsd) {
     stoppedHint = 'apify-budget';
   } else {
     const runs = apifyInputs(routes, today);
-    const fetchRows = async input => actorRows({ actor: cfg.actor, input, token, fetchFn, pollMs });
     const first = await Promise.all(runs.map(run => fetchRows(run.input).catch(e => e)));
     const retryInputs = runs.map((run, i) => {
       const got = Array.isArray(first[i]) ? new Set(first[i].map(x => x['depart-date'])) : new Set();
@@ -128,9 +202,11 @@ export async function runApify({ data, routes, today, token, fetchFn = fetch, us
       }
     });
   }
+  const watchResults = await watchJob;
+  const watchesBefore = structuredClone({ watches: data.watches || {} });
   const out = await applyResults({ data, routes, today, results, planned: results.length, salesFn, stoppedHint });
-  const cost = usage === null ? 'Apify: couldn\'t read this month\'s usage.'
-    : `Apify: US$${usage.toFixed(2)} of US$${cfg.monthlyCreditUsd} used this month before this run.`;
-  out.summary.splice(out.summary.length - 1, 0, ...notes, cost);
+  const lines = recordWatches(out.data, watchesBefore, watches, watchResults, routes, today, out.data.meta.lastRun);
+  out.summary.splice(out.summary.length - 1, 0, ...notes, costLine(usage, cfg));
+  out.summary.unshift(...lines);
   return out;
 }
