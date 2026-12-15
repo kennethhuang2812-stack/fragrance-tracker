@@ -54,7 +54,13 @@
     "perDay": 2,
     "monthlyCreditUsd": 5,
     "maxMonthlyUsd": 4.0,
+    "watchMaxMonthlyUsd": 4.85,
+    "watchMaxItems": 20,
     "excludeCodes": ["JQ", "GK", "3K", "TR", "AK", "D7", "FD", "QZ", "Z2", "ZG", "MM", "9C", "IJ", "5J", "TT", "IT", "AB", "JT", "OD", "VJ", "7C", "TW", "LJ", "UO", "BX", "8L", "AQ", "PN", "KN"]
   },
-  "roundTripUnsafe": ["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"]
+  "roundTripUnsafe": ["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"],
+  "watches": [
+    {"id": "wedding-2026", "label": "Wedding flight", "from": "TYO", "to": "AKL", "date": "2026-12-29", "arriveBy": "2026-12-30",
+     "note": "Must land in Auckland on Wed 30 Dec: wedding on the 31st."}
+  ]
 }

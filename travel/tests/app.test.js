@@ -140,6 +140,34 @@ test('a day with only budget-airline flights says so', async () => {
   }
 });
 
+test('the watched trip sits at the top: price, change, flights that land in time, Google link', async () => {
+  const srv = await serve();
+  const { browser, page, errors } = await openApp(srv.base, '/travel/?data=tests/fixtures/app-data-watch.json');
+  try {
+    const card = page.locator('.watch');
+    await card.waitFor();
+    const text = await card.innerText();
+    assert.match(text, /Wedding flight/);
+    assert.match(text, /Tokyo → Auckland/);
+    assert.match(text, /Tue 29 Dec · must land by Wed 30 Dec · 32 days to go/);
+    assert.match(text, /\$1,570/);
+    assert.match(text, /▼ \$45 since yesterday/);
+    assert.match(text, /Cathay Pacific CX527 \+ CX113 via Hong Kong/);
+    assert.match(text, /\$1,617 · Non-stop/);
+    assert.match(text, /Air New Zealand NZ98/);
+    assert.doesNotMatch(text, /\$1,973|Jetstar/, 'the 31 Dec arrival and the Jetstar leg are left out');
+    const link = decodeURIComponent(await card.locator('a.cta').getAttribute('href'));
+    assert.match(link, /Flights to AKL from Tokyo on 2026-12-29/);
+    // it comes before the main route
+    const order = await page.evaluate(() => [...document.querySelectorAll('.watch, h2.route')].map(e => e.className));
+    assert.equal(order[0], 'watch');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+    srv.stop();
+  }
+});
+
 test('the header says when the latest check found no prices', async () => {
   const srv = await serve();
   const { browser, page } = await openApp(srv.base, '/travel/?data=tests/fixtures/app-data-no-prices.json');

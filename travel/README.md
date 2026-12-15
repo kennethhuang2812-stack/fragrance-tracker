@@ -60,6 +60,16 @@ so a day's check costs about US$0.10 (about US$0.9 per 1,000 fares). It skips Ap
 usage has reached `apify.maxMonthlyUsd` in `routes.json` (US$4 of the free plan's US$5). Other routes
 aren't checked by Apify, to stay within the free credit.
 
+**Watched trips** (`watches` in `routes.json`): one exact journey Ken has to make, checked first in
+every daily run until its travel day. The first is Ken's flight home for a wedding: Tokyo → Auckland
+on Tue 29 Dec 2026, landing by Wed 30 Dec. Each check is one Apify run (about 2 US cents) for every
+decent-airline fare on the day with up to one stop; fares that land after `arriveBy` are left out.
+The app shows it at the top, and the daily summary always leads with its price and the change since
+the last check. It keeps going after the main sweep stops for the month, up to
+`apify.watchMaxMonthlyUsd` (US$4.85). To check only the watched trips, for an extra check during the day:
+
+    node travel/tools/check.js watch travel/data.json
+
 The other modes below still work (Ken's browser, or this container's headless browser).
 
 A scheduled Claude task ("Flight price check", in Ken's "Price tracker" project) runs each morning

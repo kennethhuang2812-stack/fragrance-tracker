@@ -44,7 +44,7 @@ const STOPPED = {
   robots: "Google's robots.txt no longer allows these pages, so nothing was searched",
   'robots-unreadable': "couldn't read Google's robots.txt, so nothing was searched",
   browser: "Ken's browser stopped before every planned search",
-  'apify-budget': "skipped Apify: this month's credit is nearly used up",
+  'apify-budget': "skipped Apify's Melbourne ⇄ Auckland sweep: this month's credit is nearly used up",
   'apify-error': 'Apify returned an error',
   null: 'finished every planned search',
 };
@@ -209,7 +209,7 @@ export function pageScript(budgetAirlines) {
 
 /** Command-line arguments; throws on a bad number rather than running without limits. */
 export function parseArgs(argv) {
-  const cmd = ['plan', 'apply', 'script', 'apify'].includes(argv[0]) ? argv[0] : 'run';
+  const cmd = ['plan', 'apply', 'script', 'apify', 'watch'].includes(argv[0]) ? argv[0] : 'run';
   const args = cmd === 'run' ? argv : argv.slice(1);
   const out = { cmd, file: undefined, budget: undefined, minutes: undefined, planned: undefined, rest: [] };
   for (let i = 0; i < args.length; i++) {
@@ -227,6 +227,7 @@ export function parseArgs(argv) {
 
 const USAGE = `Usage:
   node travel/tools/check.js apify travel/data.json        (Google Flights via Apify; needs APIFY_TOKEN)
+  node travel/tools/check.js watch travel/data.json        (only the watched trips, via Apify)
   node travel/tools/check.js plan travel/data.json [--budget 90]
   node travel/tools/check.js script
   node travel/tools/check.js apply travel/data.json results.jsonl --planned N
@@ -252,6 +253,15 @@ async function main(argv) {
     if (!token) { console.error('APIFY_TOKEN is not set.'); process.exit(2); }
     const { runApify } = await import('./apify.js');
     const { data: out, summary } = await runApify({ data, routes, today, token, salesFn: fetchSales });
+    writeFileSync(opts.file, JSON.stringify(out), 'utf8');
+    console.log(summary.join('\n'));
+    return;
+  }
+  if (opts.cmd === 'watch') {
+    const token = process.env.APIFY_TOKEN;
+    if (!token) { console.error('APIFY_TOKEN is not set.'); process.exit(2); }
+    const { runWatchesOnly } = await import('./apify.js');
+    const { data: out, summary } = await runWatchesOnly({ data, routes, today, token, run: melbourneIso() });
     writeFileSync(opts.file, JSON.stringify(out), 'utf8');
     console.log(summary.join('\n'));
     return;
