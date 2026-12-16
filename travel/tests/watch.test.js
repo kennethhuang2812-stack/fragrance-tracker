@@ -63,6 +63,20 @@ test('applyWatch records the options and one history point per day', () => {
   assert.equal(data.watches.wedding.hist.length, 2);
 });
 
+test('applyWatch always keeps the cheapest non-stop, even when many one-stops are cheaper', () => {
+  // 17 Dec 2026: six Qantas one-stops under $1,580 pushed the Air NZ non-stop out of the list.
+  const oneStops = [0, 1, 2, 3, 4, 5, 6].map(i => ({ ...flights[1], price: 1500 + i, nums: [`QF${80 + i}`, 'QF153'] }));
+  const data = { days: {} };
+  applyWatch(data, W, routes, { status: 'ok', flights: [...oneStops, flights[0]] }, RUN);
+  const w = data.watches.wedding;
+  assert.equal(w.options.length, 5);
+  assert.deepEqual(w.options.slice(0, 4).map(o => o.price), [1500, 1501, 1502, 1503]);
+  assert.equal(w.options[4].stops, 0);
+  assert.equal(w.options[4].price, 1617);
+  assert.equal(w.hist[0].nonstop, 1617);
+  assert.match(watchLines({ days: {} }, data, [W])[0], /Non-stop: \$1617 on Air New Zealand/);
+});
+
 test('applyWatch keeps the last good prices when a check fails', () => {
   const data = { days: {} };
   applyWatch(data, W, routes, { status: 'ok', flights }, RUN);

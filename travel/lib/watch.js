@@ -4,7 +4,7 @@
 import { isBudget } from './flights.js';
 import { fmtDate } from './pairs.js';
 
-const OPTIONS_KEPT = 6;
+const OPTIONS_KEPT = 5; // the app shows all of them
 const HIST_MAX = 40;
 
 /** The watches still to fly (up to and including the travel day, Melbourne time). */
@@ -40,7 +40,13 @@ export function applyWatch(data, w, routes, result, run) {
     options: old.options || [], hist: old.hist || [], lastGood: old.lastGood || null,
   };
   if (result.status === 'ok') {
-    rec.options = watchOptions(result.flights, w, routes.budgetAirlines).slice(0, OPTIONS_KEPT).map(keep);
+    // The cheapest few, and always the cheapest non-stop (it can be the best trip even when
+    // several one-stops are a little cheaper).
+    const all = watchOptions(result.flights, w, routes.budgetAirlines);
+    let top = all.slice(0, OPTIONS_KEPT);
+    const nonstop = all.find(o => o.stops === 0);
+    if (nonstop && !top.includes(nonstop)) top = [...top.slice(0, OPTIONS_KEPT - 1), nonstop];
+    rec.options = top.map(keep);
     rec.status = rec.options.length ? 'ok' : 'none';
     rec.lastGood = run;
     const d = run.slice(0, 10);
