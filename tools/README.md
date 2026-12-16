@@ -18,6 +18,14 @@ Helpers the daily price check can run in its cloud session.
   `catalogue out.json` lists every fragrance and liquor product there, for finding new listings.
   Auckland Airport Duty Free (rid `dfakl`, The Mall, NZD) refuses cloud servers, so its prices are
   added by hand for now.
+- `nzshops.py` reads four New Zealand stores on Shopify, in NZD: Bargain Chemist (`bargainnz`),
+  Life Pharmacy (`lifenz`), My Perfume Shop NZ (`mpsnz`) and Perfume NZ (`perfumenz`). It reads each
+  store's whole fragrance catalogue from `/products.json` (about 125 page reads, 3 minutes) and matches
+  tracked fragrances by brand, name, concentration and size, skipping testers, sets and flankers.
+  `python3 tools/nzshops.py add data.json` adds new matches and refreshes prices;
+  `python3 tools/nzshops.py res data.json out.json` only reads today's prices (the daily check uses this).
+  Farmers, Chemist Warehouse NZ, The Warehouse, Adore Beauty NZ and Sephora NZ refuse cloud servers,
+  so they need Ken's browser or hand prices. Smith & Caughey's closed in 2025.
 - `images.py` finds a product photo for each fragrance from the store pages it is already
   tracked at (Shopify product JSON, or the page's og:image / JSON-LD image), checking robots.txt
   first and skipping hand-only stores and bot checks. It saves `img`, `imgFrom` (store id) and,
