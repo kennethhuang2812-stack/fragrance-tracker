@@ -16,4 +16,5 @@ Watchlist stars and targets set in the app are saved on the phone only.
 
 ## Other apps in this repo
 - `alcohol/`: Melbourne liquor price tracker.
+- `sales/`: Sale Radar, NZ sales with favourite brands (Coach, Diesel, Champion, adidas, Nike) ranked first.
 - `jobs/`: Job Radar, one search across job boards and company career pages, with an application tracker.
