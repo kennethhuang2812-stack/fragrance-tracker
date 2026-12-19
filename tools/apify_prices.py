@@ -5,6 +5,8 @@ Big W drops connections from cloud servers and Kmart sits behind a bot check, so
 daily check can't read them directly. Ken chose Apify for these two stores (2026-12-05).
 
     python3 tools/apify_prices.py data.json [--today YYYY-MM-DD] [--dry-run] [--only bigw|kmart]
+
+By default only Kmart is read: Big W prices are entered by hand (Ken, 2026-12-18).
                                             [--max-usd 0.50] [--save-raw DIR]
 
 Auth: the APIFY_TOKEN environment variable if set; otherwise the request goes out with no
@@ -204,7 +206,9 @@ def main():
     fx = data["meta"].get("fx", {})
 
     read, failed, usd, errors = 0, [], 0.0, []
-    for rid in ([a.only] if a.only else list(ACTORS)):
+    # Big W blocks every Apify connection on the free plan (and Ken's own PC), so since
+    # 2026-12-18 Ken types Big W prices in by hand; it only runs when asked with --only bigw.
+    for rid in ([a.only] if a.only else ["kmart"]):
         if data["retailers"].get(rid, {}).get("hand"):
             continue
         lst = {lid: l for lid, l in data["listings"].items() if l.get("rid") == rid and l.get("url")}
