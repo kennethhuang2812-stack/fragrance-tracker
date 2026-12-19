@@ -1,92 +1,477 @@
 {
-  "updated": "2026-12-20",
-  "favourites": ["Coach", "Diesel", "Champion", "adidas", "Nike"],
-  "similar": ["Jordan", "Puma", "New Balance", "Tommy Hilfiger", "Calvin Klein", "Converse", "Ralph Lauren", "Levi's", "Stussy", "Carhartt", "The North Face", "Asics"],
-  "events": [
-    {"name": "Christmas sales", "start": "2026-12-01", "end": "2026-12-24"},
-    {"name": "Boxing Day", "start": "2026-12-26", "end": "2026-12-26", "note": "Many stores start online on Christmas Day or earlier."},
-    {"name": "Boxing Week / New Year sales", "start": "2026-12-27", "end": "2027-01-10"},
-    {"name": "End of summer sales", "start": "2027-02-15", "end": "2027-03-07", "approx": true},
-    {"name": "Mid-year / end of financial year sales", "start": "2027-06-15", "end": "2027-07-15", "approx": true},
-    {"name": "Singles Day", "start": "2027-11-11", "end": "2027-11-11"},
-    {"name": "Black Friday", "start": "2027-11-26", "end": "2027-11-26", "note": "Many stores run the whole week."},
-    {"name": "Cyber Monday", "start": "2027-11-29", "end": "2027-11-29"}
-  ],
-  "sales": [
-    {"id": "adidas-boxing", "store": "adidas NZ", "url": "https://www.adidas.co.nz/boxing_day", "brands": ["adidas"],
-     "title": "Boxing Day Sale", "discount": "Up to 50% off selected styles", "maxPct": 50,
-     "categories": ["Men", "Women", "Kids", "Shoes", "Clothing", "Accessories"],
-     "start": null, "end": null, "event": "Boxing Day", "nz": true, "checked": "2026-12-20",
-     "notes": "Already live. About 3,400 items, roughly 2,600 of them at 50% off. Shortcuts for Under $50 and Shoes Under $100."},
-    {"id": "coach-sale", "store": "Coach NZ", "url": "https://nz.coach.com/shop/womens-sale/bags", "brands": ["Coach"],
-     "title": "Sale (bags, men's and women's)", "discount": "About 30% off sale styles", "maxPct": 30,
-     "categories": ["Women's bags", "Men's", "Wallets", "Accessories"],
-     "start": null, "end": null, "event": "Christmas", "nz": true, "checked": "2026-12-20",
-     "notes": "Deepened from 20% to 30% off between 16 and 20 Dec. Brooklyn Shoulder Bag 39 $696.50 (was $995); Drifter Shoulder Bag 31 $616 (was $880). Free shipping and returns. Watch for a bigger Boxing Day markdown."},
-    {"id": "diesel-fw26", "store": "Diesel NZ", "url": "https://nz.diesel.com/en/promotion/", "brands": ["Diesel"],
-     "title": "FW26 Sale", "discount": "Up to 50% off", "maxPct": 50,
-     "categories": ["Jeans", "Jackets", "Knitwear", "T-shirts & shirts", "Bags", "Shoes", "Belts & wallets", "Men", "Women", "Kids"],
-     "start": null, "end": null, "event": "Christmas", "nz": true, "checked": "2026-12-20",
-     "notes": "On 16 Dec there was an extra 20% off at checkout on top; that was gone by 20 Dec. D-Strukt slim jeans $295 (was $595)."},
-    {"id": "footlocker-boxing", "store": "Foot Locker NZ", "url": "https://www.footlocker.co.nz/en/category/sale/boxingday", "brands": ["Nike", "Jordan", "adidas", "New Balance", "Asics", "Salomon"],
-     "title": "Boxing Day Sale", "discount": "20 to 60% off", "maxPct": 60,
-     "categories": ["Men's sneakers", "Women's sneakers", "Kids' sneakers", "Slides & sandals", "Clothing", "Accessories"],
-     "start": null, "end": null, "event": "Boxing Day", "nz": true, "checked": "2026-12-16",
-     "notes": "Already live, 800+ items. Nike Tuned 7 $129.95 (was $300). Nike has no online store in NZ, so this is one of the best places for Nike."},
-    {"id": "culturekings-sale", "store": "Culture Kings NZ", "url": "https://www.culturekings.co.nz/collections/all-sale", "brands": ["Champion", "Nike", "adidas", "Jordan", "Tommy Hilfiger", "Converse", "Puma"],
-     "title": "Sale Refresh + 2 for $100", "discount": "Up to 70% off", "maxPct": 70,
-     "categories": ["Tops & hoodies", "Bottoms", "Footwear", "Headwear", "Accessories"],
-     "start": null, "end": null, "event": "Christmas", "nz": true, "checked": "2026-12-16",
-     "notes": "Stocks Champion Reverse Weave. Free shipping over $100. Culture Kings usually runs a big Boxing Day drop too."},
-    {"id": "stirling-clearance", "store": "Stirling Sports", "url": "https://stirlingsports.co.nz/collections/sale", "brands": ["Nike", "adidas", "Puma", "Asics", "New Balance", "Converse"],
-     "title": "Clearance Sale", "discount": "About 25 to 50% off", "maxPct": 50,
-     "categories": ["Sneakers", "Running shoes", "T-shirts", "Shorts", "Hoodies", "Jackets", "Pants", "Slides"],
-     "start": null, "end": null, "event": null, "nz": true, "checked": "2026-12-16",
-     "notes": "1,800+ items. Nike Pegasus 41 $110 (was $220), adidas Ultraboost 1.0 $145 (was $290). Sale items can't be returned unless faulty."},
-    {"id": "tommy-eoss", "store": "Tommy Hilfiger NZ", "url": "https://nz.tommy.com/promotions/limited-time-offers", "brands": ["Tommy Hilfiger"],
-     "title": "End of Season Sale", "discount": "40% off sitewide", "maxPct": 40,
-     "categories": ["T-shirts & polos", "Shirts", "Hoodies", "Chinos", "Dresses", "Sneakers"],
-     "start": null, "end": null, "event": "Christmas", "nz": true, "checked": "2026-12-16",
-     "notes": "Plus fixed-price offers: $39.99 tees, $99.99 shirts, chinos and sneakers."},
-    {"id": "puma-eoss", "store": "PUMA NZ", "url": "https://nz.puma.com/nz/en/sale", "brands": ["Puma"],
-     "title": "End of Season Sale", "discount": "50% off + extra 10% with code PUMA10", "maxPct": 55,
-     "categories": ["Men", "Women", "Kids", "Shoes", "Clothing", "Accessories"],
-     "start": null, "end": "2026-12-21", "event": "Christmas", "nz": true, "checked": "2026-12-16",
-     "notes": "Free delivery over $50 until 21 Dec (the end date shown is for that). Boxing Day sale follows."},
-    {"id": "goodasgold-boxing", "store": "Good As Gold", "url": "https://goodasgoldshop.com/en-us/pages/boxing-day-sale", "brands": ["Nike", "New Balance", "Salomon", "Patagonia", "Arc'teryx", "Carhartt"],
-     "title": "Boxing Day Sale", "discount": "Up to 60% off", "maxPct": 60,
-     "categories": ["Men's", "Women's", "Footwear"],
-     "start": null, "end": "2026-12-27", "event": "Boxing Day", "nz": true, "checked": "2026-12-16",
-     "notes": "Wellington streetwear store. Ends 27 Dec at 10am. No refunds or exchanges on sale items."},
-    {"id": "onceit-boxing", "store": "Onceit", "url": "https://www.onceit.co.nz/sales/boxing-day", "brands": ["adidas", "Calvin Klein", "Reebok", "Under Armour", "Skechers", "UGG"],
-     "title": "Boxing Day sales (started early)", "discount": "Varies, up to about 70% off RRP", "maxPct": 70,
-     "categories": ["Men", "Women", "Kids", "Shoes", "Home"],
-     "start": null, "end": "2027-01-04", "event": "Boxing Day", "nz": true, "checked": "2026-12-16",
-     "notes": "Includes an 'adidas for the Family' sale. Each brand sale runs a few days; most end 4 Jan."},
-    {"id": "nb-boxing", "store": "New Balance NZ", "url": "https://www.newbalance.co.nz/boxing-day/", "brands": ["New Balance"],
-     "title": "Boxing Day Sale", "discount": "Not announced yet", "maxPct": 0,
-     "categories": ["Men's shoes", "Women's shoes", "Kids", "Clothing", "Accessories"],
-     "start": "2026-12-26", "end": null, "event": "Boxing Day", "nz": true, "checked": "2026-12-16", "approxStart": true,
-     "notes": "Page says it's 'just around the corner'. Sign up there to get told when it opens."},
-    {"id": "puma-boxing", "store": "PUMA NZ", "url": "https://nz.puma.com/nz/en/sale", "brands": ["Puma"],
-     "title": "Boxing Day Sale", "discount": "Details closer to the day", "maxPct": 0,
-     "categories": ["Men", "Women", "Kids"],
-     "start": "2026-12-26", "end": null, "event": "Boxing Day", "nz": true, "checked": "2026-12-16", "approxStart": true, "notes": ""},
-    {"id": "platypus-boxing", "store": "Platypus NZ", "url": "https://www.platypusshoes.co.nz/post/boxing-day-sales-guide.html", "brands": ["Nike", "adidas", "Converse", "Vans", "New Balance"],
-     "title": "Boxing Day Sale", "discount": "Up to 50% off", "maxPct": 50,
-     "categories": ["Men's shoes", "Women's shoes", "Kids' shoes"],
-     "start": "2026-12-26", "end": null, "event": "Boxing Day", "nz": true, "checked": "2026-12-16", "approxStart": true,
-     "notes": "Online deals may start before the 26th."}
-  ],
-  "alsoCheck": [
-    {"store": "Hype DC NZ", "url": "https://www.hypedc.co.nz/sale", "brands": ["Nike", "adidas", "New Balance"], "why": "Site wouldn't load for the checker"},
-    {"store": "JD Sports NZ", "url": "https://www.jdsports.co.nz/", "brands": ["Nike", "adidas", "Champion"], "why": "Needs JavaScript to read"},
-    {"store": "Rebel Sport", "url": "https://www.rebelsport.co.nz/sale/", "brands": ["Nike", "adidas"], "why": "Needs JavaScript to read"},
-    {"store": "Kmart NZ (Champion range)", "url": "https://www.kmart.co.nz/kmart-inspired/introducing-champion-at-kmart/", "brands": ["Champion"], "why": "Champion basics at Kmart prices"},
-    {"store": "END. Clothing (ships to NZ)", "url": "https://endclothing.com/nz/", "brands": ["Champion", "Nike", "adidas", "Stussy", "Carhartt"], "why": "Big international sales, prices in NZD"}
-  ],
-  "brandNotes": {
-    "Nike": "No Nike online store in NZ. Buy through Foot Locker, Stirling Sports, Hype DC, Platypus, JD Sports or Rebel.",
-    "Champion": "No Champion brand store in NZ. Culture Kings, Kmart, Onceit and END. carry it."
+ "updated": "2026-12-20",
+ "favourites": [
+  "Coach",
+  "Diesel",
+  "Champion",
+  "adidas",
+  "Nike"
+ ],
+ "similar": [
+  "Jordan",
+  "Puma",
+  "New Balance",
+  "Tommy Hilfiger",
+  "Calvin Klein",
+  "Converse",
+  "Ralph Lauren",
+  "Levi's",
+  "Stussy",
+  "Carhartt",
+  "The North Face",
+  "Asics"
+ ],
+ "events": [
+  {
+   "name": "Christmas sales",
+   "start": "2026-12-01",
+   "end": "2026-12-24"
+  },
+  {
+   "name": "Boxing Day",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "note": "Many stores start online on Christmas Day or earlier."
+  },
+  {
+   "name": "Boxing Week / New Year sales",
+   "start": "2026-12-27",
+   "end": "2027-01-10"
+  },
+  {
+   "name": "End of summer sales",
+   "start": "2027-02-15",
+   "end": "2027-03-07",
+   "approx": true
+  },
+  {
+   "name": "Mid-year / end of financial year sales",
+   "start": "2027-06-15",
+   "end": "2027-07-15",
+   "approx": true
+  },
+  {
+   "name": "Singles Day",
+   "start": "2027-11-11",
+   "end": "2027-11-11"
+  },
+  {
+   "name": "Black Friday",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "note": "Many stores run the whole week."
+  },
+  {
+   "name": "Cyber Monday",
+   "start": "2027-11-29",
+   "end": "2027-11-29"
   }
+ ],
+ "sales": [
+  {
+   "id": "adidas-boxing",
+   "store": "adidas NZ",
+   "url": "https://www.adidas.co.nz/boxing_day",
+   "brands": [
+    "adidas"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 50% off selected styles",
+   "maxPct": 50,
+   "categories": [
+    "Men",
+    "Women",
+    "Kids",
+    "Shoes",
+    "Clothing",
+    "Accessories"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Already live. About 3,400 items, roughly 2,600 of them at 50% off. Shortcuts for Under $50 and Shoes Under $100."
+  },
+  {
+   "id": "coach-sale",
+   "store": "Coach NZ",
+   "url": "https://nz.coach.com/shop/womens-sale/bags",
+   "brands": [
+    "Coach"
+   ],
+   "title": "Sale (bags, men's and women's)",
+   "discount": "About 30% off sale styles",
+   "maxPct": 30,
+   "categories": [
+    "Women's bags",
+    "Men's",
+    "Wallets",
+    "Accessories"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Deepened from 20% to 30% off between 16 and 20 Dec. Brooklyn Shoulder Bag 39 $696.50 (was $995); Drifter Shoulder Bag 31 $616 (was $880). Free shipping and returns. Watch for a bigger Boxing Day markdown."
+  },
+  {
+   "id": "diesel-fw26",
+   "store": "Diesel NZ",
+   "url": "https://nz.diesel.com/en/promotion/",
+   "brands": [
+    "Diesel"
+   ],
+   "title": "FW26 Sale",
+   "discount": "Up to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Jeans",
+    "Jackets",
+    "Knitwear",
+    "T-shirts & shirts",
+    "Bags",
+    "Shoes",
+    "Belts & wallets",
+    "Men",
+    "Women",
+    "Kids"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "On 16 Dec there was an extra 20% off at checkout on top; that was gone by 20 Dec. D-Strukt slim jeans $295 (was $595)."
+  },
+  {
+   "id": "footlocker-boxing",
+   "store": "Foot Locker NZ",
+   "url": "https://www.footlocker.co.nz/en/category/sale/boxingday",
+   "brands": [
+    "Nike",
+    "Jordan",
+    "adidas",
+    "New Balance",
+    "Asics",
+    "Salomon"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "20 to 60% off",
+   "maxPct": 60,
+   "categories": [
+    "Men's sneakers",
+    "Women's sneakers",
+    "Kids' sneakers",
+    "Slides & sandals",
+    "Clothing",
+    "Accessories"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Already live, about 800 items. Nike Tuned 1 $209.95 (was $270), Asics GEL-NYC kids $89.95 (was $190). Nike has no online store in NZ, so this is one of the best places for Nike."
+  },
+  {
+   "id": "culturekings-sale",
+   "store": "Culture Kings NZ",
+   "url": "https://www.culturekings.co.nz/collections/all-sale",
+   "brands": [
+    "Champion",
+    "Nike",
+    "adidas",
+    "Jordan",
+    "Tommy Hilfiger",
+    "Converse",
+    "Puma"
+   ],
+   "title": "Sale Refresh + 2 for $100",
+   "discount": "Up to 70% off",
+   "maxPct": 70,
+   "categories": [
+    "Tops & hoodies",
+    "Bottoms",
+    "Footwear",
+    "Headwear",
+    "Accessories"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Stocks Champion Reverse Weave. Free shipping over $100. Culture Kings usually runs a big Boxing Day drop too."
+  },
+  {
+   "id": "stirling-clearance",
+   "store": "Stirling Sports",
+   "url": "https://stirlingsports.co.nz/collections/sale",
+   "brands": [
+    "Nike",
+    "adidas",
+    "Puma",
+    "Asics",
+    "New Balance",
+    "Converse"
+   ],
+   "title": "Clearance Sale",
+   "discount": "About 25 to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Sneakers",
+    "Running shoes",
+    "T-shirts",
+    "Shorts",
+    "Hoodies",
+    "Jackets",
+    "Pants",
+    "Slides"
+   ],
+   "start": null,
+   "end": null,
+   "event": null,
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "About 1,850 items. Nike Air Max Dn $180 (was $260), adidas Ultraboost 1.0 $145 (was $290). Christmas shipping cut-off has passed (18 Dec). Sale items can't be returned unless faulty."
+  },
+  {
+   "id": "tommy-eoss",
+   "store": "Tommy Hilfiger NZ",
+   "url": "https://nz.tommy.com/promotions/limited-time-offers",
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "title": "End of Season Sale",
+   "discount": "40% off sitewide",
+   "maxPct": 40,
+   "categories": [
+    "T-shirts & polos",
+    "Shirts",
+    "Hoodies",
+    "Chinos",
+    "Dresses",
+    "Sneakers"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Plus fixed-price offers: $39.99 tees, $99.99 shirts, chinos and sneakers. Order by Sun 20 Dec 11:59pm for express delivery before Christmas."
+  },
+  {
+   "id": "puma-eoss",
+   "store": "PUMA NZ",
+   "url": "https://nz.puma.com/nz/en/sale",
+   "brands": [
+    "Puma"
+   ],
+   "title": "End of Season Sale",
+   "discount": "50% off + extra 10% with code PUMA10",
+   "maxPct": 55,
+   "categories": [
+    "Men",
+    "Women",
+    "Kids",
+    "Shoes",
+    "Clothing",
+    "Accessories"
+   ],
+   "start": null,
+   "end": "2026-12-21",
+   "event": "Christmas",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Free delivery over $50 until 21 Dec (the end date shown is for that). Boxing Day sale follows."
+  },
+  {
+   "id": "goodasgold-boxing",
+   "store": "Good As Gold",
+   "url": "https://goodasgoldshop.com/en-us/pages/boxing-day-sale",
+   "brands": [
+    "Nike",
+    "New Balance",
+    "Salomon",
+    "Patagonia",
+    "Arc'teryx",
+    "Carhartt"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 60% off",
+   "maxPct": 60,
+   "categories": [
+    "Men's",
+    "Women's",
+    "Footwear"
+   ],
+   "start": null,
+   "end": "2026-12-27",
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Wellington streetwear store. Ends 27 Dec at 10am. No refunds or exchanges on sale items."
+  },
+  {
+   "id": "onceit-boxing",
+   "store": "Onceit",
+   "url": "https://www.onceit.co.nz/sales/boxing-day",
+   "brands": [
+    "adidas",
+    "Calvin Klein",
+    "Reebok",
+    "Under Armour",
+    "Skechers",
+    "UGG"
+   ],
+   "title": "Boxing Day sales (started early)",
+   "discount": "Varies, up to about 70% off RRP",
+   "maxPct": 70,
+   "categories": [
+    "Men",
+    "Women",
+    "Kids",
+    "Shoes",
+    "Home"
+   ],
+   "start": null,
+   "end": "2027-01-04",
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "notes": "Includes 'adidas for the Family' and Calvin Klein Boxing Day deals (CK men's 3-packs $34.99). Each brand sale runs a few days; most end 4 Jan."
+  },
+  {
+   "id": "nb-boxing",
+   "store": "New Balance NZ",
+   "url": "https://www.newbalance.co.nz/boxing-day/",
+   "brands": [
+    "New Balance"
+   ],
+   "title": "Boxing Day / End of Season Sale",
+   "discount": "30 to 50% off + extra 30% off at checkout",
+   "maxPct": 65,
+   "categories": [
+    "Men's shoes",
+    "Women's shoes",
+    "Kids",
+    "Clothing",
+    "Accessories"
+   ],
+   "start": "2026-12-18",
+   "end": "2027-01-04",
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "approxStart": false,
+   "notes": "Started Fri 18 Dec, runs to end of Mon 4 Jan while stock lasts. Extra 30% comes off automatically at checkout, no code needed."
+  },
+  {
+   "id": "puma-boxing",
+   "store": "PUMA NZ",
+   "url": "https://nz.puma.com/nz/en/sale",
+   "brands": [
+    "Puma"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Details closer to the day",
+   "maxPct": 0,
+   "categories": [
+    "Men",
+    "Women",
+    "Kids"
+   ],
+   "start": "2026-12-26",
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "approxStart": true,
+   "notes": ""
+  },
+  {
+   "id": "platypus-boxing",
+   "store": "Platypus NZ",
+   "url": "https://www.platypusshoes.co.nz/post/boxing-day-sales-guide.html",
+   "brands": [
+    "Nike",
+    "adidas",
+    "Converse",
+    "Vans",
+    "New Balance"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Sale range live now; Boxing Day markdowns not announced",
+   "maxPct": 0,
+   "categories": [
+    "Men's shoes",
+    "Women's shoes",
+    "Kids' shoes"
+   ],
+   "start": "2026-12-26",
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-20",
+   "approxStart": true,
+   "notes": "Platypus says its sale range is already live with more added for Boxing Day. Online deals may start before the 26th."
+  }
+ ],
+ "alsoCheck": [
+  {
+   "store": "Hype DC NZ",
+   "url": "https://www.hypedc.co.nz/sale",
+   "brands": [
+    "Nike",
+    "adidas",
+    "New Balance"
+   ],
+   "why": "Site wouldn't load for the checker (tried again 20 Dec)"
+  },
+  {
+   "store": "JD Sports NZ",
+   "url": "https://www.jdsports.co.nz/",
+   "brands": [
+    "Nike",
+    "adidas",
+    "Champion"
+   ],
+   "why": "Needs JavaScript to read"
+  },
+  {
+   "store": "Rebel Sport",
+   "url": "https://www.rebelsport.co.nz/sale/",
+   "brands": [
+    "Nike",
+    "adidas"
+   ],
+   "why": "Needs JavaScript to read"
+  },
+  {
+   "store": "Kmart NZ (Champion range)",
+   "url": "https://www.kmart.co.nz/kmart-inspired/introducing-champion-at-kmart/",
+   "brands": [
+    "Champion"
+   ],
+   "why": "Champion basics at Kmart prices"
+  },
+  {
+   "store": "END. Clothing (ships to NZ)",
+   "url": "https://endclothing.com/nz/",
+   "brands": [
+    "Champion",
+    "Nike",
+    "adidas",
+    "Stussy",
+    "Carhartt"
+   ],
+   "why": "Big international sales, prices in NZD"
+  }
+ ],
+ "brandNotes": {
+  "Nike": "No Nike online store in NZ. Buy through Foot Locker, Stirling Sports, Hype DC, Platypus, JD Sports or Rebel.",
+  "Champion": "No Champion brand store in NZ. Culture Kings, Kmart, Onceit and END. carry it."
+ }
 }
