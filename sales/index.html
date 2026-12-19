@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sale Radar</title>
+<meta name="description" content="Current and upcoming sales in NZ, with your favourite brands first.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sales">
+<meta name="theme-color" content="#1a0f2e">
+<style>
+:root{--bg:#f4f3f8;--card:#fff;--ink:#14111f;--muted:#6f6a82;--line:#e7e4ee;--chip:#efedf5;--accent:#e2336b;--accent2:#ff8a3d;--fav:#fff1e0;--fav-ink:#9a4a00;--live:#0f8a55;--live-bg:#e2f6ec;--soon:#5b2fe0;--soon-bg:#ece6ff;--bar:#1a0f2e;--shadow:0 1px 2px rgba(20,17,31,.05),0 4px 16px rgba(20,17,31,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#09070f;--card:#16131f;--ink:#efedf6;--muted:#9590a8;--line:#262236;--chip:#211d2e;--fav:#33220f;--fav-ink:#ffb866;--live:#4fd394;--live-bg:#0f2a1f;--soon:#b9a6ff;--soon-bg:#241b45;--bar:#0d0818;--shadow:0 6px 20px rgba(0,0,0,.35)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+button,textarea{font:inherit;color:inherit}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:5;background:var(--bar);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 16px 10px}
+.wrap{max-width:720px;margin:0 auto}
+.hbar{display:flex;align-items:center;gap:12px}
+.mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-weight:800;font-size:18px}
+h1{font-size:18px;margin:0;line-height:1.15;flex:1}
+h1 small{display:block;font-weight:500;font-size:12px;color:rgba(255,255,255,.62)}
+.hbtn{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:#fff;border-radius:11px;padding:7px 11px;cursor:pointer;font-size:13px;font-weight:600}
+.tabs{display:flex;gap:6px;margin-top:10px;overflow-x:auto}
+.tab{border:0;background:rgba(255,255,255,.08);color:rgba(255,255,255,.8);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.tab.on{background:#fff;color:var(--bar)}
+main{padding:14px 14px calc(env(safe-area-inset-bottom) + 30px)}
+.event{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-radius:16px;padding:14px 16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.event b{font-size:20px;display:block}
+.event span{opacity:.9;font-size:13px}
+.row{display:flex;align-items:center;gap:8px;margin:4px 2px 12px;color:var(--muted);font-size:13px}
+.row label{display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--ink);font-weight:600}
+.row .sp{flex:1}
+.card{background:var(--card);border-radius:16px;padding:14px 15px;margin-bottom:10px;box-shadow:var(--shadow);border:1px solid transparent}
+.card.fav{border-color:var(--accent2)}
+.top{display:flex;gap:10px;align-items:flex-start}
+.top .t{flex:1;min-width:0}
+.store{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.title{font-size:16px;font-weight:700;margin:1px 0 2px}
+.disc{font-weight:700;color:var(--accent)}
+.pct{flex:none;min-width:54px;text-align:center;border-radius:12px;background:var(--chip);padding:6px 6px;font-weight:800;font-size:17px;line-height:1.05}
+.pct small{display:block;font-size:10px;font-weight:600;color:var(--muted)}
+.badge{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;margin-right:4px}
+.b-live{background:var(--live-bg);color:var(--live)}
+.b-soon{background:var(--soon-bg);color:var(--soon)}
+.b-end{background:var(--chip);color:var(--muted)}
+.b-ev{background:var(--fav);color:var(--fav-ink)}
+.meta{font-size:13px;color:var(--muted);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.chip{background:var(--chip);border-radius:999px;padding:3px 9px;font-size:12px}
+.chip.fb{background:var(--fav);color:var(--fav-ink);font-weight:700}
+.chip.sb{outline:1px solid var(--line);background:transparent}
+.notes{font-size:13px;margin-top:8px;color:var(--ink)}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:var(--muted)}
+.go{background:var(--accent);color:#fff;text-decoration:none;border-radius:10px;padding:7px 12px;font-weight:700;font-size:13px}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:20px 4px 8px}
+.ev{display:flex;gap:12px;align-items:center;background:var(--card);border-radius:14px;padding:11px 14px;margin-bottom:8px;box-shadow:var(--shadow)}
+.ev .d{flex:none;width:52px;text-align:center;font-weight:800;line-height:1.1}
+.ev .d small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.ev .n{flex:1}.ev .n div{font-size:12px;color:var(--muted)}
+.empty{text-align:center;color:var(--muted);padding:30px 10px}
+dialog{border:0;border-radius:18px;padding:18px;max-width:420px;width:calc(100% - 28px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog textarea{width:100%;height:150px;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--bg)}
+.btns{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.btn{border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;background:var(--chip)}
+.btn.p{background:var(--accent);color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="hbar"><div class="mark">%</div><h1>Sale Radar<small id="upd">Loading…</small></h1><button class="hbtn" id="editBtn">My brands</button></div>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-v="live">On now</button>
+    <button class="tab" data-v="soon">Coming up</button>
+    <button class="tab" data-v="events">Sale calendar</button>
+    <button class="tab" data-v="check">Also check</button>
+  </div>
+</div></header>
+<main class="wrap" id="main"></main>
+
+<dialog id="dlg">
+  <b>My brands</b>
+  <p style="font-size:13px;color:var(--muted);margin:4px 0 10px">One per line. Favourites rank highest; "similar" brands get a smaller boost. Saved on this phone.</p>
+  <div style="font-size:13px;font-weight:700;margin-bottom:4px">Favourites</div>
+  <textarea id="favTa"></textarea>
+  <div style="font-size:13px;font-weight:700;margin:10px 0 4px">Similar brands I like</div>
+  <textarea id="simTa" style="height:100px"></textarea>
+  <div class="btns"><button class="btn" id="resetBtn">Reset</button><button class="btn" id="cancelBtn">Cancel</button><button class="btn p" id="saveBtn">Save</button></div>
+</dialog>
+
+<script>
+const TZ='Pacific/Auckland';
+const todayISO=()=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(new Date());
+const fmt=(iso,o={weekday:'short',day:'numeric',month:'short'})=>new Date(iso+'T12:00:00Z').toLocaleDateString('en-NZ',{...o,timeZone:'UTC'});
+const days=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+let D=null,view='live',onlyMine=localStorage.getItem('sr-only')==='1';
+
+function lists(){
+  const get=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)&&v.length?v:d}catch{return d}};
+  return {fav:get('sr-fav',D.favourites),sim:get('sr-sim',D.similar)};
+}
+function status(s,t){
+  if(s.end&&s.end<t)return'ended';
+  if(s.start&&s.start>t)return'soon';
+  return'live';
+}
+function score(s,t,L){
+  const b=s.brands.map(norm);
+  const fav=L.fav.filter(x=>b.includes(norm(x))).length;
+  const sim=L.sim.filter(x=>b.includes(norm(x))).length;
+  const st=status(s,t);
+  let sc=(fav?100+(fav-1)*40:0)+Math.min(sim,3)*25+(s.maxPct||0)/2;
+  if(['Boxing Day','Black Friday','Christmas','Cyber Monday'].includes(s.event))sc+=15;
+  if(st==='soon'&&s.start)sc+=Math.max(0,20-days(t,s.start));
+  return {sc,fav,sim,st};
+}
+function card(s,t,L){
+  const r=score(s,t,L),b=s.brands;
+  const favSet=new Set(L.fav.map(norm)),simSet=new Set(L.sim.map(norm));
+  const brandChips=b.slice().sort((x,y)=>(favSet.has(norm(y))*2+simSet.has(norm(y)))-(favSet.has(norm(x))*2+simSet.has(norm(x))))
+    .map(x=>`<span class="chip ${favSet.has(norm(x))?'fb':simSet.has(norm(x))?'sb':''}">${favSet.has(norm(x))?'★ ':''}${esc(x)}</span>`).join('');
+  let when;
+  if(r.st==='soon')when=`Starts ${s.approxStart?'about ':''}${fmt(s.start)} (in ${days(t,s.start)} day${days(t,s.start)===1?'':'s'})`;
+  else if(r.st==='ended')when=`Ended ${fmt(s.end)}`;
+  else when=(s.start?`Started ${fmt(s.start)}`:'On now')+(s.end?` · ends ${fmt(s.end)}${days(t,s.end)<=3?` (${days(t,s.end)===0?'today':days(t,s.end)+' day'+(days(t,s.end)===1?'':'s')+' left'})`:''}`:' · no end date given');
+  const badge=r.st==='live'?'<span class="badge b-live">ON NOW</span>':r.st==='soon'?'<span class="badge b-soon">COMING</span>':'<span class="badge b-end">ENDED</span>';
+  return `<div class="card ${r.fav?'fav':''}">
+    <div class="top"><div class="t">
+      <div class="store">${esc(s.store)}${s.nz?' · NZ':''}</div>
+      <div class="title">${esc(s.title)}</div>
+      <div>${badge}${s.event?`<span class="badge b-ev">${esc(s.event)}</span>`:''}</div>
+      <div class="disc" style="margin-top:4px">${esc(s.discount)}</div>
+    </div>${s.maxPct?`<div class="pct">${s.maxPct}%<small>max off</small></div>`:''}</div>
+    <div class="meta">📅 ${esc(when)}</div>
+    <div class="chips">${brandChips}</div>
+    <div class="chips">${s.categories.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>
+    ${s.notes?`<div class="notes">${esc(s.notes)}</div>`:''}
+    <div class="foot"><span>Checked ${fmt(s.checked,{day:'numeric',month:'short'})}</span><a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">Shop sale ↗</a></div>
+  </div>`;
+}
+function nextEvent(t){
+  const big=D.events.filter(e=>e.end>=t).sort((a,b)=>a.start.localeCompare(b.start));
+  const e=big.find(e=>e.start>t)||big[0];if(!e)return'';
+  const n=days(t,e.start);
+  return `<div class="event"><b>${esc(e.name)} ${n>0?`in ${n} day${n===1?'':'s'}`:'is on'}</b><span>${fmt(e.start,{weekday:'long',day:'numeric',month:'long'})}${e.note?' · '+esc(e.note):''}</span></div>`;
+}
+function render(){
+  const t=todayISO(),L=lists(),M=document.getElementById('main');
+  document.getElementById('upd').textContent=`Sales checked ${fmt(D.updated,{day:'numeric',month:'short'})} · NZ`;
+  let h=nextEvent(t);
+  if(view==='live'||view==='soon'){
+    let xs=D.sales.map(s=>({s,r:score(s,t,L)})).filter(x=>x.r.st===view);
+    if(onlyMine)xs=xs.filter(x=>x.r.fav||x.r.sim);
+    xs.sort((a,b)=>b.r.sc-a.r.sc);
+    h+=`<div class="row"><label><input type="checkbox" id="only" ${onlyMine?'checked':''}> Only my brands</label><span class="sp"></span><span>${xs.length} sale${xs.length===1?'':'s'} · ★ = your favourite</span></div>`;
+    h+=xs.length?xs.map(x=>card(x.s,t,L)).join(''):`<div class="empty">Nothing here yet.</div>`;
+    const notes=Object.entries(D.brandNotes||{}).filter(([b])=>L.fav.some(f=>norm(f)===norm(b)));
+    if(notes.length&&view==='live')h+=`<h2>Brand tips</h2>`+notes.map(([b,n])=>`<div class="ev"><div class="n"><b>${esc(b)}</b><div>${esc(n)}</div></div></div>`).join('');
+  }else if(view==='events'){
+    h+=`<h2>Big sale dates</h2>`+D.events.filter(e=>e.end>=t).map(e=>{
+      const n=days(t,e.start);
+      return `<div class="ev"><div class="d">${fmt(e.start,{day:'numeric'})}<small>${fmt(e.start,{month:'short'})}</small></div><div class="n"><b>${esc(e.name)}</b><div>${e.start!==e.end?`${fmt(e.start)} to ${fmt(e.end)}`:fmt(e.start,{weekday:'long'})}${e.approx?' · roughly':''}${n>0?` · in ${n} days`:' · on now'}${e.note?' · '+esc(e.note):''}</div></div></div>`}).join('');
+  }else{
+    h+=`<h2>Stores the checker can't read yet</h2>`+D.alsoCheck.map(a=>`<div class="ev"><div class="n"><b>${esc(a.store)}</b><div>${esc(a.brands.join(', '))} · ${esc(a.why)}</div></div><a class="go" href="${esc(a.url)}" target="_blank" rel="noopener">Open ↗</a></div>`).join('');
+  }
+  M.innerHTML=h;
+  const o=document.getElementById('only');if(o)o.onchange=()=>{onlyMine=o.checked;localStorage.setItem('sr-only',onlyMine?'1':'0');render()};
+}
+document.getElementById('tabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;view=b.dataset.v;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));render();scrollTo(0,0)};
+const dlg=document.getElementById('dlg');
+document.getElementById('editBtn').onclick=()=>{const L=lists();favTa.value=L.fav.join('\n');simTa.value=L.sim.join('\n');dlg.showModal()};
+document.getElementById('cancelBtn').onclick=()=>dlg.close();
+document.getElementById('resetBtn').onclick=()=>{localStorage.removeItem('sr-fav');localStorage.removeItem('sr-sim');dlg.close();render()};
+document.getElementById('saveBtn').onclick=()=>{
+  const p=v=>v.split(/\n|,/).map(s=>s.trim()).filter(Boolean);
+  localStorage.setItem('sr-fav',JSON.stringify(p(favTa.value)));localStorage.setItem('sr-sim',JSON.stringify(p(simTa.value)));dlg.close();render()};
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render()}).catch(e=>{document.getElementById('main').innerHTML=`<div class="empty">Couldn't load sales (${esc(e.message)}).</div>`});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
