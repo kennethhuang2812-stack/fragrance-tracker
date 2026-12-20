@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "favourites": [
   "Coach",
   "Diesel",
@@ -90,8 +90,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "Already live. About 3,400 items, roughly 2,600 of them at 50% off. Shortcuts for Under $50 and Shoes Under $100."
+   "checked": "2026-12-21",
+   "notes": "Already live, no end date shown. About 3,400 items, roughly 2,500 of them at 50% off. Adizero EVO SL $140 (was $280); Handball Spezial loafer $110 (was $220)."
   },
   {
    "id": "coach-sale",
@@ -113,7 +113,7 @@
    "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "notes": "Deepened from 20% to 30% off between 16 and 20 Dec. Brooklyn Shoulder Bag 39 $696.50 (was $995); Drifter Shoulder Bag 31 $616 (was $880). Free shipping and returns. Watch for a bigger Boxing Day markdown."
   },
   {
@@ -142,8 +142,8 @@
    "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "On 16 Dec there was an extra 20% off at checkout on top; that was gone by 20 Dec. D-Strukt slim jeans $295 (was $595)."
+   "checked": "2026-12-21",
+   "notes": "On 16 Dec there was an extra 20% off at checkout on top; that was gone by 20 Dec. D-Strukt slim jeans $295 (was $595); logo-patch tee $76 (was $115)."
   },
   {
    "id": "footlocker-boxing",
@@ -172,8 +172,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "Already live, about 800 items. Nike Tuned 1 $209.95 (was $270), Asics GEL-NYC kids $89.95 (was $190). Nike has no online store in NZ, so this is one of the best places for Nike."
+   "checked": "2026-12-21",
+   "notes": "Already live, about 790 items. Nike Tuned 1 $209.95 (was $270); adidas Samba Jane women's $99.95 (was $190). Nike has no online store in NZ, so this is one of the best places for Nike."
   },
   {
    "id": "culturekings-sale",
@@ -202,8 +202,8 @@
    "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "Stocks Champion Reverse Weave. Free shipping over $100. Culture Kings usually runs a big Boxing Day drop too."
+   "checked": "2026-12-21",
+   "notes": "Banner says up to 70% off, page title says up to 50%. Stocks Champion Reverse Weave. Free shipping over $100. Culture Kings usually runs a big Boxing Day drop too."
   },
   {
    "id": "stirling-clearance",
@@ -234,8 +234,8 @@
    "end": null,
    "event": null,
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "About 1,850 items. Nike Air Max Dn $180 (was $260), adidas Ultraboost 1.0 $145 (was $290). Christmas shipping cut-off has passed (18 Dec). Sale items can't be returned unless faulty."
+   "checked": "2026-12-21",
+   "notes": "About 1,840 items. Nike Pegasus 41 women's $110 (was $220); Nike Air Max 90 $160 (was $230). Christmas shipping cut-off has passed (18 Dec). Sale items can't be returned unless faulty."
   },
   {
    "id": "tommy-eoss",
@@ -259,8 +259,8 @@
    "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "Plus fixed-price offers: $39.99 tees, $99.99 shirts, chinos and sneakers. Order by Sun 20 Dec 11:59pm for express delivery before Christmas."
+   "checked": "2026-12-21",
+   "notes": "300+ new markdowns added. Fixed-price offers: $39.99 tees, $89.99 polo dresses, $99.99 shirts, chinos and sneakers. Free shipping over $120. Pre-Christmas express cut-off (20 Dec) has passed."
   },
   {
    "id": "puma-eoss",
@@ -281,11 +281,11 @@
     "Accessories"
    ],
    "start": null,
-   "end": "2026-12-21",
+   "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-20",
-   "notes": "Free delivery over $50 until 21 Dec (the end date shown is for that). Boxing Day sale follows."
+   "checked": "2026-12-21",
+   "notes": "No end date given (the 'until 21 Dec' banner is only for free delivery over $50). Speedcat Ballet Nova women's $75 (was $150); Essentials Elevated tee $20 (was $40). Boxing Day sale follows."
   },
   {
    "id": "goodasgold-boxing",
@@ -311,7 +311,7 @@
    "end": "2026-12-27",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "notes": "Wellington streetwear store. Ends 27 Dec at 10am. No refunds or exchanges on sale items."
   },
   {
@@ -340,7 +340,7 @@
    "end": "2027-01-04",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "notes": "Includes 'adidas for the Family' and Calvin Klein Boxing Day deals (CK men's 3-packs $34.99). Each brand sale runs a few days; most end 4 Jan."
   },
   {
@@ -364,9 +364,9 @@
    "end": "2027-01-04",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "approxStart": false,
-   "notes": "Started Fri 18 Dec, runs to end of Mon 4 Jan while stock lasts. Extra 30% comes off automatically at checkout, no code needed."
+   "notes": "Started Fri 18 Dec, runs to end of Mon 4 Jan while stock lasts. Extra 30% comes off automatically at checkout, no code needed. Listed prices before the extra 30%: ABZORB 2000 $110 (was $220); 204L $132 (was $220)."
   },
   {
    "id": "puma-boxing",
@@ -387,7 +387,7 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "approxStart": true,
    "notes": ""
   },
@@ -414,7 +414,7 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "approxStart": true,
    "notes": "Platypus says its sale range is already live with more added for Boxing Day. Online deals may start before the 26th."
   }
@@ -428,7 +428,7 @@
     "adidas",
     "New Balance"
    ],
-   "why": "Site wouldn't load for the checker (tried again 20 Dec)"
+   "why": "Site wouldn't load for the checker (tried again 21 Dec)"
   },
   {
    "store": "JD Sports NZ",
@@ -467,7 +467,7 @@
     "Stussy",
     "Carhartt"
    ],
-   "why": "Big international sales, prices in NZD"
+   "why": "Big international sales, prices in NZD. Up to 60% off sale on 21 Dec"
   }
  ],
  "brandNotes": {
