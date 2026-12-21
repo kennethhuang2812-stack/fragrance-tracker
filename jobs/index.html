@@ -1101,7 +1101,7 @@ function pickCard(p, fresh) {
   if (CAT_NAME[p.cat]) b.push(`<span class="b">${CAT_NAME[p.cat]}</span>`);
   if (p.remote) b.push('<span class="b blue">Remote</span>');
   if (p.nzOk) b.push('<span class="b blue">OK from NZ</span>');
-  if (p.pay) b.push(`<span class="b good">${esc(p.pay)}</span>`);
+  if (p.pay) b.push(`<span class="b${/unpaid/i.test(p.pay) ? '' : ' good'}">${esc(p.pay)}</span>`);
   if (d != null) b.push(`<span class="b ${d <= 7 ? 'bad' : 'warn'}">${d <= 0 ? 'Closes today' : 'Closes ' + fmtDate(dayOf(p.deadline))}</span>`);
   if (p.source) b.push(`<span class="b">${esc(p.source)}</span>`);
   if (tr) b.push(`<span class="b blue">★ ${esc(tr.status)}</span>`);
