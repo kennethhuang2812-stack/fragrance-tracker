@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21T13:14:52Z",
- "note": "First run. No paid micro-internships turned up tonight; most big-four bank and Big 4 summer programs for 2026/27 have already closed.",
+ "note": "Now keeping unpaid internships and projects too (marked Unpaid).",
  "items": [
   {
    "id": "heidi-growth-intern-3-months",
@@ -307,6 +307,40 @@
    "source": "LinkedIn",
    "why": "Flexible part-time online work you can do from NZ or Australia; check that it is remote",
    "score": 5
+  },
+  {
+   "id": "marriott-international-finance-intern",
+   "title": "Finance Intern (unpaid)",
+   "org": "Marriott International",
+   "location": "Sydney NSW",
+   "cat": "internship",
+   "pay": "Unpaid",
+   "remote": false,
+   "nzOk": false,
+   "deadline": null,
+   "posted": "2026-12-15",
+   "first": "2026-12-22",
+   "url": "https://au.linkedin.com/jobs/view/4486153537",
+   "source": "LinkedIn",
+   "why": "Finance internship at a global brand; unpaid but strong for your CV. Sydney",
+   "score": 6
+  },
+  {
+   "id": "marriott-international-marketing-intern",
+   "title": "Marketing Intern (unpaid)",
+   "org": "Marriott International",
+   "location": "Sydney NSW",
+   "cat": "internship",
+   "pay": "Unpaid",
+   "remote": false,
+   "nzOk": false,
+   "deadline": null,
+   "posted": "2026-12-14",
+   "first": "2026-12-22",
+   "url": "https://au.linkedin.com/jobs/view/4493626780",
+   "source": "LinkedIn",
+   "why": "Marketing internship at Marriott; unpaid but CV-worthy. Sydney",
+   "score": 4
   }
  ]
 }
