@@ -26,3 +26,6 @@ Once this folder is on GitHub Pages, open `<pages-url>/sales/` in Safari, tap Sh
 ```
 
 `start`/`end` are `YYYY-MM-DD` or `null` (unknown). A sale with a future `start` shows under Coming up; one past its `end` is hidden.
+
+## Gym gear
+Tick **🏋️ Gym gear** on the On now / Coming up tabs to show only sales that carry training gear (entries with `"gym": true` in `data.json`). With it on, a short box of tips for longer training tees (from `gymTips`) shows at the top.

@@ -99,7 +99,7 @@ const fmt=(iso,o={weekday:'short',day:'numeric',month:'short'})=>new Date(iso+'T
 const days=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
-let D=null,view='live',onlyMine=localStorage.getItem('sr-only')==='1';
+let D=null,view='live',onlyMine=localStorage.getItem('sr-only')==='1',onlyGym=localStorage.getItem('sr-gym')==='1';
 
 function lists(){
   const get=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return Array.isArray(v)&&v.length?v:d}catch{return d}};
@@ -157,8 +157,10 @@ function render(){
   if(view==='live'||view==='soon'){
     let xs=D.sales.map(s=>({s,r:score(s,t,L)})).filter(x=>x.r.st===view);
     if(onlyMine)xs=xs.filter(x=>x.r.fav||x.r.sim);
+    if(onlyGym)xs=xs.filter(x=>x.s.gym);
     xs.sort((a,b)=>b.r.sc-a.r.sc);
-    h+=`<div class="row"><label><input type="checkbox" id="only" ${onlyMine?'checked':''}> Only my brands</label><span class="sp"></span><span>${xs.length} sale${xs.length===1?'':'s'} · ★ = your favourite</span></div>`;
+    h+=`<div class="row"><label><input type="checkbox" id="only" ${onlyMine?'checked':''}> Only my brands</label><label style="margin-left:12px"><input type="checkbox" id="gym" ${onlyGym?'checked':''}> 🏋️ Gym gear</label><span class="sp"></span><span>${xs.length} sale${xs.length===1?'':'s'} · ★ = your favourite</span></div>`;
+    if(onlyGym&&D.gymTips&&view==='live')h+=`<div class="ev"><div class="n"><b>Gym tees that stay down on pull-ups</b>${D.gymTips.map(x=>`<div>• ${esc(x)}</div>`).join('')}</div></div>`;
     h+=xs.length?xs.map(x=>card(x.s,t,L)).join(''):`<div class="empty">Nothing here yet.</div>`;
     const notes=Object.entries(D.brandNotes||{}).filter(([b])=>L.fav.some(f=>norm(f)===norm(b)));
     if(notes.length&&view==='live')h+=`<h2>Brand tips</h2>`+notes.map(([b,n])=>`<div class="ev"><div class="n"><b>${esc(b)}</b><div>${esc(n)}</div></div></div>`).join('');
@@ -171,6 +173,7 @@ function render(){
   }
   M.innerHTML=h;
   const o=document.getElementById('only');if(o)o.onchange=()=>{onlyMine=o.checked;localStorage.setItem('sr-only',onlyMine?'1':'0');render()};
+  const g=document.getElementById('gym');if(g)g.onchange=()=>{onlyGym=g.checked;localStorage.setItem('sr-gym',onlyGym?'1':'0');render()};
 }
 document.getElementById('tabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;view=b.dataset.v;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));render();scrollTo(0,0)};
 const dlg=document.getElementById('dlg');

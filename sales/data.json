@@ -19,7 +19,14 @@
   "Stussy",
   "Carhartt",
   "The North Face",
-  "Asics"
+  "Asics",
+  "Gymshark",
+  "Under Armour",
+  "lululemon",
+  "Ryderwear",
+  "Myprotein",
+  "Reebok",
+  "On"
  ],
  "events": [
   {
@@ -91,7 +98,8 @@
    "event": "Boxing Day",
    "nz": true,
    "checked": "2026-12-21",
-   "notes": "Already live, no end date shown. About 3,400 items, roughly 2,500 of them at 50% off. Adizero EVO SL $140 (was $280); Handball Spezial loafer $110 (was $220)."
+   "notes": "Already live, no end date shown. About 3,400 items, roughly 2,500 of them at 50% off. Adizero EVO SL $140 (was $280); Handball Spezial loafer $110 (was $220).",
+   "gym": true
   },
   {
    "id": "coach-sale",
@@ -173,7 +181,8 @@
    "event": "Boxing Day",
    "nz": true,
    "checked": "2026-12-21",
-   "notes": "Already live, about 790 items. Nike Tuned 1 $209.95 (was $270); adidas Samba Jane women's $99.95 (was $190). Nike has no online store in NZ, so this is one of the best places for Nike."
+   "notes": "Already live, about 790 items. Nike Tuned 1 $209.95 (was $270); adidas Samba Jane women's $99.95 (was $190). Nike has no online store in NZ, so this is one of the best places for Nike.",
+   "gym": true
   },
   {
    "id": "culturekings-sale",
@@ -203,7 +212,8 @@
    "event": "Christmas",
    "nz": true,
    "checked": "2026-12-21",
-   "notes": "Banner says up to 70% off, page title says up to 50%. Stocks Champion Reverse Weave. Free shipping over $100. Culture Kings usually runs a big Boxing Day drop too."
+   "notes": "Banner says up to 70% off, page title says up to 50%. Stocks Champion Reverse Weave. Free shipping over $100. Culture Kings usually runs a big Boxing Day drop too.",
+   "gym": true
   },
   {
    "id": "stirling-clearance",
@@ -235,7 +245,8 @@
    "event": null,
    "nz": true,
    "checked": "2026-12-21",
-   "notes": "About 1,840 items. Nike Pegasus 41 women's $110 (was $220); Nike Air Max 90 $160 (was $230). Christmas shipping cut-off has passed (18 Dec). Sale items can't be returned unless faulty."
+   "notes": "About 1,840 items. Nike Pegasus 41 women's $110 (was $220); Nike Air Max 90 $160 (was $230). Christmas shipping cut-off has passed (18 Dec). Sale items can't be returned unless faulty.",
+   "gym": true
   },
   {
    "id": "tommy-eoss",
@@ -285,7 +296,8 @@
    "event": "Christmas",
    "nz": true,
    "checked": "2026-12-21",
-   "notes": "No end date given (the 'until 21 Dec' banner is only for free delivery over $50). Speedcat Ballet Nova women's $75 (was $150); Essentials Elevated tee $20 (was $40). Boxing Day sale follows."
+   "notes": "No end date given (the 'until 21 Dec' banner is only for free delivery over $50). Speedcat Ballet Nova women's $75 (was $150); Essentials Elevated tee $20 (was $40). Boxing Day sale follows.",
+   "gym": true
   },
   {
    "id": "goodasgold-boxing",
@@ -341,7 +353,8 @@
    "event": "Boxing Day",
    "nz": true,
    "checked": "2026-12-21",
-   "notes": "Includes 'adidas for the Family' and Calvin Klein Boxing Day deals (CK men's 3-packs $34.99). Each brand sale runs a few days; most end 4 Jan."
+   "notes": "Includes 'adidas for the Family' and Calvin Klein Boxing Day deals (CK men's 3-packs $34.99). Each brand sale runs a few days; most end 4 Jan.",
+   "gym": true
   },
   {
    "id": "nb-boxing",
@@ -366,7 +379,8 @@
    "nz": true,
    "checked": "2026-12-21",
    "approxStart": false,
-   "notes": "Started Fri 18 Dec, runs to end of Mon 4 Jan while stock lasts. Extra 30% comes off automatically at checkout, no code needed. Listed prices before the extra 30%: ABZORB 2000 $110 (was $220); 204L $132 (was $220)."
+   "notes": "Started Fri 18 Dec, runs to end of Mon 4 Jan while stock lasts. Extra 30% comes off automatically at checkout, no code needed. Listed prices before the extra 30%: ABZORB 2000 $110 (was $220); 204L $132 (was $220).",
+   "gym": true
   },
   {
    "id": "puma-boxing",
@@ -389,7 +403,8 @@
    "nz": true,
    "checked": "2026-12-21",
    "approxStart": true,
-   "notes": ""
+   "notes": "",
+   "gym": true
   },
   {
    "id": "platypus-boxing",
@@ -416,7 +431,175 @@
    "nz": true,
    "checked": "2026-12-21",
    "approxStart": true,
-   "notes": "Platypus says its sale range is already live with more added for Boxing Day. Online deals may start before the 26th."
+   "notes": "Platypus says its sale range is already live with more added for Boxing Day. Online deals may start before the 26th.",
+   "gym": true
+  },
+  {
+   "id": "underarmour-boxing",
+   "store": "Under Armour NZ",
+   "url": "https://www.underarmour.co.nz/en-nz/c/boxing-day/",
+   "brands": [
+    "Under Armour"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "40% off almost everything",
+   "maxPct": 40,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Shoes",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Already live and says it only runs a short time. Some exclusions. Good for HeatGear training tees and shorts."
+  },
+  {
+   "id": "myprotein-xmas",
+   "store": "Myprotein NZ",
+   "url": "https://nz.myprotein.com/c/clothing/mens/sale/",
+   "brands": [
+    "Myprotein"
+   ],
+   "title": "40% off everything",
+   "discount": "40% off everything (applied automatically)",
+   "maxPct": 40,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": true,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Cheapest branded gym gear found. Rest Day tee $15.99 (was $33.59); Seamless tee $20.99 (was $53.99); 7\" Training Shorts $19.99 (was $39.99). Countdown banner, no end date shown."
+  },
+  {
+   "id": "ryderwear-sale",
+   "store": "Ryderwear (ships to NZ)",
+   "url": "https://au.ryderwear.com/collections/mens-oversized-t-shirts",
+   "brands": [
+    "Ryderwear"
+   ],
+   "title": "Sale on oversized tees",
+   "discount": "30% to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Oversized tees",
+    "Shorts",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": false,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Prices in AUD, NZ duties shown at checkout. Force Oversized Tee A$27.48 (was $54.95); Soft Tech Oversized Tee A$29.98 (was $59.95). Christmas delivery cut-offs have passed."
+  },
+  {
+   "id": "gymshark-sale",
+   "store": "Gymshark",
+   "url": "https://www.gymshark.com/collections/outlet/mens",
+   "brands": [
+    "Gymshark"
+   ],
+   "title": "Christmas / Boxing Day sale",
+   "discount": "Up to 60% off (about 40% typical)",
+   "maxPct": 60,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Oversized tees",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": false,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Discounts from an Australian sale tracker on 21 Dec; Gymshark's AU and NZ pricing usually move together. Pick New Zealand in the country menu to see NZD. Its biggest sale of the year is mid-June."
+  },
+  {
+   "id": "lululemon-sale",
+   "store": "lululemon NZ",
+   "url": "https://www.lululemon.co.nz/",
+   "brands": [
+    "lululemon"
+   ],
+   "title": "We Made Too Much / end of year sale",
+   "discount": "Up to about 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Discounts from an Australian sale tracker on 21 Dec (median about 43% off). Look in the We Made Too Much section."
+  },
+  {
+   "id": "kmart-active-clearance",
+   "store": "Kmart NZ",
+   "url": "https://www.kmart.co.nz/category/men/mens-activewear/",
+   "brands": [
+    "Kmart Active",
+    "Champion"
+   ],
+   "title": "Active clearance + Boxing Day",
+   "discount": "Clearance from $5; up to 40% off around Boxing Day",
+   "maxPct": 40,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Tanks"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": true,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Active Men's Performance Mesh Shorts on clearance at $5. Active Men's Printed Tee $12 (regular fit). Clearance stock differs by store, so check the rack in person."
+  },
+  {
+   "id": "farmers-gymequip",
+   "store": "Farmers",
+   "url": "https://www.farmers.co.nz/men/men-s-clothing/activewear",
+   "brands": [
+    "Gym Equipment",
+    "Champion",
+    "Puma",
+    "Canterbury"
+   ],
+   "title": "Gym Equipment: buy 1, get 1 half price",
+   "discount": "Buy 1, get 1 half price",
+   "maxPct": 25,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Singlets"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Christmas",
+   "nz": true,
+   "gym": true,
+   "checked": "2026-12-21",
+   "notes": "Gym Equipment Performance Tee $39.99, Performance Short $39.99, Hydrawick Tee $49.99 before the deal. Farmers usually goes 30 to 50% off from Boxing Day."
   }
  ],
  "alsoCheck": [
@@ -445,7 +628,9 @@
    "url": "https://www.rebelsport.co.nz/sale/",
    "brands": [
     "Nike",
-    "adidas"
+    "adidas",
+    "Under Armour",
+    "Asics"
    ],
    "why": "Needs JavaScript to read"
   },
@@ -455,7 +640,7 @@
    "brands": [
     "Champion"
    ],
-   "why": "Champion basics at Kmart prices"
+   "why": "Champion basics at Kmart prices (Kmart Active is now on the main list)"
   },
   {
    "store": "END. Clothing (ships to NZ)",
@@ -468,10 +653,36 @@
     "Carhartt"
    ],
    "why": "Big international sales, prices in NZD. Up to 60% off sale on 21 Dec"
+  },
+  {
+   "store": "Cotton On Body (men's active)",
+   "url": "https://cottonon.com/NZ/",
+   "brands": [
+    "Cotton On Body"
+   ],
+   "why": "Cheap training tees and shorts; Cotton On had items up to 90% off in Australia on 21 Dec"
+  },
+  {
+   "store": "Torpedo7",
+   "url": "https://www.torpedo7.co.nz/",
+   "brands": [
+    "Torpedo7",
+    "Under Armour"
+   ],
+   "why": "Last Boxing Day: 50% off its own brand, 40% off everything else until 6 Jan"
   }
  ],
  "brandNotes": {
   "Nike": "No Nike online store in NZ. Buy through Foot Locker, Stirling Sports, Hype DC, Platypus, JD Sports or Rebel.",
-  "Champion": "No Champion brand store in NZ. Culture Kings, Kmart, Onceit and END. carry it."
- }
+  "Champion": "No Champion brand store in NZ. Culture Kings, Kmart, Onceit and END. carry it.",
+  "Gymshark": "Shop on gymshark.com and set the country to New Zealand for NZD. Biggest sale each year is mid-June, then Black Friday.",
+  "Under Armour": "Own NZ store at underarmour.co.nz. Rebel and Torpedo7 also stock it."
+ },
+ "gymTips": [
+  "For tees that stay down during pull-ups, search for \"longline\" or \"tall\" in the product name. Those are cut longer in the body.",
+  "\"Oversized\" and \"boxy\" don't mean long. AS Colour's Classic Oversized Tee, for example, is wider but slightly shorter.",
+  "One size up adds a few cm of length. In the fitting room, lift both arms overhead: if the hem stays below your waistband, it works.",
+  "Stretchy performance fabric (Under Armour HeatGear, Gymshark, Myprotein seamless) tends to ride up less than stiff heavy cotton.",
+  "Kmart, Myprotein and Farmers are the cheapest places to stock up on several pairs of shorts for training every day."
+ ]
 }
