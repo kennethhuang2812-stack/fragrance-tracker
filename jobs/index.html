@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Job Radar</title>
-<meta name="description" content="One search across job boards and company career pages, with duplicates merged and an application tracker.">
+<meta name="description" content="Internships, micro-internships, grad programs and casual work found for you every night, plus one search across job boards and an application tracker.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -190,6 +190,16 @@ nav .badge.on{display:block}
 #sheet .desc{white-space:pre-wrap;color:var(--ink2);font-size:14px;background:var(--soft);border-radius:14px;padding:12px;margin-top:12px;max-height:40vh;overflow:auto}
 #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,8px);background:#14182a;color:#fff;padding:10px 16px;border-radius:14px;font-size:13.5px;font-weight:500;opacity:0;pointer-events:none;transition:.25s;z-index:30;max-width:90vw;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
+/* picks */
+#t-picks{padding-top:0}
+.phero h2{margin:4px 0 2px;font-size:22px;letter-spacing:-.02em;position:relative}
+.phero p{margin:0;font-size:13px;color:rgba(255,255,255,.72);position:relative}
+.dl{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 2px;margin:0 -16px;scrollbar-width:none}
+.dl::-webkit-scrollbar{display:none}
+.dl a{flex:none;max-width:230px;background:var(--card);border-radius:14px;padding:9px 12px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);border-left:4px solid var(--warn)}
+.dl a b{display:block;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dl a span{font-size:12px;color:var(--warn);font-weight:650}
+.why{font-size:13.5px;color:var(--ink2);margin-top:8px}
 @media (min-width:700px){.hero{border-radius:0 0 28px 28px}}
 </style>
 </head>
@@ -203,8 +213,22 @@ nav .badge.on{display:block}
 </header>
 <main>
 
+  <!-- PICKS: found overnight -->
+  <section class="tab" id="t-picks">
+    <div class="hero phero">
+      <h2>Internships &amp; openings</h2>
+      <p id="pickInfo">Loading tonight's picks…</p>
+    </div>
+    <div class="sect" id="dlLbl" style="display:none">Closing soon</div>
+    <div class="dl" id="deadlines"></div>
+    <div class="chips" id="pickCats"></div>
+    <div class="meta"><span id="pickCount"></span><span id="pickHid"></span></div>
+    <div class="list" id="picks"></div>
+    <p class="hint" style="color:var(--muted);font-size:12.5px;text-align:center;margin:16px 8px">Searched for you every night around 3 AM (Melbourne time). Always check a listing on the employer's own site before you apply, and never pay to get a job.</p>
+  </section>
+
   <!-- SEARCH -->
-  <section class="tab on" id="t-search">
+  <section class="tab" id="t-search">
     <div class="hero">
       <div class="search">
         <label class="sbox"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder='Try finance|accounting -senior' autocomplete="off" enterkeyhint="search"></label>
@@ -284,7 +308,8 @@ nav .badge.on{display:block}
 </main>
 
 <nav>
-  <button class="on" data-t="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
+  <button class="on" data-t="picks"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg>Picks<span class="badge" id="pickBadge"></span></button>
+  <button data-t="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
   <button data-t="track"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Tracker<span class="badge" id="navBadge"></span></button>
   <button data-t="src"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Sources</button>
 </nav>
@@ -340,7 +365,8 @@ let meta = LS.get('meta', { lastRefresh: 0, prevRefresh: 0, sources: {} });
 let tracker = LS.get('tracker', {});        // id -> {job, status, added, applied, followUp, notes, lastSeen}
 let hidden = LS.get('hidden', { jobs: [], companies: [], words: [] });
 let saved = LS.get('saved', []);            // [{name, state, viewed}]
-let ui = LS.get('ui', { tab: 'search', state: null, trackFilter: 'Active' });
+let ui = LS.get('ui', { tab: 'picks', state: null, trackFilter: 'Active' });
+if (!LS.get('picksSetup', false)) { ui.tab = 'picks'; LS.set('ui', ui); LS.set('picksSetup', true); }
 if (!LS.get('financeSetup', false)) {
   for (const [label, ats, slug] of FINANCE_COS) if (!settings.companies.some(c => c.ats === ats && c.slug === slug)) settings.companies.push({ ats, slug, label });
   for (const [name, st] of STARTER_SEARCHES) if (!saved.some(x => x.name === name)) saved.push({ name, state: { sort: 'new', anywhere: true, ...st }, viewed: now() });
@@ -890,7 +916,7 @@ function renderTracker() {
 const endOfToday = () => { const d = new Date(); d.setHours(23, 59, 59, 999); return +d; };
 function trackCard(t) {
   const j = t.job;
-  const gone = meta.lastRefresh && t.lastSeen && t.lastSeen < meta.lastRefresh && !j.manual;
+  const gone = meta.lastRefresh && t.lastSeen && t.lastSeen < meta.lastRefresh && !j.manual && !String(t.id).startsWith('pick|');
   const due = t.followUp && t.followUp <= endOfToday() && ACTIVE.has(t.status);
   const nudge = !t.followUp && t.status === 'Applied' && t.applied && now() - t.applied > 7 * DAY;
   const cls = { Offer: 'good', Rejected: 'bad', Withdrawn: '', Interviewing: 'new', Applied: 'blue', Saved: '' }[t.status];
@@ -1019,12 +1045,99 @@ $('#imp').onchange = async e => {
 };
 $('#wipe').onclick = () => { if (!confirm('Clear cached listings? Your tracker, sources and saved searches stay.')) return; jobs = []; firstSeen = {}; meta = { lastRefresh: 0, prevRefresh: 0, sources: {} }; persist(); renderAll(); };
 
+// ---------- picks: found overnight (picks.json, written by the nightly search) ----------
+const CATS = [['all', 'All'], ['internship', 'Internships'], ['micro', 'Micro-internships'], ['casual', 'Casual & part-time'], ['grad', 'Grad programs'], ['entry', 'Entry level'], ['remote', 'Remote / NZ']];
+let picks = LS.get('picks', null);           // last picks.json
+let pickSeen = LS.get('pickSeen', {});       // id -> first time this phone saw it
+let pickCat = 'all';
+async function loadPicks() {
+  renderPicks();
+  try {
+    const d = await getJSON('picks.json?t=' + Math.floor(now() / 6e4), 15000);
+    if (!d || !Array.isArray(d.items)) throw new Error('bad file');
+    picks = d; LS.set('picks', d); renderStatus();
+  } catch (e) { if (!picks) $('#pickInfo').textContent = "Couldn't load tonight's picks. Check your connection."; }
+  renderPicks();
+}
+const dayOf = s => s ? Date.parse(s + 'T23:59:59') : 0;
+function pickJob(p) {
+  return { id: 'pick|' + p.id, title: p.title, company: p.org, location: p.location || '', remote: !!p.remote, salary: p.pay || '', pay: parseSalary(p.pay), type: { internship: 'Internship', micro: 'Internship', casual: 'Part-time', grad: 'Full-time' }[p.cat] || '',
+    posted: toTime(p.posted) || dayOf(p.first) - DAY + 1, tags: [], desc: p.why || '', sources: [{ src: 'picks', srcName: p.source || 'Picks', direct: !!p.direct, url: p.url }], openings: 1 };
+}
+function livePicks() {
+  if (!picks) return [];
+  const today = dayOf(isoDay(now())) - DAY;
+  return picks.items.filter(p => p && p.url && p.title && !(p.deadline && dayOf(p.deadline) < today) && !hidden.jobs.includes('pick|' + p.id));
+}
+function renderPicks() {
+  const all = livePicks();
+  const latest = picks && picks.items.reduce((m, p) => p.first > m ? p.first : m, '');
+  const isFresh = p => p.first === latest;
+  for (const p of all) if (!pickSeen[p.id]) pickSeen[p.id] = now();
+  const inCat = (p, c) => c === 'all' || (c === 'remote' ? p.remote || p.nzOk : p.cat === c);
+  $('#pickCats').innerHTML = CATS.map(([c, n]) => { const k = all.filter(p => inCat(p, c)).length; return k || c === 'all' ? `<button class="chip${pickCat === c ? ' on' : ''}" data-c="${c}">${n} ${k}</button>` : ''; }).join('');
+  const soon = all.filter(p => p.deadline && dayOf(p.deadline) - now() < 21 * DAY).sort((a, b) => a.deadline.localeCompare(b.deadline));
+  $('#deadlines').innerHTML = soon.map(p => { const d = Math.ceil((dayOf(p.deadline) - now()) / DAY); return `<a href="${esc(p.url)}" target="_blank" rel="noopener"><b>${esc(p.title)}</b><span>${d <= 0 ? 'Closes today' : d === 1 ? 'Closes tomorrow' : 'Closes ' + fmtDate(dayOf(p.deadline)) + ' · ' + d + ' days'}</span> <small style="color:var(--muted)">${esc(p.org)}</small></a>`; }).join('');
+  $('#deadlines').style.display = $('#dlLbl').style.display = soon.length ? '' : 'none';
+  const rank = { internship: 0, micro: 1, grad: 2, entry: 3, casual: 4 };
+  const list = all.filter(p => inCat(p, pickCat)).sort((a, b) => (b.first || '').localeCompare(a.first || '') || (rank[a.cat] ?? 5) - (rank[b.cat] ?? 5) || (b.score || 0) - (a.score || 0));
+  if (!picks) $('#pickInfo').textContent = 'Loading tonight\'s picks…';
+  else {
+    const up = toTime(picks.updated), nNew = all.filter(isFresh).length;
+    $('#pickInfo').innerHTML = `${up ? 'Found ' + (now() - up < DAY ? 'overnight' : ago(up)) + ' · ' : ''}<b style="color:#fff">${all.length}</b> open${nNew && latest ? ` · <b style="color:#fff">${nNew}</b> new` : ''}${picks.note ? '<br>' + esc(picks.note) : ''}`;
+  }
+  $('#pickCount').textContent = list.length ? list.length + (list.length === 1 ? ' opening' : ' openings') : '';
+  $('#picks').innerHTML = list.length ? list.map(p => pickCard(p, isFresh(p))).join('') : `<div class="empty">${picks ? 'Nothing here right now. New picks arrive every morning.' : ''}</div>`;
+  const nb = $('#pickBadge'), nNewSeen = all.filter(p => isFresh(p) && !tracker['pick|' + p.id]).length;
+  nb.textContent = nNewSeen; nb.classList.toggle('on', nNewSeen > 0 && ui.tab !== 'picks');
+  LS.set('pickSeen', pickSeen);
+}
+const CAT_NAME = { internship: 'Internship', micro: 'Micro-internship', casual: 'Casual / part-time', grad: 'Grad program', entry: 'Entry level' };
+function pickCard(p, fresh) {
+  const j = pickJob(p), tr = tracker[j.id];
+  const d = p.deadline ? Math.ceil((dayOf(p.deadline) - now()) / DAY) : null;
+  const b = [];
+  if (fresh) b.push('<span class="b new">NEW</span>');
+  if (CAT_NAME[p.cat]) b.push(`<span class="b">${CAT_NAME[p.cat]}</span>`);
+  if (p.remote) b.push('<span class="b blue">Remote</span>');
+  if (p.nzOk) b.push('<span class="b blue">OK from NZ</span>');
+  if (p.pay) b.push(`<span class="b good">${esc(p.pay)}</span>`);
+  if (d != null) b.push(`<span class="b ${d <= 7 ? 'bad' : 'warn'}">${d <= 0 ? 'Closes today' : 'Closes ' + fmtDate(dayOf(p.deadline))}</span>`);
+  if (p.source) b.push(`<span class="b">${esc(p.source)}</span>`);
+  if (tr) b.push(`<span class="b blue">★ ${esc(tr.status)}</span>`);
+  return `<article class="job" data-pick="${esc(p.id)}">
+    <button class="star${tr ? ' on' : ''}" data-act="save" aria-label="${tr ? 'In your tracker' : 'Save to tracker'}">${ICON_STAR}</button>
+    <div class="top">${logo(j)}<div style="flex:1;min-width:0">
+      <h3>${esc(p.title)}</h3>
+      <div class="co">${esc(p.org)}</div>
+      <div class="sub"><span>${esc(p.location || 'Location not given')}</span>${p.posted ? `<span style="flex:none">· ${ago(toTime(p.posted))}</span>` : ''}</div>
+    </div></div>
+    ${p.why ? `<div class="why">${esc(p.why)}</div>` : ''}
+    <div class="badges">${b.join('')}</div>
+    <div class="actions">
+      <a class="btn small primary" href="${esc(p.url)}" target="_blank" rel="noopener">Open ${ICON_OUT}</a>
+      <span class="sp"></span>
+      <button class="ghost" data-act="hide">Not for me</button>
+    </div></article>`;
+}
+$('#pickCats').addEventListener('click', e => { const c = e.target.closest('[data-c]'); if (!c) return; pickCat = c.dataset.c; renderPicks(); });
+$('#picks').addEventListener('click', e => {
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  const p = picks.items.find(x => x.id === a.closest('[data-pick]').dataset.pick); if (!p) return;
+  const j = pickJob(p);
+  if (a.dataset.act === 'save') { if (tracker[j.id]) return setTab('track'); track(j); toast('Saved to Tracker'); }
+  if (a.dataset.act === 'hide') { hidden.jobs.push(j.id); persist(); toast('Hidden. Undo from Sources › Hidden'); }
+  renderPicks(); renderNav();
+});
+
 // ---------- shell ----------
 function setTab(t) {
   ui.tab = t; LS.set('ui', ui);
   document.querySelectorAll('.tab').forEach(s => s.classList.toggle('on', s.id === 't-' + t));
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
-  if (t === 'track') renderTracker(); if (t === 'src') renderSources(); if (t === 'search') renderResults();
+  if (t === 'track') renderTracker(); if (t === 'src') renderSources(); if (t === 'search') { renderResults(); if (!busy && (!meta.lastRefresh || now() - meta.lastRefresh > 36e5)) refresh(); }
+  if (t === 'picks') renderPicks();
+  renderStatus();
   scrollTo(0, 0);
 }
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => setTab(b.dataset.t));
@@ -1033,7 +1146,7 @@ function renderNav() {
   const nb = $('#navBadge'); nb.textContent = due; nb.classList.toggle('on', due > 0);
 }
 function renderStatus() {
-  $('#status').textContent = busy ? 'Checking sources…' : meta.lastRefresh ? `Updated ${ago(meta.lastRefresh)}` : 'Not refreshed yet';
+  $('#status').textContent = ui.tab === 'picks' ? (picks ? `Picks found ${ago(toTime(picks.updated))}` : 'Loading picks…') : busy ? 'Checking sources…' : meta.lastRefresh ? `Updated ${ago(meta.lastRefresh)}` : 'Not refreshed yet';
   const nNew = jobs.filter(isNew).length, nSrc = Object.values(meta.sources || {}).filter(x => x.ok).length;
   const tr = Object.values(tracker), act = tr.filter(t => ACTIVE.has(t.status)).length;
   $('#pulse').innerHTML = jobs.length ? `<span><span class="dot"></span><b>${jobs.length.toLocaleString()}</b> jobs</span><span><b>${nNew}</b> new</span><span><b>${nSrc}</b> sources</span>${act ? `<span><b>${act}</b> in progress</span>` : ''}`
@@ -1045,9 +1158,9 @@ function renderSrcSelect() {
   $('#src').innerHTML = '<option value="">All sources</option>' + keys.map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join('');
   $('#src').value = keys.some(k => k[0] === cur) ? cur : '';
 }
-function renderAll() { renderStatus(); renderSrcSelect(); renderSaved(); renderNav(); if (ui.tab === 'search') renderResults(true); if (ui.tab === 'track') renderTracker(); if (ui.tab === 'src') renderSources(); }
+function renderAll() { if (ui.tab === 'picks') renderPicks(); renderStatus(); renderSrcSelect(); renderSaved(); renderNav(); if (ui.tab === 'search') renderResults(true); if (ui.tab === 'track') renderTracker(); if (ui.tab === 'src') renderSources(); }
 
-$('#refresh').onclick = refresh;
+$('#refresh').onclick = () => ui.tab === 'picks' ? loadPicks().then(() => toast('Picks are up to date')) : refresh();
 let qTimer;
 $('#q').addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(() => { renderResults(true); renderSaved(); }, 200); });
 $('#quick').addEventListener('click', e => { const c = e.target.closest('[data-f]'); if (!c) return; c.classList.toggle('on'); renderResults(true); renderSaved(); });
@@ -1060,8 +1173,8 @@ writeState(ui.state);
 if (ui.state && (ui.state.loc || ui.state.minpay || ui.state.jtype || ui.state.src)) $('#filters').classList.add('on');
 setTab(ui.tab || 'search');
 renderAll();
-// Pull fresh listings on open if the last refresh is over an hour old.
-if (!meta.lastRefresh || now() - meta.lastRefresh > 36e5) refresh();
+loadPicks();
+// The live feeds are pulled when the Search tab opens (see setTab), at most once an hour.
 setInterval(renderStatus, 60000);
 
 if ('serviceWorker' in navigator) {
