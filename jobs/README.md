@@ -6,6 +6,11 @@ An installable web app (PWA), the same idea as the fragrance and liquor trackers
 1. Once this folder is on GitHub Pages, open `<pages-url>/jobs/` in Safari.
 2. Tap Share, then Add to Home Screen. It opens full screen as "Jobs".
 
+## Picks: internships found for you overnight
+The **Picks** tab opens first. Every night around 3 AM (Melbourne time) a scheduled search looks for internships, vacation programs, paid micro-internships, grad programs and casual or part-time work, including roles that don't need strong finance or maths. It reads Seek, LinkedIn and Indeed (through Apify), Himalayas, Jobicy, company career pages and the wider web, keeps unpaid internships and projects (marked Unpaid) but drops scams, commission-only roles and anything that charges you a fee, and writes what it finds to `picks.json`. The app shows those picks with filters (Internships, Micro-internships, Casual & part-time, Grad programs, Entry level, Remote / NZ), a **Closing soon** strip for deadlines, **NEW** on what was added last night, a star to save a pick to the Tracker, and **Not for me** to hide it.
+
+The search only finds and lists openings. It never applies, signs up or contacts anyone.
+
 ## How it's better than a single job site
 - **One search, many sources.** Job boards plus companies' own career pages, in one list.
 - **Duplicates merged.** The same role on several sites becomes one listing ("On 3 sites"), with the company's own page first. The same role in several cities becomes one listing ("4 openings").
