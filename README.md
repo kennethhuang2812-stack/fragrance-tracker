@@ -12,7 +12,7 @@ Fragrance, drinks and flight prices, brand sales and a price converter in one in
 | Convert | What a price costs in 12 countries with Wise and card fees | open.er-api.com, api.wise.com, with saved rates in `app/convert.js` |
 | Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
 
-Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
+Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/move.js` (copies saved things to another icon), `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
 
 Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
 
@@ -24,7 +24,7 @@ Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab,
 ## Keeping prices fresh
 The scheduled checks edit the four data files on `main`; the app reads them each time it opens. A price is treated as old when its store was last read more than 10 days before the newest check, and is then only used if nothing newer exists.
 
-Stars, alerts, prices added by hand and notes are saved on the phone only.
+Stars, alerts, prices added by hand and notes are saved on the phone only, separately for each Home Screen icon. Settings, Move saved things copies them from one icon to another. A new saved setting has to be added to the lists at the top of `app/move.js`. Test: `node --test tests/*.test.mjs`.
 
 ## Other apps in this repo
 - `alcohol/`: drinks data and price checker. Its page forwards to the Drinks tab on GitHub Pages; the same page is still published to Claude, so keep it working.
