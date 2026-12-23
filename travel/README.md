@@ -2,25 +2,20 @@
 
 Ken's flight price tracker. It shows the cheapest fare on a decent airline for each day over the
 next 8 weeks, led by Melbourne ⇄ Auckland, plus his other routes to Sydney, Japan and China.
-It's an installable web app (PWA), so no App Store is needed.
+On the phone this is the **Flights** tab of the main app (`../app/flights.js`).
 
-Files: index.html (the app), data.json (prices, written by the daily check), routes.json (the
-routes and the budget-airline list), lib/ (code shared by the app and the check), tools/ (the
-daily check), tests/, manifest.webmanifest, the icons, and sw.js (offline support).
-
-## Install on iPhone
-1. Once this folder is on GitHub Pages, open `<pages-url>/travel/` in Safari.
-2. Tap Share, then Add to Home Screen. It opens full screen as "Flights" and works offline with
-   the last prices it saw.
+Files: index.html (forwards to the tab), data.json (prices, written by the daily check), routes.json
+(the routes and the budget-airline list), lib/ (code shared by the app and the check), tools/ (the
+daily check) and tests/.
 
 ## What it shows
-- **Melbourne ⇄ Auckland** first: a calendar for each direction, coloured from cheapest (green)
-  to dearest (orange). Faded days are more than 2 days old. Tap a day to see the flights and
-  links to Google Flights, Skyscanner and the airline.
-- **Best pairs**: the cheapest out-and-back pairs for a range of nights (3–30 to start with).
-  "Return ticket" means a round-trip fare beat the two one-ways.
-- **Other routes**: each route's cheapest fare out and back, and how old its prices are.
-- **Sales**: airline sales on these routes, shown at the top.
+- **Watched trip** first, also on the Today tab.
+- **Melbourne and Auckland:** a calendar each way with the cheapest days in red. Tap a day for its
+  flights and links to Google Flights, Skyscanner and the airline.
+- **Cheapest trips:** out-and-back pairs for a range of nights (3 to 30 to start with). "Return
+  ticket" means a round-trip fare beat the two one-ways.
+- **Other routes:** only the ones with prices.
+- **Airline sales** on these routes.
 
 Prices are for one adult in economy, in AUD, and are the cheapest fare. That fare may not
 include a checked bag (Air NZ's "seat" fares don't). Confirm on the airline's site before booking.
@@ -110,5 +105,5 @@ Melbourne ⇄ Auckland.
 
     node --test travel/tests/*.test.js
 
-The app test serves the repository with `python3 -m http.server` and drives the page in
+The app test opens the Flights tab: it serves the repository with `python3 -m http.server` and drives the page in
 headless Chromium against `tests/fixtures/app-data.json`.

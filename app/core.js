@@ -30,13 +30,14 @@ const toAud=v=>Math.round(Number(v)*rate()*100)/100;
 const fromAud=v=>Math.round(Number(v)/rate()*100)/100;
 
 /* ---------- where we are ---------- */
-const TABS=['today','fragrance','drinks','sales','saved'];
+const TABS=['today','fragrance','drinks','flights','sales','convert','saved'];/* Saved is the bookmark at the top, the rest are the bar */
 let tab=TABS.includes(ls('app-tab'))?ls('app-tab'):'today';
 const MODS={};
-/* '' = the current tab. '#d/<id>' = a drink. '#<id>' = a fragrance (unchanged, so old links keep working). */
+/* '' = the current tab. '#d/<id>' = a drink. '#f/MEL-AKL' = a flight route. '#<id>' = a fragrance (unchanged, so old links keep working). */
 function route(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
   if(TABS.includes(h)){tab=h;ls('app-tab',tab);history.replaceState(null,'',location.pathname+location.search);h=''}
   if(h.startsWith('d/')&&okId(h.slice(2)))return{w:'drinks',page:'item',id:h.slice(2)};
+  if(/^f\/[A-Z]{3}-[A-Z]{3}$/.test(h))return{w:'flights',page:'item',id:h.slice(2)};
   if(h==='search')return{w:'search',page:'search'};
   if(h==='add'||h==='scan')return{w:'fragrance',page:h};
   if(okId(h))return{w:'fragrance',page:'item',id:h};
@@ -51,6 +52,8 @@ const IC={
   fragrance:svg('<rect x="5.5" y="9" width="13" height="12" rx="2.5"/><path d="M10 9V6h4v3M9 3.5h6M5.5 15h13"/>'),
   drinks:svg('<path d="M9.8 3h4.4v5l2.3 3.4V20a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-8.600l2.300-3.400zM7.500 14.500h9"/>'),
   sales:svg('<path d="M4 12.300V5a1 1 0 0 1 1-1h7.300l7.900 7.900a1.200 1.200 0 0 1 0 1.700l-6.600 6.600a1.200 1.200 0 0 1-1.700 0z"/><circle cx="8.400" cy="8.400" r="1.100"/>'),
+  flights:svg('<path d="M12 3c-1 0-1.600 1-1.600 2.200V9.500L3.500 14v2l6.900-2v4l-2 1.500V21l3.600-1 3.600 1v-1.500l-2-1.500v-4l6.900 2v-2l-6.900-4.500V5.200C13.600 4 13 3 12 3z"/>'),
+  convert:svg('<path d="M4 8.500h15M15 4.500l4 4-4 4M20 15.500H5M9 11.500l-4 4 4 4"/>'),
   saved:svg('<path d="M6.500 3.500h11v17L12 16.300 6.500 20.500z"/>'),
   search:svg('<circle cx="10.800" cy="10.800" r="6.300"/><path d="M15.600 15.600L20.500 20.500"/>'),
   plus:svg('<path d="M12 5v14M5 12h14"/>'),
@@ -82,8 +85,8 @@ let ALL=false;const grid=a=>{const n=ALL||a.length<=48?a.length:40;return`<div c
 const rail=a=>`<div class="rail">${a.map(tile).join('')}</div>`;
 
 /* ---------- page furniture ---------- */
-const TITLES={today:'Today',fragrance:'Fragrance',drinks:'Drinks',sales:'Sales',saved:'Saved'};
-const head=(t,sub,add)=>`<div class="tbar"><span class="tt" aria-hidden="true">${esc(t)}</span><a class="ib" href="#search" aria-label="Search">${IC.search}</a>${add?`<a class="ib" href="#add" aria-label="Quick add">${IC.plus}</a>`:''}<button class="ib" type="button" data-sheet="settings" aria-label="Settings">${IC.set}</button></div><div class="hdr"><h1>${esc(t)}</h1>${sub?`<p>${sub}</p>`:''}</div>`;
+const TITLES={today:'Today',fragrance:'Fragrance',drinks:'Drinks',flights:'Flights',sales:'Sales',convert:'Convert',saved:'Saved'};
+const head=(t,sub,add)=>`<div class="tbar"><span class="tt" aria-hidden="true">${esc(t)}</span><a class="ib" href="#search" aria-label="Search">${IC.search}</a>${add?`<a class="ib" href="#add" aria-label="Quick add">${IC.plus}</a>`:''}<button class="ib${tab==='saved'?' on':''}" type="button" data-go="saved" aria-label="Saved"${tab==='saved'?' aria-current="page"':''}>${IC.saved}</button><button class="ib" type="button" data-sheet="settings" aria-label="Settings">${IC.set}</button></div><div class="hdr"><h1>${esc(t)}</h1>${sub?`<p>${sub}</p>`:''}</div>`;
 const seg=(attr,list,cur)=>`<div class="seg" role="group" aria-label="Show">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
 const chips=(attr,list,cur)=>`<div class="tabs" role="group" aria-label="Filter">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
 const sorter=(sid,list,cur,left='',right='')=>`<div class="sortbar"><span id="count">${left}</span>${right}<select id="${sid}" aria-label="Sort by">${list.map(([k,l])=>`<option value="${k}"${k===cur?' selected':''}>${l}</option>`).join('')}</select></div>`;
@@ -91,7 +94,7 @@ const empty=(t,s,more='')=>`<div class="empty"><b>${esc(t)}</b>${esc(s)}${more}<
 const OPEN=new Set();
 const acc=(k,t,body)=>`<details class="acc" data-acc="${k}"${OPEN.has(k)?' open':''}><summary>${esc(t)}</summary><div class="in">${body}</div></details>`;
 document.addEventListener('toggle',e=>{const k=e.target.dataset&&e.target.dataset.acc;if(k)e.target.open?OPEN.add(k):OPEN.delete(k)},true);
-const tabbar=()=>`<nav class="tabbar" aria-label="Sections">${TABS.map(k=>`<button type="button" data-go="${k}"${tab===k?' aria-current="page"':''}>${IC[k]}<span>${TITLES[k]}</span></button>`).join('')}</nav>`;
+const tabbar=()=>`<nav class="tabbar" aria-label="Sections">${TABS.filter(k=>k!=='saved').map(k=>`<button type="button" data-go="${k}"${tab===k?' aria-current="page"':''}>${IC[k]}<span>${TITLES[k]}</span></button>`).join('')}</nav>`;
 const wrap=body=>`<div class="wrap home">${body}</div>${tabbar()}`;
 const backLabel=()=>TITLES[tab];
 const navBar=(right='')=>`<div class="nav"><a href="#" data-back>${IC.back}${esc(backLabel())}</a>${right}</div>`;
@@ -119,7 +122,8 @@ const chart=(ser,label)=>{SERIES=ser=ser.slice(0,6);return`<div class="chart" id
 let pending=false,shown='',enter=false;const POS={};
 const typing=()=>{const a=document.activeElement;return a&&a.closest&&a.closest('#app')&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&!/^(checkbox|radio|file)$/.test(a.type)))};
 function render(){if(typing()){pending=true;return}pending=false;const r=route();shown=r.page==='home'?'home:'+tab:r.page+':'+(r.id||'');
-  const m=MODS[r.w];$('#app').innerHTML=r.page==='home'?m.home():r.page==='item'?m.item(r.id):m[r.page]();
+  const m=MODS[r.w];if(!m)return;/* saved prices can arrive before every script has run; the last one draws */
+  $('#app').innerHTML=r.page==='home'?m.home():r.page==='item'?m.item(r.id):m[r.page]();
   if(enter){enter=false;const w=$('#app>.wrap');if(w)w.classList.add('enter')}
   ro.disconnect();const f=$('#fig');if(f)ro.observe(f)}
 document.addEventListener('focusout',()=>setTimeout(()=>{if(pending)render()},0));
@@ -148,7 +152,7 @@ const SHEETS={settings:()=>`<h2>Settings</h2>
   <button type="button" class="btn" data-close style="margin-top:22px">Done</button>`};
 const modePick=()=>`<div class="pick" role="group" aria-label="Fragrance price shown"><button type="button" data-mode="del" aria-pressed="${P.mode==='del'}">Delivered</button><button type="button" data-mode="list" aria-pressed="${P.mode==='list'}">Listed</button></div>`;
 function sheet(k){let d=$('dialog.sheet');if(!d){d=document.createElement('dialog');d.className='sheet';document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
-  d.setAttribute('aria-label',k==='brands'?'My brands':'Settings');d.innerHTML='<div class="grab"></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
+  d.setAttribute('aria-label',{brands:'My brands',flight:'Flights that day'}[k]||'Settings');d.innerHTML='<div class="grab"></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
 
 document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;if(q('[data-more]')){ALL=true;render();return}
   if(q('.seg button,.tabs button,.tabbar button'))ALL=false;

@@ -1,7 +1,7 @@
 /* Today, Saved and Search: the pages that draw on every section. */
 (()=>{
 const {$,esc,ls,MODS,render}=App;
-const {fragrance:F,drinks:R,sales:X}=MODS;
+const {fragrance:F,drinks:R,sales:X,flights:Y}=MODS;
 const more=(t,go,l='See all')=>`<div class="sech"><h2>${esc(t)}</h2><button type="button" data-go="${go}">${l}</button></div>`;
 /* The lead is the best saving on a full-size bottle with a photo: your watchlist first, and only where the delivered price is known if possible. */
 function pickLead(fr){const ok=fr.filter(({d,t})=>d.ml>=30&&t.pct>=10&&d.p.img).sort((a,b)=>b.d.pct-a.d.pct),known=x=>!x.t.extra;
@@ -9,6 +9,7 @@ function pickLead(fr){const ok=fr.filter(({d,t})=>d.ml>=30&&t.pct>=10&&d.p.img).
 function today(){const date=new Date().toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long'});let h=App.head('Today',App.off()||esc(date));
   if(!F.ready()&&!R.ready())return App.wrap(h+App.empty('Loading prices','This takes a moment the first time.'));
   const fr=F.deals(),top=pickLead(fr),rest=fr.filter(x=>x!==top&&x.d.ml>=30&&x.d.p.kind!=='dupe'&&x.t.pct>0).sort((a,b)=>b.d.p.fav-a.d.p.fav||b.d.pct-a.d.pct).slice(0,12).map(x=>x.t),dr=R.deals().slice(0,12);
+  h+=Y.trip();
   if(top)h+=App.lead(top.t);
   h+=X.band();
   if(rest.length)h+=more('Fragrance deals','fragrance')+App.rail(rest);
@@ -22,9 +23,9 @@ function saved(){let b;if(sec==='watch'){const f=F.watched(),d=R.watched();b=(f.
 App.on('saved','click',e=>{const m=e.target.closest('[data-mt]');if(m){sec=m.dataset.mt;ls('fpt-mtab',sec);render();scrollTo(0,0)}});
 let q='';
 function results(){const t=q.trim();if(!t){const r=F.recent();return r.length?'<div class="sech" style="margin-top:22px"><h2>Seen lately</h2></div>'+App.grid(r):''}
-  const f=F.search(t),a=f.filter(x=>!x.dupe).map(x=>x.t),b=f.filter(x=>x.dupe).map(x=>x.t),d=R.search(t),s=X.search(t),sect=(n,x,h)=>x.length?`<div class="sech" style="margin-top:28px"><h2>${n}</h2><span class="s">${x.length}</span></div>${h}`:'';
-  return sect('Fragrances',a,App.grid(a.slice(0,30)))+sect('Drinks',d,App.grid(d))+sect('Dupes',b,App.grid(b.slice(0,30)))+sect('Sales',s,s.join(''))||App.empty('No matches','Check the spelling, or add a fragrance yourself.','<br><a class="btn" href="#add">Add a fragrance</a>')}
-const search=()=>`<div class="wrap">${App.navBar()}<div class="search" style="margin-top:8px">${App.IC.search}<input class="find" id="find" type="search" placeholder="Fragrances, drinks, brands" aria-label="Search everything" value="${esc(q)}" autocomplete="off" enterkeyhint="search"></div><div id="res">${results()}</div></div>`;
+  const f=F.search(t),a=f.filter(x=>!x.dupe).map(x=>x.t),b=f.filter(x=>x.dupe).map(x=>x.t),d=R.search(t),s=X.search(t),y=Y.search(t),sect=(n,x,h)=>x.length?`<div class="sech" style="margin-top:28px"><h2>${n}</h2><span class="s">${x.length}</span></div>${h}`:'';
+  return sect('Fragrances',a,App.grid(a.slice(0,30)))+sect('Drinks',d,App.grid(d))+sect('Flights',y,'<div class="group">'+y.join('')+'</div>')+sect('Dupes',b,App.grid(b.slice(0,30)))+sect('Sales',s,s.join(''))||App.empty('No matches','Check the spelling, or add a fragrance yourself.','<br><a class="btn" href="#add">Add a fragrance</a>')}
+const search=()=>`<div class="wrap">${App.navBar()}<div class="search" style="margin-top:8px">${App.IC.search}<input class="find" id="find" type="search" placeholder="Fragrances, drinks, brands, cities" aria-label="Search everything" value="${esc(q)}" autocomplete="off" enterkeyhint="search"></div><div id="res">${results()}</div></div>`;
 App.on('search','input',e=>{if(e.target.id==='find'){q=e.target.value;$('#res').innerHTML=results()}});
 addEventListener('hashchange',()=>{if(location.hash==='#search')setTimeout(()=>{const i=$('#find');if(i)i.focus({preventScroll:true})},60)});
 MODS.today={home:today};MODS.saved={home:saved};MODS.search={search,leave(){if(!location.hash.slice(1))q=''}};

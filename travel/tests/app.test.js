@@ -1,4 +1,4 @@
-// Loads the app in headless Chromium against a fixture data file, with "today" frozen at
+// The Flights tab of the main app (app/flights.js). Loads it in headless Chromium against a fixture data file, with "today" frozen at
 // 2026-11-27 in Melbourne, and checks what Ken would see on his phone.
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -23,7 +23,7 @@ async function serve() {
   return { base: `http://127.0.0.1:${port}`, stop: () => proc.kill() };
 }
 
-async function openApp(base, path = '/travel/?data=tests/fixtures/app-data.json') {
+async function openApp(base, data = 'app-data.json') {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, timezoneId: 'Australia/Melbourne', serviceWorkers: 'block' });
   await ctx.addInitScript(() => {
@@ -35,7 +35,8 @@ async function openApp(base, path = '/travel/?data=tests/fixtures/app-data.json'
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
-  await page.goto(base + path);
+  await page.route('**/travel/data.json*', r => r.fulfill({ path: fileURLToPath(new URL('fixtures/' + data, import.meta.url)) }));
+  await page.goto(base + '/#flights');
   return { browser, page, errors };
 }
 
@@ -44,27 +45,27 @@ test('the app shows Melbourne ⇄ Auckland, pairs, a day sheet and other routes'
   const { browser, page, errors } = await openApp(srv.base);
   try {
     await page.waitForSelector('.cal');
-    assert.match(await page.locator('h2.route').first().innerText(), /Melbourne ⇄ Auckland/);
-    assert.match(await page.locator('.sale').innerText(), /\$305/);
-    const pair = await page.locator('.pairs .row').first().innerText();
+    const app = await page.locator('#app').innerText();
+    assert.match(app, /Melbourne and Auckland/);
+    assert.match(await page.locator('.airsales').innerText(), /\$305/);
+    const row = page.locator('.pairs .row').first();
+    const pair = await row.innerText();
     assert.match(pair, /\$672/);
     assert.match(pair, /7 nights/);
     assert.match(pair, /Qatar Airways return ticket/);
-    const pairLink = await page.locator('.pairs .row').first().locator('a').getAttribute('href');
-    assert.match(decodeURIComponent(pairLink), /Flights to AKL from MEL on 2026-12-10 through 2026-12-17/);
+    assert.match(decodeURIComponent(await row.getAttribute('href')), /Flights to AKL from MEL on 2026-12-10 through 2026-12-17/);
     await page.click('[data-dir="MEL-AKL"][data-date="2026-12-10"]');
-    const sheet = page.locator('#sheet');
+    const sheet = page.locator('dialog.sheet[open]');
     await sheet.waitFor();
     const text = await sheet.innerText();
     assert.match(text, /Qatar Airways/);
     assert.match(text, /1:20 am/);
-    assert.match(text, /Melbourne Airport → Auckland Airport/);
-    assert.match(text, /Down \$40 since yesterday/);
+    assert.match(text, /Melbourne to Auckland/);
+    assert.match(text, /Down \$40 since Thu 26 Nov/);
     assert.match(text, /Lowest seen \$414/);
-    const href = await sheet.locator('a[href^="https://www.google.com/travel/flights?q="]').first().getAttribute('href');
-    assert.ok(href);
+    assert.ok(await sheet.locator('a[href^="https://www.google.com/travel/flights?q="]').first().getAttribute('href'));
     await page.keyboard.press('Escape');
-    const syd = page.locator('.others .row', { hasText: 'Sydney ⇄ Auckland' });
+    const syd = page.locator('.others .row', { hasText: 'Sydney and Auckland' });
     assert.equal(await syd.count(), 1);
     assert.match(await syd.innerText(), /7 days ago/);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= 390));
@@ -80,19 +81,16 @@ test('a route row opens that route, and Back returns home', async () => {
   const { browser, page, errors } = await openApp(srv.base);
   try {
     await page.waitForSelector('.cal');
-    await page.locator('.others .row', { hasText: 'Sydney ⇄ Auckland' }).click();
-    await page.waitForFunction(() => location.hash === '#SYD-AKL');
-    // hashchange renders after the hash updates, so wait for the new heading.
-    await page.waitForFunction(() => /Sydney/.test(document.querySelector('h2.route')?.textContent || ''), null, { timeout: 5000 });
-    assert.match(await page.locator('h2.route').first().innerText(), /Sydney ⇄ Auckland/);
+    await page.locator('.others .row', { hasText: 'Sydney and Auckland' }).click();
+    await page.waitForFunction(() => location.hash === '#f/SYD-AKL' && /Sydney/.test(document.querySelector('h1')?.textContent || ''), null, { timeout: 5000 });
     await page.click('[data-dir="SYD-AKL"][data-date="2026-12-14"]');
-    const g = await page.locator('#sheet a[href^="https://www.google.com/travel/flights?q="]').first().getAttribute('href');
+    const sheet = page.locator('dialog.sheet[open]');
+    const g = await sheet.locator('a[href^="https://www.google.com/travel/flights?q="]').first().getAttribute('href');
     assert.match(decodeURIComponent(g), /from WSI on 2026-12-14/);
-    assert.match(await page.locator('#sheet').innerText(), /Western Sydney International Airport/);
+    assert.match(await sheet.innerText(), /Western Sydney/);
     await page.keyboard.press('Escape');
-    await page.click('.nav button');
-    await page.waitForFunction(() => /Melbourne/.test(document.querySelector('h2.route')?.textContent || ''), null, { timeout: 5000 });
-    assert.match(await page.locator('h2.route').first().innerText(), /Melbourne ⇄ Auckland/);
+    await page.click('.nav [data-back]');
+    await page.waitForFunction(() => document.querySelector('h1')?.textContent === 'Flights', null, { timeout: 5000 });
     assert.equal(await page.evaluate(() => location.hash), '');
     assert.deepEqual(errors, []);
   } finally {
@@ -101,15 +99,15 @@ test('a route row opens that route, and Back returns home', async () => {
   }
 });
 
-test('the fragrance and liquor apps still load', async () => {
+test('the main app, the drinks page and Job Radar still load, and old flight links forward', async () => {
   const srv = await serve();
   const browser = await chromium.launch();
   try {
     const page = await browser.newPage();
-    for (const [path, name] of [['/', /Fragrance|Prices|Best deals|Sales/i], ['/alcohol/', /Liquor/], ['/jobs/', /Job Radar/]]) {
+    for (const [path, name] of [['/', /Today/], ['/alcohol/', /Liquor/], ['/jobs/', /Job Radar/], ['/travel/', /Flights/], ['/travel/#SYD-AKL', /Sydney and Auckland/]]) {
+      await page.goto('about:blank');
       await page.goto(srv.base + path);
-      await page.waitForSelector('h1');
-      assert.match(await page.locator('h1').first().innerText(), name, path);
+      await page.waitForFunction(re => new RegExp(re).test(document.querySelector('h1')?.innerText || ''), name.source, { timeout: 8000 });
     }
   } finally {
     await browser.close();
@@ -117,12 +115,12 @@ test('the fragrance and liquor apps still load', async () => {
   }
 });
 
-test("the fragrance app's offline worker leaves /travel/ to its own worker", async () => {
+test('the offline worker keeps the flight code and routes, and never keeps prices or other sites', async () => {
   const { readFileSync } = await import('node:fs');
   const sw = readFileSync(new URL('../../sw.js', import.meta.url), 'utf8');
-  // One skip rule for every app with its own worker (liquor, jobs, flights).
-  assert.match(sw, /\/\\\/\(alcohol\|jobs\|travel\)\\\/\/\.test\(url\.pathname\)\) return;/);
-  // The fragrance app bumps its own cache version as it changes; any version will do here.
+  for (const f of ['travel/lib/flights.js', 'travel/lib/pairs.js', 'travel/lib/links.js', 'travel/routes.json', 'app/flights.js']) assert.ok(sw.includes(`'${f}'`), f);
+  assert.match(sw, /endsWith\('data\.json'\)\) return;/);
+  assert.match(sw, /url\.origin !== location\.origin && url\.hostname !== 'cdn\.jsdelivr\.net'\) return;/);
   assert.match(sw, /const CACHE = 'fpt-v\d+';/);
   assert.doesNotMatch(sw, /<<<<<<<|>>>>>>>/);
 });
@@ -133,7 +131,7 @@ test('a day with only budget-airline flights says so', async () => {
   try {
     await page.waitForSelector('.cal');
     const cell = page.locator('.cal [aria-label^="Sat 12 Dec"]');
-    assert.match(await cell.getAttribute('aria-label'), /no decent-airline flight/);
+    assert.match(await cell.getAttribute('aria-label'), /no flight on a full-service airline/);
   } finally {
     await browser.close();
     srv.stop();
@@ -142,25 +140,25 @@ test('a day with only budget-airline flights says so', async () => {
 
 test('the watched trip sits at the top: price, change, flights that land in time, Google link', async () => {
   const srv = await serve();
-  const { browser, page, errors } = await openApp(srv.base, '/travel/?data=tests/fixtures/app-data-watch.json');
+  const { browser, page, errors } = await openApp(srv.base, 'app-data-watch.json');
   try {
-    const card = page.locator('.watch');
-    await card.waitFor();
-    const text = await card.innerText();
+    await page.locator('.pass').waitFor();
+    const text = await page.locator('#app').innerText();
     assert.match(text, /Wedding flight/);
-    assert.match(text, /Tokyo → Auckland/);
-    assert.match(text, /Tue 29 Dec · must land by Wed 30 Dec · 32 days to go/);
-    assert.match(text, /\$1,570/);
-    assert.match(text, /▼ \$45 since yesterday/);
-    assert.match(text, /Cathay Pacific CX527 \+ CX113 via Hong Kong/);
-    assert.match(text, /\$1,617 · Non-stop/);
+    assert.match(text, /TYO[\s\S]*Tokyo[\s\S]*AKL[\s\S]*Auckland/);
+    assert.match(text, /In 32 days/);
+    assert.match(text, /Tue 29 Dec\s+Land by Wed 30 Dec/);
+    assert.match(await page.locator('.pass').innerText(), /\$1,570/);
+    assert.match(text, /Down \$45 since Thu 26 Nov/);
+    assert.match(text, /Cathay Pacific CX527 \+ CX113/);
+    assert.match(text, /1 stop in Hong Kong/);
     assert.match(text, /Air New Zealand NZ98/);
+    assert.match(text, /\$1,617/);
     assert.doesNotMatch(text, /\$1,973|Jetstar/, 'the 31 Dec arrival and the Jetstar leg are left out');
-    const link = decodeURIComponent(await card.locator('a.cta').getAttribute('href'));
+    const link = decodeURIComponent(await page.locator('.wrap > a.btn').first().getAttribute('href'));
     assert.match(link, /Flights to AKL from Tokyo on 2026-12-29/);
     // it comes before the main route
-    const order = await page.evaluate(() => [...document.querySelectorAll('.watch, h2.route')].map(e => e.className));
-    assert.equal(order[0], 'watch');
+    assert.ok(text.indexOf('Wedding flight') < text.indexOf('Melbourne and Auckland'));
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();
@@ -170,10 +168,10 @@ test('the watched trip sits at the top: price, change, flights that land in time
 
 test('the header says when the latest check found no prices', async () => {
   const srv = await serve();
-  const { browser, page } = await openApp(srv.base, '/travel/?data=tests/fixtures/app-data-no-prices.json');
+  const { browser, page } = await openApp(srv.base, 'app-data-no-prices.json');
   try {
     await page.waitForSelector('.cal');
-    assert.match(await page.locator('.sub').first().innerText(), /found no new prices/);
+    assert.match(await page.locator('.hdr p').first().innerText(), /found no new prices/);
   } finally {
     await browser.close();
     srv.stop();
