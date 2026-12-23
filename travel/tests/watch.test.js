@@ -1,5 +1,5 @@
-// The watched trip: one exact flight Ken has to take (Tokyo → Auckland on Tue 29 Dec, landing by
-// Wed 30 Dec for a wedding on the 31st). Uses four real rows Apify returned on 2026-12-15.
+// The watched trip: one exact flight Ken has to take (now Tokyo → Auckland on Fri 29 Jan 2027, landing
+// by Sat 30 Jan). The other tests use a 29 Dec trip, to match four real rows Apify returned on 2026-12-15.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -17,8 +17,8 @@ const RUN2 = '2026-12-16T05:47:00+11:00';
 test('routes.json watches the wedding flight home', () => {
   const w = routes.watches.find(x => x.from === 'TYO' && x.to === 'AKL');
   assert.ok(w, 'a Tokyo → Auckland watch');
-  assert.equal(w.date, '2026-12-29');
-  assert.equal(w.arriveBy, '2026-12-30');
+  assert.equal(w.date, '2027-01-29');
+  assert.equal(w.arriveBy, '2027-01-30');
   assert.ok(routes.apify.watchMaxMonthlyUsd > routes.apify.maxMonthlyUsd, 'the watch keeps going after the main sweep stops');
   assert.ok(routes.apify.watchMaxMonthlyUsd < routes.apify.monthlyCreditUsd);
 });

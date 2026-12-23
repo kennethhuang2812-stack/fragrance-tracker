@@ -1,5 +1,5 @@
 // Watched trips: one exact journey Ken has to make, checked every day until it happens. The first
-// one is Tokyo → Auckland on Tue 29 Dec 2026, landing by Wed 30 Dec for a wedding on the 31st
+// one is Tokyo → Auckland on Fri 29 Jan 2027, landing by Sat 30 Jan for a wedding on the 31st
 // (Ken, 2026-12-15: "That's the most important one").
 import { isBudget } from './flights.js';
 import { fmtDate } from './pairs.js';
