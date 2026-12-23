@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Price Tracker",
-  "short_name": "Prices",
+  "name": "Dip",
+  "short_name": "Dip",
   "description": "Fragrance, drinks and flight prices, brand sales and a price converter in one app.",
   "start_url": "./",
   "scope": "./",
