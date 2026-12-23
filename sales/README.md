@@ -2,17 +2,16 @@
 
 An installable web app (PWA), same idea as the other trackers in this repo. Shows sales that are on now and coming up at NZ stores (or stores that ship to NZ), with favourite brands ranked first.
 
-## Install on iPhone
-Once this folder is on GitHub Pages, open `<pages-url>/sales/` in Safari, tap Share, then Add to Home Screen. It opens as "Sales".
+This is now the **Sales** tab of the main app (`../app/sales.js`). `index.html` here only forwards to it; `data.json` here still feeds it.
 
 ## What it shows
 - **On now / Coming up:** each sale with the store, what the deal is, max % off, categories, start and end dates (NZ time), the brands it covers, and a link.
-- **Ranking:** a sale covering a favourite brand ranks highest (★), then "similar" brands, then the size of the discount, with a boost for big events (Boxing Day, Black Friday, Christmas) and sales starting soon.
+- **Ranking:** a sale covering a favourite brand ranks highest (in bold), then "similar" brands, then the size of the discount, with a boost for big events (Boxing Day, Black Friday, Christmas) and sales starting soon.
 - **Sale calendar:** Boxing Day, New Year, end of summer, mid-year, Singles Day, Black Friday, Cyber Monday.
 - **Also check:** stores whose sites can't be read automatically (Hype DC, JD Sports, Rebel).
 
 ## Editing your brands
-- On the phone: tap **My brands**. Saved on that phone only.
+- On the phone: tap Settings, then **My brands**. Saved on that phone only.
 - For everyone: edit `favourites` and `similar` at the top of `data.json`.
 
 ## Keeping sales fresh

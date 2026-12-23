@@ -1,8 +1,20 @@
-# Fragrance price tracker: iPhone app
+# Price Tracker: one iPhone app
 
-An installable web app (PWA) built from the Claude artifact. No App Store needed.
+Fragrance, drinks and flight prices, brand sales and a price converter in one installable web app (PWA). No App Store needed and no build step.
 
-Files: index.html (the app), data.json (prices), manifest.webmanifest + icons (home screen icon and name), sw.js (offline support).
+| Tab | Shows | Prices come from |
+|---|---|---|
+| Today | The watched flight, the best deal, Boxing Day countdown, deals from each tab | all the files below |
+| Fragrance | Deals, all fragrances, dupes | `data.json` |
+| Drinks | Deals, all drinks, duty free | `alcohol/data.json` |
+| Flights | The watched trip, Melbourne and Auckland fares by day, cheapest trips | `travel/data.json`, `travel/routes.json` |
+| Sales | On now, coming up, offers at the fragrance stores | `sales/data.json`, `data.json` |
+| Convert | What a price costs in 12 countries with Wise and card fees | open.er-api.com, api.wise.com, with saved rates in `app/convert.js` |
+| Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
+
+Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline). When a file in `app/` changes, bump `CACHE` in `sw.js`.
+
+Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
 
 ## Install on iPhone
 1. Put this folder on any HTTPS host (GitHub Pages, Netlify Drop, Cloudflare Pages).
@@ -10,11 +22,12 @@ Files: index.html (the app), data.json (prices), manifest.webmanifest + icons (h
 3. It opens full screen with its own icon and works offline with the last prices it saw.
 
 ## Keeping prices fresh
-The daily price check writes to the artifact's database. To update the app, replace data.json on the host with a fresh export of products, retailers, listings and meta/status (same shape as the current file).
+The scheduled checks edit the four data files on `main`; the app reads them each time it opens. A price is treated as old when its store was last read more than 10 days before the newest check, and is then only used if nothing newer exists.
 
-Watchlist stars and targets set in the app are saved on the phone only.
+Stars, alerts, prices added by hand and notes are saved on the phone only.
 
 ## Other apps in this repo
-- `alcohol/`: Melbourne liquor price tracker.
-- `sales/`: Sale Radar, NZ sales with favourite brands (Coach, Diesel, Champion, adidas, Nike) ranked first.
+- `alcohol/`: drinks data and price checker. Its page forwards to the Drinks tab on GitHub Pages; the same page is still published to Claude, so keep it working.
+- `sales/`: sales data. Its page forwards to the Sales tab.
+- `travel/`: flight data, routes, shared code and the flight check. Its page forwards to the Flights tab.
 - `jobs/`: Job Radar, one search across job boards and company career pages, with an application tracker.
