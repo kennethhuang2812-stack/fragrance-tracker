@@ -98,6 +98,7 @@ form.f input{width:110px;text-align:right}
 @media (prefers-color-scheme:dark){.btn{color:#1c1c1e}}
 .btn.link{background:none;color:var(--drop);width:auto;padding:0 4px;font-weight:500}
 .tmsg{color:var(--good);font-size:13px;margin:8px 16px 0}
+.xapp{display:inline-block;padding:10px 0 0;font-size:15px;font-weight:600;color:var(--accent,inherit);text-decoration:none}
 </style></head>
 <body>
 <div id="app"><div class="wrap"><div class="hdr"><h1>Liquor</h1></div><p class="sub">Loading prices…</p></div></div>
@@ -227,7 +228,7 @@ function dutyHome(){const xs=dutyItems();if(!xs.length)return'';const D=S.duty,p
   <p class="note">${esc(D.note||'')} NZ$1 = A$${Number(num((S.meta.fx||{}).NZD)).toFixed(3)}.</p>`}
 function dutyDetail(pid){const xs=dutyItems().filter(x=>x.pid===pid);return xs.length?`<div class="label">Duty free · ${esc(S.duty.store)}</div><div class="group plain">${xs.map(dutyRow).join('')}</div>`:''}
 function home(){const ps=Object.entries(S.products).filter(([id])=>okId(id));const dr=drops(),sp=specials();visible();
-  const top=`<div class="hdr"><h1>Liquor</h1></div><p class="sub">${S.offline?'<span class="offline">Offline · </span>':''}${ps.length?esc(statusLine()):'Loading prices…'}</p>`;
+  const top=`<a class="xapp" href="../">Fragrances</a><div class="hdr"><h1>Liquor</h1></div><p class="sub">${S.offline?'<span class="offline">Offline · </span>':''}${ps.length?esc(statusLine()):'Loading prices…'}</p>`;
   if(!ps.length)return`<div class="wrap">${top}<div class="group"><div class="empty">${S.err?'Can\'t load prices. Connect to the internet and try again.':S.loaded?'Nothing tracked yet.':'Loading…'}</div></div></div>`;
   return`<div class="wrap">${top}
   ${dutyHome()}
