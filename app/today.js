@@ -8,23 +8,25 @@ function pickLead(fr){const ok=fr.filter(({d,t})=>d.ml>=30&&t.pct>=10&&d.p.img).
   return ok.find(x=>x.d.p.fav&&known(x))||ok.find(x=>x.d.p.kind!=='dupe'&&known(x))||ok[0]}
 function today(){const date=new Date().toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long'});let h=App.head('Today',App.off()||esc(date));
   if(!F.ready()&&!R.ready())return App.wrap(h+App.empty('Loading prices','This takes a moment the first time.'));
-  const fr=F.deals(),top=pickLead(fr),rest=fr.filter(x=>x!==top&&x.d.ml>=30&&x.d.p.kind!=='dupe'&&x.t.pct>0).sort((a,b)=>b.d.p.fav-a.d.p.fav||b.d.pct-a.d.pct).slice(0,12).map(x=>x.t),dr=R.deals().slice(0,12);
+  const fr=F.deals(),top=pickLead(fr),rest=fr.filter(x=>x!==top&&!x.d.p.fav&&x.d.ml>=30&&x.d.p.kind!=='dupe'&&x.t.pct>0).sort((a,b)=>b.d.pct-a.d.pct).slice(0,12).map(x=>x.t),dr=R.deals().slice(0,12);
+  /* In the order it matters: something with a date on it, what you're watching, today's best buy, then the rest. */
   h+=Y.trip();
-  if(top)h+=App.lead(top.t);
-  h+=X.band();
-  if(rest.length)h+=more('Fragrance deals','fragrance')+App.rail(rest);
+  const mine=[...F.watched(),...R.watched()].filter(t=>t.now!=null).sort((a,b)=>b.pct-a.pct);
+  if(mine.length)h+=more('Watching','saved',mine.length>3?`All ${mine.length}`:'See all')+App.board(mine.slice(0,3));
+  if(top)h+=`<div class="sech"><h2>Best buy today</h2></div>`+App.lead(top.t);
+  h+=X.band(true);const s=X.top(3);if(s.length)h+=X.rows(s);
+  if(rest.length)h+=more('More fragrance deals','fragrance')+App.rail(rest);
   if(dr.length)h+=more('Drinks deals','drinks')+App.rail(dr);
-  const s=X.top(4);if(s)h+=more('Your brands on sale','sales')+s;
   return App.wrap(h)}
 const SECS=[['watch','Watching'],['own','Owned'],['want','Want'],['tried','Tried']];let sec=SECS.some(s=>s[0]===ls('fpt-mtab'))?ls('fpt-mtab'):'watch';
-function saved(){let b;if(sec==='watch'){const f=F.watched(),d=R.watched();b=(f.length?(d.length?'<div class="sech" style="margin-top:6px"><h2>Fragrance</h2></div>':'')+App.grid(f):'')+(d.length?`<div class="sech"${f.length?'':' style="margin-top:6px"'}><h2>Drinks</h2></div>`+App.grid(d):'')||App.empty('Nothing watched yet','Tap the bookmark on any fragrance or drink to follow its price here.')}
+function saved(){let b;if(sec==='watch'){const f=F.watched(),d=R.watched();b=(f.length?(d.length?'<div class="sech" style="margin-top:6px"><h2>Fragrance</h2></div>':'')+App.board(f):'')+(d.length?`<div class="sech"${f.length?'':' style="margin-top:6px"'}><h2>Drinks</h2></div>`+App.board(d):'')||App.empty('Nothing watched yet','Tap the bookmark on any fragrance or drink to follow its price here.')}
   else b=F.collection(sec);
   return App.wrap(App.head('Saved','Kept on this phone',true)+App.seg('mt',SECS,sec)+b)}
 App.on('saved','click',e=>{const m=e.target.closest('[data-mt]');if(m){sec=m.dataset.mt;ls('fpt-mtab',sec);render();scrollTo(0,0)}});
 let q='';
-function results(){const t=q.trim();if(!t){const r=F.recent();return r.length?'<div class="sech" style="margin-top:22px"><h2>Seen lately</h2></div>'+App.grid(r):''}
+function results(){const t=q.trim();if(!t){const r=F.recent();return r.length?'<div class="sech" style="margin-top:22px"><h2>Seen lately</h2></div>'+App.board(r):''}
   const f=F.search(t),a=f.filter(x=>!x.dupe).map(x=>x.t),b=f.filter(x=>x.dupe).map(x=>x.t),d=R.search(t),s=X.search(t),y=Y.search(t),sect=(n,x,h)=>x.length?`<div class="sech" style="margin-top:28px"><h2>${n}</h2><span class="s">${x.length}</span></div>${h}`:'';
-  return sect('Fragrances',a,App.grid(a.slice(0,30)))+sect('Drinks',d,App.grid(d))+sect('Flights',y,'<div class="group">'+y.join('')+'</div>')+sect('Dupes',b,App.grid(b.slice(0,30)))+sect('Sales',s,s.join(''))||App.empty('No matches','Check the spelling, or add a fragrance yourself.','<br><a class="btn" href="#add">Add a fragrance</a>')}
+  return sect('Fragrances',a,App.board(a.slice(0,30)))+sect('Drinks',d,App.board(d))+sect('Flights',y,'<div class="group">'+y.join('')+'</div>')+sect('Dupes',b,App.board(b.slice(0,30)))+sect('Sales',s,X.rows(s))||App.empty('No matches','Check the spelling, or add a fragrance yourself.','<br><a class="btn" href="#add">Add a fragrance</a>')}
 const search=()=>`<div class="wrap">${App.navBar()}<div class="search" style="margin-top:8px">${App.IC.search}<input class="find" id="find" type="search" placeholder="Fragrances, drinks, brands, cities" aria-label="Search everything" value="${esc(q)}" autocomplete="off" enterkeyhint="search"></div><div id="res">${results()}</div></div>`;
 App.on('search','input',e=>{if(e.target.id==='find'){q=e.target.value;$('#res').innerHTML=results()}});
 addEventListener('hashchange',()=>{if(location.hash==='#search')setTimeout(()=>{const i=$('#find');if(i)i.focus({preventScroll:true})},60)});

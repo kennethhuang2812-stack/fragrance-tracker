@@ -77,41 +77,49 @@ const select=(l,id,o)=>`<label class="sf"><span>${l}</span><select id="cv-${id}"
 
 function side(k){const s=state[k],base=num(s.price)+num(s.ship),tax=base*num(s.tax)/100,q=quote(base+tax,s.c,state.home,opt()),method=choose(q,state.pay);return{s,base,tax,q,method,total:method?q[method].total:null,ok:num(s.price)>0}}
 const line=(a,b,c='')=>`<div class="ln ${c}"><span>${a}</span><span>${b}</span></div>`;
-function sideOut(r){const h=state.home,{q,s}=r;if(!r.ok)return'';if(r.total===null)return`<p class="note">Wise can't send from ${NAME[h]}. Choose Card instead.</p>`;
+/* Every cent between the shelf price and what leaves the account, in the order it's added. */
+function sideOut(r,cheap){const h=state.home,{q,s}=r;if(!r.ok)return'';if(r.total===null)return`<p class="note">Wise can't send from ${NAME[h]}. Choose Card instead.</p>`;
   const w=q.wise,same=q.same;
-  return`<div class="tot"><b>${money(r.total,h)}</b><span>${r.method==='card'?'by card':same?'by bank transfer':'with Wise'}</span></div>
-  <details><summary>See the fees</summary>${line('Price and shipping',money(r.base,s.c))}${r.tax?line('Tax added',money(r.tax,s.c)):''}${same?'':line('Before fees',money(q.needed,h))}
+  return`<details><summary><span>Costs you${same?'':r.method==='card'?' by card':' with Wise'}</span><b${cheap?' class="good"':''}>${money(r.total,h)}</b></summary>${line('Price and shipping',money(r.base,s.c))}${r.tax?line('Tax added',money(r.tax,s.c)):''}${same?'':line('At the mid-market rate',money(q.needed,h))}
   ${w&&!same?line('Wise fee',money(w.fee,h))+line('Total with Wise',money(w.total,h),'sum'):''}${same?'':line(`Card currency fee, ${pctText(num(state.cardFee))}`,money(q.card.fx,h))}${q.card.surcharge?line(`Shop surcharge, ${pctText(num(state.surcharge))}`,money(q.card.surcharge,h)):''}${line('Total by card',money(q.card.total,h),'sum')}</details>`}
+const cheaper=(a,b)=>a.ok&&b.ok&&a.total!==null&&b.total!==null&&Math.abs(a.total-b.total)>=.005*Math.min(a.total,b.total)?(a.total<b.total?'a':'b'):'';
 function verdict(a,b){const h=state.home,item=esc(state.item.trim()||'It');
-  if(!a.ok||!b.ok)return'<h2>Where is it cheaper?</h2><p>Enter the price in each country.</p>';
+  if(!a.ok||!b.ok)return`<h2>Where is it cheaper?</h2><p>Type the price in ${a.ok?NAME[b.s.c]:b.ok?NAME[a.s.c]:'each country'} below.</p>`;
   if(a.total===null||b.total===null)return'<h2>Choose Card to compare these two</h2>';
-  const d=Math.abs(a.total-b.total),lo=a.total<b.total?a:b,hi=lo===a?b:a;
-  if(d<.005*Math.min(a.total,b.total))return`<h2>About the same in both</h2><p>${item} costs ${money(a.total,h)} or ${money(b.total,h)}, fees included.</p>`;
-  return`<h2>${NAME[lo.s.c]} is cheaper by <em>${money(d,h)}</em></h2><p>${item} costs ${money(lo.total,h)} there and ${money(hi.total,h)} in ${NAME[hi.s.c]}, fees included.${lo.q.needed>hi.q.needed?' Before fees, it looked cheaper in the other country.':''}</p>`}
-function world(){const p=num(state.wPrice),from=state.wCountry;return`<div class="group">${COUNTRIES.map(([c,n])=>{const q=quote(p,from,c,opt()),w=q.wise;
-  return`<div class="row"><div class="main"><div class="t">${n}${c===state.home?' <span class="tag">You</span>':''}</div><div class="s">${q.same?'':w?`${money(w.total,c)} with Wise, `:'No Wise, '}${money(q.card.total,c)} by card</div></div><div class="end"><div class="p">${money(q.needed,c)}</div><div class="s">before fees</div></div></div>`}).join('')}</div>`}
+  const d=Math.abs(a.total-b.total),lo=a.total<b.total?a:b,hi=lo===a?b:a,top=hi.total;
+  const bar=r=>`<span class="vs${r===lo?' on':''}"><i style="width:${(r.total/top*100).toFixed(1)}%"></i><span>${NAME[r.s.c]}</span><b>${money(r.total,h)}</b></span>`;
+  if(!cheaper(a,b))return`<h2>About the same in both</h2><p>${item} costs ${money(a.total,h)} or ${money(b.total,h)}, fees included.</p>`;
+  return`<h2>Buy it in ${NAME[lo.s.c]}, save <em>${money(d,h)}</em></h2><div class="bars">${bar(lo)}${bar(hi)}</div><p>${item} with every fee included.${lo.q.needed>hi.q.needed?' Before fees, it looked cheaper in the other country.':''}</p>`}
+function world(){const p=num(state.wPrice),from=state.wCountry,all=COUNTRIES.slice().sort((x,y)=>(y[0]===state.home)-(x[0]===state.home));return`<div class="group">${all.map(([c,n])=>{const q=quote(p,from,c,opt()),w=q.wise,m=choose(q,'best');
+  return`<div class="row"><span class="cc">${c}</span><div class="main"><div class="t">${n}${c===state.home?' <span class="tag">You</span>':''}</div><div class="s">${q.same?'No conversion':`${money(q.needed,c)} before fees`}</div></div><div class="end"><div class="p">${money(q[m].total,c)}</div><div class="s">${q.same?'by card':m==='wise'?'with Wise':'by card'}</div></div></div>`}).join('')}</div>`}
 function status(){const when=ratesAt?new Date(ratesAt).toLocaleString('en-AU',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):SNAP_DATE;return live?`Exchange rates from ${esc(when)}`:`Saved exchange rates from ${esc(when)}`}
 function feeNote(){const need=[[state.home,state.a.c],[state.home,state.b.c]].filter(([x,y])=>x!==y&&SNAP_FEES[x+y]);return need.every(([x,y])=>{const l=liveFees[x+y];return l&&Date.now()-l.at<24*HOUR})?'':` Wise fees are saved ones from ${SNAP_DATE}.`}
 
 /* Typing only redraws the answers, so the keyboard stays up. */
 function draw(){const st=$('#cv-status');if(!st)return;st.innerHTML=status();$('#cv-fee').textContent=feeNote();
-  if(view==='two'){const a=side('a'),b=side('b');$('#cv-verdict').innerHTML=verdict(a,b);['a','b'].forEach((k,i)=>{const el=$(`#cv-${k}-out`),open=el.querySelector('details[open]');el.innerHTML=sideOut(i?b:a);if(open&&el.querySelector('details'))el.querySelector('details').open=true})}
+  if(view==='two'){const a=side('a'),b=side('b');$('#cv-verdict').innerHTML=verdict(a,b);const ch=cheaper(a,b);['a','b'].forEach((k,i)=>{const el=$(`#cv-${k}-out`),open=el.querySelector('details[open]');el.innerHTML=sideOut(i?b:a,ch===k);if(open&&el.querySelector('details'))el.querySelector('details').open=true})}
   else $('#cv-world').innerHTML=world();$('#cv-card').textContent=cardLine()}
-const cardLine=()=>`Paying from ${NAME[state.home]}, card fee ${pctText(num(state.cardFee))}`;
-const sideForm=k=>{const s=state[k];return`<section class="cside">${select(k==='a'?'First country':'Second country',k+'-c',countries(s.c))}<div class="sf2">${field('Price',k+'-price',s.price,'0')}${field('Shipping',k+'-ship',s.ship,'0')}</div>${field('Tax or import duty to add, %',k+'-tax',s.tax,'0')}<div id="cv-${k}-out">${sideOut(side(k))}</div></section>`};
+const cardLine=()=>`From ${NAME[state.home]}, ${pctText(num(state.cardFee))} card fee`;
+/* The two prices are the page: country on the left, a big number on the right. Shipping and tax stay tucked away until needed. */
+const pick=(id,c)=>`<label class="cpick"><span class="cc">${c}</span><span class="nm">${NAME[c]}</span>${App.CHEV}<select id="cv-${id}" aria-label="Country">${countries(c)}</select></label>`;
+const amount=(id,v,c)=>`<input class="amount" id="cv-${id}" type="number" min="0" step="any" inputmode="decimal" value="${esc(v)}" placeholder="0" aria-label="Price in ${NAME[c]}">`;
+const sideForm=k=>{const s=state[k],xs=num(s.ship)||num(s.tax),a=side('a'),b=side('b');return`<section class="card cside"><div class="crow">${pick(k+'-c',s.c)}${amount(k+'-price',s.price,s.c)}</div>
+  <div id="cv-${k}-out">${sideOut(k==='a'?a:b,cheaper(a,b)===k)}</div>
+  <details class="xtra" data-acc="cvx${k}"${xs||App.OPEN.has('cvx'+k)?' open':''}><summary>Shipping and tax</summary><div class="sf2">${field('Shipping',k+'-ship',s.ship,'0')}${field('Tax or duty, %',k+'-tax',s.tax,'0')}</div></details></section>`};
 function home(){setTimeout(wake,0);const cardForm=select('You pay from','home',countries(state.home))+select('Your card','preset',CARDS.map(([n,f],i)=>`<option value="${i}"${String(i)===state.preset?' selected':''}>${n}${n.startsWith('Wise')?'':', '+f+'%'}</option>`).join('')+`<option value="custom"${state.preset==='custom'?' selected':''}>Other card</option>`)+`<div class="sf2">${field('Card currency fee, %','cardFee',state.cardFee)}${field("Shop's card surcharge, %",'surcharge',state.surcharge)}</div>`;
   return App.wrap(App.head('Convert','<span id="cv-status">'+status()+'</span>')+App.seg('cv',[['two','Compare two'],['all','Everywhere']],view)+
-  `<details class="acc cvcard" data-acc="cvcard"${App.OPEN.has('cvcard')?' open':''}><summary><span id="cv-card">${cardLine()}</span></summary><div class="in">${cardForm}</div></details>`+
-  (view==='two'?`<div class="verdict" id="cv-verdict" aria-live="polite">${verdict(side('a'),side('b'))}</div><label class="sf"><span>Item</span><input id="cv-item" type="text" maxlength="80" value="${esc(state.item)}" placeholder="Headphones, a bag, a watch"></label>
-  ${select('Pay using','pay',[['best','Whichever costs less'],['wise','Wise or bank transfer'],['card','Card']].map(([k,n])=>`<option value="${k}"${k===state.pay?' selected':''}>${n}</option>`).join(''))}${sideForm('a')}${sideForm('b')}<p class="note">Many shops only take cards, so choose Card if that's your only option. US and Canadian shelf prices usually leave out sales tax.</p>`
-  :`<div class="sf2" style="margin-top:18px">${field('Price','wPrice',state.wPrice)}${select('Priced in','wCountry',countries(state.wCountry))}</div><div id="cv-world">${world()}</div>`)+
-  `<p class="note">These are estimates.<span id="cv-fee">${feeNote()}</span> Check <a href="https://wise.com/nz/pricing/" target="_blank" rel="noopener"><u>Wise</u></a> and your card's terms before you pay. <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener"><u>Rates By Exchange Rate API</u></a>.</p>`)}
+  
+  (view==='two'?`<div class="verdict" id="cv-verdict" aria-live="polite">${verdict(side('a'),side('b'))}</div>${sideForm('a')}${sideForm('b')}
+  ${select('Pay with','pay',[['best','Whichever costs less'],['wise','Wise or bank transfer'],['card','Card']].map(([k,n])=>`<option value="${k}"${k===state.pay?' selected':''}>${n}</option>`).join('')).replace('class="sf"','class="sf paysel"')}`
+  :`<section class="card cside"><div class="crow">${pick('wCountry',state.wCountry)}${amount('wPrice',state.wPrice,state.wCountry)}</div></section><div id="cv-world">${world()}</div>`)+
+  `<details class="acc cvcard" data-acc="cvcard"${App.OPEN.has('cvcard')?' open':''}><summary><span id="cv-card">${cardLine()}</span></summary><div class="in">${cardForm}${view==='two'?`<label class="sf"><span>Name the item</span><input id="cv-item" type="text" maxlength="80" value="${esc(state.item)}" placeholder="Headphones, a bag, a watch"></label>`:''}</div></details>`+
+  `<p class="fine">${view==='two'?"Many shops only take cards, so choose Card if that's your only option. US and Canadian shelf prices usually leave out sales tax. ":''}These are estimates.<span id="cv-fee">${feeNote()}</span> Check <a href="https://wise.com/nz/pricing/" target="_blank" rel="noopener"><u>Wise</u></a> and your card's terms before you pay. <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener"><u>Rates By Exchange Rate API</u></a>.</p>`)}
 
 App.on('convert','click',e=>{const b=e.target.closest('[data-cv]');if(b){view=b.dataset.cv;ls('rpc-view',view);render();scrollTo(0,0);queueFees()}});
 App.on('convert','input',e=>{const id=(e.target.id||'').replace(/^cv-/,'');if(id===e.target.id)return;
   if(/^[ab]-/.test(id))state[id[0]][id.slice(2)]=e.target.value;else state[id]=e.target.value;
   if(id==='preset'&&CARDS[state.preset])$('#cv-cardFee').value=state.cardFee=String(CARDS[state.preset][1]);
   if(id==='cardFee')$('#cv-preset').value=state.preset='custom';
-  set('rpc-state',state);draw();if(/home|-c$|wCountry/.test(id))queueFees()});
+  set('rpc-state',state);if(/-c$|wCountry/.test(id)){document.activeElement.blur();render()}else draw();if(/home|-c$|wCountry/.test(id))queueFees()});
 App.MODS.convert={home,about:()=>'<p class="note"><b>Convert.</b> Wise fees come from its public comparison service. Card totals start from the mid-market rate, and Visa and Mastercard set their own, which can differ a little. Card fees are from <a href="https://www.moneyhub.co.nz/best-credit-card-overseas-fees.html" target="_blank" rel="noopener"><u>MoneyHub NZ</u></a>, read December 2026.</p>'};
 })();

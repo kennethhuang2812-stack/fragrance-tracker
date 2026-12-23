@@ -19,30 +19,41 @@ function score(s,t,L){const b=(s.brands||[]).map(norm),fav=L.fav.filter(x=>b.inc
 const ranked=st=>{const t=now(),L=lists();return(D.sales||[]).map(s=>({s,r:score(s,t,L)})).filter(x=>x.r.st===st).sort((a,b)=>b.r.sc-a.r.sc)};
 const inDays=n=>n===0?'today':n===1?'tomorrow':'in '+n+' days';
 function when(s,st,t){if(st==='soon')return[`Starts ${s.approxStart?'about ':''}${fmt(s.start)}, ${inDays(days(t,s.start))}`,true];if(!s.end)return['No end date given',false];const n=days(t,s.end);return n<=3?['Ends '+inDays(n),true]:['Ends '+fmt(s.end),false]}
-const pctBox=(n,upTo=true)=>n?`<div class="pct">${upTo?'<small>up to</small>':''}${n}%</div>`:'';
-/* Titles are often just "Up to 50% off" or "Sale", which the big number already says. */
-function saleRow({s,r}){const t=now(),L=lists(),F=new Set(L.fav.map(norm)),M=new Set(L.sim.map(norm)),rk=x=>F.has(norm(x))?0:M.has(norm(x))?1:2;const[w,soon]=when(s,r.st,t),u=okUrl(s.url);
-  const br=(s.brands||[]).slice().sort((a,b)=>rk(a)-rk(b)),more=br.length-6,one=br.length===1&&norm(s.store).startsWith(norm(br[0]));
-  return`<article class="sale"><div class="r"><div class="w"><h3>${esc(s.store.replace(/ NZ$/,''))}</h3><div class="d">${esc(s.title)}. ${esc(s.discount)}</div></div>${pctBox(s.maxPct)}</div>
-  ${one?'':`<div class="br">${br.slice(0,6).map(x=>F.has(norm(x))?`<b>${esc(x)}</b>`:esc(x)).join(', ')}${more>0?` and ${more} more`:''}</div>`}
-  ${s.notes||(s.categories||[]).length?`<details><summary>Details</summary>${(s.categories||[]).length?`<p>${esc(s.categories.join(', '))}</p>`:''}${s.notes?`<p>${esc(s.notes)}</p>`:''}<p>Checked ${esc(fmt(s.checked,{day:'numeric',month:'short'}))}</p></details>`:''}
-  <div class="ft"><span${soon?' class="soon"':''}>${esc(w)}</span>${u?`<a class="go" href="${esc(u)}" target="_blank" rel="noopener">Shop</a>`:''}</div></article>`}
+/* One line per sale: who, which of your brands, how much. The rest opens in a sheet. */
+const brandsOf=s=>{const L=lists(),F=new Set(L.fav.map(norm)),M=new Set(L.sim.map(norm)),rk=x=>F.has(norm(x))?0:M.has(norm(x))?1:2,br=(s.brands||[]).slice().sort((a,b)=>rk(a)-rk(b));
+  return{br,F,one:br.length===1&&norm(s.store).startsWith(norm(br[0]))}};
+const pctBox=(n,b='')=>`<div class="end">${n?`<div class="pct"><small>up to</small>${n}%</div>`:''}${b}</div>`;
+function saleRow({s,r}){const t=now(),{br,F,one}=brandsOf(s),[w,soon]=when(s,r.st,t),more=br.length-3;
+  return`<button type="button" class="row sale" data-sale="${esc(s.id)}"><span class="main"><span class="t">${esc(s.store.replace(/ NZ$/,''))}</span><span class="s">${one?esc(s.title):br.slice(0,3).map(x=>F.has(norm(x))?`<b>${esc(x)}</b>`:esc(x)).join(', ')+(more>0?` +${more}`:'')}</span>${s.end||r.st==='soon'?`<span class="s${soon?' soon':''}">${esc(w)}</span>`:''}</span>${pctBox(s.maxPct)}${App.CHEV}</button>`}
+const rows=xs=>`<div class="group">${xs.map(saleRow).join('')}</div>`;
+let picked=null;
+App.SHEETS.sale=()=>{const s=picked,t=now(),st=status(s,t),{br,F,one}=brandsOf(s),[w,soon]=when(s,st,t),u=okUrl(s.url);
+  return`<h2>${esc(s.store.replace(/ NZ$/,''))}</h2><p class="sub">${esc(s.title)}. ${esc(s.discount)}</p>
+  <div class="facts"><div><span>When</span><b${soon?' class="soon"':''}>${esc(w)}</b></div>${one?'':`<div><span>Brands</span><b>${br.map(x=>F.has(norm(x))?esc(x):`<i>${esc(x)}</i>`).join(', ')}</b></div>`}${(s.categories||[]).length?`<div><span>What's in it</span><b><i>${esc(s.categories.join(', '))}</i></b></div>`:''}${s.notes?`<div><span>Seen in the sale</span><b><i>${esc(s.notes)}</i></b></div>`:''}</div>
+  ${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Shop at ${esc(s.store.replace(/ NZ$/,''))}</a>`:''}<button type="button" class="btn line" data-close>Close</button><p class="fine" style="text-align:center">Checked ${esc(fmt(s.checked,{day:'numeric',month:'short'}))}</p>`};
 function nextEvent(){const t=now(),e=(D.events||[]).filter(e=>e.end>=t).sort((a,b)=>a.start.localeCompare(b.start)),n=e.find(x=>x.start>t)||e[0];return n?{e:n,n:days(t,n.start)}:null}
-function band(){const x=nextEvent();if(!x||x.n>45)return'';const mine=ranked('live').filter(y=>y.r.fav).length;
-  return`<div class="day">${x.n>0?`<div class="d">${x.n}</div>`:''}<div class="t"><b>${x.n>0?`day${x.n===1?'':'s'} to ${esc(x.e.name)}`:esc(x.e.name)+' is on'}</b><span>${esc(fmt(x.e.start,{weekday:'long',day:'numeric',month:'long'}))}. ${mine?`${mine} sales with your brands have already started.`:esc(x.e.note||'')}</span></div></div>`}
-function offerRow(o){const ends=o.ends?'Ends '+App.fmtD(o.ends):'';return`<article class="sale"><div class="r"><div class="w"><h3>${esc(o.store)}</h3><div class="d">${esc(o.title)}</div></div>${pctBox(o.pct)}</div>${o.detail?`<div class="br">${esc(o.detail)}</div>`:''}
-  <div class="ft">${o.code?`<button type="button" class="code" data-code="${esc(o.code)}">${esc(o.code)}<span class="c">Copy</span></button>`:`<span>${esc(ends||o.yours)}</span>`}${o.url?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">Shop</a>`:''}</div></article>`}
+/* The next big sale on a week of days, so "3 days" is something you can see. */
+function band(link){const x=nextEvent();if(!x||x.n>45)return'';const t=now(),mine=ranked('live').filter(y=>y.r.fav).length,evs=(D.events||[]).filter(e=>e.end>=t&&!/christmas/i.test(e.name));
+  const add=(d,n)=>new Date(Date.parse(d)+n*864e5).toISOString().slice(0,10),start=x.n>6?add(x.e.start,-6):t;
+  const strip=Array.from({length:7},(_,i)=>{const d=add(start,i),on=evs.find(e=>d>=e.start&&d<=e.end);return`<span class="${d===t?'now ':''}${on?d===x.e.start||(x.n===0&&d===t)?'big':'on':''}"><small>${fmt(d,{weekday:'narrow'})}</small><b>${+d.slice(8)}</b></span>`}).join('');
+  const tag=link?'button type="button" data-go="sales"':'section';
+  return`<${tag} class="card event"><span class="h">${x.n>0?`${esc(x.e.name)} ${x.n===1?'is tomorrow':`in ${x.n} days`}`:esc(x.e.name)+' is on'}</span><span class="d">${mine?`${mine} sales with your brands have already started.`:esc(x.e.note||fmt(x.e.start,{weekday:'long',day:'numeric',month:'long'}))}</span><span class="strip" aria-hidden="true">${strip}</span></${link?'button':'section'}>`}
+function offerRow(o){return`<div class="row offer"><div class="main"><div class="t">${esc(o.store)}</div><div class="s">${esc(o.detail||o.title)}</div><div class="s">${esc([o.ends?'Ends '+App.fmtD(o.ends):'',o.yours].filter(Boolean).join('. '))}</div><div class="do">${o.url?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">Shop</a>`:''}${o.code?`<button type="button" class="code" data-code="${esc(o.code)}">${esc(o.code)}<span class="c">Copy</span></button>`:''}</div></div>${pctBox(o.pct)}</div>`}
 function calendar(){const t=now();return`<div class="sech"><h2>Sale dates to wait for</h2></div><div class="group">${(D.events||[]).filter(e=>e.end>=t).map(e=>{const n=days(t,e.start);return`<div class="row"><div class="main"><div class="t">${esc(e.name)}</div><div class="s">${e.approx?'About ':''}${esc(e.start!==e.end?fmt(e.start)+' to '+fmt(e.end):fmt(e.start,{weekday:'long',day:'numeric',month:'long'}))}</div></div><div class="end s">${n>0?n+' days':'On now'}</div></div>`}).join('')}</div>`}
+/* Yours first under their own heading; everything else after. */
+function groups(xs){const a=xs.filter(x=>x.r.fav),b=xs.filter(x=>!x.r.fav);if(!a.length||!b.length||sec!=='live')return rows(xs);
+  return`<div class="sech"><h2>With your brands</h2><span class="s">${a.length}</span></div>${rows(a)}<div class="sech"><h2>Everything else</h2><span class="s">${b.length}</span></div>${rows(b)}`}
 function home(){let body;
-  if(sec==='frag'){const o=App.MODS.fragrance.offers();body=o.length?o.map(offerRow).join(''):App.empty('No offers right now','Nothing on at the fragrance stores you track.')}
+  if(sec==='frag'){const o=App.MODS.fragrance.offers();body=o.length?`<div class="group">${o.map(offerRow).join('')}</div>`:App.empty('No offers right now','Nothing on at the fragrance stores you track.')}
   else if(!loaded)body=App.empty('Loading sales','One moment.');
   else{let xs=ranked(sec);const all=xs.length;if(sec==='live'){if(filt==='mine')xs=xs.filter(x=>x.r.fav||x.r.sim);if(filt==='gym')xs=xs.filter(x=>x.s.gym)}
-    body=band()+(sec==='live'?App.chips('sf',[['all','All '+all],['mine','My brands'],['gym','Gym gear']],filt):'')+(xs.length?xs.map(saleRow).join(''):App.empty(sec==='soon'?'Nothing announced yet':'No sales here',sec==='soon'?'New sales show up here once a store gives a start date.':'Try All, or change your brands in Settings.'));
+    body=band()+(sec==='live'?App.chips('sf',[['all','All '+all],['mine','My brands'],['gym','Gym gear']],filt):'')+(xs.length?groups(xs):App.empty(sec==='soon'?'Nothing announced yet':'No sales here',sec==='soon'?'New sales show up here once a store gives a start date.':'Try All, or change your brands in Settings.'));
     if(sec==='soon')body+=calendar();
     if(sec==='live'&&filt==='gym'&&(D.gymTips||[]).length)body+=`<div class="sech"><h2>Tees that stay down on pull-ups</h2></div>${D.gymTips.map(x=>`<p class="note">${esc(x)}</p>`).join('')}`;
     const ac=(D.alsoCheck||[]).filter(a=>okUrl(a.url));if(sec==='live'&&filt!=='gym'&&ac.length)body+=App.acc('also','Stores to check yourself',`<p class="note" style="margin:0 0 8px">Their sites can't be read automatically.</p><div class="group">${ac.map(a=>`<a class="row" href="${esc(a.url)}" target="_blank" rel="noopener"><div class="main"><div class="t">${esc(a.store)}</div><div class="s">${esc(a.brands.join(', '))}</div></div>${App.CHEV}</a>`).join('')}</div>`)}
   return App.wrap(App.head('Sales',App.off()||(D.updated?'Checked '+esc(fmt(D.updated,{day:'numeric',month:'short'})):''))+App.seg('ss',SECS,sec)+body)}
 
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sale]');if(!b)return;picked=(D.sales||[]).find(s=>s.id===b.dataset.sale);if(picked)App.sheet('sale')});
 App.on('sales','click',e=>{let b=e.target.closest('[data-ss]');if(b){sec=b.dataset.ss;ls('sr-sec',sec);render();scrollTo(0,0);return}
   b=e.target.closest('[data-sf]');if(b){filt=b.dataset.sf;ls('sr-only',filt==='mine'?'1':'0');ls('sr-gym',filt==='gym'?'1':'0');render()}});
 App.SHEETS.brands=()=>{const L=lists();return`<h2>My brands</h2><p class="note" style="margin:0 0 16px">One per line. Favourites come first in Sales, then the ones you also like. Saved on this phone.</p>
@@ -52,7 +63,7 @@ document.addEventListener('click',e=>{const s=e.target.closest('#b-save'),r=e.ta
   if(s){ls('sr-fav',JSON.stringify(p($('#b-fav').value)));ls('sr-sim',JSON.stringify(p($('#b-sim').value)))}else{ls('sr-fav','[]');ls('sr-sim','[]')}
   $('dialog.sheet').close();render();App.toast(s?'Brands saved':'Brands reset')});
 App.source('sales/data.json',null,d=>{if(d&&Array.isArray(d.sales)){D=d;loaded=true}});
-App.MODS.sales={home,ready:()=>loaded,band,top:n=>ranked('live').filter(x=>x.r.fav||x.r.sim).slice(0,n).map(saleRow).join(''),checked:()=>D.updated,
+App.MODS.sales={home,ready:()=>loaded,band,top:n=>ranked('live').filter(x=>x.r.fav||x.r.sim).slice(0,n),rows,checked:()=>D.updated,
   about:()=>'<p class="note"><b>Sales.</b> Stores in New Zealand, or that ship there. Yours come first, then the biggest discounts. Dates are New Zealand time.</p>',
-  search(q){const f=norm(q);return f?ranked('live').concat(ranked('soon')).filter(({s})=>norm(s.store+s.brands.join('')+(s.categories||[]).join('')).includes(f)).map(saleRow):[]}};
+  search(q){const f=norm(q);return f?ranked('live').concat(ranked('soon')).filter(({s})=>norm(s.store+s.brands.join('')+(s.categories||[]).join('')).includes(f)):[]}};
 })();

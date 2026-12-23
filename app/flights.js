@@ -30,18 +30,26 @@ const trips=()=>(R.watches||[]).filter(w=>w.date>=today()).map(w=>({w,rec:(D.wat
 const leftText=n=>n===0?'Today':n===1?'Tomorrow':`In ${n} days`;
 function change(rec){const h=(rec.hist||[]).filter(x=>x.low!=null);if(rec.status!=='ok'||h.length<2)return'';const[p,q]=h.slice(-2),d=q.low-p.low;
   return d===0?`Same price as ${day(p.d)}`:`${d<0?'Down':'Up'} ${money0(Math.abs(d))} since ${day(p.d)}`}
+const old=rec=>!!(rec&&rec.checked)&&age(rec.lastGood||rec.checked)>2;
 function pass({w,rec,left},link){const o=rec&&rec.status!=='none'&&(rec.options||[])[0],tag=link?'button type="button" data-go="flights"':'div';
   return`<${tag} class="pass"><span class="k"><b>${esc(w.label)}</b><span>${leftText(left)}</span></span>
-  <span class="legs"><span><b>${esc(w.from)}</b>${esc(label(w.from))}</span>${App.PLANE}<span><b>${esc(w.to)}</b>${esc(label(w.to))}</span></span>
-  <span class="ft"><span>${esc(day(w.date))}<br>Land by ${esc(day(w.arriveBy))}</span><span class="amt">${o?money0(o.price):'No price'}<small>${rec&&rec.checked?'checked '+ago(rec.lastGood||rec.checked):'not checked yet'}</small></span></span></${link?'button':'div'}>`}
+  <span class="legs"><span><b>${esc(w.from)}</b>${esc(label(w.from))}</span><span class="path"><i></i>${App.PLANE}<i></i></span><span><b>${esc(w.to)}</b>${esc(label(w.to))}</span></span>
+  <span class="ft"><span>${esc(day(w.date))}<br>Land by ${esc(day(w.arriveBy))}</span><span class="amt">${o?money0(o.price):'No price'}<small${old(rec)?' class="old"':''}>${rec&&rec.checked?'checked '+ago(rec.lastGood||rec.checked):'not checked yet'}</small></span></span></${link?'button':'div'}>`}
+/* The trade the list is really about: what the shorter non-stop flight costs on top of the cheapest one. */
+function trade(os){const c=os[0],n=os.find(o=>o.stops===0);if(!c||!n||n===c||!c.mins||!n.mins||c.mins-n.mins<45)return'';
+  return`<section class="card trade"><h2>${n.price>c.price?`Fly non-stop for ${money0(n.price-c.price)} more`:'Non-stop costs no more'}</h2><p>${esc(n.airlines)} gets there ${esc(hm(c.mins-n.mins))} sooner than the cheapest flight.</p></section>`}
+/* One line per flight, like a departures board. The bar is the length of the journey. */
+function board(os){const long=Math.max(...os.map(o=>o.mins||0)),low=Math.min(...os.map(o=>o.price));
+  return`<div class="group fl">${os.map(o=>`<div class="row"><div class="main"><div class="t">${esc(o.dep)} <span class="ar">to</span> ${esc(o.arr)}${o.arrDate>o.depDate?`<sup>${esc(day(o.arrDate).slice(0,3))}</sup>`:''}</div><div class="s">${esc(o.airlines)}${o.nums&&o.nums.length?' '+esc(o.nums.join(' + ')):''}, ${esc(short(o.fromAirport))}</div>${o.mins?`<div class="dur"><i class="${o.stops?'stop':'non'}" style="width:${Math.round(o.mins/long*100)}%"></i></div>`:''}<div class="s">${esc(via(o))}${o.mins?', '+hm(o.mins):''}</div></div><div class="end"><div class="p">${money0(o.price)}</div>${o===os[0]&&o.price===low?'<div class="best">Cheapest</div>':''}</div></div>`).join('')}</div>`}
 function trip(t){const{w,rec}=t;let h=pass(t);
   if(rec){if(rec.status==='error')h+=`<p class="note off">The last check didn't work: ${esc(rec.reason)}.</p>`;
     else if(rec.status==='none')h+=`<p class="note off">The last check found no flight landing by ${esc(day(w.arriveBy))}.</p>`;
-    if(rec.checked&&age(rec.lastGood||rec.checked)>2)h+=`<p class="note off">These prices are from ${esc(day((rec.lastGood||rec.checked).slice(0,10)))}, so check before you book.</p>`;
-    if(rec.status!=='none')h+=`<div class="group" style="margin-top:14px">${(rec.options||[]).slice(0,5).map(o=>`<div class="row"><div class="main"><div class="t">${esc(o.airlines)}${o.nums&&o.nums.length?' '+esc(o.nums.join(' + ')):''}</div><div class="s">${esc(o.dep)} to ${esc(o.arr)} ${esc(day(o.arrDate))}<br>${esc(via(o))}${o.mins?', '+hm(o.mins):''}, from ${esc(short(o.fromAirport))}</div></div><div class="end p">${money0(o.price)}</div></div>`).join('')}</div>`;
+}
+  h+=out(L.googleUrl(place(w.from).q,place(w.to).q,w.date),'Check today\'s price');
+  if(rec){const os=(rec.options||[]).slice(0,5);if(rec.status!=='none'&&os.length)h+=trade(os)+board(os);
     const c=change(rec),lows=(rec.hist||[]).filter(x=>x.low!=null).sort((a,b)=>a.low-b.low);
-    h+=`<p class="note">${[c,lows.length>1?`Lowest seen ${money0(lows[0].low)} on ${day(lows[0].d)}`:'','No budget airlines, up to 1 stop'].filter(Boolean).map(esc).join('. ')}.</p>`}
-  return h+out(L.googleUrl(place(w.from).q,place(w.to).q,w.date),'Search on Google Flights')}
+    h+=`<p class="fine">${[c,lows.length>1?`Lowest seen ${money0(lows[0].low)} on ${day(lows[0].d)}`:'','No budget airlines, up to 1 stop'].filter(Boolean).map(esc).join('. ')}.</p>`}
+  return h}
 
 /* ---------- one route ---------- */
 function calendar(dir){const D1=days(dir),t=epoch(today()),last=Object.keys(D1).filter(d=>epoch(d)>t).sort().pop();if(!last)return App.empty('No prices yet','Nothing has been found this way.');
@@ -52,15 +60,15 @@ function calendar(dir){const D1=days(dir),t=epoch(today()),last=Object.keys(D1).
   const cells=['M','T','W','T','F','S','S'].map(w=>`<span class="wd" aria-hidden="true">${w}</span>`);for(let i=(new Date(epoch(dates[0])*864e5).getUTCDay()+6)%7;i>0;i--)cells.push('<span></span>');
   for(const d of dates){const x=D1[d],f=L.shown(x),dn=+d.slice(8,10),n=dn===1||d===dates[0]?`${dn} ${day(d).slice(-3)}`:dn;
     if(!f){const why=x?'no flight on a full-service airline':'no price yet';cells.push(`<span class="cell none" role="img" aria-label="${esc(day(d))}: ${why}"><i>${n}</i><b>–</b></span>`);continue}
-    const r=rank(f.price);cells.push(`<button type="button" class="cell${r<.2?' lo':r>=.8?' hi':''}${epoch(newest)-epoch(x.checked)>2?' stale':''}" data-dir="${esc(dir)}" data-date="${esc(d)}" aria-label="${esc(day(d))}: ${money0(f.price)} on ${esc(f.airlines)}, checked ${esc(ago(x.checked))}"><i>${n}</i><b>${money0(f.price)}</b></button>`)}
-  return`<div class="cal">${cells.join('')}</div><p class="note">Red days are the cheapest. Tap a day for its flights.</p>`}
+    const r=rank(f.price);cells.push(`<button type="button" class="cell${f.price===prices[0]?' lo':r<.34?' q1':r>=.75?' hi':' q2'}${epoch(newest)-epoch(x.checked)>2?' stale':''}" data-dir="${esc(dir)}" data-date="${esc(d)}" aria-label="${esc(day(d))}: ${money0(f.price)} on ${esc(f.airlines)}, checked ${esc(ago(x.checked))}"><i>${n}</i><b>${money0(f.price)}</b></button>`)}
+  return`<div class="card calc"><div class="cal">${cells.join('')}</div><p class="fine">The greener the day, the cheaper. Tap one for its flights.</p></div>`}
 function tripsList(a,b){const list=pairs(a,b,5),opts=sel=>Array.from({length:56},(_,i)=>i+1).map(n=>`<option value="${n}"${n===sel?' selected':''}>${n}</option>`).join('');
   return`<div class="sech"><h2>Cheapest trips</h2><span class="nights"><select id="nmin" aria-label="Fewest nights">${opts(nights.min)}</select> to <select id="nmax" aria-label="Most nights">${opts(nights.max)}</select> nights</span></div>
   <div class="group pairs">${list.map(p=>`<a class="row" href="${esc(L.googleUrl(p.outFlight.fromQ||place(a).q,p.outFlight.toQ||place(b).q,p.out,p.back))}" target="_blank" rel="noopener"><div class="main"><div class="t">${esc(day(p.out))} to ${esc(day(p.back))}</div><div class="s">${p.nights} night${p.nights===1?'':'s'}, ${esc(p.rt?p.rt.airlines+' return ticket':first(p.outFlight.airlines)===first(p.backFlight.airlines)?first(p.outFlight.airlines):`${first(p.outFlight.airlines)} out, ${first(p.backFlight.airlines)} back`)}</div></div><div class="end p">${money0(p.price)}</div>${CHEV}</a>`).join('')||'<p class="note">No trips of that length yet. Try a wider range.</p>'}</div>`}
 function route(a,b){const k=`${a}-${b}`,i=way[k]||0,dir=i?`${b}-${a}`:k,p=pairs(a,b,1)[0],l=low(dir);
-  return`${p?`<div class="fare"><p>${esc(label(a))} and back from</p><div class="big">${money0(p.price)}</div><p>${esc(day(p.out))} to ${esc(day(p.back))}, ${p.nights} night${p.nights===1?'':'s'}</p></div>`:''}
+  return`${p?`<div class="fare"><div class="big">${money0(p.price)}</div><p>${esc(label(a))} and back, ${esc(day(p.out))} to ${esc(day(p.back))}, ${p.nights} night${p.nights===1?'':'s'}</p></div>`:''}
   ${App.seg('way',[[0,`To ${label(b)}`],[1,`To ${label(a)}`]],i).replace('class="seg"',`class="seg" data-route="${esc(k)}"`)}
-  ${l?`<p class="note" style="margin:0 0 12px">Cheapest one way is <b>${money0(l.f.price)}</b> on ${esc(day(l.d))} with ${esc(first(l.f.airlines))}.</p>`:''}${calendar(dir)}${tripsList(a,b)}`}
+  ${l?`<p class="note" style="margin:0 2px 12px">Cheapest one way is <b>${money0(l.f.price)}</b> on ${esc(day(l.d))} with ${esc(first(l.f.airlines))}.</p>`:''}${calendar(dir)}${tripsList(a,b)}`}
 function sales(){const t=today(),best={};for(const s of((D.sales||{}).items||[])){if(s.ends&&s.ends<t||!okUrl(s.url))continue;const k=s.airline+(s.dir||s.title);if(!best[k]||s.price<best[k].price)best[k]=s}
   const xs=Object.values(best);return xs.length?`<div class="sech"><h2>Airline sales</h2></div><div class="group airsales">${xs.map(s=>`<a class="row" href="${esc(s.url)}" target="_blank" rel="noopener"><div class="main"><div class="t">${s.dir?s.dir.split('-').map(c=>esc(label(c))).join(' to '):esc(s.title)}</div><div class="s">${esc(s.airline)}${s.fare?', '+esc(s.fare)+' fare':''}${s.ends?', ends '+esc(day(s.ends)):''}</div></div>${s.price?`<div class="end p">${money0(s.price)}</div>`:''}${CHEV}</a>`).join('')}</div>`:''}
 const routeRow=p=>{const a=low(`${p.a}-${p.b}`),b=low(`${p.b}-${p.a}`);return`<a class="row" href="#f/${esc(p.a)}-${esc(p.b)}"><div class="main"><div class="t">${esc(label(p.a))} and ${esc(label(p.b))}</div><div class="s">${[a&&money0(a.f.price)+' out',b&&money0(b.f.price)+' back'].filter(Boolean).join(', ')}, checked ${esc(ago([a,b].filter(Boolean).map(x=>x.checked).sort()[0]))}</div></div>${CHEV}</a>`};
@@ -71,7 +79,7 @@ const waiting=()=>failed?App.empty("Couldn't load flights",'Check your connectio
 function home(){if(!ready())return App.wrap(App.head('Flights',App.off())+waiting());const[a,b]=R.main,more=priced();
   return App.wrap(App.head('Flights',status())+trips().map(trip).join('')+`<div class="sech"><h2>${esc(label(a))} and ${esc(label(b))}</h2></div>`+route(a,b)+sales()+(more.length?`<div class="sech"><h2>Other routes</h2></div><div class="group others">${more.map(routeRow).join('')}</div>`:''))}
 function item(id){const[a,b]=id.split('-');if(!ready())return`<div class="wrap">${App.navBar()}${waiting()}</div>`;
-  return`<div class="wrap">${App.navBar()}<div class="hdr" style="padding-top:12px"><h1>${esc(label(a))} and ${esc(label(b))}</h1></div>${route(a,b)}</div>`}
+  return`<div class="wrap">${App.navBar()}<div class="hdr"><h1>${esc(label(a))} and ${esc(label(b))}</h1></div>${route(a,b)}</div>`}
 
 /* ---------- one day's flights ---------- */
 function option(f){return f?`<div class="row"><div class="main"><div class="t">${esc(f.airlines)}</div><div class="s">${esc(f.dep)} to ${esc(f.arr)}${f.arrDate>f.depDate?' the next day':''}, ${esc(hm(f.mins))}<br>${esc(via(f))}${f.fromAirport&&f.toAirport?`. ${esc(short(f.fromAirport))} to ${esc(short(f.toAirport))}`:''}${f.operated?`<br>Flown by ${esc(f.operated)}`:''}${/Air New Zealand/.test(f.airlines)?'<br>May not include a checked bag':''}</div></div><div class="end p">${money0(f.price)}</div></div>`:''}
