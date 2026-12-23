@@ -1,4 +1,4 @@
-# Magpie: one iPhone app for prices
+# Dip: one iPhone app for prices
 
 Fragrance, drinks and flight prices, brand sales and a price converter in one installable web app (PWA). No App Store needed and no build step.
 
