@@ -12,6 +12,8 @@ photo isn't on plain white it also writes imgBg (its edge colour, hex), so the a
 whole tile with the photo instead of showing a tinted box inside a white tile.
 Products that already have img are left alone unless --all is given.
 
+Works on alcohol/data.json too (the drinks).
+
     python3 tools/images.py data.json [--all] [--only pid,pid] [--dry] [--bg]
 """
 import json, re, sys, html, time, threading, urllib.request, urllib.parse, urllib.robotparser
@@ -23,6 +25,7 @@ UA = "Mozilla/5.0 (compatible; Claude-User; personal price tracker)"  # honest: 
 PREF = ["mecca", "meccanz", "pcc", "myer", "dj", "adore", "akldf", "dfmel", "harveynorman", "hnnz",
         "cw", "healthylife", "twc", "ozhb", "myperfumeshop", "europa", "noah", "cosmeticsonline",
         "strawberrynet", "fnau", "feelingsexy", "bigw", "kmart", "armani", "burberry"]
+DRINKS = ["whiskymorenz", "ourcellar", "bottlestop", "boccaccio", "liquorloot", "dfmel", "thirstynz", "blackbullnz", "bhs", "purvis"]
 HOUSES = ["bujairami", "palermo", "altfrag", "aerre"]
 
 _robots, _rlock = {}, threading.Lock()
@@ -135,7 +138,8 @@ def edge_colour(src):
         import io
         from PIL import Image
         _, _, body = get(src, accept="image/avif,image/webp,image/*")
-        im = Image.open(io.BytesIO(body)).convert("RGB")
+        im = Image.open(io.BytesIO(body)).convert("RGBA")
+        im = Image.alpha_composite(Image.new("RGBA", im.size, "white"), im).convert("RGB")  # cut-outs sit on white
         im.thumbnail((120, 120))
         w, h = im.size
         px = [im.getpixel((x, y)) for x in range(w) for y in (0, 1, h - 2, h - 1)] + \
@@ -152,8 +156,12 @@ def candidates(pid, p, listings, retailers):
     ls = [l for l in listings if l.get("pid") == pid and str(l.get("url", "")).startswith("http")
           and not retailers.get(l.get("rid"), {}).get("hand")
           and urllib.parse.urlsplit(l["url"]).path.strip("/")]  # skip bare home pages
-    order = HOUSES + PREF if p.get("kind") == "dupe" else PREF + HOUSES
-    rank = lambda l: (order.index(l["rid"]) if l["rid"] in order else 99, abs((l.get("ml") or 0) - (p.get("mainMl") or 0)))
+    if p.get("main"):  # a drink (alcohol/data.json): the photo of its usual bottle or pack first
+        ls = [l for l in ls if l["rid"] != "legends"]  # its share image is a promo card, not a bottle
+        rank = lambda l: (l.get("size") != p["main"], DRINKS.index(l["rid"]) if l["rid"] in DRINKS else 99)
+    else:
+        order = HOUSES + PREF if p.get("kind") == "dupe" else PREF + HOUSES
+        rank = lambda l: (order.index(l["rid"]) if l["rid"] in order else 99, abs((l.get("ml") or 0) - (p.get("mainMl") or 0)))
     seen, out = set(), []
     for l in sorted(ls, key=rank):
         if l["url"] not in seen:
@@ -209,7 +217,7 @@ def main():
                 found += 1
                 d["products"][pid]["img"] = src
                 d["products"][pid]["imgFrom"] = rid
-                if bg:
+                if bg and not d["products"][pid].get("main"):  # drinks are cut-outs that touch the edge, so no tint
                     d["products"][pid]["imgBg"] = bg
                 else:
                     d["products"][pid].pop("imgBg", None)

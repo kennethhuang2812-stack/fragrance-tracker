@@ -4,9 +4,7 @@ Same idea as the fragrance tracker, for drinks bought in Melbourne. An installab
 
 Files: index.html (the app), data.json (prices), manifest.webmanifest + icons, sw.js (offline support), tools/ (the price checker).
 
-## Install on iPhone
-1. Once this folder is on GitHub Pages, open `<pages-url>/alcohol/` in Safari.
-2. Tap Share, then Add to Home Screen. It opens full screen as "Liquor" and works offline with the last prices it saw.
+On the phone this is now the **Drinks** tab of the main app (`../app/drinks.js`), and this folder's page forwards there on GitHub Pages. The page is still what gets published to Claude.
 
 ## Where prices come from
 | Store | How | Notes |
