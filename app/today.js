@@ -9,12 +9,12 @@ function pickLead(fr){const ok=fr.filter(({d,t})=>d.ml>=30&&t.pct>=10&&d.p.img).
 function today(){const date=new Date().toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long'});let h=App.head('Today',App.off()||esc(date));
   if(!F.ready()&&!R.ready())return App.wrap(h+App.empty('Loading prices','This takes a moment the first time.'));
   const fr=F.deals(),top=pickLead(fr),rest=fr.filter(x=>x!==top&&!x.d.p.fav&&x.d.ml>=30&&x.d.p.kind!=='dupe'&&x.t.pct>0).sort((a,b)=>b.d.pct-a.d.pct).slice(0,12).map(x=>x.t),dr=R.deals().slice(0,12);
-  /* In the order it matters: something with a date on it, what you're watching, today's best buy, then the rest. */
+  /* Ken's order: flights, then the big sales, then everything else. */
   h+=Y.trip();
+  h+=X.band(true);const s=X.top(3);if(s.length)h+=X.rows(s);
   const mine=[...F.watched(),...R.watched()].filter(t=>t.now!=null).sort((a,b)=>b.pct-a.pct);
   if(mine.length)h+=more('Watching','saved',mine.length>3?`All ${mine.length}`:'See all')+App.board(mine.slice(0,3));
   if(top)h+=`<div class="sech"><h2>Best buy today</h2></div>`+App.lead(top.t);
-  h+=X.band(true);const s=X.top(3);if(s.length)h+=X.rows(s);
   if(rest.length)h+=more('More fragrance deals','fragrance')+App.rail(rest);
   if(dr.length)h+=more('Drinks deals','drinks')+App.rail(dr);
   return App.wrap(h)}
