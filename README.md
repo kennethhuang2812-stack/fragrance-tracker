@@ -4,7 +4,7 @@ Fragrance, drinks and flight prices, brand sales and a price converter in one in
 
 | Tab | Shows | Prices come from |
 |---|---|---|
-| Today | The watched flight, the best deal, Boxing Day countdown, deals from each tab | all the files below |
+| Today | The watched flight, what you're watching, the best buy, the next big sale, deals from each tab | all the files below |
 | Fragrance | Deals, all fragrances, dupes | `data.json` |
 | Drinks | Deals, all drinks, duty free | `alcohol/data.json` |
 | Flights | The watched trip, Melbourne and Auckland fares by day, cheapest trips | `travel/data.json`, `travel/routes.json` |
@@ -13,6 +13,8 @@ Fragrance, drinks and flight prices, brand sales and a price converter in one in
 | Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
 
 Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/move.js` (copies saved things to another icon), `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
+
+Design rules, and where each one comes from: `docs/design.md`.
 
 Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
 

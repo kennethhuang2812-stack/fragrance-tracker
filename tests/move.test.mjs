@@ -118,7 +118,7 @@ test('every setting the app saves is either copied or left out on purpose', asyn
   const { readdir } = await import('node:fs/promises');
   const src = (await Promise.all((await readdir(ROOT + 'app')).filter(f => f.endsWith('.js') && f !== 'move.js').map(f => readFile(ROOT + 'app/' + f, 'utf8')))).join('\n');
   const move = await readFile(ROOT + 'app/move.js', 'utf8');
-  const skip = /^(app-tab|(fpt|lpt)-(data|sec|tab|dtab|mtab|dkind|dsort|msort|sort|sort-.*)|sr-sec|rpc-(rates|fees))$/; // which tab or order was open, and prices that reload
+  const skip = /^(app-tab|(fpt|lpt)-(data|sec|tab|dtab|mtab|dkind|dcat|dsort|msort|sort|sort-.*)|sr-sec|rpc-(rates|fees))$/; // which tab or order was open, and prices that reload
   const keys = [...new Set([...src.matchAll(/(?:ls\$?|jget|set)\(['"]((?:app|fpt|lpt|sr|rpc|tvl)-[a-z-]+)['"]/g)].map(m => m[1]))];
   assert.ok(keys.length > 20);
   assert.deepEqual(keys.filter(k => !skip.test(k) && !move.includes(`'${k}'`)), []);
