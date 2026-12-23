@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Price Tracker",
-  "short_name": "Prices",
+  "name": "Magpie",
+  "short_name": "Magpie",
   "description": "Fragrance, drinks and flight prices, brand sales and a price converter in one app.",
   "start_url": "./",
   "scope": "./",
@@ -10,6 +10,6 @@
   "theme_color": "#ffffff",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }

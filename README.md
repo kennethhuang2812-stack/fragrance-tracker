@@ -1,4 +1,4 @@
-# Price Tracker: one iPhone app
+# Magpie: one iPhone app for prices
 
 Fragrance, drinks and flight prices, brand sales and a price converter in one installable web app (PWA). No App Store needed and no build step.
 
@@ -12,7 +12,7 @@ Fragrance, drinks and flight prices, brand sales and a price converter in one in
 | Convert | What a price costs in 12 countries with Wise and card fees | open.er-api.com, api.wise.com, with saved rates in `app/convert.js` |
 | Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
 
-Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline). When a file in `app/` changes, bump `CACHE` in `sw.js`.
+Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
 
 Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
 
