@@ -148,11 +148,12 @@ const SHEETS={settings:()=>`<h2>Settings</h2>
   <div class="row set"><div class="main"><div class="t">Stores</div></div><select id="reg" aria-label="Which stores">${REG.map(([k,n])=>`<option value="${k}"${P.region===k?' selected':''}>${n}</option>`).join('')}</select></div>
   <div class="row set"><div class="main"><div class="t">Fragrance prices</div><div class="s">With or without delivery</div></div>${modePick()}</div>
   <button type="button" class="row" data-sheet="brands" style="width:100%;border-width:.5px 0 0;background:none;text-align:left"><span class="main"><span class="t">My brands</span><br><span class="s">Ranked first in Sales</span></span>${CHEV}</button>
+  <button type="button" class="row" data-sheet="move" style="width:100%;border-width:.5px 0 0;background:none;text-align:left"><span class="main"><span class="t">Move saved things</span><br><span class="s">Copy them to a new Home Screen icon</span></span>${CHEV}</button>
   ${acc('how','How prices work',Object.values(MODS).map(m=>m.about?m.about():'').join(''))}
   <button type="button" class="btn" data-close style="margin-top:22px">Done</button>`};
 const modePick=()=>`<div class="pick" role="group" aria-label="Fragrance price shown"><button type="button" data-mode="del" aria-pressed="${P.mode==='del'}">Delivered</button><button type="button" data-mode="list" aria-pressed="${P.mode==='list'}">Listed</button></div>`;
 function sheet(k){let d=$('dialog.sheet');if(!d){d=document.createElement('dialog');d.className='sheet';document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
-  d.setAttribute('aria-label',{brands:'My brands',flight:'Flights that day'}[k]||'Settings');d.innerHTML='<div class="grab"></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
+  d.setAttribute('aria-label',{brands:'My brands',move:'Move saved things',flight:'Flights that day'}[k]||'Settings');d.innerHTML='<div class="grab"></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
 
 document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;if(q('[data-more]')){ALL=true;render();return}
   if(q('.seg button,.tabs button,.tabbar button'))ALL=false;

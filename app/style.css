@@ -191,6 +191,7 @@ dialog.sheet{border:0;padding:10px var(--gut) calc(24px + env(safe-area-inset-bo
 dialog.sheet[open]{animation:up .32s cubic-bezier(.2,.8,.2,1)}dialog.sheet::backdrop{background:#0000006b;animation:fade .2s}
 @keyframes up{from{transform:translateY(100%)}}
 .sheet .grab{width:36px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 14px}
+.sf[hidden]{display:none}
 .sheet h2{margin-bottom:10px}.sheet textarea{width:100%;height:132px;border:0;border-radius:10px;background:var(--fill);padding:12px;font-size:16px;line-height:1.5}
 .set{flex-wrap:wrap}.set select{max-width:210px}
 #toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:50;transform:translate(-50%,16px);opacity:0;pointer-events:none;display:flex;align-items:center;gap:16px;max-width:calc(100% - 32px);background:#111;color:#fff;font-size:15px;border-radius:999px;padding:13px 20px;box-shadow:0 10px 30px #0000003d;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
