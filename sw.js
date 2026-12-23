@@ -1,6 +1,6 @@
 // Offline support. The page and price data always come fresh from the network
 // (skipping the browser's HTTP cache); the saved copy is only used when offline.
-const CACHE = 'fpt-v31';
+const CACHE = 'fpt-v32';
 const DATA = 'mega-data'; // the app keeps the last prices here for offline use
 const SHELL = ['./', 'index.html', 'app/style.css', 'app/core.js', 'app/fragrance.js', 'app/drinks.js', 'app/flights.js', 'app/sales.js', 'app/convert.js', 'app/move.js', 'app/today.js',
   'travel/lib/flights.js', 'travel/lib/pairs.js', 'travel/lib/links.js', 'travel/routes.json',

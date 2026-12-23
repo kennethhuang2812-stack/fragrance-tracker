@@ -4,7 +4,7 @@ Fragrance, drinks and flight prices, brand sales and a price converter in one in
 
 | Tab | Shows | Prices come from |
 |---|---|---|
-| Today | The watched flight, what you're watching, the best buy, the next big sale, deals from each tab | all the files below |
+| Today | The watched flight, the big sales, what you're watching, the best buy, deals from each tab | all the files below |
 | Fragrance | Deals, all fragrances, dupes | `data.json` |
 | Drinks | Deals, all drinks, duty free | `alcohol/data.json` |
 | Flights | The watched trip, Melbourne and Auckland fares by day, cheapest trips | `travel/data.json`, `travel/routes.json` |
