@@ -60,7 +60,7 @@
   },
   "roundTripUnsafe": ["Qantas", "Singapore Airlines", "JAL", "ANA", "Cathay Pacific"],
   "watches": [
-    {"id": "wedding-2026", "label": "Wedding flight", "from": "TYO", "to": "AKL", "date": "2026-12-29", "arriveBy": "2026-12-30",
-     "note": "Must land in Auckland on Wed 30 Dec: wedding on the 31st."}
+    {"id": "wedding-2027", "label": "Wedding flight", "from": "TYO", "to": "AKL", "date": "2027-01-29", "arriveBy": "2027-01-30",
+     "note": "Must land in Auckland by Sat 30 Jan: wedding on Sun 31 Jan 2027."}
   ]
 }

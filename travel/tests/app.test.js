@@ -6,10 +6,15 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import net from 'node:net';
+import { readFileSync } from 'node:fs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
+
+// The fixture's watched trip is on 29 Dec 2026, so the app gets that watch whatever routes.json watches now.
+const routes = JSON.parse(readFileSync(new URL('../routes.json', import.meta.url)));
+routes.watches = [{ id: 'wedding-2026', label: 'Wedding flight', from: 'TYO', to: 'AKL', date: '2026-12-29', arriveBy: '2026-12-30' }];
 
 const freePort = () => new Promise(res => { const s = net.createServer(); s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => res(p)); }); });
 
@@ -36,6 +41,7 @@ async function openApp(base, data = 'app-data.json') {
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
   await page.route('**/travel/data.json*', r => r.fulfill({ path: fileURLToPath(new URL('fixtures/' + data, import.meta.url)) }));
+  await page.route('**/travel/routes.json*', r => r.fulfill({ json: routes }));
   await page.goto(base + '/#flights');
   return { browser, page, errors };
 }

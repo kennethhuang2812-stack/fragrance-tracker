@@ -8,6 +8,8 @@ import { isBudget } from '../lib/flights.js';
 import { emptyData } from '../lib/merge.js';
 
 const routes = JSON.parse(readFileSync(new URL('../routes.json', import.meta.url)));
+// The saved watch rows are for 29 Dec 2026, so these tests watch that day whatever the app watches now.
+routes.watches = [{ id: 'wedding-2026', label: 'Wedding flight', from: 'TYO', to: 'AKL', date: '2026-12-29', arriveBy: '2026-12-30' }];
 // Three rows the memo23/google-flights-scraper actor returned on 2026-12-07 (MEL→AKL, 10 Dec).
 const rows = JSON.parse(readFileSync(new URL('./fixtures/apify-rows.json', import.meta.url)));
 const TODAY = '2026-12-07';
