@@ -8,7 +8,7 @@ Fragrance, drinks and flight prices, brand sales and a price converter in one in
 | Fragrance | Deals, all fragrances, dupes | `data.json` |
 | Drinks | Deals, all drinks, duty free | `alcohol/data.json` |
 | Flights | The watched trip, Melbourne and Auckland fares by day, cheapest trips | `travel/data.json`, `travel/routes.json` |
-| Sales | On now, coming up, offers at the fragrance stores | `sales/data.json`, `data.json` |
+| Sales | On now, coming up, offers at the fragrance stores, Travel (Melbourne and Japan) | `sales/data.json`, `data.json`, `sales/overseas/data.json` |
 | Convert | What a price costs in 12 countries with Wise and card fees | open.er-api.com, api.wise.com, with saved rates in `app/convert.js` |
 | Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
 
@@ -32,6 +32,6 @@ Stars, alerts, prices added by hand and notes are saved on the phone only, separ
 
 ## Other apps in this repo
 - `alcohol/`: drinks data and price checker. Its page forwards to the Drinks tab on GitHub Pages; the same page is still published to Claude, so keep it working.
-- `sales/`: sales data. Its page forwards to the Sales tab.
+- `sales/`: sales data. Its page forwards to the Sales tab. `sales/overseas/data.json` feeds Travel. It is separate so the scheduled sales check, which rewrites `sales/data.json`, can't drop it, and nothing refreshes it on a schedule.
 - `travel/`: flight data, routes, shared code and the flight check. Its page forwards to the Flights tab.
 - `jobs/`: Job Radar, one search across job boards and company career pages, with an application tracker.
