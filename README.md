@@ -18,6 +18,8 @@ Design rules, and where each one comes from: `docs/design.md`.
 
 Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
 
+Past purchases (`fpt-bought`: `{id: [{d, ml, store, p}]}`) are saved on the phone and shown on the fragrance page. This site is public, so never put them in `data.json`; bring them in through Settings, Move saved things.
+
 ## Install on iPhone
 1. Put this folder on any HTTPS host (GitHub Pages, Netlify Drop, Cloudflare Pages).
 2. Open the URL in Safari, tap Share, then Add to Home Screen.

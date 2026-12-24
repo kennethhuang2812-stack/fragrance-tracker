@@ -3,7 +3,7 @@
 const {$,esc,ls,jget,okId}=App;
 const TAG='DIP1:';
 /* What is copied. Prices, exchange rates and which tab was open are left out. */
-const MAPS=['fpt-local','lpt-local','fpt-notes','fpt-custom','fpt-seen'],LISTS=['fpt-manual','lpt-manual'],
+const MAPS=['fpt-local','lpt-local','fpt-notes','fpt-custom','fpt-seen'],LISTS=['fpt-manual','lpt-manual'],BOUGHT='fpt-bought',
   WHOLE={'fpt-order':[],'sr-fav':[],'sr-sim':[],'rpc-state':{},'tvl-nights':{}},PLAIN=['fpt-cur','fpt-reg','fpt-mode','rpc-view','sr-only','sr-gym'];
 const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
 const full=v=>Array.isArray(v)?v.length>0:isObj(v)&&Object.keys(v).length>0;
@@ -12,6 +12,7 @@ function collect(){const o={};
   for(const k of MAPS){const v=jget(k,{});if(full(v))o[k]=v}
   for(const k of LISTS){const v=jget(k,[]);if(full(v))o[k]=v}
   for(const k in WHOLE){const v=jget(k,WHOLE[k]);if(full(v))o[k]=v}
+  const b=jget(BOUGHT,{});if(full(b))o[BOUGHT]=b;
   for(const k of PLAIN){const v=ls(k);if(v)o[k]=v}
   return o}
 const pack=o=>{let s='';for(const b of new TextEncoder().encode(JSON.stringify(o)))s+=String.fromCharCode(b);return TAG+btoa(s)};
@@ -29,6 +30,14 @@ function merged(inc){const out={};
   for(const k of LISTS){if(!Array.isArray(inc[k]))continue;const cur=jget(k,[]),have=new Set(cur.filter(isObj).map(priceKey));
     for(const m of inc[k])if(isObj(m)&&!have.has(priceKey(m))){have.add(priceKey(m));cur.push(m)}
     out[k]=JSON.stringify(cur)}
+  if(isObj(inc[BOUGHT])){const cur=jget(BOUGHT,{}),key=b=>[b.d,b.ml,b.store,b.p].join('|');
+    for(const[id,v]of Object.entries(inc[BOUGHT])){if(!okId(id)||!Array.isArray(v))continue;const had=Object.hasOwn(cur,id)&&Array.isArray(cur[id])?cur[id]:[],have=new Set(had.filter(isObj).map(key));cur[id]=had.concat(v.filter(b=>isObj(b)&&!have.has(key(b))))}
+    out[BOUGHT]=JSON.stringify(cur)}
+  /* "own" only comes in a list of past purchases: it marks them owned, and leaves any status already chosen here alone. */
+  if(Array.isArray(inc.own)){const cur=out['fpt-notes']?JSON.parse(out['fpt-notes']):jget('fpt-notes',{});
+    for(const id of inc.own){if(!okId(id))continue;const m=Object.hasOwn(cur,id)&&isObj(cur[id])?cur[id]:{};if(m.v)continue;
+      const first=((inc[BOUGHT]||{})[id]||[])[0],at=first?Date.parse(first.d):NaN;cur[id]=Object.assign({},m,{v:'own',oat:at||Date.now(),upd:m.upd||Date.now()})}
+    out['fpt-notes']=JSON.stringify(cur)}
   for(const k in WHOLE)if(full(inc[k])&&Array.isArray(inc[k])===Array.isArray(WHOLE[k]))out[k]=JSON.stringify(inc[k]);
   for(const k of PLAIN)if(typeof inc[k]==='string'&&inc[k].length<20)out[k]=inc[k];
   return out}
@@ -39,7 +48,7 @@ function store(out){const old={};try{for(const k in out){old[k]=localStorage.get
 const size=v=>Array.isArray(v)?v.length:isObj(v)?Object.keys(v).length:0;
 const n=(c,one,many)=>c?[c+' '+(c===1?one:many)]:[];
 function counts(o){return[...n(size(o['fpt-local'])+size(o['lpt-local']),'bookmark or alert','bookmarks and alerts'),...n(size(o['fpt-notes']),'rating or note','ratings and notes'),
-  ...n(size(o['fpt-manual'])+size(o['lpt-manual']),'price you added','prices you added'),...n(size(o['fpt-custom']),'fragrance you added','fragrances you added')].join(', ')}
+  ...n(size(o[BOUGHT]),'fragrance bought','fragrances bought'),...n(size(o['fpt-manual'])+size(o['lpt-manual']),'price you added','prices you added'),...n(size(o['fpt-custom']),'fragrance you added','fragrances you added')].join(', ')}
 
 App.SHEETS.move=()=>{const c=counts(collect());return`<h2>Move saved things</h2><p class="note" style="margin:0 0 18px">Each icon on your Home Screen keeps its own saved things. Copy them in the old icon, then open the new icon, come back to this page and paste.</p>
   <button type="button" class="btn" id="mv-copy">Copy my saved things</button><p class="note" style="margin:10px 0 24px;text-align:center">${c?'In this icon: '+esc(c):'Nothing saved in this icon yet'}</p>
