@@ -4,7 +4,7 @@ const {$,esc,ls,jget,okId}=App;
 const TAG='DIP1:';
 /* What is copied. Prices, exchange rates and which tab was open are left out. */
 const MAPS=['fpt-local','lpt-local','fpt-notes','fpt-custom','fpt-seen'],LISTS=['fpt-manual','lpt-manual'],BOUGHT='fpt-bought',
-  WHOLE={'fpt-order':[],'sr-fav':[],'sr-sim':[],'rpc-state':{},'tvl-nights':{}},PLAIN=['fpt-cur','fpt-reg','fpt-mode','rpc-view','sr-only','sr-gym'];
+  WHOLE={'fpt-order':[],'sr-fav':[],'sr-sim':[],'rpc-state':{},'tvl-nights':{}},PLAIN=['fpt-cur','fpt-reg','fpt-mode','rpc-view','sr-only','sr-gym','sr-place'];
 const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
 const full=v=>Array.isArray(v)?v.length>0:isObj(v)&&Object.keys(v).length>0;
 
