@@ -46,13 +46,13 @@ const OLD = {
   'fpt-custom': { 'u-test-scent': { name: 'Scent', brand: 'Test', ml: 50 } },
   'fpt-manual': [{ pid: 'le-male-elixir', ml: 125, store: 'Myer', date: '2026-12-01', price: 150 }],
   'lpt-manual': [{ pid: 'four-pillars-rare-dry', size: '700ml', store: 'Local', date: '2026-12-02', price: 60 }],
-  'fpt-seen': { 'le-male-elixir': 5 }, 'fpt-order': ['le-male-elixir'], 'sr-fav': ['Nike'], 'fpt-cur': 'NZD', 'tvl-nights': { min: 4, max: 9 },
+  'fpt-bought': { 'le-male-elixir': [{ d: '2026-01-02', ml: 125, store: 'Myer', p: 150 }] }, 'fpt-seen': { 'le-male-elixir': 5 }, 'fpt-order': ['le-male-elixir'], 'sr-fav': ['Nike'], 'fpt-cur': 'NZD', 'tvl-nights': { min: 4, max: 9 },
 };
 
 test('everything saved in the old icon arrives in a new, empty one', async () => {
   const a = await icon(OLD);
   assert.equal(await a.isVisible('#mv-text'), false, 'the text box only shows when it is needed');
-  assert.match(await a.textContent('dialog'), /2 bookmarks and alerts, 1 rating or note, 2 prices you added, 1 fragrance you added/);
+  assert.match(await a.textContent('dialog'), /2 bookmarks and alerts, 1 rating or note, 1 fragrance bought, 2 prices you added, 1 fragrance you added/);
   await a.click('#mv-copy');
   await a.waitForFunction(() => document.querySelector('#mv-msg').textContent.startsWith('Copied'));
   const code = await a.evaluate(() => navigator.clipboard.readText());
@@ -89,6 +89,30 @@ test('pasting adds to what is already there, and twice is the same as once', asy
     if (i) assert.deepEqual(got, first); first = got;
   }
   await a.context().close(); await b.context().close();
+});
+
+test('a list of past purchases marks them owned without touching what is already saved', async () => {
+  const list = { own: ['le-male-elixir', 'hero', 'tamdao', 'jmcg'], 'fpt-bought': { 'le-male-elixir': [{ d: '2025-03-04', ml: 125, store: 'Test Store', p: 49.95 }, { d: '2025-03-04', ml: 125, store: 'Test Store', p: 49.95 }], hero: [{ d: '2025-03-04', ml: 50, store: 'Test Store', p: 49.95 }], tamdao: [{ d: '2025-03-04', ml: 50, store: 'Test Store' }] } };
+  const code = 'DIP1:' + Buffer.from(JSON.stringify(list)).toString('base64');
+  const b = await icon({ 'fpt-notes': { 'le-male-elixir': { r: 4, upd: 5 }, jmcg: { v: 'want', upd: 5 } } }, false);
+  let first;
+  for (let i = 0; i < 2; i++) {
+    if (i) { await b.click('[data-sheet=settings]'); await b.click('[data-sheet=move]'); }
+    await b.click('#mv-paste'); await b.fill('#mv-text', code); await b.click('#mv-paste'); await arrived(b);
+    const got = await all(b);
+    assert.deepEqual(got['fpt-notes']['le-male-elixir'], { r: 4, upd: 5, v: 'own', oat: Date.parse('2025-03-04') });
+    assert.equal(got['fpt-notes'].hero.v, 'own');
+    assert.equal(got['fpt-notes'].jmcg.v, 'want', 'a status chosen here stays');
+    assert.equal(got['fpt-bought']['le-male-elixir'].length, 2);
+    if (i) assert.deepEqual(got, first); first = got;
+  }
+  await b.goto(base + '#hero');
+  await b.waitForFunction(() => /What you bought/.test(document.body.innerText));
+  assert.match(await b.evaluate(() => document.body.innerText), /March 2025\s+50ml, Test Store\s+\$49\.95/);
+  await b.goto(base + '#tamdao');
+  await b.waitForFunction(() => /Price not saved/.test(document.body.innerText));
+  assert.deepEqual(b.errors, []);
+  await b.context().close();
 });
 
 test('text that is not from the app changes nothing', async () => {
