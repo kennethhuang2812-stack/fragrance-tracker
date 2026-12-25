@@ -16,7 +16,7 @@ const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/
 const fold=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 
 /* ---------- settings shared by fragrance and drinks ---------- */
-const REG=[['all','All stores'],['AU','Australian stores'],['NZ','NZ stores'],['DF','Airport duty free'],['ND','Shops only (no duty free)']];
+const REG=[['all','All stores'],['AU','Australian stores'],['NZ','NZ stores'],['DF','Airport duty free'],['ND','Shops only (no duty free)']],REGS=[['all','All stores'],['AU','Australia'],['NZ','New Zealand'],['DF','Duty free']];
 const CURS=[['AUD','Australian dollar'],['NZD','New Zealand dollar'],['USD','US dollar'],['EUR','Euro'],['GBP','British pound'],['CAD','Canadian dollar'],['SGD','Singapore dollar'],['MYR','Malaysian ringgit'],['HKD','Hong Kong dollar'],['JPY','Japanese yen'],['CNY','Chinese yuan'],['KRW','South Korean won'],['INR','Indian rupee'],['THB','Thai baht'],['PHP','Philippine peso'],['IDR','Indonesian rupiah'],['CHF','Swiss franc']];
 const pickOne=(list,v,d)=>list.some(c=>c[0]===v)?v:d;
 const P={cur:pickOne(CURS,ls('fpt-cur'),'AUD'),region:pickOne(REG,ls('fpt-reg'),'all'),mode:ls('fpt-mode')==='list'?'list':'del',fx:{}};
@@ -103,9 +103,11 @@ const rail=a=>`<div class="rail">${a.map(tile).join('')}</div>`;
 const TITLES={today:'Today',fragrance:'Fragrance',drinks:'Drinks',flights:'Flights',sales:'Sales',convert:'Convert',saved:'Saved'};
 const head=(t,sub,add)=>`<div class="tbar"><span class="tt" aria-hidden="true">${esc(t)}</span><a class="ib" href="#search" aria-label="Search">${IC.search}</a>${add?`<a class="ib" href="#add" aria-label="Quick add">${IC.plus}</a>`:''}<button class="ib${tab==='saved'?' on':''}" type="button" data-go="saved" aria-label="Saved"${tab==='saved'?' aria-current="page"':''}>${IC.saved}</button><button class="ib" type="button" data-sheet="settings" aria-label="Settings">${IC.set}</button></div><div class="hdr"><h1>${esc(t)}</h1>${sub?`<p>${sub}</p>`:''}</div>`;
 const seg=(attr,list,cur)=>`<div class="seg" role="group" aria-label="Show">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
-const chips=(attr,list,cur)=>`<div class="tabs" role="group" aria-label="Filter">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
+const chips=(attr,list,cur,name)=>`<div class="tabs${name?' quiet':''}" role="group" aria-label="${esc(name||'Filter')}">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
 const sorter=(sid,list,cur,left='',right='')=>`<div class="sortbar"><span id="count">${left}</span>${right}<select id="${sid}" aria-label="Sort by">${list.map(([k,l])=>`<option value="${k}"${k===cur?' selected':''}>${l}</option>`).join('')}</select></div>`;
 const empty=(t,s,more='')=>`<div class="empty"><b>${esc(t)}</b>${esc(s)}${more}</div>`;
+/* What a page shows before its prices are here: loading, or a way out if they can't be reached. */
+const waiting=(url,what='prices')=>{const s=DATA.find(x=>x.url===url);return s&&s.fail&&!s.busy?empty(`Couldn't load ${what}`,'Check your connection, then try again.','<br><button type="button" class="btn" data-reload>Try again</button>'):empty('Loading '+what,'This takes a moment the first time.')};
 const OPEN=new Set();
 const acc=(k,t,body)=>`<details class="acc" data-acc="${k}"${OPEN.has(k)?' open':''}><summary>${esc(t)}</summary><div class="in">${body}</div></details>`;
 document.addEventListener('toggle',e=>{const k=e.target.dataset&&e.target.dataset.acc;if(k)e.target.open?OPEN.add(k):OPEN.delete(k)},true);
@@ -191,7 +193,7 @@ const modePick=()=>`<div class="pick" role="group" aria-label="Fragrance price s
 function sheet(k){let d=$('dialog.sheet');if(!d){d=document.createElement('dialog');d.className='sheet';document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
   d.setAttribute('aria-label',{brands:'My brands',move:'Move saved things',flight:'Flights that day',sale:'Sale'}[k]||'Settings');d.innerHTML='<div class="grab" tabindex="-1" autofocus></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
 
-document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;if(q('[data-more]')){ALL=true;render();return}
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;if(q('[data-reload]')){loadAll();render();return}if((b=q('[data-reg]'))){P.region=b.dataset.reg;ls('fpt-reg',P.region);render();return}if(q('[data-more]')){ALL=true;render();return}
   if(q('.seg button,.tabs button,.tabbar button'))ALL=false;
   if(q('.zoom')){closeZoom();return}
   if((b=q('[data-go]'))){if(tab===b.dataset.go&&route().page==='home'){scrollTo({top:0,behavior:calm()?'auto':'smooth'});return}{const a=TABS.indexOf(tab),z=TABS.indexOf(b.dataset.go);enter=z>a?'enter from-r':'enter from-l'}tab=b.dataset.go;ls('app-tab',tab);document.body.classList.remove('tuck');if(location.hash.slice(1)){location.hash='';return}render();scrollTo(0,POS['home:'+tab]||0);return}
@@ -209,15 +211,19 @@ document.addEventListener('change',e=>{if(e.target.id==='cur'){P.cur=e.target.va
 const DATA=[];let offline=false;
 const box=async()=>{try{return await caches.open('mega-data')}catch(e){return null}};
 function source(url,old,take){DATA.push({url,old,take,ready:false})}
-async function load(s){const c=await box();
+/* A stalled connection must never leave a page on "Loading" for good: each try gives up when nothing arrives for 15 seconds, then one more follows. */
+async function grab(url){const ac=new AbortController();let t;const alive=()=>{clearTimeout(t);t=setTimeout(()=>ac.abort(),15e3)};alive();
+  try{const r=await fetch(url+'?t='+Date.now(),{cache:'no-store',signal:ac.signal});if(!r.ok)throw new Error(r.status);const parts=[],rd=r.body.getReader();for(;;){const{done,value}=await rd.read();if(done)break;alive();parts.push(value)}
+    const text=await new Blob(parts).text();return{text,data:JSON.parse(text)}}finally{clearTimeout(t)}}
+async function load(s){if(s.busy)return;s.busy=true;try{await loadOne(s)}finally{s.busy=false;offline=DATA.some(x=>x.fail);render()}}
+async function loadOne(s){const c=await Promise.race([box(),new Promise(r=>setTimeout(r,3e3,null))]);
   if(!s.ready&&c){const h=await c.match(s.url);if(h){try{s.take(await h.json());s.ready=true;render()}catch(e){}}}
-  try{const r=await fetch(s.url+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const keep=r.clone();s.take(await r.json());s.ready=true;s.fail=false;
-    if(c){await c.put(s.url,keep);if(s.old)try{localStorage.removeItem(s.old)}catch(e){}}}
-  catch(e){s.fail=true;if(!s.ready&&s.old){const d=jget(s.old,{});if(d.products){s.take(d);s.ready=true}}}
-  offline=DATA.some(x=>x.fail);render()}
+  try{const got=await grab(s.url).catch(()=>grab(s.url));s.take(got.data);s.ready=true;s.fail=false;
+    if(c)try{await c.put(s.url,new Response(got.text,{headers:{'Content-Type':'application/json'}}));if(s.old)localStorage.removeItem(s.old)}catch(e){}}
+  catch(e){s.fail=true;if(!s.ready&&s.old){const d=jget(s.old,{});if(d.products){s.take(d);s.ready=true}}}}
 const loadAll=()=>DATA.forEach(load);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadAll()});
 const off=()=>offline?'<span class="off">Offline, showing the last prices</span>':'';
 
-return{$,esc,ls,jget,num,okId,okUrl,okHex,tOf,fmtD,today,slug,fold,P,REG,money,money0,toAud,fromAud,curNow,MODS,SHEETS,route,id,on,IC,CHEV,PLANE,photo,tile,line,lead,grid,board,gauge,gaugeBig,verdict,rail,price,star,head,seg,chips,sorter,empty,acc,OPEN,wrap,navBar,buyBar,usualDay,backLabel,toast,chart,render,sheet,modePick,source,loadAll,off,get tab(){return tab},isTyping:typing}
+return{$,esc,ls,jget,num,okId,okUrl,okHex,tOf,fmtD,today,slug,fold,P,REG,REGS,money,money0,toAud,fromAud,curNow,MODS,SHEETS,route,id,on,IC,CHEV,PLANE,photo,tile,line,lead,grid,board,gauge,gaugeBig,verdict,rail,price,star,head,seg,chips,sorter,empty,waiting,acc,OPEN,wrap,navBar,buyBar,usualDay,backLabel,toast,chart,render,sheet,modePick,source,loadAll,off,get tab(){return tab},isTyping:typing}
 })();

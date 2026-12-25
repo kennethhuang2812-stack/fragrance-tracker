@@ -57,7 +57,7 @@ function ship(l,a){const r=S.retailers[l.rid]||{};if(num(l.ship)!=null)return l.
 function deliv(l,a){if(a==null)return null;const s=ship(l,a);if(s==null)return{v:a,unk:true,k:a+9.95};let v=a+s;if(S.retailers[l.rid]?.gstExtra)v*=1.1;v=Math.round(v*100)/100;return{v,unk:false,k:v}}
 const priceOf=(l,a)=>a==null?null:S.mode==='list'?{v:a,unk:false,k:a}:deliv(l,a);
 function hist(l){return(Array.isArray(l.hist)?l.hist:[]).filter(x=>x&&typeof x.d==='string'&&num(x.a)!=null).slice().sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0)}
-function inRegion(l){const g=S.region;if(!g||g==='all'||l.mine)return true;const r=S.retailers[l.rid]||{},c=r.country;if(g==='DF')return!!r.dutyFree;if(g==='ND')return!r.dutyFree;return g==='AU'?c!=='NZ':c!=='AU'}
+function inRegion(l){const g=S.region;if(!g||g==='all'||l.mine)return true;const r=S.retailers[l.rid]||{},c=r.country;if(g==='DF')return!!r.dutyFree;if(g==='ND')return!r.dutyFree;return g==='AU'?c!=='NZ':c==='NZ'}
 const isDF=rid=>!!(S.retailers[rid]&&S.retailers[rid].dutyFree);const dfTag=rid=>isDF(rid)?' <span class="tag df">'+PLANE+'Duty free</span>':'';
 const byPid=()=>{if(!BYP){BYP=new Map();for(const[id,l]of Object.entries(S.listings))if(l&&num(l.ml)!=null){const k=BYP.get(l.pid);k?k.push(Object.assign({id},l)):BYP.set(l.pid,[Object.assign({id},l)])}}return BYP};
 function listingsOf(pid){return(byPid().get(pid)||[]).filter(inRegion)}
@@ -188,14 +188,14 @@ function addPage(){return`<div class="wrap"><div class="nav"><span></span><b cla
   <button type="button" class="addphoto" data-scan="" style="margin:0 0 8px">${IC.camera}Add a price from a photo</button>
   <div id="qres">${qresHtml()}</div></div>`}
 function home(){const secs=[['deals','Deals'],['frag','All fragrances'],['dupes','Dupes']];let body;
-  if(!Object.keys(S.products).length)body=App.empty('Loading prices','This takes a moment the first time.');
+  if(!Object.keys(S.products).length)body=App.waiting('data.json');
   else if(S.sec==='deals')body=dealsPage();
   else{const D=S.sec==='dupes',n=visible().length;body=App.chips('tab',D?dtabs():TABS.filter(([k])=>k!=='watch'||Object.values(S.products).some(p=>p.fav&&!isDupe(p))),D?S.dtab:S.tab)+(S.edit&&!D?`<div class="sortbar"><span>Drag the lines or use the arrows</span><span><button class="txt" id="oreset">Reset</button> <button class="txt" id="odone">Done</button></span></div>`:App.sorter('sort',SORTS[S.sec],S.sort[S.sec]||'default',n+(D?' dupes':' fragrances'),!D&&(S.sort.frag||'default')==='default'?'<button class="txt" id="oedit">Edit order</button>':''))+`<div id="grid">${gridHtml()}</div>`}
-  return App.wrap(App.head('Fragrance',status(),true)+App.seg('sec',secs,S.sec)+body)}
+  return App.wrap(App.head('Fragrance',status(),true)+App.seg('sec',secs,S.sec)+(S.loaded?App.chips('reg',App.REGS,S.region||'all','Stores'):'')+body)}
 function status(){const d=S.meta.lastRun?new Date(S.meta.lastRun):null;return App.off()||(d&&!isNaN(d)?'Prices checked '+esc(fmtD(d.getTime())):'')}
-function about(){const used=new Set(Object.values(S.listings).map(l=>l&&l.rid));const rs=Object.entries(S.retailers).filter(([id])=>used.has(id)).map(([,r])=>String(r.name)).sort((a,b)=>a.localeCompare(b));
-  return`<p class="note" style="margin-top:0"><b>Fragrance.</b> A deal is today's best price for a bottle against its usual price: the middle of what each store charged for that size over the last 60 days. Delivered prices add standard delivery for one bottle, plus 10% GST where an overseas store charges it. “+ delivery” means the store only shows the cost at checkout.</p><p class="note">Stores read: ${rs.map(esc).join(', ')}.</p>`}
-function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap">${App.navBar()}${S.loaded?App.empty('Not found','This fragrance isn\'t tracked.'):App.empty('Loading prices','One moment.')}</div>`;
+function about(){const used=new Set(Object.values(S.listings).map(l=>l&&l.rid));const rs=Object.entries(S.retailers).filter(([id])=>used.has(id)).map(([,r])=>r).sort((a,b)=>String(a.name).localeCompare(String(b.name))),names=f=>rs.filter(f).map(r=>esc(r.name)).join(', '),by=Object.entries(S.retailers).filter(([id,r])=>r.hand&&!used.has(id)).map(([,r])=>esc(r.name)).sort().join(', ');
+  return`<p class="note" style="margin-top:0"><b>Fragrance.</b> A deal is today's best price for a bottle against its usual price: the middle of what each store charged for that size over the last 60 days. Delivered prices add standard delivery for one bottle, plus 10% GST where an overseas store charges it. “+ delivery” means the store only shows the cost at checkout.</p><p class="note"><b>New Zealand stores:</b> ${names(r=>r.country==='NZ')}.</p><p class="note"><b>Australian and other stores:</b> ${names(r=>r.country!=='NZ')}.</p>${by?`<p class="note"><b>Not read automatically</b>, because their sites block it: ${by}. Add their prices yourself on a fragrance's page.</p>`:''}`}
+function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap">${App.navBar()}${S.loaded?App.empty('Not found','This fragrance isn\'t tracked.'):App.waiting('data.json')}</div>`;
   const ls=listingsOf(pid),sizes=sizesOf(p,ls);if(S.sizeFor!==pid||!sizes.includes(S.size)){S.size=mainMl(p,ls);S.sizeFor=pid;if(!sizes.includes(S.size))S.size=sizes[0]}
   const sel=ls.filter(l=>l.ml===S.size),b=best(sel),bv=bestValue(ls),tg=p.target||{};
   const rows=sel.map(l=>({l,a:aud(l)})).map(x=>Object.assign(x,{p:priceOf(x.l,x.a),d:deliv(x.l,x.a)})).sort((x,y)=>(isOld(x.l)-isOld(y.l))||((x.l.stock==='out')-(y.l.stock==='out'))||(x.p?x.p.k:1e9)-(y.p?y.p.k:1e9)),day=App.usualDay(sel);

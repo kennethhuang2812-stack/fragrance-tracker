@@ -92,7 +92,7 @@ function dutyPage(){const xs=dutyItems();if(!xs.length)return App.empty('No duty
   <p class="fine">${esc(D.store)} pre-order prices from ${esc(fmtD(D.checked))}, turned into ${esc(App.curNow())}. Shop prices are for the same amount.</p>`}
 function dutyDetail(pid){const xs=dutyItems().filter(x=>x.pid===pid);return xs.length?`<div class="label">Duty free, ${esc(S.duty.store)}</div><div class="group">${xs.map(dutyRow).join('')}</div>`:''}
 function home(){const D=S.duty&&dutyItems().length,secs=[['deals','Deals'],['all','All drinks'],...(D?[['duty','Duty free']]:[])];if(S.sec==='duty'&&!D&&S.loaded)S.sec='deals';let body;
-  if(!Object.keys(S.products).length)body=App.empty('Loading prices','This takes a moment the first time.');
+  if(!Object.keys(S.products).length)body=App.waiting('alcohol/data.json');
   else if(S.sec==='duty')body=dutyPage();
   else if(S.sec==='deals'){const all=dealList(),cats=CATS.filter(c=>all.some(x=>S.products[x.id].cat===c[0]));if(!cats.some(c=>c[0]===S.dcat))S.dcat='all';const r=all.filter(x=>S.dcat==='all'||S.products[x.id].cat===S.dcat);
     body=all.length?(cats.length>1?App.chips('dcat',[['all','All '+all.length],...cats],S.dcat):'')+App.grid(r.map(x=>card(x.id))):App.empty('No deals right now','Nothing is under its usual price at these stores.')}
@@ -100,7 +100,7 @@ function home(){const D=S.duty&&dutyItems().length,secs=[['deals','Deals'],['all
   const d=S.meta.lastRun?new Date(S.meta.lastRun):null;return App.wrap(App.head('Drinks',App.off()||(d&&!isNaN(d)?'Prices checked '+esc(fmtD(d.getTime())):''))+App.seg('sec',secs,S.sec)+body)}
 function about(){const used=new Set(Object.values(S.listings).map(l=>l&&l.rid));const rs=Object.entries(S.retailers).filter(([id])=>used.has(id)).map(([,r])=>String(r.name)).sort((a,b)=>a.localeCompare(b));
   return`<p class="note"><b>Drinks.</b> Shelf prices from each store's website, before delivery. A deal is under the store's own “was” price, or at least 5% under what the shops usually charge for that size. A standard drink is 10 g of alcohol, so a slab and a bottle can be compared.</p><p class="note">Stores read: ${rs.map(esc).join(', ')}.</p>`}
-function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap">${App.navBar()}${S.loaded?App.empty('Not found','This drink isn\'t tracked.'):App.empty('Loading prices','One moment.')}</div>`;
+function detail(pid){const p=S.products[pid];if(!p)return`<div class="wrap">${App.navBar()}${S.loaded?App.empty('Not found','This drink isn\'t tracked.'):App.waiting('alcohol/data.json')}</div>`;
   const ls=listingsOf(pid),sizes=sizesOf(p,ls);if(S.sizeFor!==pid||!sizes.includes(S.size)){S.size=mainSize(p,ls);S.sizeFor=pid;if(!sizes.includes(S.size))S.size=sizes[0]}
   const sel=ls.filter(l=>l.size===S.size),b=best(sel),tg=p.target||{},sd=stdOf(p,S.size);
   const rows=sel.map(l=>({l,a:aud(l)})).sort((x,y)=>(isOld(x.l)-isOld(y.l))||((x.l.stock==='out')-(y.l.stock==='out'))||(x.a??1e9)-(y.a??1e9)),day=App.usualDay(sel);

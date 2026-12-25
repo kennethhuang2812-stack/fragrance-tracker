@@ -18,6 +18,8 @@ Design rules, and where each one comes from: `docs/design.md`.
 
 Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
 
+Sephora, Sephora NZ, Chemist Warehouse NZ and Farmers only open in a real browser, so their prices come from `tools/nzbrowser.py`, run through Claude's browser on Ken's computer.
+
 Past purchases (`fpt-bought`: `{id: [{d, ml, store, p}]}`) are saved on the phone and shown on the fragrance page. This site is public, so never put them in `data.json`; bring them in through Settings, Move saved things.
 
 ## Install on iPhone
