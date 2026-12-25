@@ -7,7 +7,7 @@ const more=(t,go,l='See all')=>`<div class="sech"><h2>${esc(t)}</h2><button type
 function pickLead(fr){const ok=fr.filter(({d,t})=>d.ml>=30&&t.pct>=10&&d.p.img).sort((a,b)=>b.d.pct-a.d.pct),known=x=>!x.t.extra;
   return ok.find(x=>x.d.p.fav&&known(x))||ok.find(x=>x.d.p.kind!=='dupe'&&known(x))||ok[0]}
 function today(){const date=new Date().toLocaleDateString('en-AU',{weekday:'long',day:'numeric',month:'long'});let h=App.head('Today',App.off()||esc(date));
-  if(!F.ready()&&!R.ready())return App.wrap(h+App.empty('Loading prices','This takes a moment the first time.'));
+  if(!F.ready()&&!R.ready())return App.wrap(h+App.waiting('data.json'));
   const fr=F.deals(),top=pickLead(fr),rest=fr.filter(x=>x!==top&&!x.d.p.fav&&x.d.ml>=30&&x.d.p.kind!=='dupe'&&x.t.pct>0).sort((a,b)=>b.d.pct-a.d.pct).slice(0,12).map(x=>x.t),dr=R.deals().slice(0,12);
   /* Ken's order: flights, then the big sales, then everything else. */
   h+=Y.trip();

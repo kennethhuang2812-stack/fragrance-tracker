@@ -82,7 +82,7 @@ details{margin-top:12px}summary{cursor:pointer;font-weight:600;min-height:44px;d
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" x2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></linearGradient></defs></svg>
-<div id="app"><header class="band"><div class="in"><h1>Fragrance price tracker</h1><p class="sub">Loading your prices…</p></div></header></div>
+<div id="app"><header class="band"><div class="in"><h1>Fragrance price tracker</h1><p class="sub">Loading your prices…</p><noscript><p class="sub">This page needs JavaScript and a Claude sign-in to show its prices. It isn't stuck.</p></noscript></div></header></div>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -97,7 +97,7 @@ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','De
 const fmtD=d=>{const x=new Date(typeof d==='number'?d:tOf(d));return isNaN(x)?'':x.getDate()+' '+MON[x.getMonth()]};
 const LINE=['#0c7c9e','#d9432a','#7a5af5','#c88a12','#d6457f','#2f8f6b','#5b6b73','#0f9d9a'];
 const S={products:{},retailers:{},listings:{},meta:{},mode:'del',size:null,sizeFor:null,loaded:false,slow:false,err:null,db:null,tmsg:'',pending:false,series:[],tab:null,q:''};
-try{S.mode=localStorage.getItem('fpt-mode')==='list'?'list':'del';S.tab=localStorage.getItem('fpt-tab')}catch(e){}
+try{S.mode=localStorage.getItem('fpt-mode')==='list'?'list':'del';S.tab=localStorage.getItem('fpt-tab');S.region=localStorage.getItem('fpt-reg')||'all'}catch(e){}
 
 /* ---------- pricing ---------- */
 const rname=id=>S.retailers[id]?.name||id;
@@ -107,7 +107,10 @@ function ship(l,a){const r=S.retailers[l.rid]||{};if(num(l.ship)!=null)return l.
 function deliv(l,a){if(a==null)return null;const s=ship(l,a);if(s==null)return{v:a,unk:true,k:a+9.95};let v=a+s;if(S.retailers[l.rid]?.gstExtra)v*=1.1;v=Math.round(v*100)/100;return{v,unk:false,k:v}}
 const priceOf=(l,a)=>a==null?null:S.mode==='list'?{v:a,unk:false,k:a}:deliv(l,a);
 function hist(l){return(Array.isArray(l.hist)?l.hist:[]).filter(x=>x&&typeof x.d==='string'&&num(x.a)!=null).slice().sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0)}
-function listingsOf(pid){return Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&num(l.ml)!=null).map(([id,l])=>Object.assign({id},l))}
+const REGS=[['all','All stores'],['AU','Australia'],['NZ','New Zealand'],['DF','Duty free']];
+function inRegion(l){const g=S.region,r=S.retailers[l.rid]||{};return g==='NZ'?r.country==='NZ':g==='AU'?r.country!=='NZ':g==='DF'?!!r.dutyFree:true}
+let BYP=null;
+function listingsOf(pid){if(!BYP||BYP.at!==S.listings||BYP.g!==S.region){BYP={at:S.listings,g:S.region,m:new Map()};for(const[id,l]of Object.entries(S.listings)){if(!l||num(l.ml)==null||!inRegion(l))continue;const o=Object.assign({id},l),k=BYP.m.get(l.pid);k?k.push(o):BYP.m.set(l.pid,[o])}}return BYP.m.get(pid)||[]}
 function sizesOf(p,ls){return[...new Set([...(Array.isArray(p.sizes)?p.sizes.filter(n=>num(n)!=null):[]),...ls.map(l=>l.ml)])].sort((a,b)=>a-b)}
 function mainMl(p,ls){if(num(p.mainMl)!=null)return p.mainMl;const c={};ls.forEach(l=>c[l.ml]=(c[l.ml]||0)+1);return Number(Object.keys(c).sort((a,b)=>c[b]-c[a])[0])||100}
 function best(ls){let b=null;for(const l of ls){if(l.stock==='out')continue;const p=priceOf(l,aud(l));if(p&&(!b||p.k<b.p.k))b={l,p}}return b}
@@ -116,7 +119,7 @@ function seriesOf(l){return hist(l).map(x=>({t:tOf(x.d),v:priceOf(l,x.a)?.v})).f
 function bestSeries(ls){const hs=ls.map(l=>[l,hist(l)]);const ds=[...new Set(hs.flatMap(([,h])=>h.map(x=>x.d)))].sort();
   return ds.map(d=>{let m=null;for(const[l,h]of hs){let x=null;for(const y of h){if(y.d<=d)x=y;else break}if(!x)continue;const p=priceOf(l,x.a);if(p&&(m==null||p.v<m))m=p.v}return m==null?null:{t:tOf(d),v:m}}).filter(Boolean)}
 function lowOf(l){const s=seriesOf(l);return s.length?Math.min(...s.map(p=>p.v)):null}
-function drops(){const out=[],now=Date.now();for(const[id,l]of Object.entries(S.listings)){if(!l||!S.products[l.pid])continue;const h=hist(l);if(h.length<2)continue;const a=h[h.length-2],b=h[h.length-1];if(b.a<a.a&&now-tOf(b.d)<15*864e5){const pa=priceOf(l,a.a),pb=priceOf(l,b.a);if(pa&&pb&&pb.v<pa.v)out.push({l,from:pa.v,to:pb.v,d:b.d})}}return out.sort((x,y)=>y.d<x.d?-1:1).slice(0,10)}
+function drops(){const out=[],now=Date.now();for(const[id,l]of Object.entries(S.listings)){if(!l||!S.products[l.pid]||!inRegion(l))continue;const h=hist(l);if(h.length<2)continue;const a=h[h.length-2],b=h[h.length-1];if(b.a<a.a&&now-tOf(b.d)<15*864e5){const pa=priceOf(l,a.a),pb=priceOf(l,b.a);if(pa&&pb&&pb.v<pa.v)out.push({l,from:pa.v,to:pb.v,d:b.d})}}return out.sort((x,y)=>y.d<x.d?-1:1).slice(0,10)}
 function targetHit(p,ls){const t=p.target;if(!t||num(t.price)==null||num(t.ml)==null)return null;const b=best(ls.filter(l=>l.ml===t.ml));return{t,b,hit:!!(b&&b.p.v<=t.price)}}
 
 /* ---------- drawing ---------- */
@@ -159,9 +162,9 @@ function visible(){const all=Object.entries(S.products).filter(([id])=>okId(id))
   const q=S.q.trim().toLowerCase();return all.filter(([,p])=>(S.tab==='all'||(S.tab==='watch'?p.fav:p.cat===S.tab))&&(!q||(String(p.name)+' '+String(p.brand)).toLowerCase().includes(q)))}
 function gridHtml(){const ps=visible();return`<p class="count">${ps.length} fragrance${ps.length===1?'':'s'}${S.q.trim()?' matching "'+esc(S.q.trim())+'"':''}</p>`+(ps.length?`<div class="grid">${ps.map(([id,p])=>card(id,p)).join('')}</div>`:`<div class="empty">No fragrances match. Try another name or tab.</div>`)}
 function home(){const ps=Object.entries(S.products).filter(([id])=>okId(id));const dr=drops();visible();
-  let body;if(S.err)body=`<div class="empty">${'Your price data couldn\'t be loaded right now.'}</div>`;
+  let body;if(S.err)body=`<div class="empty">Your price data couldn't be loaded right now.<br><button class="btn" data-reload style="margin-top:14px;background:var(--acc);color:#fff">Try again</button></div>`;
   else if(!ps.length)body=`<div class="empty">${S.slow?'Can\'t reach your price data yet. It will appear when the connection returns.':S.loaded?'No fragrances are being tracked yet.':'Loading your prices…'}</div>`;
-  else body=`<div class="bar"><div class="sizes" role="group" aria-label="Show">${TABS.map(([k,l])=>`<button data-tab="${k}" aria-pressed="${S.tab===k}">${l}</button>`).join('')}</div><input class="find" id="find" type="search" placeholder="Search fragrances or brands" aria-label="Search fragrances" value="${esc(S.q)}"></div><div id="grid">${gridHtml()}</div>
+  else body=`<div class="bar"><div class="sizes" role="group" aria-label="Stores">${REGS.map(([k,l])=>`<button data-reg="${k}" aria-pressed="${S.region===k}">${l}</button>`).join('')}</div></div><div class="bar"><div class="sizes" role="group" aria-label="Show">${TABS.map(([k,l])=>`<button data-tab="${k}" aria-pressed="${S.tab===k}">${l}</button>`).join('')}</div><input class="find" id="find" type="search" placeholder="Search fragrances or brands" aria-label="Search fragrances" value="${esc(S.q)}"></div><div id="grid">${gridHtml()}</div>
   <h2>Recent price drops</h2>${dr.length?`<ul class="drops">${dr.map(x=>`<li><span>${esc(S.products[x.l.pid].name)} ${esc(x.l.ml)}ml · ${esc(rname(x.l.rid))}</span><span class="num"><s class="meta">${money(x.from)}</s> <b class="lo">${money(x.to)}</b> <span class="meta">${esc(fmtD(x.d))}</span></span></li>`).join('')}</ul>`:`<p class="note">No drops yet. The first daily check runs tomorrow morning, and drops from the last two weeks will show here.</p>`}${fine()}`;
   return head(`<div class="top"><div><h1>Fragrance price tracker</h1><p class="sub">${S.loaded||ps.length?esc(statusLine()):'Every size, every store, checked daily'}</p></div>${modeSeg()}</div>`)+`<main><div class="in">${body}</div></main>`}
 function detail(pid){const p=S.products[pid];if(!p)return head(`<a class="back" href="#">← All fragrances</a><h1>Not found</h1>`)+`<main><div class="in"><div class="empty">${S.loaded?'This fragrance isn\'t being tracked.':'Loading…'}</div></div></main>`;
@@ -190,6 +193,8 @@ function render(){const f=$('#tform'),fi=$('#find');if((f&&f.contains(document.a
 
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const m=e.target.closest('[data-mode]');if(m){S.mode=m.dataset.mode==='list'?'list':'del';try{localStorage.setItem('fpt-mode',S.mode)}catch(x){}render();return}
+  if(e.target.closest('[data-reload]')){load();return}
+  const g=e.target.closest('[data-reg]');if(g){S.region=g.dataset.reg;try{localStorage.setItem('fpt-reg',S.region)}catch(x){}render();return}
   const t=e.target.closest('[data-tab]');if(t){S.tab=t.dataset.tab;try{localStorage.setItem('fpt-tab',S.tab)}catch(x){}render();return}
   if(e.target.closest('#fav')){toggleFav();return}
   const z=e.target.closest('[data-size]');if(z){S.size=Number(z.dataset.size);render();return}
@@ -205,10 +210,12 @@ async function saveTarget(t){const id=decodeURIComponent(location.hash.slice(1))
 addEventListener('hashchange',()=>{S.tmsg='';document.activeElement?.blur();render();scrollTo(0,0)});
 render();
 function applyMine(){if(!S.mine)return;for(const[id,m]of Object.entries(S.mine)){const p=S.products[id];if(p){p.fav=m.fav;p.target=m.target}}}
-(async()=>{const timer=setTimeout(()=>{if(!S.loaded){S.slow=true;render()}},10000);
-  try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw new Error(r.status);const d=await r.json();
+/* A stalled read must never leave the page on "Loading": give up after 45 seconds and offer another try. */
+async function load(){S.err=null;S.slow=false;render();const ac=new AbortController(),timer=setTimeout(()=>{if(!S.loaded){S.slow=true;render()}},10000),stop=setTimeout(()=>ac.abort(),45000);
+  try{const r=await fetch('data.json',{cache:'no-store',signal:ac.signal});if(!r.ok)throw new Error(r.status);const d=await r.json();
     S.products=d.products&&typeof d.products==='object'?d.products:{};S.retailers=d.retailers||{};S.listings=d.listings||{};S.meta=d.meta||{};S.loaded=true;S.slow=false;applyMine()}
-  catch(e){S.err='error'}clearTimeout(timer);render();
+  catch(e){S.err='error'}clearTimeout(timer);clearTimeout(stop);render()}
+(async()=>{await load();
   const c=window.claude;const db=c&&typeof c.use==='function'?await c.use('db'):null;if(!db)return;S.db=db;
   db.collection('products').onSnapshot(snap=>{const o={};snap.docs.forEach(x=>{if(x.exists){const v=x.data()||{};o[x.id]={fav:!!v.fav,target:v.target&&typeof v.target==='object'?v.target:null}}});S.mine=o;applyMine();render()},()=>{})})();
 }
