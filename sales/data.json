@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "favourites": [
   "Coach",
   "Diesel",
@@ -82,9 +82,9 @@
    "brands": [
     "adidas"
    ],
-   "title": "Boxing Day Sale",
-   "discount": "Up to 50% off selected styles",
-   "maxPct": 50,
+   "title": "Boxing Day Sale 2026",
+   "discount": "Up to 50% off, plus extra 10% at checkout for adiClub members",
+   "maxPct": 55,
    "categories": [
     "Men",
     "Women",
@@ -97,8 +97,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-25",
-   "notes": "Live, no end date shown. 3,653 items, 2,620 of them at 50% off. Duramo Speed 2 running shoes $85 (was $170); Adizero EVO SL $156 (was $260); women's Samba OG $110 (was $220); Trefoil Essentials Tee $27.50 (was $55).",
+   "checked": "2026-12-26",
+   "notes": "Live, no end date shown. The extra 10% is for adiClub members, online only, exclusions apply. 3,430 items (down from 3,653), including 239 sports shorts. Adizero EVO SL running shoes $156 (was $260); Samba OG $147 (was $210), both before the extra 10%.",
    "gym": true
   },
   {
@@ -120,8 +120,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "221 styles. Already reduced bags get an extra 20% off: Pocket Juliet Bag 30 $742 (was $1,325); Kisslock Barrel Bag 28 $445.20 (was $795). Most others are 20% off full price: Brooklyn Shoulder Bag 34 $636 (was $795). Marked limited time, no end date shown."
+   "checked": "2026-12-27",
+   "notes": "209 styles (down from 221). Already reduced bags get an extra 20% off: Pocket Juliet Bag 30 $742 (was $1,325); Kisslock Barrel Bag 28 $445.20 (was $795). Most others are 20% off full price: Brooklyn Shoulder Bag 34 $636 (was $795). No end date shown."
   },
   {
    "id": "coach-outlet",
@@ -131,8 +131,8 @@
     "Coach"
    ],
    "title": "Outlet clearance",
-   "discount": "About 50 to 79% off clearance, plus extra 20% off",
-   "maxPct": 79,
+   "discount": "Up to about 81% off clearance, including an extra 20% off most styles",
+   "maxPct": 81,
    "categories": [
     "Women's bags",
     "Men's bags",
@@ -142,8 +142,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "37 clearance styles left (down from 44), many with a limited-time extra 20% off. Final prices: Mini Jonie Bag $140 (was $390); Cosmic Coach Rexy Raglan Hoodie $200 (was $660). Men's outlet has 109 styles: Ray Pack $200 (was $390), Colby Messenger Bag 28 $340 (was $650). No end date shown."
+   "checked": "2026-12-27",
+   "notes": "33 clearance styles left (down from 37), now mostly clothing. Final prices with the extra 20%: Tulle Midi Skirt $140 (was $720). Men's outlet has 100 styles: Colton Crossbody Bag 25 $260 (was $795), Jack Messenger Bag $280 (was $795). No end date shown."
   },
   {
    "id": "diesel-fw26",
@@ -153,7 +153,7 @@
     "Diesel"
    ],
    "title": "FW26 Sale",
-   "discount": "Up to 50% off, plus extra 20% off at checkout on marked styles",
+   "discount": "Up to 50% off, plus extra 20% off at checkout",
    "maxPct": 60,
    "categories": [
     "Jeans",
@@ -171,8 +171,8 @@
    "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "New: styles marked 'Extra 20% off at check out' drop further, about 60% off in total. Prices before the extra 20%: D-Strukt slim jeans $295 (was $595); D-Finitive regular jeans $225 (was $455); Phoenix print tee $94 (was $195). No code, terms or end date shown."
+   "checked": "2026-12-27",
+   "notes": "The extra 20% is now advertised across the men's and women's sales and comes off automatically at checkout; look for the label on each style. Prices before the extra 20%: D-Strukt slim jeans $295 (was $595); D-Finitive regular jeans $225 (was $455); Phoenix print tee $94 (was $195). No end date shown."
   },
   {
    "id": "footlocker-boxing",
@@ -187,8 +187,8 @@
     "Salomon"
    ],
    "title": "Boxing Day Sale",
-   "discount": "Up to 63% off",
-   "maxPct": 63,
+   "discount": "Up to 67% off",
+   "maxPct": 67,
    "categories": [
     "Men's sneakers",
     "Women's sneakers",
@@ -202,7 +202,7 @@
    "event": "Boxing Day",
    "nz": true,
    "checked": "2026-12-26",
-   "notes": "Online since 19 Dec, 825 items (up from 806), mostly sneakers. Nike Air Force 1 '07 $149.95 (was $210); Jordan 6 Retro $139.95 (was $290); Jordan 4 Retro $259.95 (was $330); adidas DON Issue 7 $79.95 (was $220). No end date shown. Nike has no online store in NZ, so this is one of the best places for Nike.",
+   "notes": "Online since 19 Dec, 825 items, mostly sneakers. Nike Air Force 1 '07 $149.95 (was $210); Nike Tuned 7 $129.95 (was $300); Jordan 6 Retro $139.95 (was $290); adidas DON Issue 7 $79.95 (was $220). The 67% is a kids' Nike Killshot 2, $39.95 (was $120). No end date shown. Nike has no online store in NZ, so this is one of the best places for Nike.",
    "gym": true
   },
   {
@@ -215,9 +215,9 @@
     "New Balance",
     "Salomon"
    ],
-   "title": "End of Season Sale",
-   "discount": "Up to 50% off, outlet styles up to 69% off",
-   "maxPct": 69,
+   "title": "Boxing Day Sale",
+   "discount": "Up to 50% off storewide, outlet styles up to 79% off",
+   "maxPct": 79,
    "categories": [
     "Men's sneakers",
     "Women's sneakers"
@@ -226,8 +226,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "419 styles on sale, no end date shown. All Air Force 1 20% off: '07 $159.99 (was $209.99). adidas Samba OG $159.99 (was $199.99). New Balance up to 50% off. The outlet section (61 styles) goes deeper: women's Nike Air Max Moto 2K $69.99 (was $229.99); Reebok Club C Revenge $69.99 (was $179.99)."
+   "checked": "2026-12-27",
+   "notes": "All Nike Air Force 1 20% off and New Balance up to 50% off. The outlet section (60 styles) goes deepest: Reebok Camargue $49.99 (was $239.99); PUMA H-Street OG $49.99 (was $179.99). No end date shown."
   },
   {
    "id": "culturekings-sale",
@@ -256,7 +256,7 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "notes": "Up to 70% off sale styles, plus a spend and save offer of 15 to 30% off at the cart, which also shows on the Champion page. Prices can't be read by the checker and no end date is shown. Free standard shipping over $100, free express over $199.",
    "gym": true
   },
@@ -272,8 +272,8 @@
     "New Balance",
     "Converse"
    ],
-   "title": "Clearance Sale",
-   "discount": "Up to about 57% off",
+   "title": "Boxing Day Sale + clearance",
+   "discount": "25% off Nike, adidas and Asics, clearance up to about 57% off",
    "maxPct": 57,
    "categories": [
     "Sneakers",
@@ -287,10 +287,10 @@
    ],
    "start": null,
    "end": null,
-   "event": null,
+   "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "1,794 items. Nike Air Max Moto 2K women's $115 (was $230); Ultraboost 1.0 men's $200 (was $290); Nike Tech Fleece men's shorts $80 (was $120); adidas Adibreak tank $30 (was $70). No Boxing Day extra shows on the sale page. Sale items can't be returned unless faulty.",
+   "checked": "2026-12-27",
+   "notes": "25% off Nike, adidas, Asics, New Era and Crocs showed on the homepage on 26 Dec, with no terms or end date. Clearance has 1,772 items: Nike Air Max 90 men's $160 (was $230); Nike Tech Fleece men's shorts $80 (was $120); adidas Ultraboost 5 men's $200 (was $290). Clearance can't be returned unless faulty.",
    "gym": true
   },
   {
@@ -315,8 +315,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "Same 40% off sitewide, 800+ styles on sale. Fixed-price offers: $39.99 tees, $99.99 shirts, chinos and sneakers, $109 knitwear. Free shipping over $120. No end date shown."
+   "checked": "2026-12-27",
+   "notes": "Same 40% off sitewide, 800+ styles on sale. Fixed-price offers on selected styles: $39.99 tees, $99.99 shirts, chinos and sneakers, $109 knitwear. Free shipping over $120. No end date shown."
   },
   {
    "id": "calvinklein-sitewide",
@@ -340,8 +340,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "Same 40% off sitewide, no end date shown. Men's tees from $34.99, men's jeans from $89.99. Free shipping over $120."
+   "checked": "2026-12-27",
+   "notes": "Same 40% off sitewide, no end date shown. Men's tees and underwear from $34.99, men's jeans from $89.99."
   },
   {
    "id": "puma-eoss",
@@ -393,8 +393,8 @@
    "end": "2026-12-27",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "Wellington streetwear store. Site banner says it ends 26 Dec at 11:59pm, its help section says 27 Dec at 10am, so shop by the 26th. No refunds or exchanges on sale items."
+   "checked": "2026-12-27",
+   "notes": "Wellington streetwear store. Last hours: its help section says the sale ends 27 Dec at 10am, though the banner said 26 Dec at 11:59pm. Only some 15 to 25% checkout offers still showed on the homepage early on 27 Dec. No refunds or exchanges on sale items."
   },
   {
    "id": "onceit-boxing",
@@ -422,7 +422,7 @@
    "end": "2027-01-04",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "notes": "Under Armour extra 20% off at cart; Reebok workout essentials extra 15% off; adidas 'Fresh Drop for the New Year'; Calvin Klein 3-packs $34.99. Each brand sale has its own end date; the Boxing Day event ends 4 Jan.",
    "gym": true
   },
@@ -447,9 +447,9 @@
    "end": "2027-01-04",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "approxStart": false,
-   "notes": "Runs to end of Mon 4 Jan while stock lasts. Further 30% comes off automatically at checkout, no code needed. Listed prices before the extra 30%: 9060 $175 (was $250); 2002R $120 (was $200); FuelCell Rebel v5 $150 (was $250).",
+   "notes": "Runs to end of Mon 4 Jan while stock lasts. Further 30% comes off automatically at checkout, no code needed. Listed prices before the extra 30%: 9060R $175 (was $250); 2002R $120 (was $200); FuelCell Rebel v5 $150 (was $250).",
    "gym": true
   },
   {
@@ -510,12 +510,12 @@
   {
    "id": "underarmour-boxing",
    "store": "Under Armour NZ",
-   "url": "https://www.underarmour.co.nz/en-nz/c/boxing-day/",
+   "url": "https://www.underarmour.co.nz/",
    "brands": [
     "Under Armour"
    ],
    "title": "Boxing Day Sale",
-   "discount": "40% off almost everything",
+   "discount": "40% off storewide",
    "maxPct": 40,
    "categories": [
     "Training tees",
@@ -524,12 +524,12 @@
     "Gym gear"
    ],
    "start": null,
-   "end": null,
+   "end": "2026-12-31",
    "event": "Boxing Day",
    "nz": true,
    "gym": true,
-   "checked": "2026-12-21",
-   "notes": "Already live and says it only runs a short time. Some exclusions. Good for HeatGear training tees and shorts."
+   "checked": "2026-12-27",
+   "notes": "Ends 11:59pm Thu 31 Dec. No code needed, prices as marked. HeatGear Pocket 9\" Shorts $35.99 (were $59.99); HeatGear Compression Short Sleeve $41.99 (was $69.99)."
   },
   {
    "id": "myprotein-xmas",
@@ -538,9 +538,9 @@
    "brands": [
     "Myprotein"
    ],
-   "title": "40% off everything",
-   "discount": "40% off everything (applied automatically)",
-   "maxPct": 40,
+   "title": "Boxing Day Sale",
+   "discount": "50% off everything (applied automatically)",
+   "maxPct": 50,
    "categories": [
     "Training tees",
     "Shorts",
@@ -548,11 +548,11 @@
    ],
    "start": null,
    "end": null,
-   "event": "Christmas",
+   "event": "Boxing Day",
    "nz": true,
    "gym": true,
-   "checked": "2026-12-26",
-   "notes": "Cheapest branded gym gear found. Rest Day tee $15.99 (was $33.59); Seamless tee $20.99 (was $53.99); Lightweight 7\" Training Shorts $19.99 (was $39.99). Discount already applied, no end date shown."
+   "checked": "2026-12-27",
+   "notes": "Banner went from 40% to 50% off, but the prices checked are the same as yesterday. Rest Day tee $15.99 (was $33.59); Seamless tee $20.99 (was $53.99); Lightweight 7\" Training Shorts $19.99 (was $39.99). Some exclusions, no end date shown."
   },
   {
    "id": "ryderwear-sale",
@@ -575,7 +575,7 @@
    "nz": false,
    "gym": true,
    "checked": "2026-12-26",
-   "notes": "Now live with 337 men's styles, no end date shown. Prices in AUD, NZ duties shown at checkout. Force 6\" Track Short A$23.98 (was $59.95); Force Oversized Tee A$38.46 (was $54.95), some colours A$27.48."
+   "notes": "333 men's styles, no end date shown. Prices in AUD, NZ duties shown at checkout. Force 6\" Track Short A$23.98 (was $59.95) in Lime; Ryderwear Oversized Tshirt A$32.97 (was $54.95)."
   },
   {
    "id": "gymshark-sale",
@@ -598,8 +598,8 @@
    "event": "Boxing Day",
    "nz": false,
    "gym": true,
-   "checked": "2026-12-25",
-   "notes": "376 men's styles (down from 392), no end date shown. Global site prices in USD: Arrival 5\" Shorts US$13 (was $26); Shadow Seamless tee US$17.60 (was $44); Conditioning Club Oversized tee US$14.40 (was $36). Pick New Zealand in the country menu to see NZD."
+   "checked": "2026-12-27",
+   "notes": "363 men's styles (down from 376), no end date shown. Global site prices in USD: Arrival 5\" Shorts US$13 (was $26); Shadow Seamless tee US$17.60 (was $44); Conditioning Club Oversized tee US$14.40 (was $36). 60% off styles are final sale. Pick New Zealand in the country menu to see NZD."
   },
   {
    "id": "lululemon-sale",
@@ -621,8 +621,8 @@
    "event": "Boxing Day",
    "nz": true,
    "gym": true,
-   "checked": "2026-12-26",
-   "notes": "Year End Sale is now live, about 388 men's products, no end date shown. Heavyweight Cotton Jersey tee $44 (was $89); License to Train Linerless Short 7\" $54 to $79 (was $109); Fast and Free Lined Short 5\" $54 to $84 (was $109 to $125)."
+   "checked": "2026-12-27",
+   "notes": "Year End Sale, about 371 men's products (down from 388), no end date shown. Zeroed In Short-Sleeve Shirt $44 (was $89); License to Train Linerless Short 7\" $54 to $79 (was $109); Fast and Free Lined Short 5\" $54 to $84 (was $109 to $125)."
   },
   {
    "id": "kmart-active-clearance",
@@ -666,8 +666,8 @@
    "end": null,
    "event": "Christmas",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "83 sale styles, plus 30 to 50% off 'summer faves' in store and online. Easy Active Short $30 (was $39.99); Box Fit T-Shirt $15 (was $29.99). Active styles are 2 for $40. No sale named Boxing Day yet.",
+   "checked": "2026-12-27",
+   "notes": "79 sale styles, plus 30 to 50% off 'summer faves' in store and online. Easy Active Short $30 (was $39.99); Everyday Fleece Short $30 (was $39.99); Cropped Fit tee from $10 (was $29.99). No end date shown.",
    "gym": true
   },
   {
@@ -693,7 +693,7 @@
    "event": "Boxing Day",
    "nz": true,
    "gym": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "notes": "Runs 25 to 31 Dec; some offers end sooner. Gym Equipment Performance Tee and Performance Short $23.99 each (were $39.99); PE Short $17.99 (was $29.99); Canterbury Tempo Training Tee $43.99 (was $54.99). Also stocks 87 Champion items, but no Champion sale prices were seen."
   },
   {
@@ -765,7 +765,7 @@
    "end": "2026-12-28",
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "notes": "NZ streetwear. Online from 6pm Thu 24 Dec to 11:59pm Mon 28 Dec, in store 26 to 28 Dec. No code needed."
   },
   {
@@ -822,7 +822,7 @@
     "The North Face"
    ],
    "title": "Boxing Day Sale",
-   "discount": "About 20 to 40% off selected styles",
+   "discount": "Up to 40% off selected styles",
    "maxPct": 40,
    "categories": [
     "Jackets",
@@ -833,8 +833,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
-   "notes": "Now officially on, limited time, no end date shown. Red Box Tote $144 (was $240); VECTIV Sky 2 shoes $259 (was $370); men's Antora Rain Hoodie $210 (was $280)."
+   "checked": "2026-12-27",
+   "notes": "About 345 styles, no end date shown. Women's Antora Rain Jacket $175 (was $250); Teen 24/7 tee $36 (was $60)."
   },
   {
    "id": "theoutlet-boxing",
@@ -844,7 +844,7 @@
     "Torpedo7"
    ],
    "title": "Boxing Day Summer Sale",
-   "discount": "Extra 50% off activewear, extra 40% off clothing and footwear",
+   "discount": "Extra 50% off activewear and pants, extra 40% off clothing and footwear",
    "maxPct": 50,
    "categories": [
     "Activewear",
@@ -855,7 +855,7 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "notes": "30% off everything else. Torpedo7 gear is now sold here. No end date or example prices could be read.",
    "gym": true
   },
@@ -901,8 +901,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-25",
-   "notes": "XT-6 $252 (was $360); XT-Whisper $174 (was $290); SHAKEout Core running tee $62.99 (was $89.99). No end date shown.",
+   "checked": "2026-12-26",
+   "notes": "XT-6 $252 (was $360); AERO GLIDE 4 running shoes $179.99 (was $299.99). No end date shown.",
    "gym": true
   },
   {
@@ -972,8 +972,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-25",
-   "notes": "486 items. adidas women's Ultrarun 5 $105 (was $150); Asics women's Gel Kayano 33 $264 (was $330). No Nike in the sale, no end date shown."
+   "checked": "2026-12-26",
+   "notes": "485 items. adidas women's Ultrarun 5 $105 (was $150); Asics Novablast 6 $240 (was $300). No Nike seen in the sale, no end date shown."
   },
   {
    "id": "kathmandu-boxing",
@@ -1002,13 +1002,13 @@
   {
    "id": "huffer-boxing",
    "store": "Huffer",
-   "url": "https://www.huffer.co.nz/",
+   "url": "https://www.huffer.co.nz/collections/summer-sale",
    "brands": [
     "Huffer"
    ],
-   "title": "Boxing Day Sale",
-   "discount": "40% off almost everything",
-   "maxPct": 40,
+   "title": "Summer Sale",
+   "discount": "About 30 to 50% off sale styles",
+   "maxPct": 50,
    "categories": [
     "T-shirts",
     "Shorts",
@@ -1017,10 +1017,10 @@
    ],
    "start": null,
    "end": null,
-   "event": "Boxing Day",
+   "event": null,
    "nz": true,
-   "checked": "2026-12-25",
-   "notes": "NZ streetwear. Cruz Short $71.99 (was $119.99); Board Short $71.99 (was $119.99). ChoiceCheapies says printed tees and golf are excluded. No end date shown."
+   "checked": "2026-12-27",
+   "notes": "NZ streetwear. The 40% off almost everything offer no longer shows; this is a 215-style Summer Sale. Stripe Box rugby top $60 (was $119.99); Board Short $83.99 (was $119.99, and $71.99 on Boxing Day). No end date shown."
   },
   {
    "id": "hallensteins-boxing",
@@ -1043,7 +1043,7 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "notes": "Live now, no end date shown. Prices can't be read by the checker. ChoiceCheapies lists it as up to 60% off."
   },
   {
@@ -1065,8 +1065,8 @@
    "end": null,
    "event": "Boxing Day",
    "nz": false,
-   "checked": "2026-12-26",
-   "notes": "Prices in AUD, NZD available in the country menu. Contender Shorts 6\" A$42 (was $70); Heavy Boxy Tee A$30 (was $60), both before the extra 10%. While stocks last.",
+   "checked": "2026-12-27",
+   "notes": "Code BOXING10 still works sitewide while stocks last. Prices in AUD, NZD available in the country menu. Seen 26 Dec, before the extra 10%: Contender Shorts 6\" A$42 (was $70); Heavy Boxy Tee A$30 (was $60).",
    "gym": true
   },
   {
@@ -1088,8 +1088,101 @@
    "end": null,
    "event": "Boxing Day",
    "nz": true,
+   "checked": "2026-12-27",
+   "notes": "179 items of rugby league team gear. Manu Samoa Gym Short $39.99 (was $89.99); Warriors 2026 Gym Short in blue $39.99 (was $84.99); Toa Samoa long sleeve training tee $44.99 (was $89.99). No end date shown.",
+   "gym": true
+  },
+  {
+   "id": "playerssports-summer",
+   "store": "Players Sports",
+   "url": "https://www.playerssports.co.nz/",
+   "brands": [
+    "adidas",
+    "Asics",
+    "On"
+   ],
+   "title": "Summer Sale",
+   "discount": "Up to 40% off storewide",
+   "maxPct": 40,
+   "categories": [
+    "Running shoes",
+    "Tennis shoes",
+    "Sports gear"
+   ],
+   "start": "2026-12-27",
+   "end": "2027-01-04",
+   "event": null,
+   "nz": true,
+   "checked": "2026-12-27",
+   "notes": "Follows the Boxing Day sale, which ended 26 Dec. adidas Arsenal home jersey $125.99 (was $179.99); ON The Roger Pro 3 tennis shoes $199 (was $339.99)."
+  },
+  {
+   "id": "asics-boxing",
+   "store": "ASICS NZ",
+   "url": "https://www.asics.com/nz/en-nz/sale",
+   "brands": [
+    "Asics"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 40% off selected styles",
+   "maxPct": 40,
+   "categories": [
+    "Running shoes",
+    "Training tees",
+    "Shorts"
+   ],
+   "start": "2026-12-22",
+   "end": "2027-01-05",
+   "event": "Boxing Day",
+   "nz": true,
+   "checked": "2026-12-27",
+   "notes": "613 items. Dates come from a ChoiceCheapies listing; the store's page shows none. Prices can't be read by the checker.",
+   "gym": true
+  },
+  {
+   "id": "lskd-boxing",
+   "store": "LSKD (Australian store)",
+   "url": "https://www.lskd.co/",
+   "brands": [
+    "LSKD"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "25% off almost everything with code BD26",
+   "maxPct": 25,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": false,
+   "checked": "2026-12-27",
+   "notes": "New Zealand is in its country menu, but check shipping cost first. No end date or example prices could be read.",
+   "gym": true
+  },
+  {
+   "id": "musclenation-boxing",
+   "store": "Muscle Nation (Australian store)",
+   "url": "https://musclenation.org/collections/sale",
+   "brands": [
+    "Muscle Nation"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 80% off sitewide",
+   "maxPct": 80,
+   "categories": [
+    "Training tees",
+    "Shorts",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "event": "Boxing Day",
+   "nz": false,
    "checked": "2026-12-26",
-   "notes": "186 items of rugby league team gear. Manu Samoa Gym Short $39.99 (was $89.99); Warriors 2026 Gym Short $59.99 (was $84.99); Toa Samoa long sleeve training tee $44.99 (was $89.99). No end date shown.",
+   "notes": "New Zealand (NZD) is in its country menu, but check shipping cost first. Men's sale is split into 25 to 50%, 50 to 60% and 60 to 80% off. No end date or men's prices could be read.",
    "gym": true
   }
  ],
@@ -1102,7 +1195,7 @@
     "adidas",
     "Champion"
    ],
-   "why": "Says up to 50% off selected items, but was-prices can't be read (tried 26 Dec)"
+   "why": "Says up to 50% off selected items, but was-prices can't be read (tried 27 Dec)"
   },
   {
    "store": "Rebel Sport",
@@ -1113,7 +1206,7 @@
     "Under Armour",
     "Asics"
    ],
-   "why": "Boxing Day sale page is up, but it needs JavaScript to read (tried 26 Dec). Stores open 8am on Boxing Day (Newmarket 9am)"
+   "why": "Boxing Day sale page is up, but it needs JavaScript to read (tried 27 Dec)"
   },
   {
    "store": "Kmart NZ (Champion range)",
@@ -1133,7 +1226,7 @@
     "Stussy",
     "Carhartt"
    ],
-   "why": "Big international sales, prices in NZD. Up to 60% off with new lines added, plus 15% off your next app order with code APP15, seen on 26 Dec"
+   "why": "Big international sales, prices in NZD. Extra 10% off sale items at checkout, plus 15% off your next app order with code APP15, seen on 27 Dec"
   },
   {
    "store": "THE ICONIC NZ",
@@ -1142,7 +1235,16 @@
     "Nike",
     "adidas"
    ],
-   "why": "ChoiceCheapies lists up to 60% off plus an extra 20 to 30% off clearance, but the site itself shows no sale terms (tried 26 Dec)"
+   "why": "ChoiceCheapies lists up to 60% off plus an extra 20 to 30% off clearance, but the site itself only shows bundle offers, like buy 3 AS Colour and save 25% (tried 27 Dec)"
+  },
+  {
+   "store": "Red Rat",
+   "url": "https://www.redrat.co.nz/c/sale",
+   "brands": [
+    "Nike",
+    "adidas"
+   ],
+   "why": "Sale page says up to 60% off, but items and prices can't be read (tried 27 Dec)"
   }
  ],
  "brandNotes": {
