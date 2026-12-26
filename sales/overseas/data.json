@@ -1,0 +1,701 @@
+{
+ "updated": "2026-12-24",
+ "places": [
+  {
+   "id": "mel",
+   "name": "Melbourne",
+   "note": "Spend A$300 or more at one business within 60 days of flying out and you can claim the GST back at the airport."
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "note": "Since November 2026 you pay the tax in store and claim it back at the airport before you check your bags. The minimum is ¥5,000 per shop per day."
+  }
+ ],
+ "sales": [
+  {
+   "id": "mel-tommy-dfo",
+   "place": "mel",
+   "store": "Tommy Hilfiger outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "title": "End of Season Sale",
+   "discount": "50% off original price storewide",
+   "maxPct": 50,
+   "categories": [
+    "Clothing",
+    "Shoes"
+   ],
+   "start": "2026-12-23",
+   "end": "2027-01-05",
+   "checked": "2026-12-24",
+   "notes": "In store at both outlet centres."
+  },
+  {
+   "id": "mel-puma-dfo",
+   "place": "mel",
+   "store": "Puma outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Puma"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "50% off the lowest marked price",
+   "maxPct": 50,
+   "categories": [
+    "Shoes",
+    "Clothing",
+    "Gym gear"
+   ],
+   "start": "2026-12-22",
+   "end": "2027-01-06",
+   "checked": "2026-12-24",
+   "notes": "Comes off the outlet's already reduced price."
+  },
+  {
+   "id": "mel-ck-dfo",
+   "place": "mel",
+   "store": "Calvin Klein outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Calvin Klein"
+   ],
+   "title": "End of Season Sale",
+   "discount": "50 to 60% off storewide",
+   "maxPct": 60,
+   "categories": [
+    "Clothing",
+    "Underwear"
+   ],
+   "start": "2026-12-17",
+   "end": "2026-12-29",
+   "checked": "2026-12-24",
+   "notes": "In store at both outlet centres."
+  },
+  {
+   "id": "mel-guess-dfo",
+   "place": "mel",
+   "store": "Guess outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Guess"
+   ],
+   "title": "Storewide sale",
+   "discount": "30% off storewide, sale styles included",
+   "maxPct": 30,
+   "categories": [
+    "Clothing",
+    "Bags"
+   ],
+   "start": "2026-12-15",
+   "end": "2026-12-27",
+   "checked": "2026-12-24",
+   "notes": ""
+  },
+  {
+   "id": "mel-skechers-dfo",
+   "place": "mel",
+   "store": "Skechers outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Skechers"
+   ],
+   "title": "End of Season Sale",
+   "discount": "20 to 50% off storewide",
+   "maxPct": 50,
+   "categories": [
+    "Shoes"
+   ],
+   "start": "2026-12-24",
+   "end": "2027-01-04",
+   "checked": "2026-12-24",
+   "notes": ""
+  },
+  {
+   "id": "mel-macpac-dfo",
+   "place": "mel",
+   "store": "Macpac outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Macpac"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Outdoor",
+    "Jackets"
+   ],
+   "start": "2026-12-22",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": ""
+  },
+  {
+   "id": "mel-mk-dfo",
+   "place": "mel",
+   "store": "Michael Kors outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Michael Kors"
+   ],
+   "title": "End of Season Sale",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Bags",
+    "Clothing"
+   ],
+   "start": "2026-12-17",
+   "end": "2027-01-20",
+   "checked": "2026-12-24",
+   "notes": ""
+  },
+  {
+   "id": "mel-lornajane-dfo",
+   "place": "mel",
+   "store": "Lorna Jane outlet",
+   "where": "DFO South Wharf",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "Lorna Jane"
+   ],
+   "title": "Warehouse Sale",
+   "discount": "Up to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Gym gear"
+   ],
+   "start": "2026-12-08",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": ""
+  },
+  {
+   "id": "mel-adidas",
+   "place": "mel",
+   "store": "adidas Australia",
+   "where": "Online and stores",
+   "url": "https://www.adidas.com.au/boxing_day",
+   "brands": [
+    "adidas"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 50% off selected styles",
+   "maxPct": 50,
+   "categories": [
+    "Shoes",
+    "Clothing",
+    "Gym gear"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "On now, no end date on the store's own page. The Urban List says an extra 10% comes off online from 26 to 31 December."
+  },
+  {
+   "id": "mel-nike",
+   "place": "mel",
+   "store": "Nike Australia",
+   "where": "Online",
+   "url": "https://www.nike.com/au/w/sale-3yaep",
+   "brands": [
+    "Nike",
+    "Jordan"
+   ],
+   "title": "End of Season Sale",
+   "discount": "Up to 40% off sale styles",
+   "maxPct": 40,
+   "categories": [
+    "Shoes",
+    "Clothing"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "On now, no end date shown."
+  },
+  {
+   "id": "mel-diesel",
+   "place": "mel",
+   "store": "Diesel Australia",
+   "where": "Online",
+   "url": "https://au.diesel.com/en/",
+   "brands": [
+    "Diesel"
+   ],
+   "title": "Sale",
+   "discount": "Up to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Jeans",
+    "Clothing"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "On now, no end date shown."
+  },
+  {
+   "id": "mel-tommy",
+   "place": "mel",
+   "store": "Tommy Hilfiger Australia",
+   "where": "Online",
+   "url": "https://au.tommy.com/",
+   "brands": [
+    "Tommy Hilfiger"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "40% off sitewide, some exclusions",
+   "maxPct": 40,
+   "categories": [
+    "Clothing",
+    "Shoes"
+   ],
+   "start": null,
+   "end": "2026-12-28",
+   "checked": "2026-12-24",
+   "notes": "The Urban List gives the end as 6:59am on 29 December, Melbourne time."
+  },
+  {
+   "id": "mel-ck",
+   "place": "mel",
+   "store": "Calvin Klein Australia",
+   "where": "Online",
+   "url": "https://www.calvinklein.com.au/",
+   "brands": [
+    "Calvin Klein"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "40% off sitewide, some exclusions",
+   "maxPct": 40,
+   "categories": [
+    "Clothing",
+    "Underwear"
+   ],
+   "start": null,
+   "end": "2026-12-29",
+   "checked": "2026-12-24",
+   "notes": "The Urban List gives the end as 6:59am on 30 December, Melbourne time."
+  },
+  {
+   "id": "mel-puma",
+   "place": "mel",
+   "store": "Puma Australia",
+   "where": "Online",
+   "url": "https://theurbanlist.com/shopping-and-gifting/boxing-day-sales/",
+   "brands": [
+    "Puma"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "50% off, plus an extra 10% with code PUMA10",
+   "maxPct": 50,
+   "categories": [
+    "Shoes",
+    "Clothing"
+   ],
+   "start": "2026-12-24",
+   "end": "2027-01-07",
+   "checked": "2026-12-24",
+   "notes": "From The Urban List's sale list. Exclusions apply to the code."
+  },
+  {
+   "id": "mel-culturekings",
+   "place": "mel",
+   "store": "Culture Kings",
+   "where": "Stores and online",
+   "url": "https://www.culturekings.com.au/",
+   "brands": [
+    "Champion",
+    "Nike",
+    "adidas",
+    "Jordan"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 70% off",
+   "maxPct": 70,
+   "categories": [
+    "Streetwear",
+    "Sneakers"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "On now, no end date shown. The home page doesn't say which brands are reduced."
+  },
+  {
+   "id": "mel-hypedc",
+   "place": "mel",
+   "store": "Hype DC",
+   "where": "Stores and online",
+   "url": "https://www.hypedc.com/au/",
+   "brands": [
+    "Nike",
+    "adidas",
+    "New Balance"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Sneakers"
+   ],
+   "start": null,
+   "end": "2027-01-04",
+   "checked": "2026-12-24",
+   "notes": "End date from The Urban List's sale list."
+  },
+  {
+   "id": "mel-myer",
+   "place": "mel",
+   "store": "Myer",
+   "where": "City store and online",
+   "url": "https://www.myer.com.au/c/offers",
+   "brands": [
+    "Calvin Klein",
+    "Tommy Hilfiger"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "Up to 50% off men's and women's fashion",
+   "maxPct": 50,
+   "categories": [
+    "Clothing",
+    "Watches",
+    "Beauty"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-01",
+   "checked": "2026-12-24",
+   "notes": "Men's formals by Calvin Klein and Tommy Hilfiger are up to 30% off, men's watches 25% off. Dates from The Urban List."
+  },
+  {
+   "id": "mel-sephora",
+   "place": "mel",
+   "store": "Sephora Australia",
+   "where": "Stores and online",
+   "url": "https://www.sephora.com.au/",
+   "brands": [
+    "Kayali",
+    "Fenty"
+   ],
+   "title": "End of Season Sale",
+   "discount": "Up to 50% off selected beauty",
+   "maxPct": 50,
+   "categories": [
+    "Fragrance",
+    "Beauty"
+   ],
+   "start": null,
+   "end": "2027-01-31",
+   "checked": "2026-12-24",
+   "notes": "Kayali fragrances are up to 30% off. End date from Marie Claire's sale list."
+  },
+  {
+   "id": "mel-ua",
+   "place": "mel",
+   "store": "Under Armour Australia",
+   "where": "Online",
+   "url": "https://www.ozbargain.com.au/pages/boxing-day",
+   "brands": [
+    "Under Armour"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "40% off sitewide",
+   "maxPct": 40,
+   "categories": [
+    "Gym gear",
+    "Shoes"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "From OzBargain's Boxing Day list, no end date given."
+  },
+  {
+   "id": "jp-outlets-bargain",
+   "place": "jp",
+   "store": "Premium Outlets Bargain",
+   "where": "Gotemba, Rinku and the other Premium Outlets",
+   "url": "https://www.premiumoutlets.co.jp/schedule/",
+   "brands": [
+    "Coach",
+    "Diesel",
+    "Champion",
+    "Nike",
+    "adidas",
+    "New Balance",
+    "Puma",
+    "Tommy Hilfiger",
+    "Calvin Klein"
+   ],
+   "title": "Winter outlet sale",
+   "discount": "This year's discounts aren't announced yet",
+   "maxPct": 0,
+   "categories": [
+    "Clothing",
+    "Shoes",
+    "Bags"
+   ],
+   "start": "2027-01-15",
+   "end": "2027-01-24",
+   "checked": "2026-12-24",
+   "notes": "The brands listed are the ones with stores at Gotemba, near Hakone. Other outlets differ. Past sales went up to 70 to 80% off."
+  },
+  {
+   "id": "jp-outlets-newyear",
+   "place": "jp",
+   "store": "Premium Outlets New Year Sale",
+   "where": "Gotemba, Rinku and the other Premium Outlets",
+   "url": "https://www.premiumoutlets.co.jp/schedule/",
+   "brands": [
+    "Coach",
+    "Diesel",
+    "Champion",
+    "Nike",
+    "adidas"
+   ],
+   "title": "New Year sale and lucky bags",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Clothing",
+    "Shoes",
+    "Bags"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "checked": "2026-12-24",
+   "notes": "The brands listed are the ones with stores at Gotemba."
+  },
+  {
+   "id": "jp-lucua",
+   "place": "jp",
+   "store": "Lucua Osaka",
+   "where": "Osaka Station",
+   "url": "https://www.lucua.jp/topics/topic-1775557_1.html",
+   "brands": [
+    "Diesel",
+    "Calvin Klein",
+    "Converse",
+    "lululemon",
+    "Tommy Hilfiger",
+    "The North Face",
+    "Beams"
+   ],
+   "title": "New Year Bargain",
+   "discount": "Diesel up to 40% off, lululemon up to 70% or more",
+   "maxPct": 70,
+   "categories": [
+    "Clothing",
+    "Shoes",
+    "Gym gear"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-24",
+   "checked": "2026-12-24",
+   "notes": "Also Calvin Klein and Converse Tokyo up to 50% off, The North Face up to 30%, and reductions at Tommy Jeans and Beams."
+  },
+  {
+   "id": "jp-parco-osaka",
+   "place": "jp",
+   "store": "Shinsaibashi Parco",
+   "where": "Osaka",
+   "url": "https://qui.tokyo/news/2612-parco-grand-bazar",
+   "brands": [],
+   "title": "Parco Grand Bazar",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Clothing",
+    "Streetwear"
+   ],
+   "start": "2027-01-03",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": ""
+  },
+  {
+   "id": "jp-parco-tokyo",
+   "place": "jp",
+   "store": "Shibuya and Ikebukuro Parco",
+   "where": "Tokyo",
+   "url": "https://qui.tokyo/news/2612-parco-grand-bazar",
+   "brands": [],
+   "title": "Parco Grand Bazar",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Clothing",
+    "Streetwear"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": "Shibuya starts a day later, on 3 January."
+  },
+  {
+   "id": "jp-laforet",
+   "place": "jp",
+   "store": "Laforet Harajuku",
+   "where": "Harajuku, Tokyo",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-winter-sales-roundup/",
+   "brands": [],
+   "title": "Grand Bazar",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Clothing",
+    "Streetwear"
+   ],
+   "start": "2027-01-21",
+   "end": "2027-01-25",
+   "checked": "2026-12-24",
+   "notes": "Dates from Tokyo Cheapo."
+  },
+  {
+   "id": "jp-tama",
+   "place": "jp",
+   "store": "Mitsui Outlet Park Tama",
+   "where": "Minami-Osawa, Tokyo",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-winter-sales-roundup/",
+   "brands": [],
+   "title": "Super Outlet Sale",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Clothing",
+    "Shoes"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-17",
+   "checked": "2026-12-24",
+   "notes": "Dates from Tokyo Cheapo."
+  },
+  {
+   "id": "jp-odaiba",
+   "place": "jp",
+   "store": "Odaiba malls",
+   "where": "DiverCity, Aqua City and Decks, Tokyo",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-winter-sales-roundup/",
+   "brands": [],
+   "title": "Odaibargain",
+   "discount": "Up to 70% off at about 80 shops",
+   "maxPct": 70,
+   "categories": [
+    "Clothing",
+    "Shoes"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": "Dates from Tokyo Cheapo."
+  },
+  {
+   "id": "jp-sunshine",
+   "place": "jp",
+   "store": "Sunshine City",
+   "where": "Ikebukuro, Tokyo",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-winter-sales-roundup/",
+   "brands": [],
+   "title": "Winter sale",
+   "discount": "Up to 80% off",
+   "maxPct": 80,
+   "categories": [
+    "Clothing"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": "Dates from Tokyo Cheapo."
+  },
+  {
+   "id": "jp-roppongi",
+   "place": "jp",
+   "store": "Roppongi Hills",
+   "where": "Roppongi, Tokyo",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-winter-sales-roundup/",
+   "brands": [],
+   "title": "New Year sale",
+   "discount": "Up to 80% off at about 40 shops",
+   "maxPct": 80,
+   "categories": [
+    "Clothing",
+    "Designer"
+   ],
+   "start": "2027-01-02",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": "Dates from Tokyo Cheapo."
+  },
+  {
+   "id": "jp-toyosu",
+   "place": "jp",
+   "store": "LaLaport Toyosu",
+   "where": "Toyosu, Tokyo",
+   "url": "https://tokyocheapo.com/shopping-2/tokyo-winter-sales-roundup/",
+   "brands": [],
+   "title": "LaLaport Bargain",
+   "discount": "Up to 70% off at about 57 shops",
+   "maxPct": 70,
+   "categories": [
+    "Clothing"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-11",
+   "checked": "2026-12-24",
+   "notes": "Dates from Tokyo Cheapo."
+  },
+  {
+   "id": "jp-adidas",
+   "place": "jp",
+   "store": "adidas Japan",
+   "where": "Online",
+   "url": "https://www.adidas.jp/",
+   "brands": [
+    "adidas"
+   ],
+   "title": "Year-end and New Year Sale",
+   "discount": "Up to 50% off",
+   "maxPct": 50,
+   "categories": [
+    "Shoes",
+    "Clothing"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "On now, no end date shown."
+  },
+  {
+   "id": "jp-nike",
+   "place": "jp",
+   "store": "Nike Japan",
+   "where": "Online",
+   "url": "https://www.nike.com/jp/w/sale-3yaep",
+   "brands": [
+    "Nike",
+    "Jordan"
+   ],
+   "title": "Clearance Sale",
+   "discount": "No percentage given",
+   "maxPct": 0,
+   "categories": [
+    "Shoes",
+    "Clothing"
+   ],
+   "start": null,
+   "end": null,
+   "checked": "2026-12-24",
+   "notes": "On now, no end date shown."
+  }
+ ]
+}
