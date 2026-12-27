@@ -227,6 +227,18 @@ nav .badge.on{display:block}
     <p class="hint" style="color:var(--muted);font-size:12.5px;text-align:center;margin:16px 8px">Searched for you every night around 3 AM (Melbourne time). Always check a listing on the employer's own site before you apply, and never pay to get a job.</p>
   </section>
 
+  <!-- DESK: roles worth applying for, with a fit verdict -->
+  <section class="tab" id="t-desk">
+    <div class="hero phero">
+      <h2>Application desk</h2>
+      <p id="deskInfo">Loading your roles…</p>
+    </div>
+    <div class="chips" id="deskCats"></div>
+    <div class="ext"><span>Private desk</span><div><a id="deskCheck" target="_blank" rel="noopener">Check a job ad</a><a id="deskFacts" target="_blank" rel="noopener">Your facts</a></div></div>
+    <div class="list" id="desk" style="margin-top:12px"></div>
+    <p class="hint" style="color:var(--muted);font-size:12.5px;text-align:center;margin:16px 8px">Drafting opens your private desk in Claude, because this site is public and can't hold your details. Dates marked expected come from last year's rounds, so check the listing.</p>
+  </section>
+
   <!-- SEARCH -->
   <section class="tab" id="t-search">
     <div class="hero">
@@ -309,6 +321,7 @@ nav .badge.on{display:block}
 
 <nav>
   <button class="on" data-t="picks"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg>Picks<span class="badge" id="pickBadge"></span></button>
+  <button data-t="desk"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg>Desk<span class="badge" id="deskBadge"></span></button>
   <button data-t="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</button>
   <button data-t="track"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Tracker<span class="badge" id="navBadge"></span></button>
   <button data-t="src"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Sources</button>
@@ -1130,6 +1143,79 @@ $('#picks').addEventListener('click', e => {
   renderPicks(); renderNav();
 });
 
+// ---------- desk: roles worth applying for (desk.json, edited by hand) ----------
+// This site is public: desk.json holds facts about roles only. Results, contact details and drafts stay on the private Claude page.
+const DESK_URL = 'https://claude.ai/artifact/Q1oofiNfis1kaZsscEMw1m';
+const DESK_CATS = [['now', 'Do now'], ['soon', 'Opens Feb–Apr'], ['later', 'Mid-2027'], ['sent', 'Applied'], ['out', 'Ruled out']];
+const FIT = { Strong: ['Strong fit', 'good', 0], Possible: ['Possible fit', 'blue', 1], Stretch: ['Stretch', 'warn', 2], Out: ['Skip', 'bad', 3] };
+let desk = LS.get('desk', null), deskCat = 'now';
+$('#deskCheck').href = DESK_URL + '#check'; $('#deskFacts').href = DESK_URL + '#facts';
+async function loadDesk() {
+  try {
+    const d = await getJSON('desk.json?t=' + Math.floor(now() / 6e4), 15000);
+    if (!d || !Array.isArray(d.items)) throw new Error('bad file');
+    desk = d; LS.set('desk', d);
+  } catch (e) { if (!desk) $('#deskInfo').textContent = "Couldn't load your roles. Check your connection."; }
+  renderDesk(); if (ui.tab === 'desk') renderStatus();
+}
+const deskId = p => 'pick|desk-' + p.id;
+const deskDays = p => p.deadline ? Math.ceil((dayOf(p.deadline) - now()) / DAY) - 1 : null; // 0 = closes today
+function deskJob(p) {
+  return { id: deskId(p), title: p.title, company: p.org, location: p.location || '', remote: false, salary: '', pay: null, type: '', posted: 0, tags: [], desc: p.why || '',
+    sources: [{ src: 'desk', srcName: 'Desk', direct: true, url: /^https:/.test(p.url || '') ? p.url : '' }], openings: 1 };
+}
+function deskIn(p, c) {
+  const t = tracker[deskId(p)], sent = !!t && t.status !== 'Saved';
+  if (c === 'sent') return sent;
+  return !sent && p.when === c && !(deskDays(p) !== null && deskDays(p) < 0);
+}
+function renderDesk() {
+  if (!desk) return;
+  const all = desk.items;
+  $('#deskCats').innerHTML = DESK_CATS.map(([c, n]) => `<button class="chip${deskCat === c ? ' on' : ''}" data-c="${c}">${n} ${all.filter(p => deskIn(p, c)).length}</button>`).join('');
+  const open = all.filter(p => deskIn(p, 'now')), week = open.filter(p => p.deadline && deskDays(p) <= 7).length;
+  $('#deskInfo').innerHTML = `<b style="color:#fff">${open.length}</b> to do now${week ? ` · <b style="color:#fff">${week}</b> due within a week` : ''}`;
+  const nb = $('#deskBadge'); nb.textContent = week; nb.classList.toggle('on', week > 0 && ui.tab !== 'desk');
+  const f = p => FIT[p.fit] || FIT.Possible, dl = p => p.deadline || '9999';
+  const list = all.filter(p => deskIn(p, deskCat)).sort((a, b) => dl(a).localeCompare(dl(b)) || f(a)[2] - f(b)[2]);
+  $('#desk').innerHTML = list.length ? list.map(deskCard).join('') : `<div class="empty">${deskCat === 'sent' ? 'Nothing sent yet. Tap <b>Mark applied</b> on a role and it moves here and into your Tracker.' : 'Nothing here.'}</div>`;
+}
+function deskCard(p) {
+  const j = deskJob(p), tr = tracker[j.id], d = deskDays(p), [name, cls] = FIT[p.fit] || FIT.Possible, out = p.when === 'out', url = j.sources[0].url;
+  const when = p.deadline ? (d === 0 ? 'Closes today' : d === 1 ? 'Closes tomorrow' : 'Closes ' + fmtDate(dayOf(p.deadline))) : '';
+  return `<article class="job" data-desk="${esc(p.id)}">
+    ${out ? '' : `<button class="star${tr ? ' on' : ''}" data-act="save" aria-label="${tr ? 'In your tracker' : 'Save to tracker'}">${ICON_STAR}</button>`}
+    <div class="top">${logo(j)}<div style="flex:1;min-width:0">
+      <h3 style="cursor:default">${esc(p.title)}</h3>
+      <div class="co">${esc(p.org)}</div>
+      <div class="sub"><span>${esc(p.location)}</span></div>
+    </div></div>
+    <div class="why">${esc(p.why)}</div>
+    ${p.watch ? `<div class="why" style="color:var(--muted)"><b>Watch:</b> ${esc(p.watch)}</div>` : ''}
+    ${p.note ? `<div class="why" style="color:var(--muted)">${esc((when ? when + ', ' : '') + p.note)}</div>` : ''}
+    <div class="badges"><span class="b ${cls}">${name}</span>${when ? `<span class="b ${d <= 7 ? 'bad' : 'warn'}">${when}</span>` : ''}${tr ? `<span class="b blue">★ ${esc(tr.status)}</span>` : ''}</div>
+    ${out ? '' : `<div class="actions">
+      <a class="btn small primary" href="${DESK_URL}#${esc(p.id)}" target="_blank" rel="noopener">${p.form ? 'Get answers' : 'Draft'}</a>
+      ${url ? `<a class="btn small" href="${esc(url)}" target="_blank" rel="noopener">Open ${ICON_OUT}</a>` : ''}
+      <span class="sp"></span>
+      <button class="ghost" data-act="${tr && tr.status !== 'Saved' ? 'tracker' : 'applied'}">${tr && tr.status !== 'Saved' ? 'In Tracker' : 'Mark applied'}</button>
+    </div>`}</article>`;
+}
+$('#deskCats').addEventListener('click', e => { const c = e.target.closest('[data-c]'); if (!c) return; deskCat = c.dataset.c; renderDesk(); });
+$('#desk').addEventListener('click', e => {
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  const p = desk.items.find(x => x.id === a.closest('[data-desk]').dataset.desk); if (!p) return;
+  const j = deskJob(p), t = tracker[j.id];
+  if (a.dataset.act === 'tracker' || (a.dataset.act === 'save' && t)) return setTab('track');
+  if (a.dataset.act === 'save') { track(j); toast('Saved to Tracker'); }
+  if (a.dataset.act === 'applied') {
+    if (!t) track(j, 'Applied');
+    const x = tracker[j.id]; x.status = 'Applied'; x.applied = x.applied || now(); x.followUp = x.followUp || now() + 7 * DAY;
+    persist(); toast('Marked applied. Follow-up set for a week from now');
+  }
+  renderDesk(); renderNav();
+});
+
 // ---------- shell ----------
 function setTab(t) {
   ui.tab = t; LS.set('ui', ui);
@@ -1137,6 +1223,7 @@ function setTab(t) {
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
   if (t === 'track') renderTracker(); if (t === 'src') renderSources(); if (t === 'search') { renderResults(); if (!busy && (!meta.lastRefresh || now() - meta.lastRefresh > 36e5)) refresh(); }
   if (t === 'picks') renderPicks();
+  if (t === 'desk') renderDesk();
   renderStatus();
   scrollTo(0, 0);
 }
@@ -1146,7 +1233,7 @@ function renderNav() {
   const nb = $('#navBadge'); nb.textContent = due; nb.classList.toggle('on', due > 0);
 }
 function renderStatus() {
-  $('#status').textContent = ui.tab === 'picks' ? (picks ? `Picks found ${ago(toTime(picks.updated))}` : 'Loading picks…') : busy ? 'Checking sources…' : meta.lastRefresh ? `Updated ${ago(meta.lastRefresh)}` : 'Not refreshed yet';
+  $('#status').textContent = ui.tab === 'desk' ? (desk ? 'Roles updated ' + fmtDate(dayOf(desk.updated)) : 'Loading roles…') : ui.tab === 'picks' ? (picks ? `Picks found ${ago(toTime(picks.updated))}` : 'Loading picks…') : busy ? 'Checking sources…' : meta.lastRefresh ? `Updated ${ago(meta.lastRefresh)}` : 'Not refreshed yet';
   const nNew = jobs.filter(isNew).length, nSrc = Object.values(meta.sources || {}).filter(x => x.ok).length;
   const tr = Object.values(tracker), act = tr.filter(t => ACTIVE.has(t.status)).length;
   $('#pulse').innerHTML = jobs.length ? `<span><span class="dot"></span><b>${jobs.length.toLocaleString()}</b> jobs</span><span><b>${nNew}</b> new</span><span><b>${nSrc}</b> sources</span>${act ? `<span><b>${act}</b> in progress</span>` : ''}`
@@ -1158,9 +1245,9 @@ function renderSrcSelect() {
   $('#src').innerHTML = '<option value="">All sources</option>' + keys.map(([k, n]) => `<option value="${esc(k)}">${esc(n)}</option>`).join('');
   $('#src').value = keys.some(k => k[0] === cur) ? cur : '';
 }
-function renderAll() { if (ui.tab === 'picks') renderPicks(); renderStatus(); renderSrcSelect(); renderSaved(); renderNav(); if (ui.tab === 'search') renderResults(true); if (ui.tab === 'track') renderTracker(); if (ui.tab === 'src') renderSources(); }
+function renderAll() { if (ui.tab === 'picks') renderPicks(); renderDesk(); renderStatus(); renderSrcSelect(); renderSaved(); renderNav(); if (ui.tab === 'search') renderResults(true); if (ui.tab === 'track') renderTracker(); if (ui.tab === 'src') renderSources(); }
 
-$('#refresh').onclick = () => ui.tab === 'picks' ? loadPicks().then(() => toast('Picks are up to date')) : refresh();
+$('#refresh').onclick = () => ui.tab === 'desk' ? loadDesk().then(() => toast('Roles are up to date')) : ui.tab === 'picks' ? loadPicks().then(() => toast('Picks are up to date')) : refresh();
 let qTimer;
 $('#q').addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(() => { renderResults(true); renderSaved(); }, 200); });
 $('#quick').addEventListener('click', e => { const c = e.target.closest('[data-f]'); if (!c) return; c.classList.toggle('on'); renderResults(true); renderSaved(); });
@@ -1174,6 +1261,7 @@ if (ui.state && (ui.state.loc || ui.state.minpay || ui.state.jtype || ui.state.s
 setTab(ui.tab || 'search');
 renderAll();
 loadPicks();
+loadDesk();
 // The live feeds are pulled when the Search tab opens (see setTab), at most once an hour.
 setInterval(renderStatus, 60000);
 

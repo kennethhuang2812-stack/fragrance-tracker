@@ -11,6 +11,11 @@ The **Picks** tab opens first. Every night around 3 AM (Melbourne time) a schedu
 
 The search only finds and lists openings. It never applies, signs up or contacts anyone.
 
+## Desk: roles worth applying for
+The **Desk** tab lists chosen roles from `desk.json` with a fit verdict, the main catch and the closing date, split into Do now, Opens Feb–Apr, Mid-2027, Applied and Ruled out. **Mark applied** puts a role in the Tracker with a follow-up a week later. **Draft** and **Get answers** open the same role on the private Application desk page in Claude, which writes the letter.
+
+This site is public, so `desk.json` holds facts about roles only. Never put results, contact details, travel dates or drafts in it. Nothing refreshes it on a schedule; the nightly search writes only `picks.json`. Statuses here and on the private page are kept separately.
+
 ## How it's better than a single job site
 - **One search, many sources.** Job boards plus companies' own career pages, in one list.
 - **Duplicates merged.** The same role on several sites becomes one listing ("On 3 sites"), with the company's own page first. The same role in several cities becomes one listing ("4 openings").
