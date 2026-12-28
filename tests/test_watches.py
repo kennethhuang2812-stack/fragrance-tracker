@@ -1,4 +1,5 @@
 """Matching and saving in tools/watches.py. No network: python3 -m unittest discover -s tests"""
+import json
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 import watches as W
@@ -80,6 +81,15 @@ class Marketplaces(unittest.TestCase):
         self.assertTrue(W.matches(p, it("セイコー ワールドタイム 6117-6400 自動巻き")))
         self.assertFalse(W.matches(p, it("グランドセイコー 6117-6400")))
         self.assertFalse(W.matches(p, it("オリエント 6117-6400 自動巻き")))
+
+    def test_a_store_page_gives_its_own_watch(self):
+        ld = lambda o: '<script type="application/ld+json">' + json.dumps({"@graph": [{"@type": "Store", "name": "x"}, {"@type": "Product", "name": "Christopher Ward Twelve X (Ti)", "sku": "C12", "brand": {"name": "Christopher Ward"}, "offers": o}]}) + "</script>"
+        o = {"price": 7930.0, "priceCurrency": "AUD", "availability": "http://schema.org/InStock"}
+        i, = W.page_items("<html>" + ld([o, {**o, "price": 7230}]), "https://s/twelve-x-ti")
+        self.assertEqual((i["price"], i["cur"], i["in"]), (7930.0, "AUD", True))
+        self.assertTrue(W.matches({"brand": "Christopher Ward", "words": [["twelve x"]]}, i))
+        self.assertFalse(W.page_items(ld({**o, "availability": "https://schema.org/OutOfStock"}), "u")[0]["in"])
+        self.assertEqual(W.page_items("<html>", "u"), [])
 
     def test_mercari_page(self):
         cell = lambda i, n, p, sold="": f'<li data-testid="item-cell"><a href="/item/{i}">{sold}<span>¥</span><span class="a">{p}</span><p data-testid="thumbnail-item-name" class="b">{n}</p></a></li>'
