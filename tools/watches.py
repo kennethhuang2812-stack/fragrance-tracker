@@ -10,6 +10,9 @@ A watch is matched by its reference number, never by its name alone, because one
   Overseas:     Ookura, Tokei Medic and Regalo (Japan), The Paleh (Singapore), Atelier Victor (UAE), Bulang and Sons (Netherlands), Sabi Watches (France), and from
                 the USA Belmont Watches, Craft and Tailored, Oliver and Clarke, Analog Shift and Hairspring
 
+  One page each: Time+Tide, Wallace Bishop, Tissot, Exquisite Timepieces and Hannoush (USA) and Bandiera (Canada) are read only at the
+                addresses in a watch's "pages", because their whole catalogue isn't worth reading for one watch
+
   Marketplaces: Yahoo Auctions (buy-now only), Yahoo Flea Market and Mercari in Japan, daily, for the Japanese watches.
                 Once a week through Apify, which Ken asked for on 2026-12-28: Chrono24 and the Instagram seller _goldenepoch_
 
@@ -30,8 +33,9 @@ Optional fields for a watch:
   need   the same, but on top of the reference, such as [["meteorite"]] when one reference has several dials
   avoid  words in a title that mean a different watch (need and avoid can be Japanese)
   past   what it went for before: filled in from dealers' sold listings, plus auction results added by hand (auction: true)
+  pages  the watch's own page at a store that isn't read in full, such as {"timetide": "https://shop.timeandtidewatches.com/products/..."}
   dial   dial colours that count towards its usual second-hand price, such as ["blue", "purple"]
-  look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet; jp  look a watch that isn't Japanese up on the Japanese sites too
+  look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet; jp  look a watch that isn't Japanese up on the Japanese sites too, or the reference it has in Japan
 """
 import collections, datetime, functools, html, json, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
@@ -52,6 +56,12 @@ STORES = {
     "hardybros": ("new", "shopify", "www.hardybrothers.com.au", "Hardy Brothers", None),
     "jfarren": ("new", "shopify", "www.jfarrenprice.com.au", "J Farren-Price", None),
     "monards": ("new", "shopify", "www.monards.com.au", "Monards", None),
+    "timetide": ("new", "page", "shop.timeandtidewatches.com", "Time+Tide", None),
+    "wallacebishop": ("new", "page", "wallacebishop.com.au", "Wallace Bishop", None),
+    "tissot": ("new", "page", "www.tissotwatches.com", "Tissot", None),
+    "exquisite": ("new", "page", "www.exquisitetimepieces.com", "Exquisite Timepieces", None),
+    "bandiera": ("new", "page", "www.bandierajewellers.com", "Bandiera Jewellers", None),
+    "hannoush": ("new", "page", "hannoush.com", "Hannoush Jewelers", None),
     "watchcraze": ("used", "shopify", "watchcraze.com.au", "WatchCraze", None),
     "wristory": ("used", "shopify", "wristory.com.au", "Wristory", None),
     "crownvintage": ("used", "shopify", "crownvintage.com.au", "Crown Vintage", None),
@@ -82,7 +92,7 @@ RUN_USD, STOP_USD = 0.40, 4.00  # most a weekly run may cost; no run once the mo
 PER_WATCH = 3  # Chrono24 listings read for each watch
 JP_BRANDS = ("seiko", "credor", "citizen")  # looked up on the Japanese marketplaces, where Swiss names draw too many fakes
 ABROAD = {"yahoojp": ("JP", "JPY"), "yahooflea": ("JP", "JPY"), "mercari": ("JP", "JPY"), "ookura": ("JP", "JPY"), "tokeimedic": ("JP", "JPY"), "regalo": ("JP", "JPY"), "paleh": ("SG", "SGD"), "ateliervictor": ("AE", "AED"), "bulang": ("NL", "EUR"), "sabi": ("FR", "EUR"),
-          **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring")}}
+          **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring", "exquisite", "hannoush")}, "bandiera": ("CA", "CAD")}
 PAST = 3 * 365  # days back that a sold listing still says something about the price
 KEEP_GONE = 90  # days a second-hand watch stays in the file after its listing goes
 
@@ -328,11 +338,54 @@ def read_wristies(host, brands):
     return out
 
 
+def page_items(page, url):
+    """The watch on a store's own page, from the product data the page publishes for search engines."""
+    out = []
+
+    def walk(x):
+        if isinstance(x, list):
+            for y in x:
+                walk(y)
+        elif isinstance(x, dict):
+            offers = x.get("offers")
+            if offers and x.get("name"):
+                o = offers[0] if isinstance(offers, list) else offers
+                o = {**(o.get("priceSpecification") or {}), **o} if isinstance(o.get("priceSpecification"), dict) else o
+                price, brand, img = o.get("price") or o.get("lowPrice"), x.get("brand"), x.get("image")
+                img = img[0] if isinstance(img, list) and img else img
+                img = img.get("url") or img.get("contentUrl") if isinstance(img, dict) else img
+                if price:
+                    out.append({"title": html.unescape(x["name"]), "brand": brand.get("name") if isinstance(brand, dict) else brand,
+                                "extra": " | ".join(str(v) for v in (x.get("sku"), x.get("mpn"), o.get("sku")) if v), "photo": img or None, "price": float(str(price).replace(",", "")),
+                                "cur": o.get("priceCurrency"), "was": None, "in": str(o.get("availability") or "InStock").rsplit("/", 1)[-1] in ("InStock", "LimitedAvailability"), "url": url})
+            else:
+                for y in x.values():
+                    walk(y)
+    for b in re.findall(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", page, re.S):
+        try:
+            walk(json.loads(b, strict=False))
+        except ValueError:
+            pass
+    return out[:1]
+
+
+def read_pages(host, products):
+    out, urls = [], sorted({u for p in products for u in (p.get("pages") or {}).values() if urllib.parse.urlsplit(u).netloc == host})
+    for u in urls:
+        if not allowed(host, urllib.parse.urlsplit(u).path):
+            raise RuntimeError("robots.txt doesn't allow it")
+        out += page_items(get(u), u)
+        time.sleep(0.6)
+    return out
+
+
 def next_data(page):
     return json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))["props"]
 
 
-KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre"}
+KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre", "オリエントスター": "Orient Star",
+        "ハミルトン": "Hamilton", "ブローバ": "Bulova", "ラドー": "Rado", "ピアジェ": "Piaget", "モーリスラクロア": "Maurice Lacroix", "モーリス・ラクロア": "Maurice Lacroix",
+        "フレデリックコンスタント": "Frederique Constant", "フレデリック・コンスタント": "Frederique Constant", "ボーム": "Baume & Mercier", "ユリスナルダン": "Ulysse Nardin", "ユリス・ナルダン": "Ulysse Nardin"}
 
 
 def kana_brand(title):
@@ -384,7 +437,7 @@ def read_japan(host, products):
         time.sleep(0.6)
         return items(page)
 
-    refs = sorted({p["ref"] for p in products if (squash(p["brand"]) in JP_BRANDS or p.get("jp")) and p.get("ref")})
+    refs = sorted({p["jp"] if isinstance(p.get("jp"), str) else p["ref"] for p in products if (squash(p["brand"]) in JP_BRANDS or p.get("jp")) and p.get("ref")})
     with ThreadPoolExecutor(3) as pool:
         out = {it["url"]: {**it, "brand": kana_brand(it["title"]), "extra": "", "was": None, "cur": "JPY"} for got in pool.map(look, refs) for it in got if a_watch(it["title"])}
     return list(out.values())
@@ -451,7 +504,7 @@ def read_market(products, usd=RUN_USD):
     return {"chrono24": chrono24_items(rows), "goldenepoch": instagram_items(posts)}, {"chrono24": set(done), "goldenepoch": set()}
 
 
-READ = {"japan": (read_japan, "/search/seiko"), "shopify": (read_shopify, "/products.json"), "abovetime": (read_abovetime, "/watches"), "wristies": (read_wristies, "/shop/omega")}
+READ = {"page": (read_pages, "/"), "japan": (read_japan, "/search/seiko"), "shopify": (read_shopify, "/products.json"), "abovetime": (read_abovetime, "/watches"), "wristies": (read_wristies, "/shop/omega")}
 
 
 def read_all(products):
@@ -464,13 +517,14 @@ def read_all(products):
         try:
             if not allowed(host, path):
                 raise RuntimeError("robots.txt doesn't allow it")
-            got[rid] = fn(host, products if how == "japan" else brands)
+            got[rid] = fn(host, products if how in ("japan", "page") else brands)
             if not got[rid] and how not in ("wristies", "japan"):
                 raise RuntimeError("no products came back")
         except Exception as e:
             print(f"{name}: couldn't read ({e})", file=sys.stderr)
             got[rid] = None
-    want = [r for r, s in STORES.items() if s[1] != "apify" and (s[4] is None or {squash(b).replace("-", "") for b in brands} & set(s[4].split()))]
+    paged = {r for p in products for r in p.get("pages") or {}}
+    want = [r for r, s in STORES.items() if s[1] != "apify" and (s[1] != "page" or r in paged) and (s[4] is None or {squash(b).replace("-", "") for b in brands} & set(s[4].split()))]
     ts = [threading.Thread(target=one, args=(r,)) for r in want]
     [t.start() for t in ts]
     [t.join() for t in ts]
