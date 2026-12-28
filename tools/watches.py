@@ -10,7 +10,8 @@ A watch is matched by its reference number, never by its name alone, because one
   Overseas:     Ookura, Tokei Medic and Regalo (Japan), The Paleh (Singapore), Atelier Victor (UAE), Bulang and Sons (Netherlands), Sabi Watches (France), and from
                 the USA Belmont Watches, Craft and Tailored, Oliver and Clarke, Analog Shift and Hairspring
 
-  One page each: Time+Tide, Wallace Bishop, Tissot, Exquisite Timepieces and Hannoush (USA) and Bandiera (Canada) are read only at the
+  One page each: Time+Tide, Wallace Bishop, Tissot, Scarce, Farer (UK), Bandiera (Canada) and, in the USA, Exquisite Timepieces, Hannoush,
+                Teddy Baldassarre and Monta are read only at the
                 addresses in a watch's "pages", because their whole catalogue isn't worth reading for one watch
 
   Marketplaces: Yahoo Auctions (buy-now only), Yahoo Flea Market and Mercari in Japan, daily, for the Japanese watches.
@@ -62,6 +63,10 @@ STORES = {
     "exquisite": ("new", "page", "www.exquisitetimepieces.com", "Exquisite Timepieces", None),
     "bandiera": ("new", "page", "www.bandierajewellers.com", "Bandiera Jewellers", None),
     "hannoush": ("new", "page", "hannoush.com", "Hannoush Jewelers", None),
+    "scarce": ("new", "page", "scarce.co", "Scarce", None),
+    "farer": ("new", "page", "farer.com", "Farer", None),
+    "teddy": ("new", "page", "teddybaldassarre.com", "Teddy Baldassarre", None),
+    "monta": ("new", "page", "montawatch.com", "Monta", None),
     "watchcraze": ("used", "shopify", "watchcraze.com.au", "WatchCraze", None),
     "wristory": ("used", "shopify", "wristory.com.au", "Wristory", None),
     "crownvintage": ("used", "shopify", "crownvintage.com.au", "Crown Vintage", None),
@@ -81,6 +86,7 @@ STORES = {
     "sabi": ("used", "shopify", "www.sabiwatches.com", "Sabi Watches", None),
     "analogshift": ("used", "shopify", "www.analogshift.com", "Analog Shift", None),
     "hairspring": ("used", "shopify", "www.hairspring.com", "Hairspring", None),
+    "exquisiteused": ("used", "page", "www.exquisitetimepieces.com", "Exquisite Timepieces pre-owned", None),
     "yahoojp": ("used", "japan", "auctions.yahoo.co.jp", "Yahoo Auctions", None),
     "yahooflea": ("used", "japan", "paypayfleamarket.yahoo.co.jp", "Yahoo Flea Market", None),
     "mercari": ("used", "japan", "jp.mercari.com", "Mercari", None),
@@ -92,7 +98,8 @@ RUN_USD, STOP_USD = 0.40, 4.00  # most a weekly run may cost; no run once the mo
 PER_WATCH = 3  # Chrono24 listings read for each watch
 JP_BRANDS = ("seiko", "credor", "citizen")  # looked up on the Japanese marketplaces, where Swiss names draw too many fakes
 ABROAD = {"yahoojp": ("JP", "JPY"), "yahooflea": ("JP", "JPY"), "mercari": ("JP", "JPY"), "ookura": ("JP", "JPY"), "tokeimedic": ("JP", "JPY"), "regalo": ("JP", "JPY"), "paleh": ("SG", "SGD"), "ateliervictor": ("AE", "AED"), "bulang": ("NL", "EUR"), "sabi": ("FR", "EUR"),
-          **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring", "exquisite", "hannoush")}, "bandiera": ("CA", "CAD")}
+          **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring", "exquisite", "exquisiteused", "hannoush", "teddy", "monta")}, "bandiera": ("CA", "CAD"), "farer": ("GB", "GBP")}
+SOLD_ONLY = {"secondvintage": ("Second Vintage", "DK", "https://secondvintage.com"), "kibble": ("Kibble Watches", "GB", "https://kibblewatches.co.uk"), "fivefortyfive": ("Five Forty Five", "NZ", "https://fivefortyfive.nz")}  # past sales added by hand
 PAST = 3 * 365  # days back that a sold listing still says something about the price
 KEEP_GONE = 90  # days a second-hand watch stays in the file after its listing goes
 
@@ -163,7 +170,8 @@ def matches(p, item):
         return False
     if b == "seiko" and "grandseiko" in where:
         return False
-    if any(has(w, title, item["title"]) for w in p.get("avoid") or []):
+    # A whole reference to avoid also counts in the web address and tags, where stores put it when versions share a title.
+    if any(has(w, title, item["title"]) or (len(w) > 9 and re.search(r"\d-\d|[a-z]-\d", w.lower()) and has(w, extra, "")) for w in p.get("avoid") or []):
         return False
     if not says(p.get("need") or [], " | ".join([title, extra, fold(item.get("body"))]), item["title"]):
         return False
@@ -342,16 +350,19 @@ def page_items(page, url):
     """The watch on a store's own page, from the product data the page publishes for search engines."""
     out = []
 
-    def walk(x):
+    def walk(x, brand=None):
         if isinstance(x, list):
             for y in x:
-                walk(y)
+                walk(y, brand)
         elif isinstance(x, dict):
             offers = x.get("offers")
             if offers and x.get("name"):
                 o = offers[0] if isinstance(offers, list) else offers
-                o = {**(o.get("priceSpecification") or {}), **o} if isinstance(o.get("priceSpecification"), dict) else o
-                price, brand, img = o.get("price") or o.get("lowPrice"), x.get("brand"), x.get("image")
+                spec = o.get("priceSpecification")
+                spec = spec[0] if isinstance(spec, list) and spec else spec
+                o = {**spec, **o} if isinstance(spec, dict) else o
+                price, brand, img = o.get("price") or o.get("lowPrice"), x.get("brand") or brand, x.get("image")
+                brand = brand[0] if isinstance(brand, list) and brand else brand
                 img = img[0] if isinstance(img, list) and img else img
                 img = img.get("url") or img.get("contentUrl") if isinstance(img, dict) else img
                 if price:
@@ -360,7 +371,7 @@ def page_items(page, url):
                                 "cur": o.get("priceCurrency"), "was": None, "in": str(o.get("availability") or "InStock").rsplit("/", 1)[-1] in ("InStock", "LimitedAvailability"), "url": url})
             else:
                 for y in x.values():
-                    walk(y)
+                    walk(y, x.get("brand") or brand)
     for b in re.findall(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", page, re.S):
         try:
             walk(json.loads(b, strict=False))
@@ -369,8 +380,8 @@ def page_items(page, url):
     return out[:1]
 
 
-def read_pages(host, products):
-    out, urls = [], sorted({u for p in products for u in (p.get("pages") or {}).values() if urllib.parse.urlsplit(u).netloc == host})
+def read_pages(host, urls):
+    out = []
     for u in urls:
         if not allowed(host, urllib.parse.urlsplit(u).path):
             raise RuntimeError("robots.txt doesn't allow it")
@@ -385,7 +396,8 @@ def next_data(page):
 
 KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre", "オリエントスター": "Orient Star",
         "ハミルトン": "Hamilton", "ブローバ": "Bulova", "ラドー": "Rado", "ピアジェ": "Piaget", "モーリスラクロア": "Maurice Lacroix", "モーリス・ラクロア": "Maurice Lacroix",
-        "フレデリックコンスタント": "Frederique Constant", "フレデリック・コンスタント": "Frederique Constant", "ボーム": "Baume & Mercier", "ユリスナルダン": "Ulysse Nardin", "ユリス・ナルダン": "Ulysse Nardin"}
+        "フレデリックコンスタント": "Frederique Constant", "フレデリック・コンスタント": "Frederique Constant", "ボーム": "Baume & Mercier", "ユリスナルダン": "Ulysse Nardin", "ユリス・ナルダン": "Ulysse Nardin", "ロンジン": "Longines", "チューダー": "Tudor", "チュードル": "Tudor", "ブルガリ": "Bulgari",
+        "パルミジャーニ": "Parmigiani Fleurier", "モンブラン": "Montblanc", "ヴァシュロン": "Vacheron Constantin", "ノモス": "Nomos", "ミドー": "Mido", "ブヘラ": "Carl F. Bucherer"}
 
 
 def kana_brand(title):
@@ -517,7 +529,7 @@ def read_all(products):
         try:
             if not allowed(host, path):
                 raise RuntimeError("robots.txt doesn't allow it")
-            got[rid] = fn(host, products if how in ("japan", "page") else brands)
+            got[rid] = fn(host, products if how == "japan" else sorted({p["pages"][rid] for p in products if rid in (p.get("pages") or {})}) if how == "page" else brands)
             if not got[rid] and how not in ("wristies", "japan"):
                 raise RuntimeError("no products came back")
         except Exception as e:
@@ -629,7 +641,7 @@ def save(d, got, today=TODAY, fx=None, looked=None):
         if l["kind"] == "used" and usual and l["aud"] < usual[len(usual) // 2] * (0.3 if len(usual) > 2 else 0.2):
             del now[k]
     d["retailers"] = {r: {"name": s[3], "kind": s[0], "country": ABROAD.get(r, ("AU",))[0], "site": "https://" + s[2]} for r, s in STORES.items()}
-    d["retailers"]["secondvintage"] = {"name": "Second Vintage", "kind": "past", "country": "DK", "site": "https://secondvintage.com"}
+    d["retailers"].update({r: {"name": n, "kind": "past", "country": c, "site": u} for r, (n, c, u) in SOLD_ONLY.items()})
     for k, l in now.items():
         old = L.get(k)
         if not old and l["kind"] == "used" and l["stock"] == "out":

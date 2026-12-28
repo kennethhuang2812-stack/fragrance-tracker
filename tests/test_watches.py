@@ -58,6 +58,12 @@ class Matching(unittest.TestCase):
         self.no({**TUDOR, "need": [["linen"]]}, "Tudor 79030N")
         self.yes({**TUDOR, "need": [["linen"]]}, "Tudor 79030N", body="Rare linen dial")
 
+    def test_another_version_named_only_in_the_address_is_left_out(self):
+        p = {"brand": "Tudor", "ref": "M7939G1A0NRU-0003", "refs": ["7939G1A0NRU"], "avoid": ["M7939G1A0NRU-0002"]}
+        self.assertFalse(W.matches(p, item("Tudor Black Bay 58 GMT", extra="tudor-black-bay-58-gmt-m7939g1a0nru-0002")))
+        self.assertTrue(W.matches(p, item("Tudor Black Bay 58 GMT", extra="tudor-black-bay-58-gmt-m7939g1a0nru-0003")))
+        self.assertTrue(W.matches(p, item("Tudor 7939G1A0NRU")))
+
     def test_warranty_plans_are_not_watches(self):
         v = {"title": "Default Title", "price": "30800", "available": True, "id": 1}
         mk = lambda t: {"title": t, "vendor": "x", "handle": "h", "variants": [v]}
@@ -90,6 +96,12 @@ class Marketplaces(unittest.TestCase):
         self.assertTrue(W.matches({"brand": "Christopher Ward", "words": [["twelve x"]]}, i))
         self.assertFalse(W.page_items(ld({**o, "availability": "https://schema.org/OutOfStock"}), "u")[0]["in"])
         self.assertEqual(W.page_items("<html>", "u"), [])
+
+    def test_a_store_page_with_variants_uses_their_price_and_the_brand_above(self):
+        v = {"@type": "Product", "name": "Decompression", "sku": "M0268291704100", "offers": {"availability": "https://schema.org/InStock", "priceSpecification": [{"price": 1490.0, "priceCurrency": "USD"}]}}
+        i, = W.page_items('<script type="application/ld+json">' + json.dumps({"@type": "ProductGroup", "name": "Decompression", "brand": [{"name": "MIDO"}], "hasVariant": [v]}) + "</script>", "u")
+        self.assertEqual((i["brand"], i["price"], i["cur"]), ("MIDO", 1490.0, "USD"))
+        self.assertTrue(W.matches({"brand": "Mido", "ref": "M026.829.17.041.00"}, i))
 
     def test_mercari_page(self):
         cell = lambda i, n, p, sold="": f'<li data-testid="item-cell"><a href="/item/{i}">{sold}<span>¥</span><span class="a">{p}</span><p data-testid="thumbnail-item-name" class="b">{n}</p></a></li>'
