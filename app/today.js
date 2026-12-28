@@ -20,7 +20,7 @@ function today(){const date=new Date().toLocaleDateString('en-AU',{weekday:'long
   if(dr.length)h+=more('Drinks deals','drinks')+App.rail(dr);
   return App.wrap(h)}
 const SECS=[['watch','Watching'],['own','Owned'],['want','Want'],['tried','Tried']];let sec=SECS.some(s=>s[0]===ls('fpt-mtab'))?ls('fpt-mtab'):'watch';
-function saved(){let b;if(sec==='watch'){const f=F.watched(),d=R.watched();b=(f.length?(d.length?'<div class="sech" style="margin-top:6px"><h2>Fragrance</h2></div>':'')+App.board(f):'')+(d.length?`<div class="sech"${f.length?'':' style="margin-top:6px"'}><h2>Drinks</h2></div>`+App.board(d):'')||App.empty('Nothing watched yet','Tap the bookmark on any fragrance or drink to follow its price here.')}
+function saved(){let b;if(sec==='watch'){const f=F.watched(),d=R.watched(),w=W.watched();b=(f.length?(d.length||w.length?'<div class="sech" style="margin-top:6px"><h2>Fragrance</h2></div>':'')+App.board(f):'')+(d.length?`<div class="sech"${f.length?'':' style="margin-top:6px"'}><h2>Drinks</h2></div>`+App.board(d):'')+(w.length?`<div class="sech"${f.length||d.length?'':' style="margin-top:6px"'}><h2>Favourite watches</h2></div>`+W.rows(w):'')||App.empty('Nothing watched yet','Tap the bookmark on any fragrance, drink or watch to follow its price here.')}
   else b=F.collection(sec);
   return App.wrap(App.head('Saved','Kept on this phone',true)+App.seg('mt',SECS,sec)+b)}
 App.on('saved','click',e=>{const m=e.target.closest('[data-mt]');if(m){sec=m.dataset.mt;ls('fpt-mtab',sec);render();scrollTo(0,0)}});
