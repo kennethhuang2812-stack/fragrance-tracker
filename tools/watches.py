@@ -1,0 +1,496 @@
+#!/usr/bin/env python3
+"""New and second-hand prices for the watches Ken wants to buy (watches/data.json). Prices in AUD.
+
+Australian prices include GST. Overseas prices are converted with the rates in the root data.json and have the 10%
+import GST added, so they compare; shipping is not included. "price" and "cur" keep what the store shows.
+A watch is matched by its reference number, never by its name alone, because one model name covers many watches.
+
+  New:          Watch Direct, Watch Depot, Starbuy, Kennedy, Hardy Brothers, J Farren-Price, Monards
+  Second-hand:  WatchCraze, Wristory, Crown Vintage, Micaaz, Above Time, Wristies (lists several dealers), Watch Vault
+  Overseas:     Ookura, Tokei Medic and Regalo (Japan), The Paleh (Singapore), Atelier Victor (UAE), Bulang and Sons (Netherlands), Sabi Watches (France), and from
+                the USA Belmont Watches, Craft and Tailored, Oliver and Clarke, Analog Shift and Hairspring
+
+robots.txt of each allows these pages (checked 2026-12-28), and it is checked again on every run.
+Not read: Chrono24 (refuses automated reads), eBay, Subdial, WatchBox and Bob's Watches (robots.txt bars AI agents),
+WatchCharts (bot check). The app links to Chrono24 and eBay searches instead.
+
+Usage:
+  python3 tools/watches.py check watches/data.json     read the stores and save today's prices (about 2 min)
+  python3 tools/watches.py find "Tudor" "79030N" ...   look up a brand and its reference numbers, change nothing
+  python3 tools/watches.py add watches/data.json '{"brand":"Tudor","name":"Black Bay 58","ref":"79030N"}'
+                                                       put a watch on the list, then run check
+
+Optional fields for a watch:
+  refs   other ways stores write the reference
+  words  for a watch with no single reference: [["drake"], ["aqua", "blue"]] = "drake" and either "aqua" or "blue"
+  need   the same, but on top of the reference, such as [["meteorite"]] when one reference has several dials
+  avoid  words in a title that mean a different watch (need and avoid can be Japanese)
+  past   what it went for before: filled in from dealers' sold listings, plus auction results added by hand (auction: true)
+  dial   dial colours that count towards its usual second-hand price, such as ["blue", "purple"]
+  look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet
+"""
+import collections, datetime, functools, html, json, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+from zoneinfo import ZoneInfo
+
+UA = "Mozilla/5.0 (compatible; Claude-User; personal price tracker)"  # honest: never disguise as a browser
+AGENTS = ("Claude-User", "ClaudeBot", "anthropic-ai", "*")
+TODAY = datetime.datetime.now(ZoneInfo("Australia/Melbourne")).date().isoformat()
+
+# The two big stores take a minute or more to read, so they are only read for brands they sell.
+WD = "accutron alpina ball baume&mercier bulova casio citizen edox festina frederiqueconstant gshock luminox mondaine raymondweil roamer seiko timex victorinox"
+DEPOT = "bulova casio citizen gshock lorus luminox mondaine pulsar seiko timex"
+STORES = {
+    "watchdirect": ("new", "shopify", "www.watchdirect.com.au", "Watch Direct", WD),
+    "watchdepot": ("new", "shopify", "www.watchdepot.com.au", "Watch Depot", DEPOT),
+    "starbuy": ("new", "shopify", "www.starbuy.com.au", "Starbuy", None),
+    "kennedy": ("new", "shopify", "www.kennedy.com.au", "Kennedy", None),
+    "hardybros": ("new", "shopify", "www.hardybrothers.com.au", "Hardy Brothers", None),
+    "jfarren": ("new", "shopify", "www.jfarrenprice.com.au", "J Farren-Price", None),
+    "monards": ("new", "shopify", "www.monards.com.au", "Monards", None),
+    "watchcraze": ("used", "shopify", "watchcraze.com.au", "WatchCraze", None),
+    "wristory": ("used", "shopify", "wristory.com.au", "Wristory", None),
+    "crownvintage": ("used", "shopify", "crownvintage.com.au", "Crown Vintage", None),
+    "micaaz": ("used", "shopify", "micaazwatches.com.au", "Micaaz", None),
+    "abovetime": ("used", "abovetime", "abovetime.com.au", "Above Time", None),
+    "wristies": ("used", "wristies", "wristies.com.au", "Wristies", None),
+    "watchvault": ("used", "shopify", "www.watchvault.com.au", "Watch Vault", None),
+    "ookura": ("used", "shopify", "ec.wb-ookura.com", "Ookura", None),
+    "tokeimedic": ("used", "shopify", "tokeimedic.com", "Tokei Medic", None),
+    "regalo": ("used", "shopify", "regalo-watch.com", "Regalo", None),
+    "paleh": ("used", "shopify", "www.thepaleh.com", "The Paleh", None),
+    "ateliervictor": ("used", "shopify", "ateliervictor.co", "Atelier Victor", None),
+    "bulang": ("used", "shopify", "bulangandsons.com", "Bulang and Sons", None),
+    "belmont": ("used", "shopify", "belmontwatches.com", "Belmont Watches", None),
+    "craftandtailored": ("used", "shopify", "www.craftandtailored.com", "Craft and Tailored", None),
+    "oliverclarke": ("used", "shopify", "oliverandclarke.com", "Oliver and Clarke", None),
+    "sabi": ("used", "shopify", "www.sabiwatches.com", "Sabi Watches", None),
+    "analogshift": ("used", "shopify", "www.analogshift.com", "Analog Shift", None),
+    "hairspring": ("used", "shopify", "www.hairspring.com", "Hairspring", None),
+}
+ABROAD = {"ookura": ("JP", "JPY"), "tokeimedic": ("JP", "JPY"), "regalo": ("JP", "JPY"), "paleh": ("SG", "SGD"), "ateliervictor": ("AE", "AED"), "bulang": ("NL", "EUR"), "sabi": ("FR", "EUR"),
+          **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring")}}
+PAST = 3 * 365  # days back that a sold listing still says something about the price
+KEEP_GONE = 90  # days a second-hand watch stays in the file after its listing goes
+
+
+def fold(s):
+    return unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+
+
+def squash(s):
+    return re.sub(r"[^a-z0-9&]", "", fold(s))
+
+
+# ---------- matching ----------
+ALIAS = {"tagheuer": ["tagheuer", "heuer"], "iwc": ["iwc"], "iwcschaffhausen": ["iwc"], "jaegerlecoultre": ["jaegerlecoultre", "jlc"], "grandseiko": ["grandseiko"],
+         "baume&mercier": ["baume"], "a.lange&sohne": ["lange"], "alange&sohne": ["lange"], "gshock": ["gshock", "casio"], "casio": ["casio", "gshock"],
+         "credor": ["credor", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
+# Things sold beside watches that quote the same reference.
+NOT_A_WATCH = re.compile(r"\b(straps?|bracelet|band|links?|buckle|clasp|bezel|insert|crystal|winder|box|booklet|manual|card) (only|for|to suit|to fit)\b|\b(replacement|spare|aftermarket|custom|modded|replica|homage)\b", re.I)
+WARRANTY = re.compile("保証プラン|proteger", re.I)  # Ookura sells one per watch, under the watch's own reference
+STATED = re.compile(r"\bref(?:erence)?\b[.\s]*(?:no\.?\s*)?[a-z]{0,3}[.\s]?\d{3}")
+MIN = 100  # AUD: anything cheaper is a part, a strap or a deposit
+
+
+@functools.lru_cache(maxsize=None)
+def ref_pattern(ref, brand=""):
+    """The reference as stores write it: any or no separators between its parts, a store prefix in front
+    ("M79030N", "OMG31030..."), and the four-digit dial number Rolex and Tudor put behind it."""
+    chars = [c for c in fold(ref) if c.isalnum()]
+    b = squash(brand)
+    tail = r"(?:[\s\-]?\d{4})?" if b in ("tudor", "rolex") else r"(?:[jkp]\d?)?" if b in ("seiko", "grandseiko") else ""
+    return re.compile(r"(?<![a-z0-9.])[a-z]{0,4}" + r"[\s.\-/]?".join(map(re.escape, chars)) + tail + r"(?![a-z0-9]|[.\-/]\d)")
+
+
+def refs_of(p):
+    return [r for r in dict.fromkeys([p.get("ref"), *(p.get("refs") or [])]) if r]
+
+
+def has(word, text, raw):
+    """text is folded, raw is as the store wrote it: Japanese words are only found there."""
+    w = fold(word).strip()
+    return bool(re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", text)) if w else word in raw
+
+
+def says(groups, text, raw=""):
+    """Every group has at least one of its words in the text."""
+    return all(any(has(w, text, raw) for w in g) for g in groups)
+
+
+def plain(item):
+    """The item's words folded, kept on the item because every watch on the list looks at every item."""
+    if "_" not in item:
+        item["_"] = (fold(item["title"]), fold(item.get("extra")), squash(" ".join([item["title"], item.get("brand") or "", item.get("extra") or ""])))
+    return item["_"]
+
+
+def matches(p, item):
+    """item: {title, brand, extra} where extra is the item number, tags, web address and stated reference."""
+    title, extra, where = plain(item)
+    b = squash(p["brand"])
+    if not any(a in where for a in ALIAS.get(b, [b])):
+        return False
+    if not p.get("words") and not any(squash(r) in where for r in refs_of(p)):  # quick no, before the careful look
+        return False
+    if NOT_A_WATCH.search(title):
+        return False
+    if b == "seiko" and "grandseiko" in where:
+        return False
+    if any(has(w, title, item["title"]) for w in p.get("avoid") or []):
+        return False
+    if not says(p.get("need") or [], " | ".join([title, extra, fold(item.get("body"))]), item["title"]):
+        return False
+    if p.get("words"):
+        return says(p["words"], title + " | " + extra)
+    pats = [ref_pattern(r, p["brand"]) for r in refs_of(p)]
+    if any(x.search(title) for x in pats):
+        return True
+    # A title that states a reference is about that one, whatever its stock number or tags happen to contain.
+    return not STATED.search(title) and any(x.search(extra) for x in pats)
+
+
+def details(text):
+    """What a second-hand listing says about the watch: its year, condition, and box and papers."""
+    t = fold(text).replace("_", " ").replace("&amp;", "&")
+    out = {}
+    m = re.search(r"(?<![\d.\-/])(19[4-9]\d|20[0-4]\d)(?![\d.\-/])", t)
+    if m and int(m.group(1)) <= int(TODAY[:4]) + 1:
+        out["year"] = int(m.group(1))
+    if "未使用" in text or "新品" in text or re.search(r"\b(unworn|bnib|lnib|brand new)\b", t):
+        out["cond"] = "Unworn"
+    elif re.search(r"\b(near mint|mint|like new)\b", t):
+        out["cond"] = "Like new"
+    elif re.search(r"\bexcellent\b", t):
+        out["cond"] = "Excellent"
+    elif re.search(r"\bvery good\b", t):
+        out["cond"] = "Very good"
+    if re.search(r"\b(watch only|no box|no papers)\b", t):
+        out["set"] = "Watch only" if "watch only" in t or ("no box" in t and "paper" in t) else "No box" if "no box" in t else "No papers"
+    elif re.search(r"\bfull set\b|\bbox\s*(?:&|and|\+|/)\s*papers\b|\bb\s?&\s?p\b", t):
+        out["set"] = "Box and papers"
+    return out
+
+
+COLOURS = "silver white blue green brown purple red gold black grey teal orange".split()
+
+
+def dial(text):
+    """The dial colour a listing gives, such as "Purple and blue"."""
+    s = next((s for s in re.split(r"[.!;\n]", fold(text)) if re.search(r"\bdials?\b", s)), "")
+    return " and ".join([c for c in COLOURS if re.search(r"\b" + c, s)][:2]).capitalize()
+
+
+# ---------- reading the stores ----------
+def get(url, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 404):
+                raise
+            err = e
+        except Exception as e:
+            err = e
+        time.sleep(4 * (i + 1))
+    raise err
+
+
+def allowed(host, path):
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(get(f"https://{host}/robots.txt").splitlines())
+    return all(rp.can_fetch(a, f"https://{host}{path}") for a in AGENTS)
+
+
+def shopify_items(prods, host):
+    out = []
+    for p in prods:
+        if WARRANTY.search(p["title"]):
+            continue
+        tags = p.get("tags") or []
+        tags = tags if isinstance(tags, list) else tags.split(",")
+        body = re.sub(r"<[^>]+>", " ", html.unescape(p.get("body_html") or ""))
+        stated = re.search(r"\bref(?:erence)?(?: number| no)?\b[.:\s]*([A-Za-z0-9][\w.\-/]{3,30})", body, re.I)
+        photo = ((p.get("images") or [{}])[0].get("src") or "").split("?")[0]
+        for v in p.get("variants") or []:
+            vt = "" if v.get("title") in (None, "Default Title", "Default") else v["title"]
+            was = float(v.get("compare_at_price") or 0)
+            price = float(v.get("price") or 0)
+            out.append({"title": html.unescape(f"{p['title']} {vt}".strip()), "brand": p.get("vendor"),
+                        "extra": " | ".join([str(v.get("sku") or ""), *map(str, tags), p["handle"], stated.group(1).rstrip(".") if stated else ""]),
+                        "body": body[:1500], "photo": photo + "?width=900" if photo else None,
+                        "price": price, "was": was if was > price else None, "in": bool(v.get("available")), "listed": (p.get("published_at") or "")[:10],
+                        "url": f"https://{host}/products/{p['handle']}" + (f"?variant={v['id']}" if len(p["variants"]) > 1 else "")})
+    return out
+
+
+def currency(host):
+    """The currency a store is showing us. Some stores change it with the visitor's country."""
+    m = re.search(r'Shopify\.currency\s*=\s*\{"active":"([A-Z]{3})"', get(f"https://{host}/"))
+    return m and m.group(1)
+
+
+def read_shopify(host, brands):
+    prods, page = [], 1
+    while page <= 80:
+        got = json.loads(get(f"https://{host}/products.json?limit=250&page={page}"))["products"]
+        prods += got
+        if len(got) < 250:
+            break
+        page += 1
+        time.sleep(0.8)
+    items, cur = shopify_items(prods, host), currency(host)
+    bulk = {d for d, n in collections.Counter(p.get("published_at", "")[:10] if p.get("published_at") else "" for p in prods).items() if n > 300}
+    for it in items:
+        if cur:
+            it["cur"] = cur
+        if it["listed"] in bulk:  # the day the store moved its catalogue across, not the day it was listed
+            it["listed"] = ""
+    return items
+
+
+def abovetime_items(page):
+    out = []
+    for a in re.findall(r'<article class="card.*?</article>', page, re.S):
+        g = lambda pat: html.unescape(re.sub(r"<[^>]+>", " ", (re.search(pat, a, re.S) or ["", ""])[1])).strip()
+        price = g(r'card__price">(.*?)</p>')
+        cost = re.search(r"\$([\d,]+)", re.sub(r"\bwas\b.*", "", price, flags=re.I | re.S))
+        full = g(r'<img[^>]* title="([^"]*)"')
+        out.append({"title": " ".join([g(r'card__brand">(.*?)</p>'), g(r'card__title">(.*?)</h3>'), g(r'card__meta">(.*?)</p>')]),
+                    "brand": g(r'card__brand">(.*?)</p>'), "extra": full, "price": float(cost.group(1).replace(",", "")) if cost else 0,
+                    "was": None, "in": "card--sold" not in a and "Sold" not in price, "set": "Box and papers" if re.search("box.*papers", g(r'card__set">(.*?)</span>'), re.I) else None,
+                    "url": "https://abovetime.com.au" + g(r'href="(/watches/[^"]+)"')})
+    return out
+
+
+def read_abovetime(host, brands):
+    first = get(f"https://{host}/watches")
+    last = max([int(n) for n in re.findall(r"/watches\?page=(\d+)", first)] or [1])
+    out = abovetime_items(first)
+    for n in range(2, min(last, 30) + 1):
+        time.sleep(0.8)
+        out += abovetime_items(get(f"https://{host}/watches?page={n}"))
+    return out
+
+
+def wristies_items(page, brand):
+    out = []
+    for c in page.split('<a href="/listing/')[1:]:
+        t, p = re.search(r"<h3[^>]*>([^<]*)", c), re.search(r"AU\$([\d,]+)", c)
+        if t and p:
+            out.append({"title": html.unescape(t.group(1)), "brand": brand, "extra": "", "price": float(p.group(1).replace(",", "")), "was": None, "in": True,
+                        "url": "https://wristies.com.au/listing/" + c.split('"', 1)[0]})
+    return out
+
+
+def read_wristies(host, brands):
+    out = []
+    for b in brands:
+        for n in range(1, 11):
+            try:
+                got = wristies_items(get(f"https://{host}/shop/{squash(b).replace('&', '')}" + (f"?page={n}" if n > 1 else "")), b)
+            except urllib.error.HTTPError as e:
+                if e.code == 404:  # no watches of this brand
+                    break
+                raise
+            out += got
+            time.sleep(0.8)
+            if len(got) < 60:
+                break
+    return out
+
+
+READ = {"shopify": (read_shopify, "/products.json"), "abovetime": (read_abovetime, "/watches"), "wristies": (read_wristies, "/shop/omega")}
+
+
+def read_all(brands):
+    """{store: items}. None means the store couldn't be read, [] or a missing store means it had nothing to read."""
+    got = {}
+
+    def one(rid):
+        kind, how, host, name, only = STORES[rid]
+        fn, path = READ[how]
+        try:
+            if not allowed(host, path):
+                raise RuntimeError("robots.txt doesn't allow it")
+            got[rid] = fn(host, brands)
+            if not got[rid] and how != "wristies":
+                raise RuntimeError("no products came back")
+        except Exception as e:
+            print(f"{name}: couldn't read ({e})", file=sys.stderr)
+            got[rid] = None
+    want = [r for r, s in STORES.items() if s[4] is None or {squash(b).replace("-", "") for b in brands} & set(s[4].split())]
+    ts = [threading.Thread(target=one, args=(r,)) for r in want]
+    [t.start() for t in ts]
+    [t.join() for t in ts]
+    return got
+
+
+# ---------- saving ----------
+def found(products, got, fx=None):
+    """{listing id: listing} for everything matching a watch on the list, today."""
+    fx = fx or {}
+    out = {}
+    for rid, items in got.items():
+        kind = STORES[rid][0]
+        for it in items or []:
+            cur = it.get("cur") or ABROAD.get(rid, ("AU", "AUD"))[1]
+            abroad = rid in ABROAD
+            if cur != "AUD" and not fx.get(cur):
+                continue
+            aud = lambda v: v if not abroad and cur == "AUD" else round(v * (fx[cur] if cur != "AUD" else 1) * 1.1)  # 1.1: GST on import
+            if aud(it["price"]) < MIN:
+                continue
+            for pid, p in products.items():
+                if not matches(p, it):
+                    continue
+                key = re.sub(r"[^a-z0-9]+", "-", fold(urllib.parse.urlsplit(it["url"]).path.rsplit("/", 1)[-1] + (it["url"].split("variant=")[1] if "variant=" in it["url"] else ""))).strip("-")
+                l = {"pid": pid, "rid": rid, "kind": kind, "title": it["title"][:120], "price": it["price"], "cur": cur, "aud": aud(it["price"]),
+                     "stock": "in" if it["in"] else "out", "url": it["url"]}
+                if it["was"]:
+                    l["was"] = aud(it["was"])
+                if kind == "used":
+                    if dial(it["title"] + ". " + (it.get("body") or "")):
+                        l["dial"] = dial(it["title"] + ". " + (it.get("body") or ""))
+                    l.update(details(it["title"] + " | " + it.get("extra", "")))
+                    if it.get("set"):
+                        l["set"] = it["set"]
+                out[f"{pid}-{rid}-{key}"] = l
+    # Wristies lists other dealers' watches, so the same one can turn up at the dealer too.
+    direct = {(l["pid"], l["price"]) for l in out.values() if l["kind"] == "used" and l["rid"] != "wristies" and l["stock"] == "in"}
+    return {k: l for k, l in out.items() if not (l["rid"] == "wristies" and (l["pid"], l["price"]) in direct)}
+
+
+def days(a, b):
+    return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
+
+
+def photos(products, got, measure=None):
+    """Give each watch without a photo one from a store that has, or once had, that exact watch. New-watch stores first: theirs are clean shots."""
+    for pid, p in products.items():
+        if p.get("img"):
+            if measure and "imgBg" not in p:
+                p["imgBg"] = measure(p["img"])
+            continue
+        for rid in sorted(got, key=lambda r: list(STORES).index(r)):
+            it = next((i for i in got[rid] or [] if i.get("photo") and matches(p, i)), None)
+            if it:
+                p.update(img=it["photo"], imgFrom=rid)
+                bg = measure and measure(it["photo"])
+                if bg:
+                    p["imgBg"] = bg
+                break
+
+
+def past(products, got, fx, today=TODAY):
+    """What each watch was last priced at in listings that have since sold: the best guide to the price of a rare one."""
+    for pid, p in products.items():
+        seen = {x["url"]: x for x in p.get("past") or [] if x.get("auction") or got.get(x["rid"]) is None}
+        for rid, items in got.items():
+            if STORES[rid][0] != "used":
+                continue
+            for it in items or []:
+                cur = it.get("cur") or ABROAD.get(rid, ("AU", "AUD"))[1]
+                if cur != "AUD" and not fx.get(cur):
+                    continue
+                if it["in"] or not it.get("listed") or not it["price"] or not matches(p, it) or not 0 <= days(it["listed"], today) <= PAST:
+                    continue
+                a = it["price"] if rid not in ABROAD else round(it["price"] * (fx[cur] if cur != "AUD" else 1) * 1.1)
+                if a >= MIN:
+                    y, c = details(it["title"]).get("year"), dial(it["title"] + ". " + (it.get("body") or ""))
+                    seen[it["url"]] = {"d": it["listed"], "aud": a, "price": it["price"], "cur": cur, "rid": rid, "url": it["url"], **({"year": y} if y else {}), **({"dial": c} if c else {})}
+        for x in seen.values():  # auction results were entered in their own currency
+            if x.get("auction") and fx.get(x["cur"]):
+                x["aud"] = round(x["price"] * fx[x["cur"]] * 1.1)
+        if seen:
+            mid = sorted(x["aud"] for x in seen.values())[len(seen) // 2]
+            p["past"] = sorted((x for x in seen.values() if x.get("auction") or x["aud"] > mid * 0.5), key=lambda x: x["d"], reverse=True)[:12]  # under half is a deposit
+
+
+def save(d, got, today=TODAY, fx=None):
+    P, L = d["products"], d.setdefault("listings", {})
+    past(P, got, fx or {}, today)
+    now = found(P, got, fx)
+    for k, l in list(now.items()):  # a deposit or a typing slip, not the price of the watch
+        usual = sorted(x["aud"] for x in P[l["pid"]].get("past") or [])
+        if l["kind"] == "used" and len(usual) > 2 and l["aud"] < usual[len(usual) // 2] * 0.3:
+            del now[k]
+    d["retailers"] = {r: {"name": s[3], "kind": s[0], "country": ABROAD.get(r, ("AU",))[0], "site": "https://" + s[2]} for r, s in STORES.items()}
+    d["retailers"]["secondvintage"] = {"name": "Second Vintage", "kind": "past", "country": "DK", "site": "https://secondvintage.com"}
+    for k, l in now.items():
+        old = L.get(k)
+        if not old and l["kind"] == "used" and l["stock"] == "out":
+            continue  # sold before it was ever seen for sale
+        h = [x for x in (old or {}).get("hist", []) if x["d"] != today]
+        if l["stock"] == "in":
+            if not h or h[-1]["a"] != l["aud"] or l["kind"] == "new":
+                h.append({"d": today, "a": l["aud"]})
+        l.update(first=(old or {}).get("first", today), checked=today, hist=h[-400:])
+        if l["kind"] == "used" and l["stock"] == "out":
+            l["gone"] = (old or {}).get("gone") or today
+        L[k] = l
+    for k, l in list(L.items()):
+        if l["pid"] not in P:
+            del L[k]
+        elif k not in now and got.get(l["rid"]) is not None and l["stock"] != "out":
+            l["stock"] = "out"
+            l["gone"] = today
+        if l.get("gone") and l["kind"] == "used" and days(l["gone"], today) > KEEP_GONE:
+            L.pop(k, None)
+    # One point a day per market, so the price lines survive second-hand watches coming and going.
+    for pid, p in P.items():
+        m = p.setdefault("market", {"new": [], "used": []})
+        for kind in ("new", "used"):
+            live = sorted((l for l in L.values() if l["pid"] == pid and l["kind"] == kind and l["stock"] == "in" and days(l["checked"], today) <= 10), key=lambda l: l["aud"])
+            pts = [x for x in m[kind] if x["d"] != today]
+            if live and any(l["checked"] == today for l in live):
+                pts.append({"d": today, "a": live[0]["aud"], "at": live[0]["rid"], "n": len(live)})
+            m[kind] = pts[-800:]
+    d.setdefault("meta", {}).update(lastRun=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                                    unread=[STORES[r][3] for r, v in got.items() if v is None])
+    return now
+
+
+def rates():
+    """AUD per unit of each currency, kept fresh by the daily fragrance check."""
+    fx = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data.json")))["meta"]["fx"]
+    return {**fx, "AED": fx["USD"] / 3.6725}  # the dirham is fixed to the US dollar
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "find" and len(sys.argv) > 3:
+        p = {"brand": sys.argv[2], "ref": sys.argv[3], "refs": sys.argv[4:]}
+        for l in sorted(found({"x": p}, read_all([p["brand"]]), rates()).values(), key=lambda l: (l["kind"], l["stock"] != "in", l["price"])):
+            print(f"{l['kind']:5}{'' if l['stock'] == 'in' else 'sold ':5}${l['aud']:>9,.0f}  {STORES[l['rid']][3]:15} {l['title']}  {l['url']}")
+        return
+    if cmd not in ("check", "add") or len(sys.argv) < 3:
+        sys.exit(__doc__)
+    path = sys.argv[2]
+    d = json.load(open(path))
+    if cmd == "add":
+        p = json.loads(sys.argv[3])
+        pid = re.sub(r"[^a-z0-9]+", "-", fold(f"{p['brand']} {p['name']} {p.get('ref', '')}")).strip("-")[:60]
+        d["products"][pid] = {**d["products"].get(pid, {}), "order": len(d["products"]), **p, "id": pid}
+        print("added", pid)
+    else:
+        if not d["products"]:
+            return print("No watches on the list yet.")
+        got = read_all(list(dict.fromkeys(p["brand"] for p in d["products"].values())))
+        if not any(v is not None for v in got.values()):
+            sys.exit("No store could be read, so nothing was saved.")
+        save(d, got, fx=rates())
+        import images
+        photos(d["products"], got, images.edge_colour)
+        for pid, p in d["products"].items():
+            last = lambda k: next((f"${x['a']:,.0f} ({x['n']})" for x in p["market"][k][-1:] if x["d"] == TODAY), "none")
+            print(f"{p['brand']} {p['name']} {p.get('ref', '')}: new {last('new')}, second-hand {last('used')}")
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,2197 @@
+{
+ "products": {
+  "omega-seamaster-diver-300m-210-30-42-20-03-001": {
+   "order": 0,
+   "brand": "Omega",
+   "name": "Seamaster Diver 300M",
+   "ref": "210.30.42.20.03.001",
+   "id": "omega-seamaster-diver-300m-210-30-42-20-03-001",
+   "market": {
+    "new": [
+     {
+      "d": "2026-10-29",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-10-30",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-10-31",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-01",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-02",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-03",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-04",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-05",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-06",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-07",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-08",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-09",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-10",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-11",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-12",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-13",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-14",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-15",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-16",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-17",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-18",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-19",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-20",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-21",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-22",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-23",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-24",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-25",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-26",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-27",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-28",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-29",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-11-30",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-01",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-02",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-03",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-04",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-05",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-06",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-07",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-08",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-09",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-10",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-11",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-12",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-13",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-14",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-15",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-16",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-17",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-18",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-19",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-20",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-21",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-22",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-23",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-24",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-25",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-26",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-27",
+      "a": 10525,
+      "at": "monards",
+      "n": 1
+     },
+     {
+      "d": "2026-12-28",
+      "a": 10525.0,
+      "at": "monards",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-10-29",
+      "a": 7101,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-10-30",
+      "a": 7101,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-10-31",
+      "a": 7101,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-01",
+      "a": 7101,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-02",
+      "a": 7101,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-03",
+      "a": 7101,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-04",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-05",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-06",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-07",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-08",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-09",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-10",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-11",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-12",
+      "a": 6994,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-13",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-14",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-15",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-16",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-17",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-18",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-19",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-20",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-21",
+      "a": 7064,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-22",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-23",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-24",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-25",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-26",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-27",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-28",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-29",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-11-30",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-01",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-02",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-03",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-04",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-05",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-06",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-07",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-08",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-09",
+      "a": 6889,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-10",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-11",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-12",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-13",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-14",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-15",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-16",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-17",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-18",
+      "a": 6958,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-19",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-20",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-21",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-22",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-23",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-24",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-25",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-26",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-27",
+      "a": 7027,
+      "at": "micaaz",
+      "n": 3
+     },
+     {
+      "d": "2026-12-28",
+      "a": 6699.0,
+      "at": "micaaz",
+      "n": 3
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/files/OMG21030422003001.png?width=900",
+   "imgFrom": "monards"
+  },
+  "tudor-black-bay-58-79030n": {
+   "order": 1,
+   "brand": "Tudor",
+   "name": "Black Bay 58",
+   "ref": "79030N",
+   "id": "tudor-black-bay-58-79030n",
+   "market": {
+    "new": [],
+    "used": []
+   }
+  },
+  "rolex-submariner-date-126610ln": {
+   "order": 2,
+   "brand": "Rolex",
+   "name": "Submariner Date",
+   "ref": "126610LN",
+   "id": "rolex-submariner-date-126610ln",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-10-29",
+      "a": 23850,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-10-30",
+      "a": 23850,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-10-31",
+      "a": 23850,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-01",
+      "a": 23850,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-02",
+      "a": 23850,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-03",
+      "a": 23850,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-04",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-05",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-06",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-07",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-08",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-09",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-10",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-11",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-12",
+      "a": 23492,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-13",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-14",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-15",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-16",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-17",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-18",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-19",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-20",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-21",
+      "a": 23140,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-22",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-23",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-24",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-25",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-26",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-27",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-28",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-29",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-11-30",
+      "a": 22793,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-01",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-02",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-03",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-04",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-05",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-06",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-07",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-08",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-09",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-10",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-11",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-12",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-13",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-14",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-15",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-16",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-17",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-18",
+      "a": 22675,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-19",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-20",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-21",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-22",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-23",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-24",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-25",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-26",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-27",
+      "a": 22500,
+      "at": "watchcraze",
+      "n": 1
+     },
+     {
+      "d": "2026-12-28",
+      "a": 22500.0,
+      "at": "watchcraze",
+      "n": 1
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_6299_c4f195f7-ff36-4ab6-9c09-087810bc6ca1.jpg?width=900",
+   "imgFrom": "watchcraze"
+  },
+  "cartier-santos-medium-wssa0029": {
+   "order": 3,
+   "brand": "Cartier",
+   "name": "Santos Medium",
+   "ref": "WSSA0029",
+   "id": "cartier-santos-medium-wssa0029",
+   "market": {
+    "new": [
+     {
+      "d": "2026-10-29",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-10-30",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-10-31",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-01",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-02",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-03",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-04",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-05",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-06",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-07",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-08",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-09",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-10",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-11",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-12",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-13",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-14",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-15",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-16",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-17",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-18",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-19",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-20",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-21",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-22",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-23",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-24",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-25",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-26",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-27",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-28",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-29",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-11-30",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-01",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-02",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-03",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-04",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-05",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-06",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-07",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-08",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-09",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-10",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-11",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-12",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-13",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-14",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-15",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-16",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-17",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-18",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-19",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-20",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-21",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-22",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-23",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-24",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-25",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-26",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-27",
+      "a": 13000,
+      "at": "kennedy",
+      "n": 1
+     },
+     {
+      "d": "2026-12-28",
+      "a": 13000.0,
+      "at": "kennedy",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-10-29",
+      "a": 11659,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-10-30",
+      "a": 11659,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-10-31",
+      "a": 11659,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-01",
+      "a": 11659,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-02",
+      "a": 11659,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-03",
+      "a": 11659,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-04",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-05",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-06",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-07",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-08",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-09",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-10",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-11",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-12",
+      "a": 11776,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-13",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-14",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-15",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-16",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-17",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-18",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-19",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-20",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-21",
+      "a": 11599,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-22",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-23",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-24",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-25",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-26",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-27",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-28",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-29",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-11-30",
+      "a": 11425,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-01",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-02",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-03",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-04",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-05",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-06",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-07",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-08",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-09",
+      "a": 11311,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-10",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-11",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-12",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-13",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-14",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-15",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-16",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-17",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-18",
+      "a": 11198,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-19",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-20",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-21",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-22",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-23",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-24",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-25",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-26",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-27",
+      "a": 11310,
+      "at": "micaaz",
+      "n": 1
+     },
+     {
+      "d": "2026-12-28",
+      "a": 10999.0,
+      "at": "micaaz",
+      "n": 1
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/WSSA0029.jpg?width=900",
+   "imgFrom": "kennedy"
+  },
+  "seiko-vanac": {
+   "id": "seiko-vanac",
+   "brand": "Seiko",
+   "name": "King Seiko Vanac",
+   "ref": "5626-5050",
+   "idea": true,
+   "why": "Purple one",
+   "dial": [
+    "purple"
+   ],
+   "order": 9,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "past": [
+    {
+     "d": "2026-11-20",
+     "aud": 700,
+     "price": 700,
+     "cur": "AUD",
+     "rid": "tokeimedic",
+     "url": "https://x.com/700",
+     "dial": "Silver",
+     "auction": true
+    },
+    {
+     "d": "2026-10-20",
+     "aud": 710,
+     "price": 710,
+     "cur": "AUD",
+     "rid": "tokeimedic",
+     "url": "https://x.com/710",
+     "dial": "Silver",
+     "auction": true
+    },
+    {
+     "d": "2026-07-17",
+     "aud": 1700,
+     "price": 1700,
+     "cur": "AUD",
+     "rid": "tokeimedic",
+     "url": "https://x.com/1700",
+     "dial": "Blue and purple"
+    },
+    {
+     "d": "2026-06-27",
+     "aud": 1900,
+     "price": 1900,
+     "cur": "AUD",
+     "rid": "tokeimedic",
+     "url": "https://x.com/1900",
+     "dial": "Blue and purple"
+    }
+   ]
+  }
+ },
+ "retailers": {
+  "watchdirect": {
+   "name": "Watch Direct",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.watchdirect.com.au"
+  },
+  "watchdepot": {
+   "name": "Watch Depot",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.watchdepot.com.au"
+  },
+  "starbuy": {
+   "name": "Starbuy",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.starbuy.com.au"
+  },
+  "kennedy": {
+   "name": "Kennedy",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.kennedy.com.au"
+  },
+  "hardybros": {
+   "name": "Hardy Brothers",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.hardybrothers.com.au"
+  },
+  "jfarren": {
+   "name": "J Farren-Price",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.jfarrenprice.com.au"
+  },
+  "monards": {
+   "name": "Monards",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.monards.com.au"
+  },
+  "watchcraze": {
+   "name": "WatchCraze",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://watchcraze.com.au"
+  },
+  "wristory": {
+   "name": "Wristory",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://wristory.com.au"
+  },
+  "crownvintage": {
+   "name": "Crown Vintage",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://crownvintage.com.au"
+  },
+  "micaaz": {
+   "name": "Micaaz",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://micaazwatches.com.au"
+  },
+  "abovetime": {
+   "name": "Above Time",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://abovetime.com.au"
+  },
+  "wristies": {
+   "name": "Wristies",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://wristies.com.au"
+  }
+ },
+ "listings": {
+  "omega-seamaster-diver-300m-210-30-42-20-03-001-micaaz-2024-omega-seamaster-diver-300m-210-30-42-20-03-001-mic-0064": {
+   "pid": "omega-seamaster-diver-300m-210-30-42-20-03-001",
+   "rid": "micaaz",
+   "kind": "used",
+   "title": "Omega 300M Blue 210.30.42.20.03.001 Box & Papers",
+   "price": 6699.0,
+   "cur": "AUD",
+   "aud": 6699.0,
+   "stock": "in",
+   "url": "https://micaazwatches.com.au/products/2024-omega-seamaster-diver-300m-210-30-42-20-03-001-mic-0064",
+   "cond": "Excellent",
+   "set": "Box and papers",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6699.0
+    }
+   ]
+  },
+  "omega-seamaster-diver-300m-210-30-42-20-03-001-micaaz-omega-seamaster-diver-300m-blue-42mm-ref-210-30-42-20-03-001-2025": {
+   "pid": "omega-seamaster-diver-300m-210-30-42-20-03-001",
+   "rid": "micaaz",
+   "kind": "used",
+   "title": "2025 Omega Seamaster Diver 300M Blue 42mm – Ref. 210.30.42.20.03.001",
+   "price": 6899.0,
+   "cur": "AUD",
+   "aud": 6899.0,
+   "stock": "in",
+   "url": "https://micaazwatches.com.au/products/omega-seamaster-diver-300m-blue-42mm-ref-210-30-42-20-03-001-2025",
+   "year": 2025,
+   "cond": "Excellent",
+   "set": "Box and papers",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6899.0
+    }
+   ]
+  },
+  "cartier-santos-medium-wssa0029-micaaz-cartier-santos-de-cartier-medium-35mm-ref-wssa0029-2023": {
+   "pid": "cartier-santos-medium-wssa0029",
+   "rid": "micaaz",
+   "kind": "used",
+   "title": "2023 Cartier Santos de Cartier Medium 35mm – Ref. WSSA0029 Default",
+   "price": 10999.0,
+   "cur": "AUD",
+   "aud": 10999.0,
+   "stock": "in",
+   "url": "https://micaazwatches.com.au/products/cartier-santos-de-cartier-medium-35mm-ref-wssa0029-2023",
+   "year": 2023,
+   "cond": "Excellent",
+   "set": "Box and papers",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10999.0
+    }
+   ]
+  },
+  "omega-seamaster-diver-300m-210-30-42-20-03-001-wristory-2023-omega-seamaster-diver-300m-ref-210-30-42-20-03-001": {
+   "pid": "omega-seamaster-diver-300m-210-30-42-20-03-001",
+   "rid": "wristory",
+   "kind": "used",
+   "title": "2023 Omega Seamaster Diver 300M Ref. 210.30.42.20.03.001",
+   "price": 6699.0,
+   "cur": "AUD",
+   "aud": 6699.0,
+   "stock": "in",
+   "url": "https://wristory.com.au/products/2023-omega-seamaster-diver-300m-ref-210-30-42-20-03-001",
+   "year": 2023,
+   "cond": "Excellent",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6699.0
+    }
+   ]
+  },
+  "cartier-santos-medium-wssa0029-kennedy-santos-de-cartier-watch-wssa0029": {
+   "pid": "cartier-santos-medium-wssa0029",
+   "rid": "kennedy",
+   "kind": "new",
+   "title": "Santos de Cartier watch",
+   "price": 13000.0,
+   "cur": "AUD",
+   "aud": 13000.0,
+   "stock": "in",
+   "url": "https://www.kennedy.com.au/products/santos-de-cartier-watch-wssa0029",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 13000.0
+    }
+   ]
+  },
+  "rolex-submariner-date-126610ln-watchcraze-2024-rolex-submariner-date-black-dial-41mm-126610ln": {
+   "pid": "rolex-submariner-date-126610ln",
+   "rid": "watchcraze",
+   "kind": "used",
+   "title": "2024 ROLEX SUBMARINER DATE BLACK DIAL 41MM 126610LN",
+   "price": 22500.0,
+   "cur": "AUD",
+   "aud": 22500.0,
+   "stock": "in",
+   "url": "https://watchcraze.com.au/products/2024-rolex-submariner-date-black-dial-41mm-126610ln",
+   "year": 2024,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 22500.0
+    }
+   ]
+  },
+  "omega-seamaster-diver-300m-210-30-42-20-03-001-monards-omega-seamaster-automatic-watch-diver-300-42mm-ss-blue-dial-bracelet": {
+   "pid": "omega-seamaster-diver-300m-210-30-42-20-03-001",
+   "rid": "monards",
+   "kind": "new",
+   "title": "Seamaster Diver 300M Co-Axial Master Chronometer 42 mm",
+   "price": 10525.0,
+   "cur": "AUD",
+   "aud": 10525.0,
+   "stock": "in",
+   "url": "https://www.monards.com.au/products/omega-seamaster-automatic-watch-diver-300-42mm-ss-blue-dial-bracelet",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10525.0
+    }
+   ]
+  },
+  "omega-seamaster-diver-300m-210-30-42-20-03-001-micaaz-2024-omega-seamaster-diver-300m-210-30-42-20-03-001-mic-0064-x": {
+   "pid": "omega-seamaster-diver-300m-210-30-42-20-03-001",
+   "rid": "micaaz",
+   "kind": "used",
+   "title": "Omega 300M Blue 210.30.42.20.03.001 Box & Papers",
+   "price": 6550,
+   "cur": "AUD",
+   "aud": 6550,
+   "stock": "out",
+   "url": "https://micaazwatches.com.au/products/2024-omega-seamaster-diver-300m-210-30-42-20-03-001-mic-0064",
+   "cond": "Excellent",
+   "set": "Box and papers",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6699.0
+    }
+   ],
+   "gone": "2026-12-22"
+  }
+ },
+ "meta": {
+  "lastRun": "2026-12-28T06:39:46+00:00",
+  "unread": []
+ }
+}

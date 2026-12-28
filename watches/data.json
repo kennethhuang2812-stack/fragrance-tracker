@@ -1,0 +1,3817 @@
+{
+ "products": {
+  "credor-locomotive-original-5932-5020": {
+   "brand": "Credor",
+   "name": "Locomotive (original)",
+   "ref": "5932-5020",
+   "look": "Vintage quartz, 1979",
+   "group": "Credor Locomotive",
+   "need": [
+    [
+     "credor",
+     "locomotive"
+    ]
+   ],
+   "img": "https://regalo-watch.com/cdn/shop/files/DSC_3378_5f8c8356-d664-428b-b8ef-012addca6188.jpg?width=900",
+   "imgFrom": "Regalo",
+   "id": "credor-locomotive-original-5932-5020",
+   "order": 0,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#bfc1c3"
+  },
+  "credor-locomotive-black-gccr999": {
+   "brand": "Credor",
+   "name": "Locomotive black",
+   "ref": "GCCR999",
+   "look": "2024, 300 made",
+   "group": "Credor Locomotive",
+   "img": "https://www.seikowatches.com/jp-ja/-/media/Images/Japan/Seiko/Home/news/2024/pr/20240530/ogp.png",
+   "imgFrom": "Seiko",
+   "id": "credor-locomotive-black-gccr999",
+   "order": 1,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#323338"
+  },
+  "credor-locomotive-green-gccr997": {
+   "brand": "Credor",
+   "name": "Locomotive green",
+   "ref": "GCCR997",
+   "img": "https://www.credor.com/collection/pro_upload/product/product_GCCR997_img_1.png",
+   "group": "Credor Locomotive",
+   "id": "credor-locomotive-green-gccr997",
+   "order": 2,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 17025,
+      "at": "ookura",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": null
+  },
+  "credor-locomotive-dawn-blue-gccr995": {
+   "brand": "Credor",
+   "name": "Locomotive dawn blue",
+   "ref": "GCCR995",
+   "img": "https://www.credor.com/collection/pro_upload/product/product_GCCR995_img_1.png",
+   "group": "Credor Locomotive",
+   "id": "credor-locomotive-dawn-blue-gccr995",
+   "order": 3,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 17771,
+      "at": "ookura",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": null
+  },
+  "iwc-ingenieur-sl-1976-1832": {
+   "brand": "IWC",
+   "name": "Ingenieur SL (1976)",
+   "ref": "1832",
+   "need": [
+    [
+     "ingenieur"
+    ]
+   ],
+   "look": "The original Genta design",
+   "group": "IWC Ingenieur",
+   "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-2564IWCIngenieurSLJumboref1832_193_1x1_527d89c9-3081-4a0d-b1b7-604e8a506c25.jpg?width=900",
+   "imgFrom": "bulang",
+   "id": "iwc-ingenieur-sl-1976-1832",
+   "order": 4,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#292a33"
+  },
+  "iwc-ingenieur-sl-3506": {
+   "brand": "IWC",
+   "name": "Ingenieur SL",
+   "ref": "3506",
+   "refs": [
+    "3506-001",
+    "3506-01"
+   ],
+   "need": [
+    [
+     "ingenieur"
+    ]
+   ],
+   "look": "Vintage",
+   "group": "IWC Ingenieur",
+   "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-3003IWCIngenieurSLautomaticref3506Greygraphpaperdial_446_1x1_3173628e-03a4-47ec-9303-2da32fb42228.jpg?width=900",
+   "imgFrom": "bulang",
+   "id": "iwc-ingenieur-sl-3506",
+   "order": 5,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#e4d7cc"
+  },
+  "iwc-ingenieur-automatic-40-black-iw328901": {
+   "brand": "IWC",
+   "name": "Ingenieur Automatic 40 black",
+   "ref": "IW328901",
+   "group": "IWC Ingenieur",
+   "id": "iwc-ingenieur-automatic-40-black-iw328901",
+   "order": 6,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/Artboard19.jpg?width=900",
+   "imgFrom": "watchcraze"
+  },
+  "iwc-ingenieur-automatic-40-aqua-iw328903": {
+   "brand": "IWC",
+   "name": "Ingenieur Automatic 40 aqua",
+   "ref": "IW328903",
+   "group": "IWC Ingenieur",
+   "id": "iwc-ingenieur-automatic-40-aqua-iw328903",
+   "order": 7,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 16051,
+      "at": "ookura",
+      "n": 1
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046850644_1.jpg?width=900",
+   "imgFrom": "ookura",
+   "imgBg": "#e1e1e0"
+  },
+  "universal-geneve-polerouter-20217-4": {
+   "brand": "Universal Genève",
+   "name": "Polerouter",
+   "ref": "20217/4",
+   "need": [
+    [
+     "black",
+     "gilt"
+    ]
+   ],
+   "look": "Black gilt dial",
+   "group": "Vintage Genta designs",
+   "id": "universal-geneve-polerouter-20217-4",
+   "order": 8,
+   "past": [
+    {
+     "d": "2026-03-15",
+     "aud": 8356,
+     "price": 4950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/universal-geneve-polerouter-as11795",
+     "dial": "Silver and black"
+    },
+    {
+     "d": "2026-03-12",
+     "aud": 11732,
+     "price": 6950.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/universal-geneve-polerouter-ref-h-20217-4-gilt-crosshair-dial-unpolished"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0765/6138/3741/files/UG_POLE_ROUTER_BLK_STRAP_WEB_1_a2793242-9670-4a06-a8d1-19c73d3e6564.jpg?width=900",
+   "imgFrom": "oliverclarke",
+   "imgBg": "#897a69"
+  },
+  "omega-constellation-c-shape-168-017": {
+   "brand": "Omega",
+   "name": "Constellation C-Shape",
+   "ref": "168.017",
+   "refs": [
+    "168.0017"
+   ],
+   "look": "Silver dial",
+   "group": "Vintage Genta designs",
+   "id": "omega-constellation-c-shape-168-017",
+   "order": 9,
+   "past": [
+    {
+     "d": "2026-06-22",
+     "aud": 2194,
+     "price": 1300.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/omega-constellation-c-shape-as12386",
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/montre-omega-constellation-vintage-168-017-sp-c-shape-g-genta-1970-atelier-victor-1.jpg?width=900",
+   "imgFrom": "ateliervictor",
+   "imgBg": "#716a64"
+  },
+  "omega-constellation-c-shape-linen-168-027": {
+   "brand": "Omega",
+   "name": "Constellation C-Shape linen",
+   "ref": "168.027",
+   "refs": [
+    "168.0027"
+   ],
+   "need": [
+    [
+     "linen"
+    ]
+   ],
+   "look": "Linen dial, fluted bezel",
+   "group": "Vintage Genta designs",
+   "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/1968OmegaConstellation168.027.jpg?width=900",
+   "imgFrom": "belmont",
+   "id": "omega-constellation-c-shape-linen-168-027",
+   "order": 10,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#c7c6c9"
+  },
+  "bulgari-bulgari-bulgari-33mm-bb33ss": {
+   "brand": "Bulgari",
+   "name": "Bulgari Bulgari 33mm",
+   "ref": "BB33SS",
+   "refs": [
+    "BB33SSAUTO"
+   ],
+   "avoid": [
+    "white",
+    "silver",
+    "ivory",
+    "quartz",
+    "lady",
+    "ladies",
+    "クオーツ",
+    "ホワイト",
+    "ホワイトシェル",
+    "アイボリー",
+    "シルバー",
+    "レディース"
+   ],
+   "look": "Automatic, black dial",
+   "group": "Vintage Genta designs",
+   "id": "bulgari-bulgari-bulgari-33mm-bb33ss",
+   "order": 11,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/montre-bvlgari-diagono-bb33ss-acier-annees-2000-automatique-and-cadran-noir-atelier-victor-1.jpg?width=900",
+   "imgFrom": "ateliervictor",
+   "imgBg": "#605650"
+  },
+  "bulgari-bulgari-bulgari-38mm-bb38ss": {
+   "brand": "Bulgari",
+   "name": "Bulgari Bulgari 38mm",
+   "ref": "BB38SS",
+   "refs": [
+    "BB38SSAUTO"
+   ],
+   "avoid": [
+    "white",
+    "silver",
+    "ivory",
+    "quartz",
+    "lady",
+    "ladies",
+    "クオーツ",
+    "ホワイト",
+    "ホワイトシェル",
+    "アイボリー",
+    "シルバー",
+    "レディース"
+   ],
+   "look": "Automatic, black dial",
+   "group": "Vintage Genta designs",
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS08875_40991541_BULGARI_DIAGONO_BB38SS-21.jpg?width=900",
+   "imgFrom": "analogshift",
+   "id": "bulgari-bulgari-bulgari-38mm-bb38ss",
+   "order": 12,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#56383a"
+  },
+  "cartier-pasha-35mm-2324": {
+   "brand": "Cartier",
+   "name": "Pasha 35mm",
+   "ref": "2324",
+   "need": [
+    [
+     "pasha"
+    ]
+   ],
+   "look": "Automatic",
+   "group": "Vintage Genta designs",
+   "id": "cartier-pasha-35mm-2324",
+   "order": 13,
+   "past": [
+    {
+     "d": "2024-06-25",
+     "aud": 4811,
+     "price": 2850.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/cartier-pasha-c-as08928",
+     "dial": "White"
+    },
+    {
+     "d": "2024-01-17",
+     "aud": 4811,
+     "price": 2850.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/cartier-pasha-automatic-as08924",
+     "dial": "Silver and blue"
+    },
+    {
+     "d": "2024-01-15",
+     "aud": 3173,
+     "price": 1880.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/cartier-pasha-as08929",
+     "dial": "White"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 5064,
+      "at": "ateliervictor",
+      "n": 2
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20231112_204248.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "imgBg": "#e0e0e0"
+  },
+  "gerald-genta-retro-fantasy-mickey-mouse-g-3632": {
+   "brand": "Gérald Genta",
+   "name": "Retro Fantasy Mickey Mouse",
+   "ref": "G.3632",
+   "group": "Vintage Genta designs",
+   "img": "https://images-catalog.antiquorum.swiss/images/373/lots/19/19.jpg",
+   "imgFrom": "Antiquorum",
+   "id": "gerald-genta-retro-fantasy-mickey-mouse-g-3632",
+   "order": 14,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null
+  },
+  "universal-geneve-white-shadow-866101": {
+   "brand": "Universal Genève",
+   "name": "White Shadow",
+   "ref": "866101",
+   "refs": [
+    "866101/01",
+    "866101/02",
+    "866101/03"
+   ],
+   "look": "Ultra-thin micro-rotor",
+   "group": "Unusual Genta pieces",
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/products/AS07982_40991183_UNIVERSALGENEVE_WHITESHADOW_866101-9-6.jpg?width=900",
+   "imgFrom": "analogshift",
+   "id": "universal-geneve-white-shadow-866101",
+   "order": 15,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#d2d5da"
+  },
+  "gerald-genta-success-perpetual-calendar-g-3404-7": {
+   "brand": "Gérald Genta",
+   "name": "Success perpetual calendar",
+   "ref": "G.3404.7",
+   "look": "Octagonal, two-tone bracelet",
+   "group": "Unusual Genta pieces",
+   "img": "https://a.1stdibscdn.com/gerald-genta-success-stainless-steel-swiss-quartz-mens-watch-g34047-for-sale/1121189/j_82394421575692814726/8239442_master.jpg?width=768",
+   "imgFrom": "1stDibs",
+   "id": "gerald-genta-success-perpetual-calendar-g-3404-7",
+   "order": 16,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null
+  },
+  "gerald-genta-success-automatic-perpetual-g-3374-7": {
+   "brand": "Gérald Genta",
+   "name": "Success automatic perpetual",
+   "ref": "G.3374.7",
+   "group": "Unusual Genta pieces",
+   "img": "https://images-catalog.antiquorum.swiss/images/331/lots/41/41.jpg",
+   "imgFrom": "Antiquorum",
+   "id": "gerald-genta-success-automatic-perpetual-g-3374-7",
+   "order": 17,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#e0dedc"
+  },
+  "gerald-genta-gefica-bi-retro-safari-gbs-y-98": {
+   "brand": "Gérald Genta",
+   "name": "Gefica Bi-Retro Safari",
+   "ref": "GBS.Y.98",
+   "look": "Bronze and titanium",
+   "group": "Unusual Genta pieces",
+   "img": "https://img.everywatch.com/media/2023/09/18/gerald-genta-gbs-y-987493540.webp",
+   "imgFrom": "EveryWatch",
+   "id": "gerald-genta-gefica-bi-retro-safari-gbs-y-98",
+   "order": 18,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#e7e8ec"
+  },
+  "patek-philippe-nautilus-1976-3700-1a": {
+   "brand": "Patek Philippe",
+   "name": "Nautilus (1976)",
+   "ref": "3700/1A",
+   "refs": [
+    "3700/1",
+    "3700/001",
+    "3700",
+    "3700/11",
+    "3700A"
+   ],
+   "need": [
+    [
+     "nautilus"
+    ]
+   ],
+   "avoid": [
+    "gold"
+   ],
+   "look": "The original, in steel",
+   "group": "Grail watches",
+   "img": "https://cdn.shopify.com/s/files/1/1104/9180/products/DSC00074_d032d83a-dae3-498e-a0e4-bfe038ad263a.jpg?width=900",
+   "imgFrom": "craftandtailored",
+   "id": "patek-philippe-nautilus-1976-3700-1a",
+   "order": 19,
+   "past": [
+    {
+     "d": "2025-03-20",
+     "aud": 430438,
+     "price": 255000.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/patek-philippe-nautilus-jumbo-ref-3700-w-box-lnos"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 364607,
+      "at": "analogshift",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#323132"
+  },
+  "patek-philippe-nautilus-blue-steel-5711-1a-010": {
+   "brand": "Patek Philippe",
+   "name": "Nautilus blue steel",
+   "ref": "5711/1A-010",
+   "refs": [
+    "5711/1A"
+   ],
+   "avoid": [
+    "green",
+    "olive",
+    "white dial",
+    "tiffany"
+   ],
+   "group": "Grail watches",
+   "id": "patek-philippe-nautilus-blue-steel-5711-1a-010",
+   "order": 20,
+   "past": [
+    {
+     "d": "2026-06-11",
+     "aud": 178727,
+     "price": 99000.0,
+     "cur": "EUR",
+     "rid": "sabi",
+     "url": "https://www.sabiwatches.com/products/patek-philippe-nautilus-ref-5711-1a"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 200000.0,
+      "at": "wristies",
+      "n": 1
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_3180.jpg?width=900",
+   "imgFrom": "watchcraze"
+  },
+  "patek-philippe-nautilus-blue-white-gold-5811-1g-001": {
+   "brand": "Patek Philippe",
+   "name": "Nautilus blue white gold",
+   "ref": "5811/1G-001",
+   "refs": [
+    "5811/1G"
+   ],
+   "group": "Grail watches",
+   "id": "patek-philippe-nautilus-blue-white-gold-5811-1g-001",
+   "order": 21,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/5811_1G_001_1_20Front_20800x800_59f77379-c974-4f44-95da-79bb9ef3e8d1.jpg?width=900",
+   "imgFrom": "jfarren"
+  },
+  "rolex-king-midas-9630": {
+   "brand": "Rolex",
+   "name": "King Midas",
+   "ref": "9630",
+   "need": [
+    [
+     "midas"
+    ]
+   ],
+   "look": "Often attributed to Genta",
+   "group": "Grail watches",
+   "img": "https://dist.phillips.com/auction-assets/NY080126/229776_001.jpg?fit=bounds&optimize=medium&width=900&height=1400",
+   "imgFrom": "Phillips",
+   "id": "rolex-king-midas-9630",
+   "order": 22,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#47434d"
+  },
+  "vacheron-constantin-historiques-222-steel-4200h-222a-b934": {
+   "brand": "Vacheron Constantin",
+   "name": "Historiques 222 steel",
+   "ref": "4200H/222A-B934",
+   "refs": [
+    "4200H/222A"
+   ],
+   "group": "Similar sports watches",
+   "img": "https://wristaficionado.com/cdn/shop/files/vacheron-constantin-historiques-222-4200h-222a-b934-stainless-steel-blue-dial-vacheron-constantin-1251852907.jpg?width=900",
+   "imgFrom": "Wrist Aficionado",
+   "id": "vacheron-constantin-historiques-222-steel-4200h-222a-b934",
+   "order": 23,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null
+  },
+  "vacheron-constantin-overseas-blue-4520v-210a-b128": {
+   "brand": "Vacheron Constantin",
+   "name": "Overseas blue",
+   "ref": "4520V/210A-B128",
+   "group": "Similar sports watches",
+   "id": "vacheron-constantin-overseas-blue-4520v-210a-b128",
+   "order": 24,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 61910,
+      "at": "ookura",
+      "n": 3
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046682467_2.jpg?width=900",
+   "imgFrom": "ookura",
+   "imgBg": "#edeeec"
+  },
+  "girard-perregaux-laureato-38-copper-81005-11-3154-1cm": {
+   "brand": "Girard-Perregaux",
+   "name": "Laureato 38 copper",
+   "ref": "81005-11-3154-1CM",
+   "group": "Similar sports watches",
+   "id": "girard-perregaux-laureato-38-copper-81005-11-3154-1cm",
+   "order": 25,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/GirardPerregauxLaureatoCopperDial38mm81005-11-3154-1CM-2023WatchVault01.jpg?width=900",
+   "imgFrom": "watchvault",
+   "imgBg": "#85878a"
+  },
+  "bulgari-octo-finissimo-black-steel-103297": {
+   "brand": "Bulgari",
+   "name": "Octo Finissimo black steel",
+   "ref": "103297",
+   "group": "Similar sports watches",
+   "img": "https://watchbox-cdn.imgix.net/posted-product-images/639153756979116372_bulg_5053374_40-16.png?auto=format,compress&w=900&h=900&fit=crop",
+   "imgFrom": "The 1916 Company",
+   "id": "bulgari-octo-finissimo-black-steel-103297",
+   "order": 26,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null
+  },
+  "chopard-alpine-eagle-41-blue-298600-3001": {
+   "brand": "Chopard",
+   "name": "Alpine Eagle 41 blue",
+   "ref": "298600-3001",
+   "group": "Similar sports watches",
+   "id": "chopard-alpine-eagle-41-blue-298600-3001",
+   "order": 27,
+   "past": [
+    {
+     "d": "2025-03-17",
+     "aud": 16036,
+     "price": 9500.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/chopard-alpine-eagle-as10371",
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-06-07",
+     "aud": 16458,
+     "price": 9750.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/chopard-alpine-eagle-as09641",
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 17541,
+      "at": "ookura",
+      "n": 4
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/WAG298600-3001_20Front.jpg?width=900",
+   "imgFrom": "jfarren"
+  },
+  "zenith-defy-skyline-blue-03-9300-3620-51-i001": {
+   "brand": "Zenith",
+   "name": "Defy Skyline blue",
+   "ref": "03.9300.3620/51.I001",
+   "group": "Similar sports watches",
+   "img": "https://cms.gphg.org/uploads/photothumbnail_gphg2022_defy_skyline_001_45396afc5b.jpg",
+   "imgFrom": "GPHG",
+   "id": "zenith-defy-skyline-blue-03-9300-3620-51-i001",
+   "order": 28,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#ececec"
+  },
+  "h-moser-cie-streamliner-centre-seconds-6201-1200": {
+   "brand": "H. Moser & Cie",
+   "name": "Streamliner Centre Seconds",
+   "ref": "6201-1200",
+   "look": "Matrix Green",
+   "group": "Similar sports watches",
+   "img": "https://www.cortinawatch.com/wp-content/uploads/2025/02/HMoser_6201-1200_Streamliner-Centre-Seconds-Matrix-Green_Cortina-Watch.webp",
+   "imgFrom": "Cortina Watch",
+   "id": "h-moser-cie-streamliner-centre-seconds-6201-1200",
+   "order": 29,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null
+  },
+  "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001": {
+   "brand": "Parmigiani Fleurier",
+   "name": "Tonda PF Micro-Rotor",
+   "ref": "PFC914-1020001-100182",
+   "look": "Guilloché grey",
+   "group": "Similar sports watches",
+   "id": "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001",
+   "order": 30,
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 35250.0,
+      "at": "kennedy",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/pfc914-1020001-100182-1.jpg?width=900",
+   "imgFrom": "kennedy"
+  },
+  "czapek-antarctique-passage-de-drake": {
+   "brand": "Czapek",
+   "name": "Antarctique Passage de Drake",
+   "words": [
+    [
+     "drake"
+    ],
+    [
+     "aqua",
+     "blue"
+    ]
+   ],
+   "look": "Aqua Blue",
+   "group": "Similar sports watches",
+   "id": "czapek-antarctique-passage-de-drake",
+   "order": 31,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/CzapekAntarctiquePassageDeDrakeGlacierBlue-2022WatchVault01.jpg?width=900",
+   "imgFrom": "watchvault",
+   "imgBg": "#656462"
+  },
+  "tudor-prince-oysterdate-74000n": {
+   "brand": "Tudor",
+   "name": "Prince Oysterdate",
+   "ref": "74000N",
+   "refs": [
+    "74000"
+   ],
+   "need": [
+    [
+     "linen"
+    ]
+   ],
+   "look": "Linen dial, 34mm",
+   "group": "Other wishlist",
+   "id": "tudor-prince-oysterdate-74000n",
+   "order": 32,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/b_s_w513_tudor_prince_oysterdate_base_1.jpg?width=900",
+   "imgFrom": "bulang",
+   "imgBg": "#b5b5b5"
+  },
+  "tudor-prince-date-day-94500": {
+   "brand": "Tudor",
+   "name": "Prince Date-Day",
+   "ref": "94500",
+   "need": [
+    [
+     "linen"
+    ]
+   ],
+   "look": "Linen dial, 36mm",
+   "group": "Other wishlist",
+   "img": "https://img.everywatch.com/media/2024/11/27/tudor-prince-date-day-9451030592311.webp",
+   "imgFrom": "EveryWatch",
+   "id": "tudor-prince-date-day-94500",
+   "order": 33,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#6d4a52"
+  },
+  "rolex-gmt-master-ii-meteorite-pepsi-126719blro-0002": {
+   "brand": "Rolex",
+   "name": "GMT-Master II meteorite Pepsi",
+   "ref": "126719BLRO-0002",
+   "refs": [
+    "126719BLRO"
+   ],
+   "need": [
+    [
+     "meteorite"
+    ]
+   ],
+   "look": "Discontinued in 2026",
+   "group": "Other wishlist",
+   "id": "rolex-gmt-master-ii-meteorite-pepsi-126719blro-0002",
+   "order": 34,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_9964.jpg?width=900",
+   "imgFrom": "watchcraze"
+  },
+  "rolex-land-dweller-36-127234-0001": {
+   "brand": "Rolex",
+   "name": "Land-Dweller 36",
+   "ref": "127234-0001",
+   "refs": [
+    "127234"
+   ],
+   "avoid": [
+    "diamond"
+   ],
+   "look": "White honeycomb dial",
+   "group": "Other wishlist",
+   "id": "rolex-land-dweller-36-127234-0001",
+   "order": 35,
+   "past": [
+    {
+     "d": "2026-06-11",
+     "aud": 28999.0,
+     "price": 28999.0,
+     "cur": "AUD",
+     "rid": "wristory",
+     "url": "https://wristory.com.au/products/2026-rolex-land-dweller-ref-127234",
+     "year": 2026,
+     "dial": "White"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_8987_e271804a-951c-438e-ac7d-746b4f83cee8.jpg?width=900",
+   "imgFrom": "watchcraze"
+  },
+  "rolex-land-dweller-40-127334-0001": {
+   "brand": "Rolex",
+   "name": "Land-Dweller 40",
+   "ref": "127334-0001",
+   "refs": [
+    "127334"
+   ],
+   "avoid": [
+    "diamond"
+   ],
+   "look": "White honeycomb dial",
+   "group": "Other wishlist",
+   "id": "rolex-land-dweller-40-127334-0001",
+   "order": 36,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 38040,
+      "at": "ookura",
+      "n": 1
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_4406_f671575f-1e33-48a4-99b4-a0ba43894e67.jpg?width=900",
+   "imgFrom": "watchcraze"
+  },
+  "rolex-oysterquartz-datejust-17014": {
+   "brand": "Rolex",
+   "name": "Oysterquartz Datejust",
+   "ref": "17014",
+   "group": "Other wishlist",
+   "id": "rolex-oysterquartz-datejust-17014",
+   "order": 37,
+   "past": [
+    {
+     "d": "2024-06-10",
+     "aud": 6668,
+     "price": 3950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1980-rolex-oysterquartz-datejust-ref-17014-silver-dial",
+     "year": 1980,
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-1688RolexOysterquartzBlueDialref17014_006_1x1_d89f9277-824e-4fc1-b9bf-b7360d0bee8f.jpg?width=900",
+   "imgFrom": "bulang",
+   "imgBg": "#7e786e"
+  },
+  "seiko-king-seiko-vanac-5626-5050": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac",
+   "ref": "5626-5050",
+   "look": "Square case, purple-blue dial",
+   "dial": [
+    "purple",
+    "blue"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250717_144331.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-11-20",
+     "price": 401,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-KVX-0005",
+     "auction": true,
+     "year": 1972,
+     "dial": "Silver",
+     "aud": 724
+    },
+    {
+     "d": "2026-08-09",
+     "price": 390,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-KVX-0003",
+     "auction": true,
+     "year": 1973,
+     "dial": "Silver",
+     "aud": 704
+    },
+    {
+     "d": "2026-08-02",
+     "price": 370,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-KVX-0002",
+     "auction": true,
+     "year": 1973,
+     "dial": "Silver",
+     "aud": 668
+    },
+    {
+     "d": "2025-09-12",
+     "aud": 917,
+     "price": 88000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-vanac-ks-5626-5051",
+     "year": 1972,
+     "dial": "White"
+    },
+    {
+     "d": "2025-07-17",
+     "aud": 1657,
+     "price": 159000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-5050",
+     "year": 1973,
+     "dial": "Blue and purple"
+    },
+    {
+     "d": "2025-06-27",
+     "aud": 1980,
+     "price": 190000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-vanac-ks-5626-5050",
+     "year": 1972,
+     "dial": "Blue and purple"
+    }
+   ],
+   "id": "seiko-king-seiko-vanac-5626-5050",
+   "order": 38,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#cccdcf"
+  },
+  "seiko-advan-6106-7660": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "6106-7660",
+   "look": "Iridescent dial, 1973",
+   "dial": [
+    "blue"
+   ],
+   "img": "https://seikata.com/uploads/watches/6106/61ad694_6106-766x.png",
+   "imgFrom": "Seikata",
+   "group": "1970s Japanese",
+   "id": "seiko-advan-6106-7660",
+   "order": 39,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#dee0e0"
+  },
+  "seiko-advan-7019-7220": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7220",
+   "look": "Green and blue sunburst",
+   "dial": [
+    "green"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/advan-312736/SEI-AXX-0015_001_1788617487712.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-11-18",
+     "price": 180,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-AXX-0025",
+     "auction": true,
+     "year": 1972,
+     "dial": "Blue and green",
+     "aud": 325
+    },
+    {
+     "d": "2026-09-18",
+     "price": 500,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-AXX-0015",
+     "auction": true,
+     "year": 1973,
+     "dial": "Blue and green",
+     "aud": 903
+    },
+    {
+     "d": "2026-06-21",
+     "price": 197,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ANX-0001",
+     "auction": true,
+     "year": 1972,
+     "aud": 356
+    }
+   ],
+   "id": "seiko-advan-7019-7220",
+   "order": 40,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#493c37"
+  },
+  "seiko-advan-6106-7570": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "6106-7570",
+   "look": "Teal or gold, angular case",
+   "dial": [
+    "gold",
+    "teal",
+    "blue",
+    "green"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/advan---2d2259-/SEI-ADX-0001_001_1777983852532.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-07-19",
+     "price": 217,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-AXX-0011",
+     "auction": true,
+     "year": 1972,
+     "aud": 392
+    },
+    {
+     "d": "2026-05-17",
+     "price": 260,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ADX-0001",
+     "auction": true,
+     "year": 1972,
+     "aud": 469
+    },
+    {
+     "d": "2026-05-10",
+     "price": 240,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI1QOFK1H000",
+     "auction": true,
+     "year": 1973,
+     "aud": 433
+    },
+    {
+     "d": "2025-12-02",
+     "aud": 698,
+     "price": 67000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-advan-6106-7570",
+     "year": 1972
+    }
+   ],
+   "id": "seiko-advan-6106-7570",
+   "order": 41,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#3d322e"
+  },
+  "seiko-advan-7019-7310": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7310",
+   "look": "Emerald gradient, gold bezel",
+   "dial": [
+    "green"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/advan--433962-/SEI-AXX-0001_001_1783416413772.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-07-19",
+     "price": 263,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-AXX-0001",
+     "auction": true,
+     "year": 1974,
+     "aud": 475
+    }
+   ],
+   "id": "seiko-advan-7019-7310",
+   "order": 42,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#312621"
+  },
+  "seiko-king-seiko-vanac-5626-7120": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac",
+   "ref": "5626-7120",
+   "look": "Teal gradient, faceted crystal",
+   "dial": [
+    "teal"
+   ],
+   "need": [
+    [
+     "vanac"
+    ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0268/0930/3084/products/2022_0819_16332700-01.jpg?width=900",
+   "imgFrom": "paleh",
+   "group": "1970s Japanese",
+   "id": "seiko-king-seiko-vanac-5626-7120",
+   "order": 43,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#a1a2a1"
+  },
+  "seiko-king-seiko-vanac-special-5246-6030": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac Special",
+   "ref": "5246-6030",
+   "look": "Blue gradient",
+   "dial": [
+    "blue"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/vanac-auto-ks--331673-/SEI-VAK-0003_001_1790669243294.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-10-07",
+     "price": 850,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-VAK-0003",
+     "auction": true,
+     "year": 1973,
+     "dial": "Blue",
+     "aud": 1535
+    },
+    {
+     "d": "2026-08-22",
+     "aud": 2189,
+     "price": 210000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-special-5246-6033",
+     "year": 1972
+    },
+    {
+     "d": "2026-04-19",
+     "aud": 1511,
+     "price": 145000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-special-5246-6032",
+     "year": 1972
+    },
+    {
+     "d": "2026-04-05",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-special-5246-6031",
+     "year": 1972
+    },
+    {
+     "d": "2024-11-29",
+     "aud": 1303,
+     "price": 125000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-ks-vanac-special-5246-6031",
+     "year": 1973
+    },
+    {
+     "d": "2024-06-18",
+     "aud": 1407,
+     "price": 135000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-ks-vanac-special-5246-6030",
+     "year": 1973
+    }
+   ],
+   "id": "seiko-king-seiko-vanac-special-5246-6030",
+   "order": 44,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#271f1b"
+  },
+  "seiko-lord-matic-5606-7300": {
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7300",
+   "look": "Gradient dial. The purple one is 5606-7330",
+   "dial": [
+    "purple"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/auto-lm-25j--413152-/SEI-ALJ-0004_008_1783413879506.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-07-19",
+     "price": 456,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ALJ-0004",
+     "auction": true,
+     "year": 1974,
+     "aud": 823
+    },
+    {
+     "d": "2026-07-05",
+     "price": 300,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ALJ-0020",
+     "auction": true,
+     "year": 1973,
+     "aud": 542
+    },
+    {
+     "d": "2026-06-28",
+     "price": 170,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LNX-0005",
+     "auction": true,
+     "year": 1973,
+     "aud": 307
+    },
+    {
+     "d": "2026-05-24",
+     "price": 190,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LJD-0002",
+     "auction": true,
+     "year": 1973,
+     "aud": 343
+    },
+    {
+     "d": "2026-05-24",
+     "price": 265,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LJX-0004",
+     "auction": true,
+     "year": 1973,
+     "aud": 478
+    }
+   ],
+   "id": "seiko-lord-matic-5606-7300",
+   "order": 45,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#302420"
+  },
+  "seiko-lord-matic-special-5216-6010": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-6010",
+   "look": "Green gradient",
+   "dial": [
+    "green"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/lmm-special-25j--3n1603-/SEI-LSJ-0003_009_1781618684160.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-08-23",
+     "price": 193,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LSJ-0005",
+     "auction": true,
+     "year": 1973,
+     "dial": "Silver",
+     "aud": 348
+    },
+    {
+     "d": "2026-06-28",
+     "price": 151,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LSJ-0003",
+     "auction": true,
+     "year": 1973,
+     "aud": 273
+    },
+    {
+     "d": "2026-06-05",
+     "price": 345,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ALJ-0006",
+     "auction": true,
+     "year": 1973,
+     "aud": 623
+    },
+    {
+     "d": "2026-05-24",
+     "price": 305,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LXX-0012",
+     "auction": true,
+     "year": 1973,
+     "aud": 551
+    }
+   ],
+   "id": "seiko-lord-matic-special-5216-6010",
+   "order": 46,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#342a28"
+  },
+  "seiko-lord-matic-special-5216-6020": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-6020",
+   "look": "Blue gradient",
+   "dial": [
+    "blue"
+   ],
+   "img": "https://img.secondvintage.com/watches/seiko/lm-25j-3n2680/SEI-LJN-0002_007_1788190848356.jpg?height=900",
+   "imgFrom": "secondvintage",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-10-17",
+     "aud": 907,
+     "price": 87000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6021",
+     "year": 1973,
+     "dial": "Brown"
+    },
+    {
+     "d": "2026-09-26",
+     "price": 320,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ALJ-0013",
+     "auction": true,
+     "year": 1973,
+     "dial": "Blue",
+     "aud": 578
+    },
+    {
+     "d": "2026-09-13",
+     "price": 355,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LJN-0002",
+     "auction": true,
+     "year": 1973,
+     "dial": "Blue",
+     "aud": 641
+    },
+    {
+     "d": "2026-08-16",
+     "price": 470,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SAL-0054",
+     "auction": true,
+     "year": 1974,
+     "dial": "Blue",
+     "aud": 849
+    },
+    {
+     "d": "2026-06-04",
+     "price": 461,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SLS-0040",
+     "auction": true,
+     "year": 1973,
+     "aud": 832
+    },
+    {
+     "d": "2024-07-09",
+     "aud": 750,
+     "price": 72000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6020",
+     "year": 1973,
+     "dial": "Blue"
+    }
+   ],
+   "id": "seiko-lord-matic-special-5216-6020",
+   "order": 47,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#493933"
+  },
+  "seiko-lord-matic-special-5216-7040": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-7040",
+   "look": "Tiger-eye brown or green",
+   "dial": [
+    "brown",
+    "green"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/Lumii-20250213_120903586.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-10-28",
+     "price": 360,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LSJ-0007",
+     "auction": true,
+     "year": 1974,
+     "dial": "Green",
+     "aud": 650
+    },
+    {
+     "d": "2026-10-07",
+     "price": 612,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SAL-0029",
+     "auction": true,
+     "year": 1975,
+     "dial": "Brown",
+     "aud": 1105
+    },
+    {
+     "d": "2026-09-06",
+     "price": 420,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LSX-0002",
+     "auction": true,
+     "year": 1974,
+     "dial": "Green",
+     "aud": 758
+    },
+    {
+     "d": "2025-02-13",
+     "aud": 834,
+     "price": 80000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-7040",
+     "year": 1974
+    }
+   ],
+   "id": "seiko-lord-matic-special-5216-7040",
+   "order": 48,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#949495"
+  },
+  "seiko-5-actus-7019-7350": {
+   "brand": "Seiko",
+   "name": "5 Actus",
+   "ref": "7019-7350",
+   "look": "Green or blue, faceted glass",
+   "dial": [
+    "green",
+    "blue"
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260909_144823.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "1970s Japanese",
+   "past": [
+    {
+     "d": "2026-10-08",
+     "price": 202,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI1MIA4BX000",
+     "auction": true,
+     "year": 1974,
+     "dial": "Red",
+     "aud": 365
+    },
+    {
+     "d": "2026-09-09",
+     "aud": 469,
+     "price": 45000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1976-seiko-5-actus-7019-7350",
+     "year": 1976,
+     "dial": "Green"
+    },
+    {
+     "d": "2024-04-25",
+     "aud": 500,
+     "price": 48000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-5-actus-7019-7350",
+     "year": 1974,
+     "dial": "Red"
+    }
+   ],
+   "id": "seiko-5-actus-7019-7350",
+   "order": 49,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#958680"
+  },
+  "seiko-king-seiko-vanac-5626-7150": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac",
+   "ref": "5626-7150",
+   "look": "Purple dial",
+   "dial": [
+    "purple"
+   ],
+   "why": "The purple Vanac in your first photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261211_165104.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-king-seiko-vanac-5626-7150",
+   "order": 50,
+   "past": [
+    {
+     "d": "2026-05-08",
+     "aud": 2032,
+     "price": 195000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-5626-7153",
+     "year": 1972,
+     "dial": "Purple"
+    },
+    {
+     "d": "2025-12-23",
+     "aud": 1563,
+     "price": 150000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-5626-7152",
+     "year": 1972,
+     "dial": "White"
+    },
+    {
+     "d": "2025-05-27",
+     "aud": 1824,
+     "price": 175000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-5626-7151",
+     "year": 1972,
+     "dial": "Purple"
+    },
+    {
+     "d": "2024-07-23",
+     "aud": 1511,
+     "price": 145000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-5626-7150",
+     "year": 1972,
+     "dial": "Silver and grey"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 2189,
+      "at": "tokeimedic",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#bdc2c2"
+  },
+  "seiko-lord-matic-5606-7330": {
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7330",
+   "look": "Deep purple dial",
+   "dial": [
+    "purple"
+   ],
+   "why": "The deep purple Lord Matic. Your list has 5606-7300, but dealers show purple under this number.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250423_201450.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-lord-matic-5606-7330",
+   "order": 51,
+   "past": [
+    {
+     "d": "2025-04-24",
+     "aud": 1053,
+     "price": 101000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-5606-7331",
+     "year": 1974,
+     "dial": "Purple"
+    },
+    {
+     "d": "2024-09-19",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-5606-7330",
+     "year": 1974,
+     "dial": "Purple"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#b0afaf"
+  },
+  "seiko-king-seiko-vanac-5626-7180": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac",
+   "ref": "5626-7180",
+   "look": "Blue or brown, gold bezel",
+   "dial": [
+    "blue",
+    "brown"
+   ],
+   "why": "The two gold-bezel Vanacs with block markers in your fourth photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20261010_002457.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "past": [
+    {
+     "d": "2026-11-18",
+     "aud": 2449,
+     "price": 235000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7201",
+     "year": 1973,
+     "dial": "Brown"
+    },
+    {
+     "d": "2026-10-10",
+     "aud": 2710,
+     "price": 260000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7199",
+     "year": 1973,
+     "dial": "Brown"
+    },
+    {
+     "d": "2026-09-20",
+     "aud": 2501,
+     "price": 240000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7180-copy",
+     "year": 1973,
+     "dial": "Blue and gold"
+    },
+    {
+     "d": "2026-07-19",
+     "price": 1555,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SVA-0004",
+     "auction": true,
+     "year": 1973,
+     "aud": 2807
+    },
+    {
+     "d": "2026-06-14",
+     "price": 1601,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SVK-0003",
+     "auction": true,
+     "year": 1973,
+     "aud": 2890
+    },
+    {
+     "d": "2026-06-05",
+     "aud": 2314,
+     "price": 222000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7200",
+     "year": 1973,
+     "dial": "Blue and gold"
+    },
+    {
+     "d": "2026-02-22",
+     "aud": 1146,
+     "price": 110000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7197",
+     "year": 1973
+    },
+    {
+     "d": "2026-01-25",
+     "aud": 1980,
+     "price": 190000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7196",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-01-09",
+     "aud": 2293,
+     "price": 220000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7195",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2025-11-04",
+     "aud": 1980,
+     "price": 190000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7194",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-10-14",
+     "aud": 2241,
+     "price": 215000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7192",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2025-10-01",
+     "aud": 1146,
+     "price": 110000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7191",
+     "year": 1973
+    }
+   ],
+   "id": "seiko-king-seiko-vanac-5626-7180",
+   "order": 52,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#97a1a5"
+  },
+  "seiko-king-seiko-vanac-special-5256-6010": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac Special",
+   "ref": "5256-6010",
+   "look": "Blue dial, star-cut crystal",
+   "dial": [
+    "blue"
+   ],
+   "why": "The star-shaped crystal in your fourth photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250629_225915.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-king-seiko-vanac-special-5256-6010",
+   "order": 53,
+   "past": [
+    {
+     "d": "2025-06-29",
+     "aud": 1376,
+     "price": 132000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6015",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-06-15",
+     "aud": 1459,
+     "price": 140000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6013",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-01-19",
+     "aud": 1563,
+     "price": 150000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6014",
+     "year": 1973
+    },
+    {
+     "d": "2024-07-09",
+     "aud": 2032,
+     "price": 195000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6012",
+     "year": 1973
+    },
+    {
+     "d": "2024-06-10",
+     "aud": 1355,
+     "price": 130000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6011",
+     "year": 1973,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#acacb0"
+  },
+  "seiko-king-seiko-vanac-special-5256-6000": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac Special",
+   "ref": "5256-6000",
+   "look": "Green or brown gradient",
+   "dial": [
+    "green",
+    "brown"
+   ],
+   "why": "The green and brown pair at the top of your fourth photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260117_041221.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "past": [
+    {
+     "d": "2026-08-02",
+     "price": 1101,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-VAK-0001",
+     "auction": true,
+     "year": 1973,
+     "dial": "Green",
+     "aud": 1988
+    },
+    {
+     "d": "2026-07-24",
+     "aud": 1824,
+     "price": 175000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6001",
+     "year": 1973,
+     "dial": "Brown"
+    },
+    {
+     "d": "2026-07-16",
+     "price": 851,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SVA-0005",
+     "auction": true,
+     "year": 1973,
+     "aud": 1536
+    },
+    {
+     "d": "2026-07-04",
+     "price": 441,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-KVX-0001",
+     "auction": true,
+     "year": 1973,
+     "aud": 796
+    },
+    {
+     "d": "2026-05-24",
+     "price": 981,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-SVA-0002",
+     "auction": true,
+     "year": 1973,
+     "aud": 1771
+    },
+    {
+     "d": "2026-01-17",
+     "aud": 1668,
+     "price": 160000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-6000",
+     "year": 1973,
+     "dial": "Green"
+    }
+   ],
+   "id": "seiko-king-seiko-vanac-special-5256-6000",
+   "order": 54,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#b2b2b3"
+  },
+  "seiko-king-seiko-vanac-special-5256-5000": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac Special",
+   "ref": "5256-5000",
+   "look": "Six-sided case, green dial",
+   "dial": [
+    "green"
+   ],
+   "why": "The six-sided green one in your third photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260109_125335.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-king-seiko-vanac-special-5256-5000",
+   "order": 55,
+   "past": [
+    {
+     "d": "2026-01-09",
+     "aud": 1511,
+     "price": 145000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-5003",
+     "year": 1973
+    },
+    {
+     "d": "2025-06-24",
+     "aud": 1355,
+     "price": 130000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-5002",
+     "year": 1973
+    },
+    {
+     "d": "2025-03-16",
+     "aud": 1251,
+     "price": 120000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-special-5256-5000",
+     "year": 1973
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#bebcbe"
+  },
+  "seiko-king-seiko-vanac-5626-7190": {
+   "brand": "Seiko",
+   "name": "King Seiko Vanac",
+   "ref": "5626-7190",
+   "look": "Blue or green, gold bezel",
+   "dial": [
+    "blue",
+    "green"
+   ],
+   "why": "The blue and green pair with gold bezels in your second photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20251016_211155.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-king-seiko-vanac-5626-7190",
+   "order": 56,
+   "past": [
+    {
+     "d": "2026-03-14",
+     "aud": 1563,
+     "price": 150000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7198",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2025-10-16",
+     "aud": 1511,
+     "price": 145000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7193",
+     "year": 1973,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#acabb0"
+  },
+  "seiko-lord-matic-special-5216-6030": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-6030",
+   "look": "Pale blue grid dial",
+   "dial": [
+    "blue"
+   ],
+   "why": "The blue grid dial in your first and fifth photos.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261225_231405.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "past": [
+    {
+     "d": "2026-12-26",
+     "aud": 1146,
+     "price": 110000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6031",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-09-13",
+     "price": 601,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-ALJ-0024",
+     "auction": true,
+     "year": 1973,
+     "dial": "Blue",
+     "aud": 1085
+    },
+    {
+     "d": "2026-08-05",
+     "aud": 1105,
+     "price": 106000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-6031",
+     "year": 1974,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-05-24",
+     "price": 282,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-LXX-0020",
+     "auction": true,
+     "year": 1974,
+     "aud": 509
+    },
+    {
+     "d": "2026-04-17",
+     "aud": 938,
+     "price": 90000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/reserved-1973-seiko-lm-special-5216-6030",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-04-16",
+     "aud": 803,
+     "price": 77000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-6030",
+     "year": 1974
+    },
+    {
+     "d": "2025-03-31",
+     "aud": 792,
+     "price": 76000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6030",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-03-20",
+     "aud": 959,
+     "price": 92000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/copy1973-seiko-lm-special-5216-6030",
+     "year": 1973,
+     "dial": "Blue"
+    }
+   ],
+   "id": "seiko-lord-matic-special-5216-6030",
+   "order": 57,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#a3a7a9"
+  },
+  "seiko-lord-matic-special-5216-7070": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-7070",
+   "look": "Blue woven dial",
+   "dial": [
+    "blue"
+   ],
+   "why": "The deep blue woven dial in your fifth photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260605_191906.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-lord-matic-special-5216-7070",
+   "order": 58,
+   "past": [
+    {
+     "d": "2026-06-05",
+     "aud": 1563,
+     "price": 150000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-7071",
+     "year": 1975
+    },
+    {
+     "d": "2024-06-23",
+     "aud": 855,
+     "price": 82000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-7070",
+     "year": 1975,
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-06-10",
+     "aud": 792,
+     "price": 76000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-7070",
+     "year": 1974,
+     "dial": "Brown"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#b9b9b9"
+  },
+  "seiko-lord-matic-special-5206-5050": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5206-5050",
+   "look": "Square case, linen dial",
+   "dial": [
+    "purple",
+    "blue",
+    "silver",
+    "white"
+   ],
+   "why": "The square one in your fifth photo, and it comes with a linen dial.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260904_153354.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-lord-matic-special-5206-5050",
+   "order": 59,
+   "past": [
+    {
+     "d": "2026-09-05",
+     "aud": 886,
+     "price": 85000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-lm-special-5206-5050",
+     "year": 1972,
+     "dial": "Blue and purple"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 845,
+      "at": "paleh",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#b9bec0"
+  },
+  "seiko-lord-matic-special-5216-6000": {
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-6000",
+   "look": "Blue or green gradient",
+   "dial": [
+    "blue",
+    "green"
+   ],
+   "why": "The same family as 5216-6010 and 6020 on your list.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261225_231621.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-lord-matic-special-5216-6000",
+   "order": 60,
+   "past": [
+    {
+     "d": "2026-10-03",
+     "aud": 980,
+     "price": 94000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6001",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2025-04-17",
+     "aud": 886,
+     "price": 85000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6000",
+     "year": 1973,
+     "dial": "Green"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1021,
+      "at": "tokeimedic",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#a8acac"
+  },
+  "seiko-advan-6106-7710": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "6106-7710",
+   "look": "Green or red, twelve-sided bezel",
+   "dial": [
+    "green",
+    "red"
+   ],
+   "why": "The green and red Advans with the angular bezel in your second and fifth photos.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260612_180314.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-advan-6106-7710",
+   "order": 61,
+   "past": [
+    {
+     "d": "2026-08-29",
+     "aud": 803,
+     "price": 77000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-advan-6106-7711",
+     "year": 1974,
+     "dial": "Red"
+    },
+    {
+     "d": "2026-06-12",
+     "aud": 1021,
+     "price": 98000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-advan-6106-7710",
+     "year": 1973,
+     "dial": "Green and gold"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#b7b7b9"
+  },
+  "seiko-advan-7019-7290": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7290",
+   "look": "Turquoise, or yellow and teal",
+   "dial": [
+    "blue",
+    "green"
+   ],
+   "why": "The turquoise and the yellow-to-teal Advans in your fifth photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250402_224058.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "past": [
+    {
+     "d": "2026-05-31",
+     "price": 200,
+     "cur": "EUR",
+     "rid": "secondvintage",
+     "url": "https://secondvintage.com/en/auction/SEI-AXX-0004",
+     "auction": true,
+     "year": 1974,
+     "aud": 361
+    },
+    {
+     "d": "2025-04-03",
+     "aud": 594,
+     "price": 57000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-advan-7019-7290",
+     "year": 1974,
+     "dial": "Green"
+    }
+   ],
+   "id": "seiko-advan-7019-7290",
+   "order": 62,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#989797"
+  },
+  "seiko-advan-7019-7240": {
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7240",
+   "look": "Blue gradient, angular bezel",
+   "dial": [
+    "blue"
+   ],
+   "why": "Shares the angular bezel of 6106-7710 and usually costs less.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260619_181756.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-advan-7019-7240",
+   "order": 63,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 740,
+      "at": "tokeimedic",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#bdbcbd"
+  },
+  "seiko-lord-matic-5606-7340": {
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7340",
+   "look": "Swirling blue dial",
+   "dial": [
+    "blue"
+   ],
+   "why": "A shifting blue dial close to your iridescent Advan.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260312_142457.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-lord-matic-5606-7340",
+   "order": 64,
+   "past": [
+    {
+     "d": "2026-03-14",
+     "aud": 1459,
+     "price": 140000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-5606-7340",
+     "year": 1974,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-03-02",
+     "aud": 750,
+     "price": 72000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-5606-7342",
+     "year": 1974,
+     "dial": "Green and gold"
+    },
+    {
+     "d": "2025-11-04",
+     "aud": 1001,
+     "price": 96000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-5606-7341",
+     "year": 1974,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#c5c4c4"
+  },
+  "seiko-king-quartz-5856-5000": {
+   "brand": "Seiko",
+   "name": "King Quartz",
+   "ref": "5856-5000",
+   "look": "Square textured case, blue or white",
+   "dial": [
+    "blue",
+    "white"
+   ],
+   "why": "The two square King Quartz watches in your second photo.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250724_184538.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "seiko-king-quartz-5856-5000",
+   "order": 65,
+   "past": [
+    {
+     "d": "2025-12-01",
+     "aud": 625,
+     "price": 60000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1977-seiko-king-quartz-5856-5001",
+     "year": 1977,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-07-24",
+     "aud": 563,
+     "price": 54000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-king-quartz-5856-5003",
+     "year": 1978,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-01-27",
+     "aud": 771,
+     "price": 74000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-king-quartz-5856-5002",
+     "year": 1978,
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-09-14",
+     "aud": 792,
+     "price": 76000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1977-seiko-king-quartz-5856-5000",
+     "year": 1977,
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-02-25",
+     "aud": 782,
+     "price": 75000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-king-quartz-5856-5001",
+     "year": 1978,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#a9a7a8"
+  },
+  "citizen-cosmotron-special-7800-870026": {
+   "brand": "Citizen",
+   "name": "Cosmotron Special",
+   "ref": "7800-870026",
+   "look": "Purple-blue gradient",
+   "dial": [
+    "purple",
+    "blue"
+   ],
+   "why": "The Citizen answer to these Seikos.",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260918_191211.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "group": "Like your photos",
+   "idea": true,
+   "id": "citizen-cosmotron-special-7800-870026",
+   "order": 66,
+   "past": [
+    {
+     "d": "2026-09-19",
+     "aud": 542,
+     "price": 52000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-citizen-electronic-cosmotron-special-7800-870026",
+     "year": 1972,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-08-23",
+     "aud": 469,
+     "price": 45000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-citizen-cosmotron-electronic-7800-870026",
+     "year": 1972,
+     "dial": "Grey"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#c4c8c8"
+  },
+  "audemars-piguet-royal-oak-36-14790st": {
+   "brand": "Audemars Piguet",
+   "name": "Royal Oak 36",
+   "ref": "14790ST",
+   "why": "Genta's most famous design in the size closest to your vintage picks.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "audemars-piguet-royal-oak-36-14790st",
+   "order": 67,
+   "past": [
+    {
+     "d": "2026-10-14",
+     "aud": 46758,
+     "price": 25900.0,
+     "cur": "EUR",
+     "rid": "bulang",
+     "url": "https://bulangandsons.com/products/audemars-piguet-royal-oak-14790st-military-dial-w3984"
+    },
+    {
+     "d": "2026-02-12",
+     "aud": 60683,
+     "price": 35950.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/audemars-piguet-royal-oak-midsize-ref-14790st-second-series-w-box-papers-extract"
+    },
+    {
+     "d": "2025-09-16",
+     "aud": 53979,
+     "price": 29900.0,
+     "cur": "EUR",
+     "rid": "bulang",
+     "url": "https://bulangandsons.com/products/audemars-piguet-royal-oak-tropical-mk2-dial-with-box-extract-of-archives-and-service-papers-w3415"
+    },
+    {
+     "d": "2025-07-02",
+     "aud": 45323,
+     "price": 26850.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/audemars-piguet-royal-oak-ref-14790st-gloss-black-military-dial-unpolished",
+     "dial": "Black"
+    },
+    {
+     "d": "2025-03-10",
+     "aud": 37980,
+     "price": 22500.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/2000s-audemars-piguet-royal-oak-ref-14790st-mk-iii-blue-dial",
+     "year": 2000
+    },
+    {
+     "d": "2024-12-19",
+     "aud": 41947,
+     "price": 24850.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/audemars-piguet-royal-oak-midsize-ref-14790st-second-series"
+    },
+    {
+     "d": "2024-05-02",
+     "aud": 54438,
+     "price": 32250.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/audemars-piguet-royal-oak-ref-14790st-midsize-tropical-dial-unpolished"
+    },
+    {
+     "d": "2024-01-05",
+     "aud": 43635,
+     "price": 25850.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/audemars-piguet-royal-oak-military-dial-as09088"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 51999.0,
+      "at": "wristory",
+      "n": 3
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0641/1524/5169/files/circa-1993-audemars-piguet-royal-oak-tropical-mk2-dial-ref-14790st-7258026.jpg?width=900",
+   "imgFrom": "wristory",
+   "imgBg": "#996f51"
+  },
+  "audemars-piguet-cobra": {
+   "brand": "Audemars Piguet",
+   "name": "Cobra",
+   "words": [
+    [
+     "cobra"
+    ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12187_40993183_AUDEMARSPIGUET__COBRA_WHITEGOLDDIADIAL--5.jpg?width=900",
+   "imgFrom": "analogshift",
+   "why": "A 1971 Genta design with a woven gold bracelet. Reference 5403.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "audemars-piguet-cobra",
+   "order": 68,
+   "past": [
+    {
+     "d": "2026-07-23",
+     "aud": 70474,
+     "price": 41750.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/audemars-piguet-cobra-ref-5403bc-sunburst-blue-dial",
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-07-13",
+     "aud": 45491,
+     "price": 26950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/audemars-piguet-cobra-as12187"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#364d5f"
+  },
+  "patek-philippe-golden-ellipse-3738": {
+   "brand": "Patek Philippe",
+   "name": "Golden Ellipse",
+   "ref": "3738",
+   "refs": [
+    "3738/100",
+    "3738/100J",
+    "3738J"
+   ],
+   "need": [
+    [
+     "ellipse"
+    ]
+   ],
+   "why": "A 1968 design often credited to Genta, and usually far cheaper than a Nautilus.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "patek-philippe-golden-ellipse-3738",
+   "order": 69,
+   "past": [
+    {
+     "d": "2026-02-20",
+     "aud": 37731,
+     "price": 20900.0,
+     "cur": "EUR",
+     "rid": "bulang",
+     "url": "https://bulangandsons.com/products/patek-philippe-ellipse-3738g-grey-soleil-dial-jumbo-automatic-in-18k-white-gold-w3595",
+     "dial": "White and gold"
+    },
+    {
+     "d": "2026-02-08",
+     "aud": 48108,
+     "price": 28500.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/as11633-patek-philippe-ellipse",
+     "dial": "Blue and gold"
+    },
+    {
+     "d": "2025-07-24",
+     "aud": 39668,
+     "price": 23500.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/patek-philippe-ellipse-as10806",
+     "dial": "Blue and gold"
+    },
+    {
+     "d": "2025-01-10",
+     "aud": 26620,
+     "price": 15770.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/patek-philippe-ellipse-as10096",
+     "dial": "White and gold"
+    },
+    {
+     "d": "2024-10-22",
+     "aud": 44732,
+     "price": 26500.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/patek-philippe-ellipse-as10095",
+     "dial": "Blue and gold"
+    },
+    {
+     "d": "2024-07-26",
+     "aud": 40124,
+     "price": 23770.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/patek-philippe-ellipse-breguet-as09813",
+     "dial": "Gold"
+    },
+    {
+     "d": "2024-06-14",
+     "aud": 43803,
+     "price": 25950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/patek-philippe-ellipse-as09578",
+     "dial": "Blue and gold"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-3595PatekPhilippeGreysoleildialGoldenElipsein18kwhitegoldref3738_08_1x1_fdd68acd-793d-4520-badc-deadf94dafec.jpg?width=900",
+   "imgFrom": "bulang",
+   "imgBg": "#574b44"
+  },
+  "iwc-ingenieur-automatic-2005-iw322701": {
+   "brand": "IWC",
+   "name": "Ingenieur Automatic (2005)",
+   "ref": "IW322701",
+   "why": "The first revival of Genta's Ingenieur SL, between your vintage and modern picks.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "iwc-ingenieur-automatic-2005-iw322701",
+   "order": 70,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 6250.0,
+      "at": "watchvault",
+      "n": 1
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/IWCIngenieurIW3227013227-01WatchVault01_0615b8ed-47b9-489e-99f4-b43043fae8fa.jpg?width=900",
+   "imgFrom": "watchvault",
+   "imgBg": "#7d7d7e"
+  },
+  "omega-constellation-c-shape-day-date-168-019": {
+   "brand": "Omega",
+   "name": "Constellation C-Shape Day-Date",
+   "ref": "168.019",
+   "refs": [
+    "168.0019"
+   ],
+   "need": [
+    [
+     "linen"
+    ]
+   ],
+   "look": "Linen dial",
+   "why": "The day-date sister of your 168.017 and 168.027.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "omega-constellation-c-shape-day-date-168-019",
+   "order": 71,
+   "past": [
+    {
+     "d": "2026-07-07",
+     "aud": 8356,
+     "price": 4950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/omega-constellation-day-date-as12453"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-43AF_1.jpg?width=900",
+   "imgFrom": "bulang",
+   "imgBg": "#978e87"
+  },
+  "rolex-datejust-linen-dial-1601": {
+   "brand": "Rolex",
+   "name": "Datejust linen dial",
+   "ref": "1601",
+   "need": [
+    [
+     "linen"
+    ]
+   ],
+   "look": "Linen dial",
+   "why": "The classic linen dial, with a fluted bezel like your Omega 168.027.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "rolex-datejust-linen-dial-1601",
+   "order": 72,
+   "past": [
+    {
+     "d": "2026-11-16",
+     "aud": 8356,
+     "price": 4950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1971-rolex-datejust-ref-1601-grey-linen-dial",
+     "year": 1971,
+     "dial": "Grey"
+    },
+    {
+     "d": "2026-08-15",
+     "aud": 8356,
+     "price": 4950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1970-rolex-datejust-ref-1601-silver-linen-dial",
+     "year": 1970,
+     "dial": "Silver"
+    },
+    {
+     "d": "2026-08-13",
+     "aud": 10550,
+     "price": 6250.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/rolex-datejust-ref-1601-silver-linen-dial",
+     "dial": "Silver"
+    },
+    {
+     "d": "2026-07-29",
+     "aud": 6250.0,
+     "price": 6250.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/rolex-datejust-1601-two-tone-linen-dial-36mm-1978",
+     "year": 1978
+    },
+    {
+     "d": "2026-03-12",
+     "aud": 8187,
+     "price": 4850.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1970-rolex-datejust-ref-1601-non-luminous-silver-linen-dial-3",
+     "year": 1970,
+     "dial": "Silver"
+    },
+    {
+     "d": "2026-02-19",
+     "aud": 7849,
+     "price": 4650.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1971-rolex-two-tone-datejust-ref-1601-champagne-linen-dial",
+     "year": 1972
+    },
+    {
+     "d": "2025-06-11",
+     "aud": 8356,
+     "price": 4950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1974-rolex-two-tone-datejust-ref-1601-silver-linen-dial",
+     "year": 1974,
+     "dial": "Silver"
+    },
+    {
+     "d": "2025-04-23",
+     "aud": 6668,
+     "price": 3950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1970-rolex-datejust-ref-1601-non-luminous-silver-linen-dial-2",
+     "year": 1970,
+     "dial": "Silver"
+    },
+    {
+     "d": "2024-05-03",
+     "aud": 7343,
+     "price": 4350.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1970-rolex-datejust-ref-1601-non-luminous-silver-linen-dial-1",
+     "year": 1970,
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0900/8670/3383/files/Rolex-Datejust-1601-Two-Tone-Linen-Dial-36mm-1978-1.jpg?width=900",
+   "imgFrom": "crownvintage",
+   "imgBg": "#2b2018"
+  },
+  "rolex-date-with-integrated-bracelet-1530": {
+   "brand": "Rolex",
+   "name": "Date with integrated bracelet",
+   "ref": "1530",
+   "why": "From 1975, in the case shape the Oysterquartz Datejust then used.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "rolex-date-with-integrated-bracelet-1530",
+   "order": 73,
+   "past": [
+    {
+     "d": "2026-04-21",
+     "aud": 29540,
+     "price": 17500.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1976-rolex-oyster-perpetual-date-ref-1530",
+     "year": 1976
+    },
+    {
+     "d": "2024-09-19",
+     "aud": 24729,
+     "price": 14650.0,
+     "cur": "USD",
+     "rid": "oliverclarke",
+     "url": "https://oliverandclarke.com/products/rolex-oyster-perpetual-date-ref-1530-unpolished",
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/RolexOysterPerpetualDate1530-1978WatchVault01.jpg?width=900",
+   "imgFrom": "watchvault",
+   "imgBg": "#6a6c72"
+  },
+  "chopard-st-moritz": {
+   "brand": "Chopard",
+   "name": "St. Moritz",
+   "words": [
+    [
+     "moritz"
+    ]
+   ],
+   "avoid": [
+    "diamond",
+    "diamonds",
+    "rainbow",
+    "white gold"
+   ],
+   "look": "Steel, or steel and gold",
+   "why": "The 1980 sports watch that the Alpine Eagle on your list is based on.",
+   "group": "Like your Genta picks",
+   "idea": true,
+   "id": "chopard-st-moritz",
+   "order": 74,
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/chopard-st-moritz-8023-luc-acier-diamants-32mm-1990s-atelier-victor-1.jpg?width=900",
+   "imgFrom": "ateliervictor",
+   "imgBg": "#98a190"
+  }
+ },
+ "retailers": {
+  "watchdirect": {
+   "name": "Watch Direct",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.watchdirect.com.au"
+  },
+  "watchdepot": {
+   "name": "Watch Depot",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.watchdepot.com.au"
+  },
+  "starbuy": {
+   "name": "Starbuy",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.starbuy.com.au"
+  },
+  "kennedy": {
+   "name": "Kennedy",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.kennedy.com.au"
+  },
+  "hardybros": {
+   "name": "Hardy Brothers",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.hardybrothers.com.au"
+  },
+  "jfarren": {
+   "name": "J Farren-Price",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.jfarrenprice.com.au"
+  },
+  "monards": {
+   "name": "Monards",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://www.monards.com.au"
+  },
+  "watchcraze": {
+   "name": "WatchCraze",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://watchcraze.com.au"
+  },
+  "wristory": {
+   "name": "Wristory",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://wristory.com.au"
+  },
+  "crownvintage": {
+   "name": "Crown Vintage",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://crownvintage.com.au"
+  },
+  "micaaz": {
+   "name": "Micaaz",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://micaazwatches.com.au"
+  },
+  "abovetime": {
+   "name": "Above Time",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://abovetime.com.au"
+  },
+  "wristies": {
+   "name": "Wristies",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://wristies.com.au"
+  },
+  "watchvault": {
+   "name": "Watch Vault",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://www.watchvault.com.au"
+  },
+  "ookura": {
+   "name": "Ookura",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://ec.wb-ookura.com"
+  },
+  "tokeimedic": {
+   "name": "Tokei Medic",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://tokeimedic.com"
+  },
+  "regalo": {
+   "name": "Regalo",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://regalo-watch.com"
+  },
+  "paleh": {
+   "name": "The Paleh",
+   "kind": "used",
+   "country": "SG",
+   "site": "https://www.thepaleh.com"
+  },
+  "ateliervictor": {
+   "name": "Atelier Victor",
+   "kind": "used",
+   "country": "AE",
+   "site": "https://ateliervictor.co"
+  },
+  "bulang": {
+   "name": "Bulang and Sons",
+   "kind": "used",
+   "country": "NL",
+   "site": "https://bulangandsons.com"
+  },
+  "belmont": {
+   "name": "Belmont Watches",
+   "kind": "used",
+   "country": "US",
+   "site": "https://belmontwatches.com"
+  },
+  "craftandtailored": {
+   "name": "Craft and Tailored",
+   "kind": "used",
+   "country": "US",
+   "site": "https://www.craftandtailored.com"
+  },
+  "oliverclarke": {
+   "name": "Oliver and Clarke",
+   "kind": "used",
+   "country": "US",
+   "site": "https://oliverandclarke.com"
+  },
+  "sabi": {
+   "name": "Sabi Watches",
+   "kind": "used",
+   "country": "FR",
+   "site": "https://www.sabiwatches.com"
+  },
+  "analogshift": {
+   "name": "Analog Shift",
+   "kind": "used",
+   "country": "US",
+   "site": "https://www.analogshift.com"
+  },
+  "hairspring": {
+   "name": "Hairspring",
+   "kind": "used",
+   "country": "US",
+   "site": "https://www.hairspring.com"
+  },
+  "secondvintage": {
+   "name": "Second Vintage",
+   "kind": "past",
+   "country": "DK",
+   "site": "https://secondvintage.com"
+  }
+ },
+ "listings": {
+  "audemars-piguet-royal-oak-36-14790st-wristory-circa-1993-audemars-piguet-royal-oak-tropical-mk2-dial-ref-14790st": {
+   "pid": "audemars-piguet-royal-oak-36-14790st",
+   "rid": "wristory",
+   "kind": "used",
+   "title": "Circa 1993 Audemars Piguet Royal Oak “Tropical” MK2 Dial Ref. 14790ST",
+   "price": 51999.0,
+   "cur": "AUD",
+   "aud": 51999.0,
+   "stock": "in",
+   "url": "https://wristory.com.au/products/circa-1993-audemars-piguet-royal-oak-tropical-mk2-dial-ref-14790st",
+   "year": 1993,
+   "cond": "Excellent",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 51999.0
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-5050-paleh-seiko-lord-matic-special-5206-5050-from-1972": {
+   "pid": "seiko-lord-matic-special-5206-5050",
+   "rid": "paleh",
+   "kind": "used",
+   "title": "Seiko Lord Matic Special 5206-5050 from 1972",
+   "price": 650.0,
+   "cur": "SGD",
+   "aud": 845,
+   "stock": "in",
+   "url": "https://www.thepaleh.com/products/seiko-lord-matic-special-5206-5050-from-1972",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 845
+    }
+   ]
+  },
+  "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001-kennedy-tonda-pf-micro-rotor-warm-grey": {
+   "pid": "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001",
+   "rid": "kennedy",
+   "kind": "new",
+   "title": "TONDA PF Micro-Rotor",
+   "price": 35250.0,
+   "cur": "AUD",
+   "aud": 35250.0,
+   "stock": "in",
+   "url": "https://www.kennedy.com.au/products/tonda-pf-micro-rotor-warm-grey",
+   "was": 47000.0,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 35250.0
+    }
+   ]
+  },
+  "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001-jfarren-parmigiani-fleurier-tonda-pf-micro-rotor-steel-platinum-wpfc914-1020001-100182": {
+   "pid": "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "PARMIGIANI FLEURIER TONDA PF MICRO-ROTOR STEEL PLATINUM",
+   "price": 46800.0,
+   "cur": "AUD",
+   "aud": 46800.0,
+   "stock": "out",
+   "url": "https://www.jfarrenprice.com.au/products/parmigiani-fleurier-tonda-pf-micro-rotor-steel-platinum-wpfc914-1020001-100182",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "chopard-alpine-eagle-41-blue-298600-3001-jfarren-chopard-alpine-eagle-41mm-298600-3001": {
+   "pid": "chopard-alpine-eagle-41-blue-298600-3001",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "CHOPARD ALPINE EAGLE 41MM",
+   "price": 26100.0,
+   "cur": "AUD",
+   "aud": 26100.0,
+   "stock": "out",
+   "url": "https://www.jfarrenprice.com.au/products/chopard-alpine-eagle-41mm-298600-3001",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "patek-philippe-nautilus-blue-white-gold-5811-1g-001-jfarren-patek-philippe-nautilus-5811-1g-001": {
+   "pid": "patek-philippe-nautilus-blue-white-gold-5811-1g-001",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "PATEK PHILIPPE NAUTILUS",
+   "price": 128100.0,
+   "cur": "AUD",
+   "aud": 128100.0,
+   "stock": "out",
+   "url": "https://www.jfarrenprice.com.au/products/patek-philippe-nautilus-5811-1g-001",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "seiko-lord-matic-special-5216-6000-tokeimedic-1973-seiko-lm-special-5216-6002": {
+   "pid": "seiko-lord-matic-special-5216-6000",
+   "rid": "tokeimedic",
+   "kind": "used",
+   "title": "1973 Seiko LM Special 5216-6000",
+   "price": 98000.0,
+   "cur": "JPY",
+   "aud": 1021,
+   "stock": "in",
+   "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6002",
+   "dial": "Blue",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1021
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-7150-tokeimedic-1972-seiko-ks-vanac-5626-7154": {
+   "pid": "seiko-king-seiko-vanac-5626-7150",
+   "rid": "tokeimedic",
+   "kind": "used",
+   "title": "1972 Seiko KS Vanac 5626-7150",
+   "price": 210000.0,
+   "cur": "JPY",
+   "aud": 2189,
+   "stock": "in",
+   "url": "https://tokeimedic.com/products/1972-seiko-ks-vanac-5626-7154",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2189
+    }
+   ]
+  },
+  "seiko-advan-7019-7240-tokeimedic-1973-seiko-advan-7019-7240": {
+   "pid": "seiko-advan-7019-7240",
+   "rid": "tokeimedic",
+   "kind": "used",
+   "title": "1973 Seiko Advan 7019-7240",
+   "price": 71000.0,
+   "cur": "JPY",
+   "aud": 740,
+   "stock": "in",
+   "url": "https://tokeimedic.com/products/1973-seiko-advan-7019-7240",
+   "was": 792,
+   "dial": "Blue and green",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 740
+    }
+   ]
+  },
+  "iwc-ingenieur-automatic-2005-iw322701-watchvault-iwc-ingenieur-iw322701-3227-2": {
+   "pid": "iwc-ingenieur-automatic-2005-iw322701",
+   "rid": "watchvault",
+   "kind": "used",
+   "title": "IWC Ingenieur IW322701 3227-01",
+   "price": 6250.0,
+   "cur": "AUD",
+   "aud": 6250.0,
+   "stock": "in",
+   "url": "https://www.watchvault.com.au/products/iwc-ingenieur-iw322701-3227-2",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6250.0
+    }
+   ]
+  },
+  "audemars-piguet-royal-oak-36-14790st-bulang-audemars-piguet-royal-oak-14790st-grey-mk2-dial-sfv-1995-w3981": {
+   "pid": "audemars-piguet-royal-oak-36-14790st",
+   "rid": "bulang",
+   "kind": "used",
+   "title": "Audemars Piguet Royal Oak 14790ST Grey Mk2 Dial – SFV 1995",
+   "price": 30900.0,
+   "cur": "EUR",
+   "aud": 55784,
+   "stock": "in",
+   "url": "https://bulangandsons.com/products/audemars-piguet-royal-oak-14790st-grey-mk2-dial-sfv-1995-w3981",
+   "dial": "Grey",
+   "year": 1995,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 55784
+    }
+   ]
+  },
+  "cartier-pasha-35mm-2324-ateliervictor-montre-cartier-vintage-pasha-c-nacre-rose-edition-limitee-2003": {
+   "pid": "cartier-pasha-35mm-2324",
+   "rid": "ateliervictor",
+   "kind": "used",
+   "title": "Montre Cartier Vintage Pasha C 2324 — Nacre Rose, Édition Limitée (2003)",
+   "price": 14415.89,
+   "cur": "AED",
+   "aud": 6626,
+   "stock": "in",
+   "url": "https://ateliervictor.co/products/montre-cartier-vintage-pasha-c-nacre-rose-edition-limitee-2003",
+   "year": 2003,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6626
+    }
+   ]
+  },
+  "cartier-pasha-35mm-2324-ateliervictor-cartier-pasha-date-35mm-cadra-noir-2000s": {
+   "pid": "cartier-pasha-35mm-2324",
+   "rid": "ateliervictor",
+   "kind": "used",
+   "title": "Montre Cartier Pasha C 2324 Acier — Cadran Noir (2000)",
+   "price": 11017.86,
+   "cur": "AED",
+   "aud": 5064,
+   "stock": "in",
+   "url": "https://ateliervictor.co/products/cartier-pasha-date-35mm-cadra-noir-2000s",
+   "year": 2000,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5064
+    }
+   ]
+  },
+  "patek-philippe-nautilus-1976-3700-1a-analogshift-patek-philippe-nautilus-as13236": {
+   "pid": "patek-philippe-nautilus-1976-3700-1a",
+   "rid": "analogshift",
+   "kind": "used",
+   "title": "Patek Philippe Nautilus",
+   "price": 216000.0,
+   "cur": "USD",
+   "aud": 364607,
+   "stock": "in",
+   "url": "https://www.analogshift.com/products/patek-philippe-nautilus-as13236",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 364607
+    }
+   ]
+  },
+  "audemars-piguet-royal-oak-36-14790st-analogshift-audemars-piguet-royal-oak-yves-klein-as12699": {
+   "pid": "audemars-piguet-royal-oak-36-14790st",
+   "rid": "analogshift",
+   "kind": "used",
+   "title": "Audemars Piguet Royal Oak 'Yves Klein'",
+   "price": 89850.0,
+   "cur": "USD",
+   "aud": 151666,
+   "stock": "in",
+   "url": "https://www.analogshift.com/products/audemars-piguet-royal-oak-yves-klein-as12699",
+   "was": 160359,
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 151666
+    }
+   ]
+  },
+  "chopard-alpine-eagle-41-blue-298600-3001-analogshift-chopard-alpine-eagle-as12173": {
+   "pid": "chopard-alpine-eagle-41-blue-298600-3001",
+   "rid": "analogshift",
+   "kind": "used",
+   "title": "Chopard Alpine Eagle",
+   "price": 15850.0,
+   "cur": "USD",
+   "aud": 26755,
+   "stock": "in",
+   "url": "https://www.analogshift.com/products/chopard-alpine-eagle-as12173",
+   "was": 28611,
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 26755
+    }
+   ]
+  },
+  "patek-philippe-nautilus-blue-steel-5711-1a-010-wristies-bc-m2bcu": {
+   "pid": "patek-philippe-nautilus-blue-steel-5711-1a-010",
+   "rid": "wristies",
+   "kind": "used",
+   "title": "Patek Philippe Nautilus Blue Dial 5711/1A 2015",
+   "price": 200000.0,
+   "cur": "AUD",
+   "aud": 200000.0,
+   "stock": "in",
+   "url": "https://wristies.com.au/listing/bC-M2Bcu",
+   "dial": "Blue",
+   "year": 2015,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 200000.0
+    }
+   ]
+  },
+  "iwc-ingenieur-automatic-40-aqua-iw328903-ookura-2300046850644": {
+   "pid": "iwc-ingenieur-automatic-40-aqua-iw328903",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "インターナショナルウォッチカンパニー IWC インヂュニア・オートマティック 40 IW328903 グリーン ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 1540000.0,
+   "cur": "JPY",
+   "aud": 16051,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046850644",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 16051
+    }
+   ]
+  },
+  "chopard-alpine-eagle-41-blue-298600-3001-ookura-2300046712218": {
+   "pid": "chopard-alpine-eagle-41-blue-298600-3001",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ショパール Chopard アイパイン イーグル 41 298600-3001 ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 1815000.0,
+   "cur": "JPY",
+   "aud": 18917,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046712218",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18917
+    }
+   ]
+  },
+  "vacheron-constantin-overseas-blue-4520v-210a-b128-ookura-2300046682467": {
+   "pid": "vacheron-constantin-overseas-blue-4520v-210a-b128",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ヴァシュロン・コンスタンタン VACHERON CONSTANTIN オーヴァーシーズ オートマティック 4520V/210A-B128 ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 5940000.0,
+   "cur": "JPY",
+   "aud": 61910,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046682467",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 61910
+    }
+   ]
+  },
+  "rolex-land-dweller-40-127334-0001-ookura-2300046557857": {
+   "pid": "rolex-land-dweller-40-127334-0001",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ロレックス ROLEX ランドドゥエラー40 127334 ハニカムモチーフ ホワイトゴールド/ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 3649800.0,
+   "cur": "JPY",
+   "aud": 38040,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046557857",
+   "was": 39210,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 38040
+    }
+   ]
+  },
+  "vacheron-constantin-overseas-blue-4520v-210a-b128-ookura-2300046682405": {
+   "pid": "vacheron-constantin-overseas-blue-4520v-210a-b128",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ヴァシュロン・コンスタンタン VACHERON CONSTANTIN オーヴァーシーズ オートマティック 4520V/210A-B128 ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 5940000.0,
+   "cur": "JPY",
+   "aud": 61910,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046682405",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 61910
+    }
+   ]
+  },
+  "chopard-alpine-eagle-41-blue-298600-3001-ookura-2300045962072": {
+   "pid": "chopard-alpine-eagle-41-blue-298600-3001",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ショパール Chopard アルパイン イーグル 41 298600-3001 ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 1683000.0,
+   "cur": "JPY",
+   "aud": 17541,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300045962072",
+   "was": 19490,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 17541
+    }
+   ]
+  },
+  "vacheron-constantin-overseas-blue-4520v-210a-b128-ookura-2300046018822": {
+   "pid": "vacheron-constantin-overseas-blue-4520v-210a-b128",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ヴァシュロン・コンスタンタン VACHERON CONSTANTIN オーヴァーシーズ オートマティック 4520V/210A-B128 ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 6050000.0,
+   "cur": "JPY",
+   "aud": 63057,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046018822",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 63057
+    }
+   ]
+  },
+  "chopard-alpine-eagle-41-blue-298600-3001-ookura-2300046208223": {
+   "pid": "chopard-alpine-eagle-41-blue-298600-3001",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "ショパール Chopard アルパイン イーグル 41 298600-3001 ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 1870000.0,
+   "cur": "JPY",
+   "aud": 19490,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046208223",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 19490
+    }
+   ]
+  },
+  "credor-locomotive-dawn-blue-gccr995-ookura-2300046344983": {
+   "pid": "credor-locomotive-dawn-blue-gccr995",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "クレドール CREDOR ロコモティブ GCCR995(CR01-00BO) グレー チタン 自動巻き メンズ 腕時計",
+   "price": 1705000.0,
+   "cur": "JPY",
+   "aud": 17771,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046344983",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 17771
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-ookura-2300044297878": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "クレドール CREDOR ロコモティブ GCCR997 グリーン チタン 自動巻き メンズ 腕時計",
+   "price": 1633500.0,
+   "cur": "JPY",
+   "aud": 17025,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300044297878",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 17025
+    }
+   ]
+  }
+ },
+ "meta": {
+  "lastRun": "2026-12-28T07:09:09+00:00",
+  "unread": []
+ }
+}

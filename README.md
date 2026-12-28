@@ -1,24 +1,27 @@
 # Dip: one iPhone app for prices
 
-Fragrance, drinks and flight prices, brand sales and a price converter in one installable web app (PWA). No App Store needed and no build step.
+Fragrance, drinks, watch and flight prices, brand sales and a price converter in one installable web app (PWA). No App Store needed and no build step.
 
 | Tab | Shows | Prices come from |
 |---|---|---|
 | Today | The watched flight, the big sales, what you're watching, the best buy, deals from each tab | all the files below |
 | Fragrance | Deals, all fragrances, dupes | `data.json` |
 | Drinks | Deals, all drinks, duty free | `alcohol/data.json` |
+| Watches | Each watch on the list, new and second-hand, with a price history for both | `watches/data.json` |
 | Flights | The watched trip, Melbourne and Auckland fares by day, cheapest trips | `travel/data.json`, `travel/routes.json` |
 | Sales | On now, coming up, offers at the fragrance stores, Travel (Melbourne and Japan) | `sales/data.json`, `data.json`, `sales/overseas/data.json` |
 | Convert | What a price costs in 12 countries with Wise and card fees | open.er-api.com, api.wise.com, with saved rates in `app/convert.js` |
 | Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
 
-Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/move.js` (copies saved things to another icon), `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
+Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/watches.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/move.js` (copies saved things to another icon), `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
 
 Design rules, and where each one comes from: `docs/design.md`.
 
-Addresses: `#fragrance`, `#drinks`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink and `#f/MEL-AKL` a flight route.
+Addresses: `#fragrance`, `#drinks`, `#watches`, `#flights`, `#sales`, `#convert` open a tab, `#<id>` a fragrance, `#d/<id>` a drink, `#w/<id>` a watch and `#f/MEL-AKL` a flight route.
 
 Sephora, Sephora NZ, Chemist Warehouse NZ and Farmers only open in a real browser, so their prices come from `tools/nzbrowser.py`, run through Claude's browser on Ken's computer.
+
+Watches are matched by reference number, in `tools/watches.py`. It reads 7 Australian stores for new prices, and 7 Australian and 12 overseas dealers for second-hand ones (converted, with 10% GST added, shipping left out). `past` on each watch is what it has gone for: dealers' sold listings, plus auction results. A watch with `idea` is a suggestion, shown under Ideas until it is added on the phone. `watches.py add` puts a watch on the list, `check` saves today's prices and finds a photo for any watch without one (set `img` by hand when the dial colour matters). Tests: `python3 -m unittest discover -s tests`.
 
 Past purchases (`fpt-bought`: `{id: [{d, ml, store, p}]}`) are saved on the phone and shown on the fragrance page. This site is public, so never put them in `data.json`; bring them in through Settings, Move saved things.
 
@@ -28,7 +31,7 @@ Past purchases (`fpt-bought`: `{id: [{d, ml, store, p}]}`) are saved on the phon
 3. It opens full screen with its own icon and works offline with the last prices it saw.
 
 ## Keeping prices fresh
-The scheduled checks edit the four data files on `main`; the app reads them each time it opens. A price is treated as old when its store was last read more than 10 days before the newest check, and is then only used if nothing newer exists.
+The scheduled checks edit the data files on `main`; the app reads them each time it opens. A price is treated as old when its store was last read more than 10 days before the newest check, and is then only used if nothing newer exists.
 
 Stars, alerts, prices added by hand and notes are saved on the phone only, separately for each Home Screen icon. Settings, Move saved things copies them from one icon to another. A new saved setting has to be added to the lists at the top of `app/move.js`. Test: `node --test tests/*.test.mjs`.
 

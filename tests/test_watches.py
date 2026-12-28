@@ -1,0 +1,119 @@
+"""Matching and saving in tools/watches.py. No network: python3 -m unittest discover -s tests"""
+import os, sys, unittest
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
+import watches as W
+
+
+def item(title, brand="", extra="", price=5000, **k):
+    return {"title": title, "brand": brand, "extra": extra, "price": price, "was": None, "in": True, "url": "https://x.com/products/" + W.re.sub(r"\W+", "-", title.lower()), **k}
+
+
+TUDOR = {"brand": "Tudor", "name": "Black Bay 58", "ref": "79030N"}
+OMEGA = {"brand": "Omega", "name": "Seamaster", "ref": "210.30.42.20.03.001"}
+
+
+class Matching(unittest.TestCase):
+    def yes(self, p, *a, **k): self.assertTrue(W.matches(p, item(*a, **k)), a)
+    def no(self, p, *a, **k): self.assertFalse(W.matches(p, item(*a, **k)), a)
+
+    def test_ways_stores_write_a_reference(self):
+        self.yes(TUDOR, "2021 TUDOR BLACK BAY 58 39MM 79030N")
+        self.yes(TUDOR, "Black Bay 58", "TUDOR", "M79030N-0001")
+        self.yes(TUDOR, "Black Bay 58", "TUDOR", "TDRM79030N0001 | black-bay")
+        self.yes(OMEGA, "Omega 300M Blue 210.30.42.20.03.001 Box & Papers")
+        self.yes(OMEGA, "Seamaster Diver", "OMEGA", "OMG21030422003001")
+        self.yes({"brand": "Longines", "name": "Spirit", "ref": "L3.810.4.53.6"}, "Longines Spirit L38104536")
+        self.yes({"brand": "Seiko", "name": "Alpinist", "ref": "SPB121"}, "Seiko Prospex SPB121J Automatic")
+
+    def test_near_misses(self):
+        self.no(TUDOR, "Tudor Black Bay 58 Blue 79030B")
+        self.no(TUDOR, "Tudor Black Bay 58")
+        self.no(TUDOR, "Omega 79030N")
+        self.no(OMEGA, "Omega Seamaster 210.30.42.20.03.002")
+        self.no(OMEGA, "Omega Seamaster 210.30.42.20.06.001")
+        self.no({"brand": "Rolex", "name": "Sub", "ref": "12661"}, "Rolex Submariner 126610LN")
+        self.no({"brand": "Seiko", "name": "x", "ref": "SPB12"}, "Seiko SPB121J")
+        self.no({"brand": "Seiko", "name": "x", "ref": "SBGA211"}, "Snowflake SBGA211", "Grand Seiko")
+        self.no(TUDOR, "Replacement strap for Tudor 79030N")
+        self.no({**TUDOR, "avoid": ["bronze"]}, "Tudor 79030N Bronze")
+
+    def test_details(self):
+        self.assertEqual(W.details("2023 Omega 210.30 | NEAR_MINT | Box & Papers"), {"year": 2023, "cond": "Like new", "set": "Box and papers"})
+        self.assertEqual(W.details("Omega 2024.50.00 watch only"), {"set": "Watch only"})
+
+
+    def test_a_title_that_states_another_reference_is_that_watch(self):
+        p = {"brand": "IWC", "name": "Ingenieur SL", "ref": "1832"}
+        self.no(p, "IWC Yacht Club II ref 3212", "", "watch | 1832")
+        self.yes(p, "IWC Ingenieur SL Jumbo", "", "watch | 1832")
+
+    def test_words_need_and_avoid_also_in_japanese(self):
+        p = {"brand": "Czapek", "name": "x", "words": [["drake"], ["aqua", "blue"]]}
+        self.yes(p, "Czapek Passage de Drake Aqua Blue")
+        self.no(p, "Czapek Passage de Drake Viridian")
+        b = {"brand": "Bulgari", "name": "x", "ref": "BB33SS", "avoid": ["クオーツ"]}
+        self.yes(b, "ブルガリ BVLGARI BB33SS ブラック 自動巻き")
+        self.no(b, "ブルガリ BVLGARI BB33SS ブラック クオーツ")
+        self.no({**TUDOR, "need": [["linen"]]}, "Tudor 79030N")
+        self.yes({**TUDOR, "need": [["linen"]]}, "Tudor 79030N", body="Rare linen dial")
+
+    def test_warranty_plans_are_not_watches(self):
+        v = {"title": "Default Title", "price": "30800", "available": True, "id": 1}
+        mk = lambda t: {"title": t, "vendor": "x", "handle": "h", "variants": [v]}
+        self.assertEqual(len(W.shopify_items([mk("proteger保証プラン ROLEX 1601 1年保証"), mk("ROLEX 1601")], "x.jp")), 1)
+
+    def test_dial_colour(self):
+        self.assertEqual(W.dial("Serviced watch. Amazing, purple blue dial is flawless. Red strap."), "Blue and purple")
+        self.assertEqual(W.dial("Red strap."), "")
+
+
+class Saving(unittest.TestCase):
+    def setUp(self):
+        self.d = {"products": {"bb": dict(TUDOR)}, "listings": {}, "meta": {}}
+
+    def run_day(self, day, new=None, used=None, **more):
+        W.save(self.d, {"kennedy": new, "wristory": used, **more}, day)
+        return self.d["products"]["bb"]["market"]
+
+    def test_markets_stay_apart_and_sold_watches_stop_counting(self):
+        a, b = item("Tudor 79030N a", price=4000), item("Tudor 79030N b", price=4500)
+        n = item("Black Bay", "TUDOR", "M79030N-0001", price=6000)
+        m = self.run_day("2026-12-01", [n], [a, b])
+        self.assertEqual((m["new"][-1]["a"], m["used"][-1]["a"], m["used"][-1]["n"]), (6000, 4000, 2))
+        m = self.run_day("2026-12-02", [n], [b])
+        self.assertEqual((m["used"][-1]["a"], m["used"][-1]["n"]), (4500, 1))
+        gone = [l for l in self.d["listings"].values() if l.get("gone")]
+        self.assertEqual([(l["aud"], l["gone"]) for l in gone], [(4000, "2026-12-02")])
+        self.run_day("2027-04-01", [n], [b])
+        self.assertFalse([l for l in self.d["listings"].values() if l.get("gone")])
+
+    def test_a_store_that_cannot_be_read_keeps_its_listings(self):
+        self.run_day("2026-12-01", [], [item("Tudor 79030N a", price=4000)])
+        m = self.run_day("2026-12-02", [], None)
+        self.assertEqual(len(m["used"]), 1, "no made-up point for a day it wasn't read")
+        self.assertEqual([l["stock"] for l in self.d["listings"].values()], ["in"])
+        self.assertEqual(self.d["meta"]["unread"], ["Wristory"])
+
+    def test_same_day_twice_is_one_point_and_zero_prices_are_ignored(self):
+        x = [item("Tudor 79030N a", price=4000), item("Tudor 79030N poa", price=0)]
+        self.run_day("2026-12-01", [], x)
+        m = self.run_day("2026-12-01", [], x)
+        self.assertEqual((len(m["used"]), len(self.d["listings"])), (1, 1))
+
+    def test_overseas_prices_are_converted_with_gst_and_past_ones_kept(self):
+        W.save(self.d, {"tokeimedic": [item("Tudor 79030N", price=400000), item("Tudor 79030N old", price=500000, **{"listed": "2026-10-01"})]}, "2026-12-01", {"JPY": 0.01})
+        self.assertEqual(self.d["products"]["bb"]["market"]["used"][-1]["a"], 4400)
+        self.d["listings"].clear()
+        sold = lambda n, price: {**item(f"Tudor 79030N s{n}", price=price, listed="2026-10-01"), "in": False}
+        got = {"tokeimedic": [sold(1, 500000), sold(2, 520000), sold(3, 540000), sold(4, 60000), {**item("Tudor 79030N slip", price=9000), "cur": "XXX"}, item("Tudor 79030N deposit", price=50000)]}
+        W.save(self.d, got, "2026-12-02", {"JPY": 0.01})
+        self.assertEqual(sorted(x["aud"] for x in self.d["products"]["bb"]["past"]), [5500, 5720, 5940])
+        self.assertEqual(self.d["listings"], {}, "a deposit or an unknown currency is not a price")
+
+    def test_wristies_copy_of_a_dealers_own_listing_counts_once(self):
+        m = self.run_day("2026-12-01", [], [item("Tudor 79030N a", price=4000)], wristies=[item("Tudor Black Bay 79030N", price=4000), item("Tudor 79030N other", price=4100)])
+        self.assertEqual(m["used"][-1]["n"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

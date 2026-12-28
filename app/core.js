@@ -24,19 +24,21 @@ const P={cur:pickOne(CURS,ls('fpt-cur'),'AUD'),region:pickOne(REG,ls('fpt-reg'),
 const rate=()=>{const f=P.cur==='AUD'?1:Number(P.fx[P.cur]);return f>0?f:1};
 const curNow=()=>rate()===1?'AUD':P.cur;
 const NF={};const nf=(c,d)=>NF[c+d]||(NF[c+d]=new Intl.NumberFormat('en-AU',Object.assign({style:'currency',currency:c,currencyDisplay:'narrowSymbol'},d?{maximumFractionDigits:0,minimumFractionDigits:0}:{})));
-const money=v=>v==null||!isFinite(v)?'—':nf(curNow(),0).format(Number(v)/rate());
+/* Whole amounts of 1,000 or more leave the cents off, so a $6,699 watch reads as one. */
+const money=v=>{if(v==null||!isFinite(v))return'—';const x=Number(v)/rate();return nf(curNow(),x>=1000&&Number.isInteger(x)?1:0).format(x)};
 const money0=v=>nf(curNow(),1).format(Number(v)/rate());
 const toAud=v=>Math.round(Number(v)*rate()*100)/100;
 const fromAud=v=>Math.round(Number(v)/rate()*100)/100;
 
 /* ---------- where we are ---------- */
-const TABS=['today','fragrance','drinks','flights','sales','convert','saved'];/* Saved is the bookmark at the top, the rest are the bar */
+const TABS=['today','fragrance','drinks','watches','flights','sales','convert','saved'];/* Saved is the bookmark at the top, the rest are the bar */
 let tab=TABS.includes(ls('app-tab'))?ls('app-tab'):'today';
 const MODS={};
-/* '' = the current tab. '#d/<id>' = a drink. '#f/MEL-AKL' = a flight route. '#<id>' = a fragrance (unchanged, so old links keep working). */
+/* '' = the current tab. '#d/<id>' = a drink. '#w/<id>' = a watch. '#f/MEL-AKL' = a flight route. '#<id>' = a fragrance (unchanged, so old links keep working). */
 function route(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
   if(TABS.includes(h)){tab=h;ls('app-tab',tab);history.replaceState(null,'',location.pathname+location.search);h=''}
   if(h.startsWith('d/')&&okId(h.slice(2)))return{w:'drinks',page:'item',id:h.slice(2)};
+  if(h.startsWith('w/')&&okId(h.slice(2)))return{w:'watches',page:'item',id:h.slice(2)};
   if(/^f\/[A-Z]{3}-[A-Z]{3}$/.test(h))return{w:'flights',page:'item',id:h.slice(2)};
   if(h==='search')return{w:'search',page:'search'};
   if(h==='add'||h==='scan')return{w:'fragrance',page:h};
@@ -51,6 +53,7 @@ const IC={
   today:svg('<path d="M4 20V9.5L12 4l8 5.5V20z"/><path d="M9.5 20v-6h5v6"/>'),
   fragrance:svg('<rect x="5.5" y="9" width="13" height="12" rx="2.5"/><path d="M10 9V6h4v3M9 3.5h6M5.5 15h13"/>'),
   drinks:svg('<path d="M9.8 3h4.4v5l2.3 3.4V20a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-8.600l2.300-3.400zM7.500 14.500h9"/>'),
+  watches:svg('<circle cx="12" cy="12" r="5.700"/><path d="M8.700 7.300L9.400 3h5.200l.700 4.300M8.700 16.700l.700 4.300h5.200l.700-4.300M12 9.200V12l1.800 1.300"/>'),
   sales:svg('<path d="M4 12.300V5a1 1 0 0 1 1-1h7.300l7.900 7.900a1.200 1.200 0 0 1 0 1.700l-6.600 6.600a1.200 1.200 0 0 1-1.700 0z"/><circle cx="8.400" cy="8.400" r="1.100"/>'),
   flights:svg('<path d="M12 3c-1 0-1.600 1-1.600 2.200V9.500L3.500 14v2l6.900-2v4l-2 1.500V21l3.600-1 3.600 1v-1.500l-2-1.500v-4l6.900 2v-2l-6.900-4.500V5.200C13.600 4 13 3 12 3z"/>'),
   convert:svg('<path d="M4 8.500h15M15 4.500l4 4-4 4M20 15.500H5M9 11.500l-4 4 4 4"/>'),
@@ -66,11 +69,12 @@ const PLANE='<svg class="pl" width="11" height="11" viewBox="0 0 24 24" aria-hid
 /* Drawn stand-ins for the few products with no photo, in the product's own colour. */
 const BLANK={
   fragrance:'<svg class="blank" viewBox="0 0 60 80" aria-hidden="true"><rect x="22" y="4" width="16" height="14" rx="2" fill="#2a2a2c"/><rect x="26" y="18" width="8" height="6" fill="#9a9aa0"/><rect x="8" y="24" width="44" height="52" rx="6" fill="currentColor"/><path d="M14 30h7v40h-7z" fill="#fff" opacity=".28"/></svg>',
+  watches:'<svg class="blank" viewBox="0 0 60 80" aria-hidden="true"><path d="M20 2h20l3 22H17zM17 56h26l-3 22H20z" fill="#3a3a3d"/><circle cx="30" cy="40" r="22" fill="#b9b9be"/><circle cx="30" cy="40" r="18" fill="currentColor"/><path d="M30 28v12l8 5" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/></svg>',
   drinks:'<svg class="blank" viewBox="0 0 60 80" aria-hidden="true"><path d="M16 8h28l4 7v52l-4 7H16l-4-7V15z" fill="currentColor"/><path d="M16 8h28v3H16zM16 71h28v3H16z" fill="#b9b9be"/><path d="M12 30h36v24H12z" fill="#fff" opacity=".88"/><path d="M17 15h6v52h-6z" fill="#fff" opacity=".22"/></svg>'};
 
 /* ---------- photo tiles ---------- */
 const BAD=new Set();
-const small=(u,w)=>/^https:\/\/cdn\.shopify\.com\//.test(u)?u.replace(/([?&]width=)\d+/,'$1'+w):u;
+const small=(u,w)=>/^https:\/\/(cdn\.shopify|img\.secondvintage)\.com\//.test(u)?u.replace(/([?&](?:width|height)=)\d+/,'$1'+w):u;
 function photo(p,kind,cls='',w=420,lazy=true){const u=okUrl(p.img),bg=/^#[0-9a-f]{6}$/i.test(p.imgBg||'')?p.imgBg:'',ok=u&&!BAD.has(u);
   return`<span class="ph ${cls}${ok&&bg?' tint':''}" style="--c:${okHex(p.color)}${ok&&bg?';background:'+bg:''}">${ok?`<img src="${esc(small(u,w))}" data-u="${esc(u)}" alt="" referrerpolicy="no-referrer" decoding="async"${lazy?' loading="lazy"':' fetchpriority="high"'}>`:''}${BLANK[kind]||BLANK.fragrance}</span>`}
 document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.dataset.u){BAD.add(i.dataset.u);const h=i.closest('.ph');if(h){h.classList.add('bad');h.classList.remove('tint');h.style.background=''}}},true);
@@ -100,7 +104,7 @@ const grid=a=>some(a,tile,'grid'),board=a=>some(a,line,'group');
 const rail=a=>`<div class="rail">${a.map(tile).join('')}</div>`;
 
 /* ---------- page furniture ---------- */
-const TITLES={today:'Today',fragrance:'Fragrance',drinks:'Drinks',flights:'Flights',sales:'Sales',convert:'Convert',saved:'Saved'};
+const TITLES={today:'Today',fragrance:'Fragrance',drinks:'Drinks',watches:'Watches',flights:'Flights',sales:'Sales',convert:'Convert',saved:'Saved'};
 const head=(t,sub,add)=>`<div class="tbar"><span class="tt" aria-hidden="true">${esc(t)}</span><a class="ib" href="#search" aria-label="Search">${IC.search}</a>${add?`<a class="ib" href="#add" aria-label="Quick add">${IC.plus}</a>`:''}<button class="ib${tab==='saved'?' on':''}" type="button" data-go="saved" aria-label="Saved"${tab==='saved'?' aria-current="page"':''}>${IC.saved}</button><button class="ib" type="button" data-sheet="settings" aria-label="Settings">${IC.set}</button></div><div class="hdr"><h1>${esc(t)}</h1>${sub?`<p>${sub}</p>`:''}</div>`;
 const seg=(attr,list,cur)=>`<div class="seg" role="group" aria-label="Show">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
 const chips=(attr,list,cur,name)=>`<div class="tabs${name?' quiet':''}" role="group" aria-label="${esc(name||'Filter')}">${list.map(([k,l])=>`<button type="button" data-${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(l)}</button>`).join('')}</div>`;
@@ -130,10 +134,10 @@ let TT=null;function toast(msg,undo){let t=$('#toast');if(!t){t=document.createE
 let SERIES=[],BEST=[];
 const fmtBest=p=>`<b>${money(p.v)}</b><span>${esc(p.n)}, ${esc(fmtD(p.t))}</span>`;
 /* Each day's lowest price, with every store holding its last known price until it changes. */
-function bestOf(ser){const ts=[...new Set(ser.flatMap(x=>x.pts.map(p=>p.t)))].sort((a,b)=>a-b);return ts.map(t=>{let m=null;for(const x of ser){let q=null;for(const p of x.pts){if(p.t<=t)q=p;else break}if(q&&(!m||q.v<m.v))m={t,v:q.v,n:x.name}}return m}).filter(Boolean)}
+function bestOf(ser){const ts=[...new Set(ser.flatMap(x=>x.pts.map(p=>p.t)))].sort((a,b)=>a-b);return ts.map(t=>{let m=null;for(const x of ser){let q=null;for(const p of x.pts){if(p.t<=t)q=p;else break}if(q&&(!m||q.v<m.v))m={t,v:q.v,n:q.n||x.name}}return m}).filter(Boolean)}
 let GEO=null;
 function drawChart(){const s=$('#chart');if(!s)return;const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const pts=SERIES.flatMap(x=>x.pts);GEO=null;
-  if(!pts.length){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--muted)" font-size="15">No prices for this size yet</text>`;return}
+  if(!pts.length){s.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--muted)" font-size="15">No prices yet</text>`;return}
   const L=6,R=8,T=22,B=26,ts=pts.map(p=>p.t),t0=Math.min(...ts),t1=Math.max(...ts),bv=BEST.map(p=>p.v),cap=Math.max(...bv)*1.6;let v0=Math.min(...bv),v1=Math.min(cap,Math.max(...pts.map(p=>p.v)));const sp=Math.max(v1-v0,v1*.12,4);v0=Math.max(0,v0-sp*.12);v1=Math.max(v1,v0+sp);
   const X=t=>t1===t0?W-R:L+(t-t0)/(t1-t0)*(W-L-R),Y=v=>T+(1-(v-v0)/(v1-v0))*(H-T-B),n=v=>v.toFixed(1),path=ps=>ps.map((p,i)=>i?`H${n(X(p.t))}V${n(Y(p.v))}`:`M${n(X(p.t))} ${n(Y(p.v))}`).join('');
   let g=`<clipPath id="cc"><rect x="0" y="${T-8}" width="${W}" height="${H-B-T+14}"/></clipPath><g clip-path="url(#cc)">`;
