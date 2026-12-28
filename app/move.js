@@ -3,7 +3,7 @@
 const {$,esc,ls,jget,okId}=App;
 const TAG='DIP1:';
 /* What is copied. Prices, exchange rates and which tab was open are left out. */
-const MAPS=['fpt-local','lpt-local','fpt-notes','fpt-custom','fpt-seen'],LISTS=['fpt-manual','lpt-manual'],BOUGHT='fpt-bought',
+const MAPS=['fpt-local','lpt-local','fpt-notes','fpt-custom','fpt-seen','wt-local'],LISTS=['fpt-manual','lpt-manual','wt-manual'],BOUGHT='fpt-bought',
   WHOLE={'fpt-order':[],'sr-fav':[],'sr-sim':[],'rpc-state':{},'tvl-nights':{}},PLAIN=['fpt-cur','fpt-reg','fpt-mode','rpc-view','sr-only','sr-gym','sr-place'];
 const isObj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
 const full=v=>Array.isArray(v)?v.length>0:isObj(v)&&Object.keys(v).length>0;
@@ -22,7 +22,7 @@ function unpack(t){try{const s=String(t||'').replace(/\s+/g,'');if(!s.startsWith
 /* Adding in never removes anything: bookmarks from both are kept, the newer note wins, and prices already here are not repeated. */
 const JOIN={'fpt-notes':(a,b)=>(b.upd||0)>=(a.upd||0)?b:a,'fpt-seen':(a,b)=>Math.max(a,b),'fpt-custom':(a,b)=>b};
 const joinLocal=(a,b)=>Object.assign({},a,b,a.fav||b.fav?{fav:true}:{});
-const priceKey=m=>[m.pid,m.ml||m.size,String(m.store||'').trim().toLowerCase(),m.date].join('|');
+const priceKey=m=>[m.pid,m.ml||m.size||m.kind,String(m.store||'').trim().toLowerCase(),m.date].join('|');
 function merged(inc){const out={};
   for(const k of MAPS){if(!isObj(inc[k]))continue;const cur=jget(k,{}),join=JOIN[k]||joinLocal;
     for(const[id,v]of Object.entries(inc[k])){if(!okId(id)||!(k==='fpt-seen'?typeof v==='number':isObj(v)))continue;cur[id]=Object.hasOwn(cur,id)?join(cur[id],v):v}
@@ -47,8 +47,8 @@ function store(out){const old={};try{for(const k in out){old[k]=localStorage.get
 
 const size=v=>Array.isArray(v)?v.length:isObj(v)?Object.keys(v).length:0;
 const n=(c,one,many)=>c?[c+' '+(c===1?one:many)]:[];
-function counts(o){return[...n(size(o['fpt-local'])+size(o['lpt-local']),'bookmark or alert','bookmarks and alerts'),...n(size(o['fpt-notes']),'rating or note','ratings and notes'),
-  ...n(size(o[BOUGHT]),'fragrance bought','fragrances bought'),...n(size(o['fpt-manual'])+size(o['lpt-manual']),'price you added','prices you added'),...n(size(o['fpt-custom']),'fragrance you added','fragrances you added')].join(', ')}
+function counts(o){return[...n(size(o['fpt-local'])+size(o['lpt-local'])+size(o['wt-local']),'bookmark or alert','bookmarks and alerts'),...n(size(o['fpt-notes']),'rating or note','ratings and notes'),
+  ...n(size(o[BOUGHT]),'fragrance bought','fragrances bought'),...n(size(o['fpt-manual'])+size(o['lpt-manual'])+size(o['wt-manual']),'price you added','prices you added'),...n(size(o['fpt-custom']),'fragrance you added','fragrances you added')].join(', ')}
 
 App.SHEETS.move=()=>{const c=counts(collect());return`<h2>Move saved things</h2><p class="note" style="margin:0 0 18px">Each icon on your Home Screen keeps its own saved things. Copy them in the old icon, then open the new icon, come back to this page and paste.</p>
   <button type="button" class="btn" id="mv-copy">Copy my saved things</button><p class="note" style="margin:10px 0 24px;text-align:center">${c?'In this icon: '+esc(c):'Nothing saved in this icon yet'}</p>

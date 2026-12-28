@@ -1,0 +1,127 @@
+/* Watches Ken wants to buy: the best price new and the best price second-hand, each followed over time. */
+(()=>{
+const {$,esc,num,okId,okUrl,tOf,fmtD,today,slug,fold,toAud,fromAud,CHEV,photo,acc,toast,render,jget}=App;
+const ls$=App.ls,money=v=>v==null||!isFinite(v)?'—':App.money0(v);/* watches cost enough that cents only get in the way */
+const S={products:{},retailers:{},listings:{},meta:{},loaded:false,kind:null,kindFor:null,sort:'order',list:'mine',sale:false,tmsg:'',mmsg:''};
+const KINDS=[['new','New'],['used','Second-hand']],KN={new:'New',used:'Second-hand'};
+const SORTS=[['order','Your order'],['gap','Biggest gap'],['price','Price: low to high'],['name','Name A to Z']];S.sort=SORTS.some(s=>s[0]===ls$('wt-sort'))?ls$('wt-sort'):'order';
+/* Targets and prices typed in are kept on this phone only. */
+let LOCAL=jget('wt-local',{}),MAN=jget('wt-manual',[]);
+/* Ideas are suggestions kept apart from the list. Adding one, or taking it off again, is remembered on this phone. */
+const isIdea=pid=>!!S.products[pid].idea&&!(LOCAL[pid]||{}).add;
+const LAND={JP:'Japan',SG:'Singapore',AE:'UAE',NL:'Netherlands',FR:'France',US:'USA',DK:'Denmark'},SIGN={JPY:'¥',USD:'US$',EUR:'€',SGD:'S$',AED:'AED '};
+const label=p=>[p.brand,p.ref].filter(Boolean).join(' ');
+const okKind=k=>k==='new'||k==='used';
+const DAY=864e5,OLD=10,MINE=30;/* days before a store's price, or one typed in, is too old to call today's */
+
+/* ---------- prices ---------- */
+const rname=id=>(S.retailers[id]&&S.retailers[id].name)||id;
+const mine=pid=>MAN.filter(m=>m&&m.pid===pid&&okKind(m.kind)&&m.price>0&&/^\d{4}-\d\d-\d\d$/.test(m.date||'')&&m.store);
+const latest=()=>Object.values(S.listings).reduce((m,l)=>l&&l.checked>m&&l.checked<=today()?l.checked:m,'')||today();
+const isOld=l=>l.mine?Date.now()-tOf(l.checked)>MINE*DAY:tOf(latest())-tOf(l.checked)>OLD*DAY;
+function listingsOf(pid,kind){return[...Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&l.kind===kind&&num(l.aud)!=null).map(([id,l])=>Object.assign({id,at:rname(l.rid)},l)),
+  ...mine(pid).filter(m=>m.kind===kind).map(m=>({id:'my-'+m.id,pid,kind,at:m.store,aud:m.price,url:m.url,checked:m.date,stock:'in',mine:true}))]}
+const live=ls=>ls.filter(l=>l.stock!=='out'&&!isOld(l)).sort((a,b)=>a.aud-b.aud);
+const best=(pid,kind)=>live(listingsOf(pid,kind))[0]||null;
+/* The best price on each day it was checked, with prices typed in counted on their own day. */
+function points(pid,kind){const by={},m=((S.products[pid].market||{})[kind]||[]).filter(x=>x&&typeof x.d==='string'&&num(x.a)!=null);
+  for(const x of m)by[x.d]={v:x.a,n:rname(x.at)};for(const x of mine(pid))if(x.kind===kind&&(!by[x.date]||x.price<by[x.date].v))by[x.date]={v:x.price,n:x.store};
+  return Object.keys(by).sort().map(d=>({t:tOf(d),v:by[d].v,n:by[d].n})).filter(p=>!isNaN(p.t))}
+const median=a=>{const s=a.slice().sort((x,y)=>x-y),n=s.length;return n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2};
+function rangeOf(pid,kind){const b=best(pid,kind);if(!b)return null;const p=points(pid,kind),v=p.map(x=>x.v).concat(b.aud),near=p.filter(x=>Date.now()-x.t<=90*DAY).map(x=>x.v);
+  return{now:b.aud,lo:Math.min(...v),hi:Math.max(...v),usual:near.length>6?median(near):null,since:p.length?p[0].t:null}}
+/* What it has gone for: dealers' last asking price before a watch sold, and auction results. When Ken wants one dial colour, the same colour counts first. */
+const past=pid=>(S.products[pid].past||[]).filter(x=>x&&num(x.aud)!=null&&typeof x.d==='string');
+function usualOf(pid){const all=past(pid),c=S.products[pid].dial||[],same=all.filter(x=>x.dial&&c.some(k=>x.dial.toLowerCase().includes(k))),use=same.length>1||same.length&&all.length<3?same:all;
+  return use.length>1?{v:median(use.map(x=>x.aud)),n:use.length}:null}
+const about$=v=>{const s=v>=1e4?500:v>=2000?100:v>=500?50:10;return money(Math.round(v/s)*s)};
+/* Both markets side by side. gap = how much less second-hand costs than new. */
+function pair(pid){const n=best(pid,'new'),u=best(pid,'used');return{n,u,low:n&&u?Math.min(n.aud,u.aud):(n||u||{}).aud??null,gap:n&&u?n.aud-u.aud:null,pct:n&&u?(n.aud-u.aud)/n.aud:null}}
+function hitOf(pid){const t=(LOCAL[pid]||{}).target;if(!t||!okKind(t.kind)||!(t.price>0))return null;const b=best(pid,t.kind);return{t,hit:!!b&&b.aud<=t.price}}
+
+/* ---------- list ---------- */
+const bar=(b,l,top,on)=>`<span class="vs${on?' on':''}">${b?`<i style="width:${Math.round(b.aud/top*100)}%"></i>`:''}<span>${l}</span><b>${b?money(b.aud):'None'}</b></span>`;
+const one=b=>`<div class="end"><div class="p">${money(b.aud)}</div><div class="s">${b.kind==='used'?'Second-hand':'New'}</div></div>`;
+const bars=({n,u})=>{const top=Math.max(n?n.aud:0,u?u.aud:0);return bar(n,'New',top,!!(n&&u&&n.aud<u.aud))+bar(u,'Second-hand',top,!!(n&&u&&u.aud<n.aud))};
+function row(pid){const p=S.products[pid],x=pair(pid),h=hitOf(pid),pc=x.pct==null?0:Math.round(Math.abs(x.pct)*100);
+  const both=x.n&&x.u,us=both||x.n||x.u?null:usualOf(pid),idea=isIdea(pid),hit=h&&h.hit?'<span class="tag hit">Target hit</span>':'',sub=`<div class="s">${esc(label(p))}</div>${!idea&&p.look?`<div class="s">${esc(p.look)}</div>`:''}`,why=idea&&p.why?`<div class="why">${esc(p.why)}</div>`:'';
+  if(both)return`<a class="row li duty" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="top"><div class="t">${esc(p.name)}</div>${hit||(pc&&x.gap>0?`<div class="best">${pc}% less</div>`:'')}</div>${sub}${bars(x)}</div>${why}</a>`;
+  return`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div>${sub}${hit}</div>${x.n||x.u?one(x.n||x.u):`<div class="end"><div class="p none">${us?'About '+about$(us.v):'None for sale'}</div>${us?'<div class="s">None for sale</div>':''}</div>`}${why}</a>`}
+const rows=ids=>`<div class="group">${ids.map(row).join('')}</div>`;
+/* In Ken's own order the list keeps its headings. Any other order is one run, so it can be compared. */
+function grouped(a){const by=new Map();for(const id of a){const g=S.products[id].group||'';if(!by.has(g))by.set(g,[]);by.get(g).push(id)}
+  return by.size<2?rows(a):[...by].map(([g,l],i)=>`<div class="sech"${i?'':' style="margin-top:6px"'}><h2>${esc(g||'More')}</h2></div>${rows(l)}`).join('')}
+function ids(want='mine'){const a=Object.keys(S.products).filter(okId).filter(id=>want==='all'||isIdea(id)===(want==='ideas')).sort((x,y)=>(S.products[x].order??99)-(S.products[y].order??99)),k=S.sort;if(k==='order')return a;
+  const v=new Map(a.map(id=>[id,k==='name'?S.products[id].brand+' '+S.products[id].name:k==='gap'?pair(id).gap:pair(id).low]));
+  return a.sort((x,y)=>{const p=v.get(x),q=v.get(y);if(p==null||q==null)return(p==null)-(q==null);return k==='name'?p.localeCompare(q):k==='gap'?q-p:p-q})}
+function home(){const mineN=ids().length,ideas=ids('ideas').length,L=S.list==='ideas'&&ideas?'ideas':'mine',full=ids(L),onSale=full.filter(id=>pair(id).low!=null),a=S.sale?onSale:full,d=S.meta.lastRun?new Date(S.meta.lastRun):null,un=Array.isArray(S.meta.unread)?S.meta.unread:[];
+  const body=!S.loaded?App.waiting('watches/data.json'):!mineN&&!ideas?App.empty('No watches yet','Tell Claude which watches you want, by model name or reference number, and their new and second-hand prices show here.')
+    :(ideas?App.seg('wlist',[['mine',`My list (${mineN})`],['ideas',`Ideas (${ideas})`]],L):'')+(full.length>3?App.sorter('wsort',SORTS,S.sort,`<button type="button" class="wsale" id="wsale" aria-pressed="${S.sale}">For sale now (${onSale.length})</button>`):'')+(a.length?S.sort==='order'?grouped(a):rows(a):App.empty('None for sale right now','Every store is checked again each day.'))+`<p class="fine">Grey prices are what it usually goes for second-hand, when none is for sale. Overseas prices are in Australian dollars with 10% GST added, before shipping.${un.length?` Couldn't read ${esc(un.join(', '))} last time.`:''}</p>`;
+  return App.wrap(App.head('Watches',App.off()||(d&&!isNaN(d)?'Prices checked '+esc(fmtD(d.getTime())):''))+body)}
+
+/* ---------- one watch ---------- */
+function answer(pid,x){const us=usualOf(pid);
+  if(x.u&&!x.n){const o=us?us.v-x.u.aud:0,far=us&&Math.abs(o)>us.v*.05;return`<section class="card"><h2>${!us?`Second-hand from ${money(x.u.aud)}`:!far?'About the usual price':o>0?`<span class="good">${about$(o)}</span> under the usual price`:`${about$(-o)} over the usual price`}</h2><p class="fine">${us?`It usually goes for about ${about$(us.v)} second-hand. `:''}None new at the stores checked.</p></section>`}
+  if(!x.n&&!x.u)return`<section class="card"><h2>None for sale right now</h2>${us?`<p class="fine">It usually goes for about ${about$(us.v)} second-hand.</p>`:''}</section>`;
+  if(x.gap==null)return`<section class="card"><h2>New from ${money(x.n.aud)}</h2><p class="fine">None second-hand at the stores checked.${us?` It usually goes for about ${about$(us.v)} used.`:''}</p></section>`;
+  const g=Math.abs(x.gap);return`<section class="card"><h2>${g<1?'The same price new or second-hand':x.gap>0?`Second-hand saves <span class="good">${money(g)}</span>`:`New is <span class="good">${money(g)}</span> cheaper`}</h2><div class="bars">${bars(x)}</div></section>`}
+function offer(l,first,day){const u=okUrl(l.url),out=l.stock==='out',old=isOld(l);
+  const c=(S.retailers[l.rid]||{}).country,far=!l.mine&&LAND[c],bits=[l.mine?'Added by you':out?'Out of stock':old?'Old price':'',far?`${far}, ${SIGN[l.cur]||l.cur+' '}${Math.round(l.price).toLocaleString('en-AU')} plus GST`:'',l.year,l.dial&&l.dial+' dial',l.cond,l.set,num(l.was)&&l.was>l.aud?'Was '+money(l.was):'',l.checked&&l.checked!==day?'Checked '+fmtD(l.checked):''].filter(Boolean);
+  const inner=`<div class="main"><div class="t">${esc(l.at)}</div>${bits.length?`<div class="s">${bits.map(esc).join('. ')}</div>`:''}</div><div class="end"><div class="p">${money(l.aud)}</div>${first?'<div class="best">Best price</div>':''}</div>${u?CHEV:''}`;
+  return u?`<a class="row" href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="row">${inner}</div>`}
+const out=(t,s,url)=>`<a class="row" href="${esc(url)}" target="_blank" rel="noopener"><div class="main"><div class="t">${t}</div><div class="s">${s}</div></div>${CHEV}</a>`;
+function elsewhere(p){const q=encodeURIComponent(p.ref?label(p):p.brand+' '+p.name);return`<div class="sech"><h2>Look further</h2></div><div class="group">${out('Chrono24','Dealers around the world','https://www.chrono24.com.au/search/index.htm?dosearch=true&query='+q)}${out('Sold on eBay','What this watch went for lately','https://www.ebay.com.au/sch/i.html?LH_Sold=1&LH_Complete=1&_nkw='+q)}</div><p class="fine">These two don't allow automatic price checks. Add a price you find there below.</p>`}
+function detail(pid){const p=Object.hasOwn(S.products,pid)?S.products[pid]:null;if(!p)return`<div class="wrap">${App.navBar()}${S.loaded?App.empty('Not found',"This watch isn't on your list."):App.waiting('watches/data.json')}</div>`;
+  const x=pair(pid),old=past(pid);if(S.kindFor!==pid){S.kindFor=pid;S.kind=x.u&&(!x.n||x.u.aud<x.n.aud)||!x.n&&!x.u?'used':'new'}
+  const k=S.kind,idea=isIdea(pid),all=listingsOf(pid,k),on=live(all),b=on[0],gone=k==='used'?all.filter(l=>l.stock==='out').sort((a,c)=>String(c.gone).localeCompare(String(a.gone))):[],rest=all.filter(l=>!on.includes(l)&&!gone.includes(l)).sort((a,c)=>a.aud-c.aud),shown=[...on,...rest],day=App.usualDay(shown);
+  const t=(LOCAL[pid]||{}).target||{},pts=points(pid,k),opts=c=>KINDS.map(([v,n])=>`<option value="${v}"${v===c?' selected':''}>${n}</option>`).join('');
+  const ALERT=`<form class="f group" id="wtform"><div class="row"><div class="main"><div class="t">Market</div></div><select name="kind" aria-label="Market">${opts(t.kind||k)}</select></div><div class="row"><div class="main"><div class="t">At or under</div></div><input name="price" type="number" inputmode="decimal" min="1" step="0.01" placeholder="0.00" aria-label="Target price" value="${num(t.price)!=null?fromAud(t.price):''}"></div><div class="row"><button class="btn" type="submit">Save target</button>${num(t.price)!=null?'<button class="btn link" type="button" id="wtclear">Clear</button>':''}</div></form><p class="tmsg" id="wtmsg">${esc(S.tmsg)}</p>`;
+  const added=mine(pid).sort((a,c)=>a.date<c.date?1:-1);
+  const ADD=`<form class="f group" id="wmform"><div class="row"><div class="main"><div class="t">Market</div></div><select name="kind" aria-label="Market">${opts(k)}</select></div>
+  <div class="row"><div class="main"><div class="t">Store or seller</div></div><input name="store" placeholder="e.g. Chrono24" autocomplete="off" maxlength="60" style="width:58%;text-align:left" aria-label="Store or seller"></div>
+  <div class="row"><div class="main"><div class="t">Price</div></div><input name="price" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="0.00" aria-label="Price"></div>
+  <div class="row"><div class="main"><div class="t">Date</div></div><input name="date" type="date" max="${today()}" value="${today()}" aria-label="Date" style="width:150px"></div>
+  <div class="row"><div class="main"><div class="t">Link</div><div class="s">Optional</div></div><input name="url" type="url" inputmode="url" placeholder="https://" autocomplete="off" style="width:58%;text-align:left" aria-label="Link to the watch"></div>
+  <div class="row"><button class="btn" type="submit">Save price</button></div></form><p class="tmsg" id="wmmsg">${esc(S.mmsg)}</p>
+  ${added.length?`<div class="label">Prices you added</div><div class="group">${added.map(m=>`<div class="row"><div class="main"><div class="t">${esc(m.store)}</div><div class="s">${KN[m.kind]}, ${esc(fmtD(m.date))}</div></div><div class="end"><div class="p">${money(m.price)}</div></div><button class="btn link" type="button" data-wdel="${esc(m.id)}" aria-label="Delete this price">Delete</button></div>`).join('')}</div>`:''}`;
+  return`<div class="wrap item">${App.navBar()}
+  <button type="button" class="ph pic" style="--c:${App.okHex(p.color)}" data-zoom aria-label="View photo">${photo(p,'watches','',900,false).replace(/^<span[^>]*>|<\/span>$/g,'')}</button>
+  <div class="dh"><div class="brand">${esc([p.brand,p.ref].filter(Boolean).join(', '))}</div><h1>${esc(p.name)}</h1>${p.look?`<div class="look">${esc(p.look)}</div>`:''}</div>
+  ${idea?`<section class="card"><p class="whyt">${esc(p.why||'')}</p><button type="button" class="btn" id="wtadd">Add to my list</button></section>`:''}
+  ${answer(pid,x)}
+  <div style="margin-top:28px">${App.seg('wkind',KINDS,k)}</div>
+  ${App.gaugeBig(rangeOf(pid,k))}
+  ${pts.length?App.chart([{name:KN[k],pts}],KN[k]+' price history'):''}
+  <div class="sech"><h2>${k==='used'?'For sale now':'Stores'}</h2>${on.length>1?`<span class="s">${on.length} for sale</span>`:''}</div>${shown.length?`<div class="group">${shown.map(l=>offer(l,l===b,day)).join('')}</div><p class="fine">Checked ${esc(fmtD(day||latest()))} unless it says otherwise.</p>`:`<div class="group"><div class="empty">${k==='used'?'None for sale second-hand at the stores checked.':'None for sale new at the stores checked.'}</div></div>`}
+  ${k==='used'&&old.length?`<div class="sech"><h2>What it has gone for</h2></div><div class="group">${old.map(l=>{const u=okUrl(l.url),s=[l.auction?'Sold at auction':'Sold by dealer',fmtD(l.d),l.year&&'Made '+l.year,l.dial&&l.dial+' dial'].filter(Boolean).map(esc).join('. ');return`<a class="row" href="${esc(u||'#w/'+pid)}" target="_blank" rel="noopener"><div class="main"><div class="t">${esc(rname(l.rid))}</div><div class="s">${s}</div></div><div class="end"><div class="p">${money(l.aud)}</div></div>${CHEV}</a>`}).join('')}</div><p class="fine">Dealer prices are the last price asked, with the date it was listed. Auction prices leave out the buyer's fee. All include 10% GST if from overseas, at today's exchange rate.</p>`:''}
+  ${elsewhere(p)}
+  <div class="accs">${gone.length?acc('wgone',`No longer for sale (${gone.length})`,`<div class="group">${gone.map(l=>`<div class="row"><div class="main"><div class="t">${esc(l.at)}</div><div class="s">${[l.year,l.cond,l.set,'gone by '+fmtD(l.gone)].filter(Boolean).map(esc).join('. ')}</div></div><div class="end"><div class="p">${money(l.aud)}</div></div></div>`).join('')}</div><p class="fine">The last price asked before the listing went.</p>`):''}${acc('walert','Price alert',ALERT)}${acc('wadd','Add a price yourself',ADD)}</div>${p.idea&&!idea?'<button type="button" class="btn line" id="wtdrop" style="margin-top:20px">Take off my list</button>':''}
+  ${b?App.buyBar(money(b.aud),`${esc(b.at)}<br>${esc([KN[k],b.year].filter(Boolean).join(', '))}`,okUrl(b.url),k==='used'?'View':'Shop',b.at):''}</div>`}
+
+/* ---------- events ---------- */
+const on=(t,f)=>App.on('watches',t,f);
+const saveMan=()=>ls$('wt-manual',JSON.stringify(MAN));
+const setTarget=(id,t)=>{LOCAL[id]=Object.assign({},LOCAL[id],{target:t});if(!t)delete LOCAL[id].target;ls$('wt-local',JSON.stringify(LOCAL))};
+on('click',e=>{const k=e.target.closest('[data-wkind]');if(k){S.kind=k.dataset.wkind==='used'?'used':'new';const y=scrollY;render();scrollTo(0,y);return}
+  const del=e.target.closest('[data-wdel]');if(del){const was=MAN;MAN=MAN.filter(m=>String(m.id)!==del.dataset.wdel);saveMan();S.mmsg='';render();toast('Price deleted',()=>{MAN=was;saveMan()});return}
+  const wl=e.target.closest('[data-wlist]');if(wl){S.list=wl.dataset.wlist==='ideas'?'ideas':'mine';S.sale=false;render();return}
+  if(e.target.id==='wsale'){S.sale=!S.sale;render();return}
+  if(e.target.id==='wtadd'||e.target.id==='wtdrop'){const id=App.id(),add=e.target.id==='wtadd',y=scrollY,put=v=>{LOCAL[id]=Object.assign({},LOCAL[id],{add:v});if(!v)delete LOCAL[id].add;ls$('wt-local',JSON.stringify(LOCAL))};put(add);render();scrollTo(0,y);toast(add?'Added to your list':'Back in Ideas',()=>put(!add));return}
+  if(e.target.id==='wtclear'){setTarget(App.id(),null);S.tmsg='Target cleared.';render()}});
+on('change',e=>{if(e.target.id==='wsort'){S.sort=e.target.value;ls$('wt-sort',S.sort);render()}});
+on('submit',e=>{const f=e.target,id=App.id();if(!Object.hasOwn(S.products,id))return;
+  if(f.id==='wtform'){e.preventDefault();const v=Number(f.price.value);if(!(v>0)){$('#wtmsg').textContent='Enter a price above $0.';return}document.activeElement?.blur();const kind=f.kind.value;setTarget(id,{kind,price:toAud(v)});S.tmsg=`Saved. You'll see "Target hit" when it's ${money(toAud(v))} or less ${kind==='used'?'second-hand':'new'}.`;render()}
+  if(f.id==='wmform'){e.preventDefault();const msg=s=>{$('#wmmsg').textContent=s},store=f.store.value.trim(),price=toAud(f.price.value),date=f.date.value,url=f.url.value.trim(),kind=f.kind.value;
+    if(!store)return msg('Enter the store or seller.');if(!(price>0))return msg('Enter a price above $0.');if(!/^\d{4}-\d\d-\d\d$/.test(date)||date>today())return msg("Pick a date that isn't in the future.");if(url&&!okUrl(url))return msg('Links need to start with https://');
+    MAN=MAN.concat({id:String(Date.now()),pid:id,kind,store,price,date,url:url||null});saveMan();document.activeElement?.blur();S.kind=kind;S.mmsg=`Saved ${money(price)} at ${store}.`;render()}});
+
+/* ---------- data ---------- */
+function take(d){if(!d||typeof d!=='object')return;S.products=d.products||{};S.retailers=d.retailers||{};S.listings=d.listings||{};S.meta=d.meta||{};S.loaded=true}
+App.source('watches/data.json',null,take);
+function search(q){const ws=fold(q).trim().split(/\s+/).filter(Boolean);return ws.length?ids('all').filter(id=>{const p=S.products[id];return ws.every(w=>fold([p.brand,p.name,p.ref,p.look,...(p.refs||[]),'watch'].join(' ')).includes(w))}):[]}
+function about(){const l=k=>Object.values(S.retailers).filter(r=>r.kind===k).map(r=>r.name).sort().map(esc).join(', ');
+  return`<p class="note"><b>Watches.</b> Matched by reference number, so only the exact watch counts. Prices from overseas stores have 10% GST added and leave out shipping. Second-hand prices are what sellers are asking, which can be more than a watch sells for.</p>${Object.keys(S.retailers).length?`<p class="note">New: ${l('new')}. Second-hand: ${l('used')}.</p>`:''}`}
+App.MODS.watches={home,item:detail,about,rows,search,leave(){S.tmsg='';S.mmsg='';S.kindFor=null},ready:()=>S.loaded,
+  priced:()=>ids().filter(id=>pair(id).low!=null).sort((a,b)=>!!(hitOf(b)||{}).hit-!!(hitOf(a)||{}).hit),
+  zoom(id){const p=S.products[id];return p&&{p,name:p.name,sub:label(p)+(p.imgFrom?'. Photo from '+rname(p.imgFrom):'')}}};
+})();
