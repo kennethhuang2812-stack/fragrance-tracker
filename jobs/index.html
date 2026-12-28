@@ -1100,7 +1100,7 @@ function renderPicks() {
     $('#pickInfo').innerHTML = `${up ? 'Found ' + (now() - up < DAY ? 'overnight' : ago(up)) + ' · ' : ''}<b style="color:#fff">${all.length}</b> open${nNew && latest ? ` · <b style="color:#fff">${nNew}</b> new` : ''}${picks.note ? '<br>' + esc(picks.note) : ''}`;
   }
   $('#pickCount').textContent = list.length ? list.length + (list.length === 1 ? ' opening' : ' openings') : '';
-  $('#picks').innerHTML = list.length ? list.map(p => pickCard(p, isFresh(p))).join('') : `<div class="empty">${picks ? 'Nothing here right now. New picks arrive every morning.' : ''}</div>`;
+  $('#picks').innerHTML = list.length ? list.map(p => pickCard(p, isFresh(p))).join('') : `<div class="empty">${picks ? 'Nothing here right now. New picks arrive on Monday and Thursday mornings.' : ''}</div>`;
   const nb = $('#pickBadge'), nNewSeen = all.filter(p => isFresh(p) && !tracker['pick|' + p.id]).length;
   nb.textContent = nNewSeen; nb.classList.toggle('on', nNewSeen > 0 && ui.tab !== 'picks');
   LS.set('pickSeen', pickSeen);
