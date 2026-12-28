@@ -74,6 +74,13 @@ class Marketplaces(unittest.TestCase):
         for t in ("SEIKO LM SPECIAL 5216-6020 自動巻き", "セイコー アドバン 6106-7660 カットガラス 自動巻き"):
             self.assertTrue(W.a_watch(t), t)
 
+    def test_a_brand_written_only_in_japanese_counts(self):
+        it = lambda t: {"title": t, "brand": W.kana_brand(t), "extra": ""}
+        p = {"brand": "Seiko", "ref": "6117-6400"}
+        self.assertTrue(W.matches(p, it("セイコー ワールドタイム 6117-6400 自動巻き")))
+        self.assertFalse(W.matches(p, it("グランドセイコー 6117-6400")))
+        self.assertFalse(W.matches(p, it("オリエント 6117-6400 自動巻き")))
+
     def test_mercari_page(self):
         cell = lambda i, n, p, sold="": f'<li data-testid="item-cell"><a href="/item/{i}">{sold}<span>¥</span><span class="a">{p}</span><p data-testid="thumbnail-item-name" class="b">{n}</p></a></li>'
         got = W.mercari_items(cell("m1", "SEIKO 5216-6020", "25,000") + cell("m2", "SEIKO 5216-6020 自動巻き", "20,000", "売り切れ"))

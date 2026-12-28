@@ -38,9 +38,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 25176,
-      "at": "mercari",
-      "n": 4
+      "a": 22631,
+      "at": "yahoojp",
+      "n": 8
      }
     ]
    },
@@ -62,7 +62,7 @@
       "d": "2026-12-28",
       "a": 17025,
       "at": "ookura",
-      "n": 5
+      "n": 9
      }
     ]
    },
@@ -95,7 +95,7 @@
       "d": "2026-12-28",
       "a": 17771,
       "at": "ookura",
-      "n": 4
+      "n": 6
      }
     ]
    },
@@ -1087,9 +1087,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 1042,
-      "at": "yahoojp",
-      "n": 3
+      "a": 521,
+      "at": "mercari",
+      "n": 6
      }
     ]
    },
@@ -1244,9 +1244,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 417,
-      "at": "mercari",
-      "n": 13
+      "a": 375,
+      "at": "yahoojp",
+      "n": 16
      }
     ]
    },
@@ -1421,6 +1421,24 @@
      "seen": true
     },
     {
+     "d": "2026-12-28",
+     "aud": 158,
+     "price": 15200.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m70446366310",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 158,
+     "price": 15200.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m27842340486",
+     "seen": true
+    },
+    {
      "d": "2026-07-19",
      "price": 456,
      "cur": "EUR",
@@ -1558,7 +1576,7 @@
       "d": "2026-12-28",
       "a": 387,
       "at": "mercari",
-      "n": 1
+      "n": 3
      }
     ]
    },
@@ -1790,7 +1808,7 @@
       "d": "2026-12-28",
       "a": 175,
       "at": "yahooflea",
-      "n": 6
+      "n": 12
      }
     ]
    },
@@ -2086,9 +2104,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 1876,
-      "at": "yahoojp",
-      "n": 1
+      "a": 1821,
+      "at": "mercari",
+      "n": 2
      }
     ]
    },
@@ -2169,7 +2187,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 5785,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
    },
    "imgBg": "#acacb0"
   },
@@ -2253,7 +2278,14 @@
    "order": 5,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1251,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
    },
    "imgBg": "#b2b2b3"
   },
@@ -2524,9 +2556,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 529,
-      "at": "yahooflea",
-      "n": 6
+      "a": 521,
+      "at": "mercari",
+      "n": 8
      }
     ]
    },
@@ -2650,6 +2682,15 @@
      "seen": true
     },
     {
+     "d": "2026-12-28",
+     "aud": 281,
+     "price": 27000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m54807921225",
+     "seen": true
+    },
+    {
      "d": "2026-08-29",
      "aud": 803,
      "price": 77000.0,
@@ -2677,7 +2718,7 @@
       "d": "2026-12-28",
       "a": 727,
       "at": "yahoojp",
-      "n": 3
+      "n": 4
      }
     ]
    },
@@ -2731,7 +2772,14 @@
    "order": 12,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 605,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
    },
    "imgBg": "#989797"
   },
@@ -2778,6 +2826,16 @@
    "id": "seiko-lord-matic-5606-7340",
    "order": 26,
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 677,
+     "price": 65000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m92915829520",
+     "seen": true,
+     "dial": "Green"
+    },
     {
      "d": "2026-03-14",
      "aud": 1459,
@@ -2839,6 +2897,15 @@
    "order": 42,
    "past": [
     {
+     "d": "2026-12-28",
+     "aud": 470,
+     "price": 45100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m59357839777",
+     "seen": true
+    },
+    {
      "d": "2025-12-01",
      "aud": 625,
      "price": 60000.0,
@@ -2894,9 +2961,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 255,
-      "at": "mercari",
-      "n": 3
+      "a": 250,
+      "at": "yahoojp",
+      "n": 7
      }
     ]
    },
@@ -3421,7 +3488,7 @@
       "d": "2026-12-28",
       "a": 135,
       "at": "mercari",
-      "n": 9
+      "n": 11
      }
     ]
    },
@@ -3474,7 +3541,7 @@
       "d": "2026-12-28",
       "a": 258,
       "at": "yahooflea",
-      "n": 3
+      "n": 4
      }
     ]
    },
@@ -3567,7 +3634,7 @@
       "d": "2026-12-28",
       "a": 764,
       "at": "yahoojp",
-      "n": 2
+      "n": 3
      }
     ]
    },
@@ -3631,7 +3698,7 @@
       "d": "2026-12-28",
       "a": 417,
       "at": "yahoojp",
-      "n": 7
+      "n": 8
      }
     ]
    },
@@ -3802,9 +3869,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 834,
-      "at": "yahoojp",
-      "n": 2
+      "a": 812,
+      "at": "mercari",
+      "n": 3
      }
     ]
    },
@@ -3886,7 +3953,14 @@
    "imgFrom": "tokeimedic",
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1021,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
    },
    "past": [
     {
@@ -3937,9 +4011,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 1563,
-      "at": "yahoojp",
-      "n": 1
+      "a": 1536,
+      "at": "mercari",
+      "n": 2
      }
     ]
    },
@@ -3990,9 +4064,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 1459,
-      "at": "yahooflea",
-      "n": 1
+      "a": 803,
+      "at": "yahoojp",
+      "n": 5
      }
     ]
    },
@@ -4027,7 +4101,7 @@
       "d": "2026-12-28",
       "a": 740,
       "at": "mercari",
-      "n": 1
+      "n": 3
      }
     ]
    },
@@ -4072,7 +4146,7 @@
       "d": "2026-12-28",
       "a": 188,
       "at": "mercari",
-      "n": 5
+      "n": 9
      }
     ]
    },
@@ -4084,6 +4158,34 @@
      "cur": "JPY",
      "rid": "mercari",
      "url": "https://jp.mercari.com/item/m38951736472",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 220,
+     "price": 21100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m27894829079",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 128,
+     "price": 12300.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m16798330232",
+     "seen": true,
+     "year": 1971
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 124,
+     "price": 11900.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m30063615075",
      "seen": true
     }
    ],
@@ -4105,9 +4207,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 1136,
+      "a": 917,
       "at": "yahoojp",
-      "n": 8
+      "n": 11
      }
     ]
    },
@@ -4118,10 +4220,9 @@
    "brand": "Seiko",
    "name": "Advan",
    "ref": "6106-7670",
-   "group": "More in that style",
+   "group": "Advan",
    "why": "A cloudy blue dial that shifts with the light, like the Advan you started with.",
-   "idea": true,
-   "order": 148,
+   "order": 148.5,
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/bb9ac70255c1688f8c9b01d77450da0464a9009c21880cf17fe69ac3fd7c0a51/i-img1200x1200-17911031811995l6xq9t57061.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
    "market": {
@@ -4131,11 +4232,23 @@
       "d": "2026-12-28",
       "a": 483,
       "at": "mercari",
-      "n": 3
+      "n": 8
      }
     ]
    },
-   "imgBg": "#9ca0a1"
+   "imgBg": "#9ca0a1",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 535,
+     "price": 51300.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m87932175756",
+     "seen": true,
+     "year": 1973
+    }
+   ]
   },
   "seiko-lord-matic-5606-7320": {
    "id": "seiko-lord-matic-5606-7320",
@@ -4149,7 +4262,14 @@
    "imgFrom": "tokeimedic",
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 691,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
    },
    "past": [
     {
@@ -4163,13 +4283,23 @@
     },
     {
      "d": "2026-12-28",
-     "aud": 154,
-     "price": 14800.0,
+     "aud": 313,
+     "price": 30000.0,
      "cur": "JPY",
      "rid": "mercari",
-     "url": "https://jp.mercari.com/item/m47896085224",
+     "url": "https://jp.mercari.com/item/m89532920258",
      "seen": true,
-     "dial": "Blue"
+     "dial": "Green"
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 344,
+     "price": 33000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m13032136334",
+     "seen": true,
+     "dial": "Green"
     },
     {
      "d": "2026-03-29",
@@ -4335,6 +4465,15 @@
      "rid": "mercari",
      "url": "https://jp.mercari.com/item/m30158342953",
      "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 730,
+     "price": 70000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m47929976595",
+     "seen": true
     }
    ],
    "imgBg": "#e0e6e3"
@@ -4432,6 +4571,1480 @@
     }
    ],
    "imgBg": "#cacac9"
+  },
+  "seiko-speedtimer-bullhead-6138-0040": {
+   "brand": "Seiko",
+   "name": "Speedtimer Bullhead",
+   "ref": "6138-0040",
+   "why": "A chronograph with its buttons and crown on top, like a stopwatch. Brown and gold dial.",
+   "id": "seiko-speedtimer-bullhead-6138-0040",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260724_170858.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 1376,
+     "price": 132000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m31826760589",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1042,
+     "price": 99999.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m68161620107",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1042,
+     "price": 100000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m78612674916",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1866,
+     "price": 179000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JMGXCdGRaveZ2R57ioo3i",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1283,
+     "price": 123100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m48567422687",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1769,
+     "price": 169700.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JPkqiLWvazeHDjYaNHq3b",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1303,
+     "price": 125000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m34748488280",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1303,
+     "price": 125000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m80777446341",
+     "seen": true
+    },
+    {
+     "d": "2026-07-24",
+     "aud": 2345,
+     "price": 225000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1976-seiko-bullhead-speedtimer-6138-40",
+     "year": 1976
+    },
+    {
+     "d": "2026-04-02",
+     "aud": 2532,
+     "price": 1500.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1977-seiko-automatic-speedtimer-chronograph-bullhead-ref-6138-0040-brown-dial",
+     "year": 1977,
+     "dial": "Brown"
+    },
+    {
+     "d": "2025-12-03",
+     "aud": 1730,
+     "price": 166000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1976-seiko-bullhead-speedtimer-6138-0040",
+     "year": 1976
+    },
+    {
+     "d": "2025-04-30",
+     "aud": 1928,
+     "price": 185000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1977-seiko-bullhead-speedtimer-6138-0040",
+     "year": 1977
+    },
+    {
+     "d": "2025-02-22",
+     "aud": 2293,
+     "price": 220000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-bullhead-speedtimer-6138-0040",
+     "year": 1974,
+     "dial": "Brown"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1371,
+      "at": "yahoojp",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#bdbdbf",
+   "group": "Latest finds",
+   "order": -100
+  },
+  "seiko-speedtimer-pogue-6139-6002": {
+   "brand": "Seiko",
+   "name": "Speedtimer Pogue",
+   "ref": "6139-6002",
+   "why": "The gold-dial chronograph astronaut William Pogue wore on NASA's Skylab 4 in 1973.",
+   "id": "seiko-speedtimer-pogue-6139-6002",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260405_140427.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 1313,
+     "price": 126000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m56684684991",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 3648,
+     "price": 350000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m16811011980",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 3648,
+     "price": 350000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m44805964925",
+     "seen": true
+    },
+    {
+     "d": "2026-07-19",
+     "aud": 1720,
+     "price": 165000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1971-seiko-5-sports-speedtimer-cervet-pepsi-6139-6002",
+     "year": 1971
+    },
+    {
+     "d": "2026-05-04",
+     "aud": 2532,
+     "price": 1500.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1976-seiko-automatic-chronograph-ref-6139-6002-pogue",
+     "year": 1976
+    },
+    {
+     "d": "2026-04-05",
+     "aud": 1094,
+     "price": 105000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1976-seiko-chronograph-6139-6002",
+     "year": 1976
+    },
+    {
+     "d": "2024-10-13",
+     "aud": 2110,
+     "price": 1250.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/seiko-chronograph-blue-eye-as09700"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 928,
+      "at": "mercari",
+      "n": 9
+     }
+    ]
+   },
+   "imgBg": "#b8b8ba",
+   "group": "Latest finds",
+   "order": -99
+  },
+  "seiko-speedtimer-kakume-6138-0030": {
+   "brand": "Seiko",
+   "name": "Speedtimer Kakume",
+   "ref": "6138-0030",
+   "why": "Two square subdials on a blue dial. The nickname means \"square eyes\".",
+   "id": "seiko-speedtimer-kakume-6138-0030",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20241026_143732.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 1230,
+     "price": 118000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m38620904136",
+     "seen": true
+    },
+    {
+     "d": "2026-09-20",
+     "aud": 2501,
+     "price": 240000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-kakume-speedtimer-6138-0030",
+     "year": 1975
+    },
+    {
+     "d": "2025-09-10",
+     "aud": 1604,
+     "price": 950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1974-seiko-speed-timer-chronograph-ref-6138-0030-kakume",
+     "year": 1974
+    },
+    {
+     "d": "2025-02-11",
+     "aud": 1519,
+     "price": 900.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1976-seiko-automatic-chronograph-ref-6138-0030-kakume",
+     "year": 1976
+    },
+    {
+     "d": "2024-10-26",
+     "aud": 2189,
+     "price": 210000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-5-sports-speedtimer-kakume-6138-0030",
+     "year": 1974,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1332,
+      "at": "yahooflea",
+      "n": 6
+     }
+    ]
+   },
+   "imgBg": "#a3a1a1",
+   "group": "Latest finds",
+   "order": -98
+  },
+  "seiko-speedtimer-helmet-6139-7100": {
+   "brand": "Seiko",
+   "name": "Speedtimer Helmet",
+   "ref": "6139-7100",
+   "why": "Nicknamed Darth Vader for its smooth, wedge-shaped helmet case.",
+   "id": "seiko-speedtimer-helmet-6139-7100",
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/219b3518a5fcc2ba420295b301df7feda4a1d3ff4a626811c412bfc3081c08bc/i-img640x640-17979847456365gref5w5460.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahoojp",
+   "past": [
+    {
+     "d": "2025-02-14",
+     "aud": 1604,
+     "price": 950.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1977-seiko-automatic-chronograph-ref-6139-7100",
+     "year": 1977
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 917,
+      "at": "mercari",
+      "n": 9
+     }
+    ]
+   },
+   "imgBg": "#ececec",
+   "group": "Latest finds",
+   "order": -97
+  },
+  "seiko-flyback-chronograph-7018-7000": {
+   "brand": "Seiko",
+   "name": "Flyback chronograph",
+   "ref": "7018-7000",
+   "why": "A slim early 1970s flyback chronograph: one press restarts the timing.",
+   "id": "seiko-flyback-chronograph-7018-7000",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250621_183412.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2025-06-22",
+     "aud": 1939,
+     "price": 186000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-flyback-chronograph-reverse-baby-panda-7018-7001",
+     "year": 1971,
+     "dial": "Grey"
+    },
+    {
+     "d": "2025-06-03",
+     "aud": 1657,
+     "price": 159000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-flyback-chronograph-baby-panda-7018-7000",
+     "year": 1972
+    },
+    {
+     "d": "2025-01-11",
+     "aud": 1824,
+     "price": 175000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-flyback-chronograph-reverse-baby-panda-7018-7000",
+     "year": 1972,
+     "dial": "Grey"
+    },
+    {
+     "d": "2024-10-22",
+     "aud": 1720,
+     "price": 165000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1971-seiko-flyback-chronograph-baby-panda-7018-7000",
+     "year": 1971,
+     "dial": "White"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 917,
+      "at": "yahoojp",
+      "n": 4
+     }
+    ]
+   },
+   "imgBg": "#bdbdbe",
+   "group": "Latest finds",
+   "order": -96
+  },
+  "seiko-world-time-6117-6400": {
+   "brand": "Seiko",
+   "name": "World Time",
+   "ref": "6117-6400",
+   "why": "An orange 24-hour ring shows the time around the world, handy for trips.",
+   "id": "seiko-world-time-6117-6400",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250923_220604.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-05-16",
+     "aud": 1042,
+     "price": 100000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-world-time-6117-6400",
+     "year": 1972,
+     "dial": "Grey"
+    },
+    {
+     "d": "2025-09-23",
+     "aud": 1042,
+     "price": 100000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1971-seiko-world-time-6117-6419",
+     "year": 1971,
+     "dial": "Grey"
+    },
+    {
+     "d": "2024-07-24",
+     "aud": 2532,
+     "price": 1500.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1969-seiko-automatic-world-time-ref-6117-6400-grey-linen-dial",
+     "year": 1969,
+     "dial": "Grey"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1042,
+      "at": "yahoojp",
+      "n": 8
+     }
+    ]
+   },
+   "imgBg": "#b9bbbf",
+   "group": "Latest finds",
+   "order": -95
+  },
+  "seiko-bell-matic-4006-7012": {
+   "brand": "Seiko",
+   "name": "Bell-Matic",
+   "ref": "4006-7012",
+   "why": "A mechanical alarm watch: it buzzes on the wrist with no battery.",
+   "id": "seiko-bell-matic-4006-7012",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/Lumii-20250217_182537230.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 740,
+     "price": 71000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m29215344773",
+     "seen": true
+    },
+    {
+     "d": "2026-02-07",
+     "aud": 917,
+     "price": 88000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-jdm-bell-matic-4006-7013",
+     "year": 1972
+    },
+    {
+     "d": "2025-02-17",
+     "aud": 948,
+     "price": 91000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1971-seiko-jdm-bell-matic-4006-7012",
+     "year": 1971
+    },
+    {
+     "d": "2024-12-10",
+     "aud": 823,
+     "price": 79000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-jdm-bell-matic-4006-7012",
+     "year": 1972
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 415,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#acaaac",
+   "group": "Latest finds",
+   "order": -94
+  },
+  "seiko-quartz-v-f-a-3823-7001": {
+   "brand": "Seiko",
+   "name": "Quartz V.F.A.",
+   "ref": "3823-7001",
+   "why": "One of Seiko's high-accuracy early quartz watches, in a rounded 1970s case.",
+   "id": "seiko-quartz-v-f-a-3823-7001",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260227_171657.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 247,
+     "price": 23700.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m80560428908",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 427,
+     "price": 41000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m70470495778",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 396,
+     "price": 38000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m82707992969",
+     "seen": true
+    },
+    {
+     "d": "2026-03-01",
+     "aud": 865,
+     "price": 83000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-quartz-v-f-a-3823-7002",
+     "year": 1974
+    },
+    {
+     "d": "2025-06-13",
+     "aud": 813,
+     "price": 78000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-quartz-v-f-a-3823-7001",
+     "year": 1973
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 365,
+      "at": "mercari",
+      "n": 15
+     }
+    ]
+   },
+   "imgBg": "#b6b8b8",
+   "group": "Latest finds",
+   "order": -93
+  },
+  "seiko-grand-quartz-9943-8030": {
+   "brand": "Seiko",
+   "name": "Grand Quartz",
+   "ref": "9943-8030",
+   "why": "A top 1970s Seiko quartz. The amber dial pictured is close to your gradient dials.",
+   "id": "seiko-grand-quartz-9943-8030",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20251022_232059.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 500,
+     "price": 48000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JTgdx3BAtvNhesm4yjT6R",
+     "seen": true,
+     "dial": "White"
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 511,
+     "price": 49000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m60360615386",
+     "seen": true
+    },
+    {
+     "d": "2026-06-05",
+     "aud": 938,
+     "price": 90000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8051",
+     "year": 1978,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-02-02",
+     "aud": 886,
+     "price": 85000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8050",
+     "year": 1978,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-10-23",
+     "aud": 625,
+     "price": 60000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8048",
+     "year": 1978
+    },
+    {
+     "d": "2025-10-18",
+     "aud": 834,
+     "price": 80000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8047",
+     "year": 1978,
+     "dial": "White"
+    },
+    {
+     "d": "2025-09-16",
+     "aud": 677,
+     "price": 65000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8046",
+     "year": 1978,
+     "dial": "White"
+    },
+    {
+     "d": "2025-05-15",
+     "aud": 886,
+     "price": 85000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8045",
+     "year": 1978,
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-07-09",
+     "aud": 886,
+     "price": 85000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8043",
+     "year": 1978,
+     "dial": "White"
+    },
+    {
+     "d": "2024-05-21",
+     "aud": 1126,
+     "price": 108000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1978-seiko-grand-quartz-9943-8041",
+     "year": 1978,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 283,
+      "at": "yahooflea",
+      "n": 25
+     }
+    ]
+   },
+   "imgBg": "#b6b9bd",
+   "group": "Latest finds",
+   "order": -92
+  },
+  "credor-pacifique-8j82-6a00": {
+   "brand": "Credor",
+   "name": "Pacifique",
+   "ref": "8J82-6A00",
+   "why": "Credor's 1990s sports watch, with a blue dial and steel bracelet, for far less than a Locomotive.",
+   "id": "credor-pacifique-8j82-6a00",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260418_225554.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 605,
+     "price": 58000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JU3ejHK2upAXQ4xye8Rd9",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 942,
+     "price": 90400.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JXUu6iG64XoKUWAUxyJtB",
+     "seen": true
+    },
+    {
+     "d": "2026-04-18",
+     "aud": 1563,
+     "price": 150000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/2004-credor-seiko-pacifique-8j81-6a00-1",
+     "year": 2004
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 909,
+      "at": "mercari",
+      "n": 7
+     }
+    ]
+   },
+   "imgBg": "#b1afb2",
+   "group": "Latest finds",
+   "order": -91
+  },
+  "credor-quartz-5932-5040-5932-5040": {
+   "brand": "Credor",
+   "name": "Quartz 5932-5040",
+   "ref": "5932-5040",
+   "why": "A textured dial, cushion case and integrated bracelet, from the maker of the Locomotive.",
+   "id": "credor-quartz-5932-5040-5932-5040",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260109_124449.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-01-09",
+     "aud": 959,
+     "price": 92000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1980-credor-seiko-5932-5041",
+     "year": 1980,
+     "dial": "Grey"
+    },
+    {
+     "d": "2024-06-01",
+     "aud": 823,
+     "price": 79000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1980-credor-seiko-5932-5040",
+     "year": 1980,
+     "dial": "Grey"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 679,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#b3b3b5",
+   "group": "Latest finds",
+   "order": -90
+  },
+  "citizen-leopard-28800-4-770382": {
+   "brand": "Citizen",
+   "name": "Leopard 28800",
+   "ref": "4-770382",
+   "why": "A 1970s Citizen automatic. Some have a green gradient dial like this one.",
+   "id": "citizen-leopard-28800-4-770382",
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20240729_234722.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "past": [
+    {
+     "d": "2026-11-21",
+     "aud": 721,
+     "price": 69200.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-citizen-28800-leopard-4-770382-y",
+     "year": 1974,
+     "dial": "White"
+    },
+    {
+     "d": "2025-06-12",
+     "aud": 365,
+     "price": 35000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1971-citizen-28800-leopard-4-770382-y",
+     "year": 1971,
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-12-12",
+     "aud": 511,
+     "price": 49000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-citizen-28800-leopard-4-770382-y",
+     "year": 1972,
+     "dial": "Green and gold"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 406,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#c2c0c3",
+   "group": "Latest finds",
+   "order": -89
+  },
+  "citizen-challenge-timer-bullhead-67-9011": {
+   "brand": "Citizen",
+   "name": "Challenge Timer Bullhead",
+   "ref": "67-9011",
+   "why": "Citizen's own top-button chronograph, with a white dial and dark subdials.",
+   "id": "citizen-challenge-timer-bullhead-67-9011",
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/67f7965412a89260a48e4929cc1d2f4e20b4b366/i-img1200x1200-17980710529230d3inm.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahooflea",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 923,
+     "price": 88600.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JZrNY3xsm9DmbSg2RcT8L",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 940,
+      "at": "yahooflea",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#c3c4c3",
+   "group": "Latest finds",
+   "order": -88
+  },
+  "omega-dynamic-166-039": {
+   "brand": "Omega",
+   "name": "Dynamic",
+   "ref": "166.039",
+   "jp": true,
+   "why": "An oval 1968 case shaped to follow the wrist, with a blue and gold striped dial.",
+   "id": "omega-dynamic-166-039",
+   "img": "https://cdn.shopify.com/s/files/1/1104/9180/products/DSC01633_3e71afc0-fe74-42a3-aa27-62148d0618f1.jpg?width=900",
+   "imgFrom": "craftandtailored",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 2585,
+     "price": 248000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JXmmNpTLN3txtqPy74Xtj",
+     "seen": true,
+     "dial": "Gold"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1876,
+      "at": "yahoojp",
+      "n": 4
+     }
+    ]
+   },
+   "imgBg": "#101217",
+   "group": "Latest finds",
+   "order": -87
+  },
+  "omega-flightmaster-145-026": {
+   "brand": "Omega",
+   "name": "Flightmaster",
+   "ref": "145.026",
+   "jp": true,
+   "why": "A pilot's chronograph with a second time zone and bright orange and blue hands.",
+   "id": "omega-flightmaster-145-026",
+   "img": "https://cdn.shopify.com/s/files/1/0900/8670/3383/files/Omega-Flightmaster-145.026-44mm-1970s-1.jpg?width=900",
+   "imgFrom": "crownvintage",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 4669,
+     "price": 448000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JaiqEPqYD3yYesHS7g7va",
+     "seen": true,
+     "dial": "Black"
+    },
+    {
+     "d": "2026-07-21",
+     "aud": 4999.0,
+     "price": 4999.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-44mm-1970s-1",
+     "year": 1970
+    },
+    {
+     "d": "2026-06-23",
+     "aud": 6250.0,
+     "price": 6250.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-44mm-circa-1970s-1",
+     "year": 1970
+    },
+    {
+     "d": "2026-05-16",
+     "aud": 5999.0,
+     "price": 5999.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-44mm-1970s-watch",
+     "year": 1970
+    },
+    {
+     "d": "2025-12-12",
+     "aud": 5500.0,
+     "price": 5500.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-44mm-circa-1970s",
+     "year": 1970
+    },
+    {
+     "d": "2025-11-25",
+     "aud": 4999.0,
+     "price": 4999.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-44mm-1970s",
+     "year": 1970
+    },
+    {
+     "d": "2025-09-13",
+     "aud": 4700.0,
+     "price": 4700.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-43mm-1960s",
+     "year": 1960,
+     "dial": "White and black"
+    },
+    {
+     "d": "2025-03-21",
+     "aud": 6500.0,
+     "price": 6500.0,
+     "cur": "AUD",
+     "rid": "crownvintage",
+     "url": "https://crownvintage.com.au/products/omega-flightmaster-43mm-145-026-1975",
+     "year": 1975
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 4669,
+      "at": "yahoojp",
+      "n": 6
+     }
+    ]
+   },
+   "imgBg": "#232323",
+   "group": "Latest finds",
+   "order": -86
+  },
+  "omega-seamaster-memomatic-166-072": {
+   "brand": "Omega",
+   "name": "Seamaster Memomatic",
+   "ref": "166.072",
+   "jp": true,
+   "why": "An automatic Omega with a mechanical alarm and a grey and blue dial.",
+   "id": "omega-seamaster-memomatic-166-072",
+   "img": "https://cdn.shopify.com/s/files/1/1104/9180/files/Img019022.jpg?width=900",
+   "imgFrom": "craftandtailored",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 3106,
+     "price": 298000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JaiqJCoA48SahaCNiNdci",
+     "seen": true,
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 3106,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#231d1c",
+   "group": "Latest finds",
+   "order": -85
+  },
+  "omega-seamaster-f300-198-001": {
+   "brand": "Omega",
+   "name": "Seamaster f300",
+   "ref": "198.001",
+   "jp": true,
+   "why": "It hums instead of ticking: a tuning fork keeps time. Blue dial on a steel bracelet.",
+   "id": "omega-seamaster-f300-198-001",
+   "img": "https://cdn.shopify.com/s/files/1/0947/3477/8632/files/P1150491.jpg?width=900",
+   "imgFrom": "sabi",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 3467,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#948d89",
+   "idea": true,
+   "group": "Latest finds",
+   "order": 81
+  },
+  "omega-chronostop-driver": {
+   "brand": "Omega",
+   "name": "Chronostop Driver",
+   "words": [
+    [
+     "chronostop"
+    ],
+    [
+     "driver"
+    ]
+   ],
+   "why": "The dial is turned sideways so you can read it with your hands on the wheel.",
+   "id": "omega-chronostop-driver",
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS10524_40960263_OMEGA_CHRONOSTOPDRIVER_145.010-6.jpg?width=900",
+   "imgFrom": "analogshift",
+   "past": [
+    {
+     "d": "2025-05-28",
+     "aud": 6668,
+     "price": 3950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/omega-chronostop-driver-as10524"
+    },
+    {
+     "d": "2025-02-14",
+     "aud": 4811,
+     "price": 2850.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/omega-chronostop-driver-as10346"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 3376,
+      "at": "belmont",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#eca030",
+   "group": "Latest finds",
+   "order": -84
+  },
+  "zenith-defy-a3642": {
+   "brand": "Zenith",
+   "name": "Defy",
+   "ref": "A3642",
+   "jp": true,
+   "avoid": [
+    "revival",
+    "リバイバル",
+    "skyline"
+   ],
+   "why": "Zenith's first Defy, from 1969: an octagonal case, faceted bezel and gradient dial.",
+   "id": "zenith-defy-a3642",
+   "img": "https://cdn.shopify.com/s/files/1/0947/3477/8632/files/1214_Zenith_Defy.jpg?width=900",
+   "imgFrom": "sabi",
+   "past": [
+    {
+     "d": "2026-03-11",
+     "aud": 3250,
+     "price": 1800.0,
+     "cur": "EUR",
+     "rid": "sabi",
+     "url": "https://www.sabiwatches.com/products/zenith-defy-ref-a3642-cassaforte-with-grey-dial",
+     "dial": "Grey"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#f9f9f9",
+   "group": "Latest finds",
+   "order": -83
+  },
+  "iwc-golf-club-sl-1830": {
+   "brand": "IWC",
+   "name": "Golf Club SL",
+   "ref": "1830",
+   "why": "From IWC's 1970s SL family, like the Ingenieur in your Ideas, and credited to Genta.",
+   "id": "iwc-golf-club-sl-1830",
+   "img": "https://cdn.shopify.com/s/files/1/0947/3477/8632/files/DSC01595.jpg?width=900",
+   "imgFrom": "sabi",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 11044,
+      "at": "paleh",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#394958",
+   "idea": true,
+   "group": "Latest finds",
+   "order": 82
+  },
+  "cartier-santos-galbee-987901": {
+   "brand": "Cartier",
+   "name": "Santos Galbée",
+   "ref": "987901",
+   "why": "The steel Cartier with screws on the bezel and an integrated bracelet, in its 1990s form.",
+   "id": "cartier-santos-galbee-987901",
+   "img": "https://cdn.shopify.com/s/files/1/0268/0930/3084/products/2023_0130_22171800-01.jpg?width=900",
+   "imgFrom": "paleh",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 9276,
+      "at": "ateliervictor",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#a3a3a3",
+   "idea": true,
+   "group": "Latest finds",
+   "order": 83
+  },
+  "jaeger-lecoultre-memovox-speed-beat-875-42": {
+   "brand": "Jaeger-LeCoultre",
+   "name": "Memovox Speed Beat",
+   "ref": "875.42",
+   "jp": true,
+   "why": "A 1970s alarm watch with a two-tone blue dial.",
+   "id": "jaeger-lecoultre-memovox-speed-beat-875-42",
+   "img": "https://cdn.shopify.com/s/files/1/0947/3477/8632/files/JLC_bleu_detouree.jpg?width=900",
+   "imgFrom": "sabi",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 8859,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#f9f9f9",
+   "idea": true,
+   "group": "Latest finds",
+   "order": 84
+  },
+  "tissot-prx-powermatic-80-t137-407": {
+   "brand": "Tissot",
+   "name": "PRX Powermatic 80",
+   "ref": "T137.407",
+   "jp": true,
+   "refs": [
+    "T1374071104100",
+    "T137.407.11.041.00"
+   ],
+   "why": "A 1970s-style integrated bracelet and textured blue dial. The most affordable modern one here.",
+   "id": "tissot-prx-powermatic-80-t137-407",
+   "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/products/new15_95d60542-b83b-4ce6-b2fb-d0f196aafd6e.jpg?width=900",
+   "imgFrom": "belmont",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 846,
+     "price": 81180.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JTvttWmENMACRfSgun9di",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 717,
+     "price": 68800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m80296772827",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 883,
+     "price": 84700.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JRkeEBS9zQpmfCcikJwLj",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 916,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#162330",
+   "group": "Latest finds",
+   "order": -82
+  },
+  "longines-comet-mystery-dial": {
+   "brand": "Longines",
+   "name": "Comet Mystery Dial",
+   "words": [
+    [
+     "comet"
+    ]
+   ],
+   "why": "No normal hands: an arrow and a dot float around a blue 1970s dial.",
+   "id": "longines-comet-mystery-dial",
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12389_40993325_LONGINES_COMET--1.jpg?width=900",
+   "imgFrom": "analogshift",
+   "past": [
+    {
+     "d": "2026-08-27",
+     "aud": 5486,
+     "price": 3250.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/longines-comet-mystery-dial-as12389"
+    },
+    {
+     "d": "2024-04-12",
+     "aud": 5486,
+     "price": 3250.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/longines-comet-mystery-dial-as09424"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#e8e9ed",
+   "group": "Latest finds",
+   "order": -81
+  },
+  "zodiac-astro-ii-mystery-dial": {
+   "brand": "Zodiac",
+   "name": "Astro II Mystery Dial",
+   "words": [
+    [
+     "astro ii",
+     "astro",
+     "astrographic"
+    ],
+    [
+     "mystery"
+    ]
+   ],
+   "why": "A 1970s mystery dial where the hands seem to float, on an integrated bracelet.",
+   "id": "zodiac-astro-ii-mystery-dial",
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS13012_40993641_ZODIAC_ASTROII_1082889-5.jpg?width=900",
+   "imgFrom": "analogshift",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 2532,
+      "at": "analogshift",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#365656",
+   "idea": true,
+   "group": "Latest finds",
+   "order": 85
+  },
+  "bulova-accutron-spaceview": {
+   "brand": "Bulova",
+   "name": "Accutron Spaceview",
+   "words": [
+    [
+     "spaceview"
+    ]
+   ],
+   "avoid": [
+    "clock",
+    "evolution",
+    "2020"
+   ],
+   "why": "No dial at all, so you see the tuning-fork works humming away.",
+   "id": "bulova-accutron-spaceview",
+   "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS12091_40993111_ACCUTRON_SPACEVIEW_FLOPPYFOOTBALL_-6.jpg?width=900",
+   "imgFrom": "analogshift",
+   "past": [
+    {
+     "d": "2026-08-10",
+     "aud": 3123,
+     "price": 1850.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-as12557"
+    },
+    {
+     "d": "2026-06-21",
+     "aud": 3123,
+     "price": 1850.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-cushion-spaceview-214-as12117"
+    },
+    {
+     "d": "2026-05-19",
+     "aud": 7596,
+     "price": 4500.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-alpha-as12116"
+    },
+    {
+     "d": "2026-05-19",
+     "aud": 2448,
+     "price": 1450.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-floppy-football-as12091"
+    },
+    {
+     "d": "2026-03-15",
+     "aud": 4136,
+     "price": 2450.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-football-as11762"
+    },
+    {
+     "d": "2025-09-16",
+     "aud": 2524,
+     "price": 1495.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-770t-as10961"
+    },
+    {
+     "d": "2025-06-16",
+     "aud": 1604,
+     "price": 950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-as10602"
+    },
+    {
+     "d": "2024-08-28",
+     "aud": 2110,
+     "price": 1250.0,
+     "cur": "USD",
+     "rid": "craftandtailored",
+     "url": "https://www.craftandtailored.com/products/1968-bulova-accutron-spaceview-g-ref-2528",
+     "year": 1968
+    },
+    {
+     "d": "2024-01-23",
+     "aud": 4980,
+     "price": 2950.0,
+     "cur": "USD",
+     "rid": "analogshift",
+     "url": "https://www.analogshift.com/products/bulova-accutron-spaceview-alpha-14k-as09215"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#be802c",
+   "group": "Latest finds",
+   "order": -80
   }
  },
  "retailers": {
@@ -7964,10 +9577,3625 @@
      "a": 337
     }
    ]
+  },
+  "omega-flightmaster-145-026-crownvintage-omega-flightmaster-145-026-tropical-44mm-circa-1970s": {
+   "pid": "omega-flightmaster-145-026",
+   "rid": "crownvintage",
+   "kind": "used",
+   "title": "Omega Flightmaster 145.026 'Tropical' 44mm Circa 1970s",
+   "price": 6500.0,
+   "cur": "AUD",
+   "aud": 6500.0,
+   "stock": "in",
+   "url": "https://crownvintage.com.au/products/omega-flightmaster-145-026-tropical-44mm-circa-1970s",
+   "year": 1970,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6500.0
+    }
+   ]
+  },
+  "iwc-golf-club-sl-1830-paleh-iwc-golf-club-sl-1830-circa-1970": {
+   "pid": "iwc-golf-club-sl-1830",
+   "rid": "paleh",
+   "kind": "used",
+   "title": "IWC Golf Club SL 1830 Circa 1970",
+   "price": 8500.0,
+   "cur": "SGD",
+   "aud": 11044,
+   "stock": "in",
+   "url": "https://www.thepaleh.com/products/iwc-golf-club-sl-1830-circa-1970",
+   "was": 11694,
+   "year": 1970,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 11044
+    }
+   ]
+  },
+  "seiko-flyback-chronograph-7018-7000-paleh-seiko-chronograph-7018-7000-from-1971": {
+   "pid": "seiko-flyback-chronograph-7018-7000",
+   "rid": "paleh",
+   "kind": "used",
+   "title": "Seiko Chronograph 7018-7000 from 1971",
+   "price": 1500.0,
+   "cur": "SGD",
+   "aud": 1949,
+   "stock": "in",
+   "url": "https://www.thepaleh.com/products/seiko-chronograph-7018-7000-from-1971",
+   "was": 2079,
+   "year": 1971,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1949
+    }
+   ]
+  },
+  "omega-chronostop-driver-belmont-1960s-omega-chronostop-driver-145-010": {
+   "pid": "omega-chronostop-driver",
+   "rid": "belmont",
+   "kind": "used",
+   "title": "1969 Omega Chronostop 'Driver' 145.010",
+   "price": 2000.0,
+   "cur": "USD",
+   "aud": 3376,
+   "stock": "in",
+   "url": "https://belmontwatches.com/products/1960s-omega-chronostop-driver-145-010",
+   "year": 1969,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 3376
+    }
+   ]
+  },
+  "cartier-santos-galbee-987901-ateliervictor-montre-cartier-vintage-santos-galbee-987901-acier-1990s": {
+   "pid": "cartier-santos-galbee-987901",
+   "rid": "ateliervictor",
+   "kind": "used",
+   "title": "Montre Cartier Vintage Santos Galbée 987901 — Acier (1990s)",
+   "price": 20182.24,
+   "cur": "AED",
+   "aud": 9276,
+   "stock": "in",
+   "url": "https://ateliervictor.co/products/montre-cartier-vintage-santos-galbee-987901-acier-1990s",
+   "year": 1990,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 9276
+    }
+   ]
+  },
+  "omega-dynamic-166-039-craftandtailored-1966-omega-geneve-dynamic-ref-166-035-racing-dial-w-original-strap-buckle-and-omega-papers": {
+   "pid": "omega-dynamic-166-039",
+   "rid": "craftandtailored",
+   "kind": "used",
+   "title": "1969 Omega Geneve Dynamic (Ref. 166.039) Black / Grey Dial W/ Original Strap, Buckle, & Omega Papers",
+   "price": 1500.0,
+   "cur": "USD",
+   "aud": 2532,
+   "stock": "in",
+   "url": "https://www.craftandtailored.com/products/1966-omega-geneve-dynamic-ref-166-035-racing-dial-w-original-strap-buckle-and-omega-papers",
+   "dial": "Black and grey",
+   "year": 1969,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2532
+    }
+   ]
+  },
+  "zodiac-astro-ii-mystery-dial-analogshift-zodiac-astro-ii-mystery-dial-as13012": {
+   "pid": "zodiac-astro-ii-mystery-dial",
+   "rid": "analogshift",
+   "kind": "used",
+   "title": "Zodiac Astro II 'Mystery Dial'",
+   "price": 1500.0,
+   "cur": "USD",
+   "aud": 2532,
+   "stock": "in",
+   "url": "https://www.analogshift.com/products/zodiac-astro-ii-mystery-dial-as13012",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2532
+    }
+   ]
+  },
+  "omega-chronostop-driver-analogshift-omega-chronostop-driver-as12852": {
+   "pid": "omega-chronostop-driver",
+   "rid": "analogshift",
+   "kind": "used",
+   "title": "Omega Chronostop Driver",
+   "price": 2500.0,
+   "cur": "USD",
+   "aud": 4220,
+   "stock": "in",
+   "url": "https://www.analogshift.com/products/omega-chronostop-driver-as12852",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4220
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-analogshift-seiko-blue-pogue-chronograph-as11358": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "analogshift",
+   "kind": "used",
+   "title": "Seiko 'Blue Pogue' Chronograph",
+   "price": 1750.0,
+   "cur": "USD",
+   "aud": 2954,
+   "stock": "in",
+   "url": "https://www.analogshift.com/products/seiko-blue-pogue-chronograph-as11358",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2954
+    }
+   ]
+  },
+  "omega-flightmaster-145-026-yahoojp-u1183425613": {
+   "pid": "omega-flightmaster-145-026",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "オメガ/OMEGA/フライトマスター/FLIGHTMASTER/145.026/クロノグラフ/メンズ/手巻き/アンティーク",
+   "price": 500000.0,
+   "cur": "JPY",
+   "aud": 5211,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1183425613",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5211
+    }
+   ]
+  },
+  "omega-flightmaster-145-026-yahoojp-d1255733716": {
+   "pid": "omega-flightmaster-145-026",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "美品 稼働 オメガ フライトマスター ヴィンテージ パイロットクロノグラフ 145.026 手巻き ブラック文字盤 メンズ腕時計 LOG MTM ABC35853",
+   "price": 448000.0,
+   "cur": "JPY",
+   "aud": 4669,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1255733716",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4669
+    }
+   ]
+  },
+  "omega-dynamic-166-039-yahoojp-1238942185": {
+   "pid": "omega-dynamic-166-039",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "［OH済］OMEGA Genve Dynamic ST166.039 自動巻き オメガ アンティーク",
+   "price": 180000.0,
+   "cur": "JPY",
+   "aud": 1876,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1238942185",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1876
+    }
+   ]
+  },
+  "omega-dynamic-166-039-yahoojp-f1257941884": {
+   "pid": "omega-dynamic-166-039",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "オメガ ジェネバ_DYNAMIC 参照番号166.039 1972年代 Cal.565 自動巻 メンズ腕時計 海外 即決",
+   "price": 257207.0,
+   "cur": "JPY",
+   "aud": 2681,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1257941884",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2681
+    }
+   ]
+  },
+  "omega-dynamic-166-039-yahoojp-q1247314881": {
+   "pid": "omega-dynamic-166-039",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "美品 稼働 オメガ ジュネーブ ダイナミック Ref. 166.039 AT/自動巻 ゴールド文字盤 メンズ腕時計 NSK MTM ABC32802",
+   "price": 248000.0,
+   "cur": "JPY",
+   "aud": 2585,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1247314881",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2585
+    }
+   ]
+  },
+  "omega-seamaster-memomatic-166-072-yahoojp-l1255737465": {
+   "pid": "omega-seamaster-memomatic-166-072",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼働 オメガ シーマスター メモマチック 166.072 AT/自動巻 デイト シルバー文字盤 メンズ腕時計 9433710 11DIT NAM ABC35811",
+   "price": 298001.0,
+   "cur": "JPY",
+   "aud": 3106,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1255737465",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 3106
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-yahoojp-b1246395005": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー VFA 462414 3823-7001 QZ デイデイト ネイビー文字盤 メンズ腕時計 0564300 9NBT SMB ABC31858",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1246395005",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "omega-seamaster-f300-198-001-yahoojp-r1257574367": {
+   "pid": "omega-seamaster-f300-198-001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "ビンテージ オメガ シーマスター エレクトリック f300Hz クロノメーター 198.001 ボックス/タグ 海外 即決",
+   "price": 332627.0,
+   "cur": "JPY",
+   "aud": 3467,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1257574367",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 3467
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-yahoojp-q1257999659": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【1974年製/稼働/38クォーツ/純正ブレス】セイコー SEIKO 3823-7001 VFA 特別調整品 ローマン デイデイト 腕時計 ヴィンテージ フジツボ",
+   "price": 39800.0,
+   "cur": "JPY",
+   "aud": 415,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1257999659",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 415
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-yahoojp-h1253566429": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【1975年製/純正ブレス/稼働】セイコー SEIKO 3823-7001 V.F.A VFA デイデイト 腕時計 ヴィンテージ 38クォーツ 高精度月差QZ フジツボ",
+   "price": 39800.0,
+   "cur": "JPY",
+   "aud": 415,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1253566429",
+   "year": 1975,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 415
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-yahoojp-t1236115067": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "74年製/デッドストック/新品電池交換/稼働 SEIKO V.F.A. セイコー 38クォーツ 3823-7001 ネイビー文字盤 フジツボ デイデイト メンズ腕時計",
+   "price": 200000.0,
+   "cur": "JPY",
+   "aud": 2085,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1236115067",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2085
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-yahoojp-b1248930170": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【74年製 純正ブレス 稼働】SEIKO/セイコー V.F.A 高精度クォーツ 3823-7001 フジツボ型 特別調整品 38クォーツ デイデイト メンズ腕時計",
+   "price": 42800.0,
+   "cur": "JPY",
+   "aud": 446,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1248930170",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 446
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-yahoojp-v1251065992": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働/1974年5月製】SEIKO セイコー V.F.A. 3823-7001 特別調整品 フジツボ ヘルメット ホワイト文字盤 37mm クォーツ メンズ 腕時計 VFA",
+   "price": 85800.0,
+   "cur": "JPY",
+   "aud": 894,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1251065992",
+   "dial": "White",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 894
+    }
+   ]
+  },
+  "citizen-leopard-28800-4-770382-yahoojp-q1246533269": {
+   "pid": "citizen-leopard-28800-4-770382",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 シチズン レオパード 28800 24石 4-770382 AT/自動巻 デイデイト ホワイト文字盤 メンズ腕時計 NSK SMB ABC32063",
+   "price": 39000.0,
+   "cur": "JPY",
+   "aud": 406,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1246533269",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 406
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-yahoojp-d1230366194": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "ビンテージ セイコー ワールドタイム | 自動巻きメンズ腕時計 | 6117-6400 | 動作確認済み",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1042,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1230366194",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1042
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-yahoojp-f1247456842": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー ワールドタイム 3rdモデル 6117-6400 AT/自動巻 ホワイト文字盤 メンズ腕時計 7612110 10DIT MTM ABC33058",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1247456842",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-yahoojp-l1230073907": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "ヴィンテージ セイコー ワールドタイム 自動巻き メンズ腕時計 | 6117-6400",
+   "price": 185000.0,
+   "cur": "JPY",
+   "aud": 1928,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1230073907",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1928
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-yahoojp-e1255732620": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー ワールドタイム 6117-6400 AT/自動巻 デイト ホワイト文字盤 メンズ腕時計 LOG MTM ABC35839",
+   "price": 158000.0,
+   "cur": "JPY",
+   "aud": 1647,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1255732620",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1647
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-yahoojp-o1251142013": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー ワールドタイム 6117-6400 AT/自動巻 GMT デイト ブラック文字盤 メンズ腕時計 0094600 10ERT MYT ABC35191",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1251142013",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-kakume-6138-0030-yahoojp-n1023305622": {
+   "pid": "seiko-speedtimer-kakume-6138-0030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "希少 アンティーク SEIKO セイコー 5スポーツ スピードタイマー クロノグラフ 6138-0030 自動巻 メンズサイズ 本物",
+   "price": 178000.0,
+   "cur": "JPY",
+   "aud": 1855,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1023305622",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1855
+    }
+   ]
+  },
+  "seiko-speedtimer-bullhead-6138-0040-yahoojp-x1125366199": {
+   "pid": "seiko-speedtimer-bullhead-6138-0040",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "862 希少！セイコー/スピードタイマー6138-0040クロノグラフ/ブルヘッド自動巻き/高級腕時計1970年代メンズ21石/茶馬/アンティーク稼働良品",
+   "price": 131500.0,
+   "cur": "JPY",
+   "aud": 1371,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1125366199",
+   "year": 1970,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1371
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-yahoojp-k1198864504": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー シングルクロノ 赤青 ベゼル 自動巻 SS 6139-6002 1970年代 ペプシ ヴィンテージ SEIKO 中古 諏訪精工舎",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1198864504",
+   "year": 1970,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-yahoojp-d1249281970": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼働 セイコー スピードマスター 6139-6002 AT/自動巻 デイデイト ペプシ ブルー文字盤 メンズ腕時計 10JWY SMB ABC33897",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1249281970",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-yahoojp-d1257333704": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "中古 OH済 セイコー SEIKO ヘルメット ダースベイダー 自動巻きクロノグラフ 6139-7100 腕時計 メンズ",
+   "price": 145470.0,
+   "cur": "JPY",
+   "aud": 1516,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1257333704",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1516
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-yahoojp-m1255727326": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "美品 稼働 セイコー 6139-7100 ヘルメット フジツボ AT/自動巻 デイデイト ホワイト文字盤 メンズ腕時計 LOG MTM ABC35854",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1255727326",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-yahoojp-x1250101427": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼働 セイコー クロノグラフ 6139-7100 AT/自動巻 デイト ブラック文字盤 メンズ腕時計 LOG IGW ABC34260",
+   "price": 128000.0,
+   "cur": "JPY",
+   "aud": 1334,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1250101427",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1334
+    }
+   ]
+  },
+  "seiko-flyback-chronograph-7018-7000-yahoojp-g1253586240": {
+   "pid": "seiko-flyback-chronograph-7018-7000",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1円 稼働 セイコー クロノグラフ 7018-7000 AT/自動巻 23石 デイデイト ブラック文字盤 メンズ腕時計 2502500 11ANT NAM ABC35672",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1253586240",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-yahoojp-u1252461335": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働 箱 メンズ】SEIKO CREDOR クレドール 8J82-6A00 PACIFIQUE パシフィーク デイト 1998年JAPAN vintage 腕時計",
+   "price": 118000.0,
+   "cur": "JPY",
+   "aud": 1230,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1252461335",
+   "year": 1998,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1230
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-yahoojp-t1242728603": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー クレドール パシフィーク GCAX997/8J82-6A00 SEIKO CREDOR Pacifique メンズ クォーツ 38mm 1994年 OH済 【6ヶ月保証】 CH810",
+   "price": 133100.0,
+   "cur": "JPY",
+   "aud": 1387,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1242728603",
+   "year": 1994,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1387
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahoojp-d1257999534": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【1978年製/梨地文字盤/稼働】セイコー SEIKO 9943-8030 GRAND QUARTZ グランドクォーツ ツインクォーツ デイデイト 腕時計 ヴィンテージ",
+   "price": 39800.0,
+   "cur": "JPY",
+   "aud": 415,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1257999534",
+   "year": 1978,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 415
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahoojp-m1257425232": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【新品電池/稼働】SEIKO セイコー GRANDQUARTZ グランドクォー9943-8030 デイデイト 腕時計 ヴィンテージウォッチ オールド 1978年6月製",
+   "price": 51500.0,
+   "cur": "JPY",
+   "aud": 537,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1257425232",
+   "year": 1978,
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 537
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahoojp-h1252474265": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "Seiko グランドクォーツ ツインクォーツ 9943-8030 動作品 1209",
+   "price": 44500.0,
+   "cur": "JPY",
+   "aud": 464,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1252474265",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 464
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahoojp-s1257513245": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1978年製/稼働 SEIKO GRAND QUARTZ セイコー グランドクォーツ 9943-8030 ツイン 梨地 ギョーシェ 腕時計 高精度 メンズ JAPAN 純正ベルト",
+   "price": 60000.0,
+   "cur": "JPY",
+   "aud": 625,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1257513245",
+   "year": 1978,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 625
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahoojp-o1238766710": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働品　セイコー　SEIKO　グランドクォーツ　 9943-8030　 デイデイト　1978年製　３針　雪目文字盤　ツインクォーツ　TWIN QUARTZ",
+   "price": 48500.0,
+   "cur": "JPY",
+   "aud": 505,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1238766710",
+   "year": 1978,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 505
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahoojp-v1255553690": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1978年製/新品電池交換/稼働 SEIKO GRAND QUARTZ セイコー グランドツインクォーツ 9943-8030 梨地文字盤 ギョーシェ 腕時計 高精度 メンズ",
+   "price": 70000.0,
+   "cur": "JPY",
+   "aud": 730,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1255553690",
+   "year": 1978,
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 730
+    }
+   ]
+  },
+  "omega-flightmaster-145-026-yahooflea-u1183425613": {
+   "pid": "omega-flightmaster-145-026",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "オメガ/OMEGA/フライトマスター/FLIGHTMASTER/145.026/クロノグラフ/メンズ/手巻き/アンティーク",
+   "price": 500000.0,
+   "cur": "JPY",
+   "aud": 5211,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/u1183425613",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5211
+    }
+   ]
+  },
+  "seiko-bell-matic-4006-7012-yahooflea-z753878668": {
+   "pid": "seiko-bell-matic-4006-7012",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働品】 セイコー ベルマチック 4006-7012 自動巻き ラウンド メンズ シルバー文字盤 ステンレスベルト 3針 27石",
+   "price": 41740.0,
+   "cur": "JPY",
+   "aud": 435,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z753878668",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 435
+    }
+   ]
+  },
+  "seiko-speedtimer-kakume-6138-0030-yahooflea-z757507498": {
+   "pid": "seiko-speedtimer-kakume-6138-0030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "セイコー SEIKO 6138-0030 クロノグラフ 腕時計 ヴィンテージ 1975年10月製造 管理ID：898-29217",
+   "price": 127800.0,
+   "cur": "JPY",
+   "aud": 1332,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z757507498",
+   "year": 1975,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1332
+    }
+   ]
+  },
+  "seiko-speedtimer-kakume-6138-0030-yahooflea-n1023305622": {
+   "pid": "seiko-speedtimer-kakume-6138-0030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "希少 アンティーク SEIKO セイコー 5スポーツ スピードタイマー クロノグラフ 6138-0030 自動巻 メンズサイズ 本物",
+   "price": 178000.0,
+   "cur": "JPY",
+   "aud": 1855,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/n1023305622",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1855
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-yahooflea-z724548580": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "OH済 希少美品　ブルー文字盤　SEIKO スピードタイマー　6139-6002 SEIKO 5スポーツ　箱付き",
+   "price": 184800.0,
+   "cur": "JPY",
+   "aud": 1926,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z724548580",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1926
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-yahooflea-z755595324": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "OH済みSEIKO スピードタイマー　6139-6002 ゴールド文字盤　クロノグラフ",
+   "price": 169800.0,
+   "cur": "JPY",
+   "aud": 1770,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z755595324",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1770
+    }
+   ]
+  },
+  "citizen-challenge-timer-bullhead-67-9011-yahooflea-z754863932": {
+   "pid": "citizen-challenge-timer-bullhead-67-9011",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働】シチズン CITIZEN チャレンジタイマー 67-9011 ツノクロノ ブルヘッド Cal.8110 自動巻き クロノ",
+   "price": 90200.0,
+   "cur": "JPY",
+   "aud": 940,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z754863932",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 940
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-yahooflea-u1252461335": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働 箱 メンズ】SEIKO CREDOR クレドール 8J82-6A00 PACIFIQUE パシフィーク デイト 1998年JAPAN vintage 腕時計",
+   "price": 118000.0,
+   "cur": "JPY",
+   "aud": 1230,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/u1252461335",
+   "year": 1998,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1230
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahooflea-z749076176": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働品】SEIKO セイコー グランドクォーツ 9943-8030 ツインクォーツ 腕時計 デイデイト シルバー文字盤",
+   "price": 87200.0,
+   "cur": "JPY",
+   "aud": 909,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z749076176",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 909
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahooflea-z710243456": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO GRAND QUARTZ 9943-8030 デイデイト メンズ腕時計",
+   "price": 67800.0,
+   "cur": "JPY",
+   "aud": 707,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z710243456",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 707
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahooflea-z719620268": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【1978年製 稼働】SEIKO セイコー GRAND QUARTZ グランドクォーツ 9943-8030 ツイン 雪目文字盤",
+   "price": 49800.0,
+   "cur": "JPY",
+   "aud": 519,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z719620268",
+   "year": 1978,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 519
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahooflea-z724989280": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "オーバーホール済み　SEIKO GRAND QUARTZ セイコー グランドクォーツ 9943-8030 メンズ腕時計",
+   "price": 59800.0,
+   "cur": "JPY",
+   "aud": 623,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z724989280",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 623
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-yahooflea-z675923102": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【新品電池】SEIKO セイコー GRAND QUARTS グランドクォーツ メンズ 腕時計 9943-8030 881767",
+   "price": 27146.0,
+   "cur": "JPY",
+   "aud": 283,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z675923102",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 283
+    }
+   ]
+  },
+  "omega-flightmaster-145-026-mercari-2jj8gaqdeag4mydrfeekxt": {
+   "pid": "omega-flightmaster-145-026",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "オメガ OMEGA 145.026 フライトマスター クロノグラフ Cal.911 手巻き メンズ _923557",
+   "price": 481500.0,
+   "cur": "JPY",
+   "aud": 5018,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JJ8gaqdeaG4MYdRfEeKXt",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5018
+    }
+   ]
+  },
+  "omega-flightmaster-145-026-mercari-2jsohqfrfchsz7r3vjsfbm": {
+   "pid": "omega-flightmaster-145-026",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "オメガ OMEGA 145.026 フライトマスター クロノグラフ Cal.911 手巻き メンズ _957443",
+   "price": 547200.0,
+   "cur": "JPY",
+   "aud": 5703,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JSoHqfrfcHsZ7R3VjsfbM",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5703
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-m27372248566": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【1974年1月製　稼働】SEIKO　V.F.A. 3823-7001　腕時計",
+   "price": 45800.0,
+   "cur": "JPY",
+   "aud": 477,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m27372248566",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 477
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-m83416903685": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【1974年製/稼働/純正ブレス】セイコー 3823-7001 VFA ローマン",
+   "price": 39800.0,
+   "cur": "JPY",
+   "aud": 415,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m83416903685",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 415
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-m13644264315": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【74年製 稼働】SEIKO VFA 3823-7001 特別調整品 フジツボ",
+   "price": 75700.0,
+   "cur": "JPY",
+   "aud": 789,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m13644264315",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 789
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-2jauj2mrmtlbpbnxpsqszp": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー V.F.A 3823-7001 ホワイト QZ メンズ 腕時計 稼働品",
+   "price": 35000.0,
+   "cur": "JPY",
+   "aud": 365,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaUj2mRmtLBPBNXPSQsZP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 365
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-m10531654191": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働/1974年5月製】セイコー V.F.A. 3823-7001 フジツボ",
+   "price": 95200.0,
+   "cur": "JPY",
+   "aud": 992,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m10531654191",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 992
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-2jygiffkxdsub9tvrknmup": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【電池交換済】SEIKO　セイコー　V.F.A　3823-7001　シルバー",
+   "price": 40299.0,
+   "cur": "JPY",
+   "aud": 420,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYGiFFkXDsUb9TvRKNmUP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 420
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-m33890235208": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【1975年製/純正ブレス/稼働】セイコー 3823-7001 VFA クォーツ",
+   "price": 37100.0,
+   "cur": "JPY",
+   "aud": 387,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m33890235208",
+   "year": 1975,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 387
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-7jbyymtg9n9ftmv2pvbmbn": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "デッドストック級 箱付 セイコー U.F.A 3823-7001 シルバー文字盤 QZ メンズ腕時計 1263400 4APT KTU ABC16124",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/7jBYYMTG9N9Ftmv2PVBmBn",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-quartz-v-f-a-3823-7001-mercari-2jxterepo6yhujbvk4xe4s": {
+   "pid": "seiko-quartz-v-f-a-3823-7001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー VFA 462414  3823-7001 QZ デイデイト ネイビー文字盤 メンズ腕時計 0564300 9NBT SMB ABC31858",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXTeRePo6yhUjBvk4xE4S",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "citizen-leopard-28800-4-770382-mercari-2jxwpkdsqnar3r8wtqkmns": {
+   "pid": "citizen-leopard-28800-4-770382",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 シチズン レオパード 28800 24石 4-770382 AT/自動巻 デイデイト ホワイト文字盤 メンズ腕時計 NSK SMB ABC32063",
+   "price": 39000.0,
+   "cur": "JPY",
+   "aud": 406,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXWPKdSqNaR3r8wTQKMNS",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 406
+    }
+   ]
+  },
+  "seiko-bell-matic-4006-7012-mercari-m14266015232": {
+   "pid": "seiko-bell-matic-4006-7012",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働品】 セイコー ベルマチック 4006-7012 自動巻き ラウンド 3針",
+   "price": 39800.0,
+   "cur": "JPY",
+   "aud": 415,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m14266015232",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 415
+    }
+   ]
+  },
+  "seiko-bell-matic-4006-7012-mercari-m54176970115": {
+   "pid": "seiko-bell-matic-4006-7012",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【希少・稼働品】SEIKO ベルマチック 4006-7012 アラーム確認済",
+   "price": 65000.0,
+   "cur": "JPY",
+   "aud": 677,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m54176970115",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 677
+    }
+   ]
+  },
+  "credor-quartz-5932-5040-5932-5040-mercari-m89145771441": {
+   "pid": "credor-quartz-5932-5040-5932-5040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "希少✨Vintage SEIKO Credor 3針 デイト　5932-5040",
+   "price": 65100.0,
+   "cur": "JPY",
+   "aud": 679,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m89145771441",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 679
+    }
+   ]
+  },
+  "credor-quartz-5932-5040-5932-5040-mercari-m29614278964": {
+   "pid": "credor-quartz-5932-5040-5932-5040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "新品電池交換済・稼働品SEIKOCREDORクレドール 5932-5040腕時計",
+   "price": 76500.0,
+   "cur": "JPY",
+   "aud": 797,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m29614278964",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 797
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-mercari-2jxpbmerrn84gsggg7eiug": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー ワールドタイム 3rdモデル 6117-6400 AT/自動巻 ホワイト文字盤 メンズ腕時計 7612110 10DIT MTM ABC33058",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXpbmerrn84GsgGg7eiUg",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-mercari-2jaiqffqbgzeyfev5hbkre": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー ワールドタイム 6117-6400 AT/自動巻 デイト ホワイト文字盤 メンズ腕時計 LOG MTM ABC35839",
+   "price": 158000.0,
+   "cur": "JPY",
+   "aud": 1647,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiqFFQBgZEyFev5HBKRe",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1647
+    }
+   ]
+  },
+  "seiko-world-time-6117-6400-mercari-2jz9qfbqhy2uxwnxaqmtf8": {
+   "pid": "seiko-world-time-6117-6400",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー ワールドタイム 6117-6400 AT/自動巻 GMT デイト ブラック文字盤 メンズ腕時計 0094600 10ERT MYT ABC35191",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZ9QfbQHY2UxwNXaQMtF8",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-kakume-6138-0030-mercari-m25850697705": {
+   "pid": "seiko-speedtimer-kakume-6138-0030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー　スピードタイマー　 6138-0030 Used",
+   "price": 143000.0,
+   "cur": "JPY",
+   "aud": 1490,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m25850697705",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1490
+    }
+   ]
+  },
+  "seiko-speedtimer-kakume-6138-0030-mercari-m50871608188": {
+   "pid": "seiko-speedtimer-kakume-6138-0030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー　５スポー(6138-0030)　SEIKO 5 SPORTS　JDM",
+   "price": 199000.0,
+   "cur": "JPY",
+   "aud": 2074,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m50871608188",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2074
+    }
+   ]
+  },
+  "seiko-speedtimer-kakume-6138-0030-mercari-2jaz2autzhjcrvcrgnlwfz": {
+   "pid": "seiko-speedtimer-kakume-6138-0030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー スピードタイマー 6138-0030 Kakume Big Blue 角目 クロノグラフ アラビア語表記 1977年製 自動巻き時計",
+   "price": 187000.0,
+   "cur": "JPY",
+   "aud": 1949,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jaz2AuTzhJCRVCrgNLwFz",
+   "year": 1977,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1949
+    }
+   ]
+  },
+  "seiko-speedtimer-bullhead-6138-0040-mercari-2jb3mvabetzpd8s5lrpksz": {
+   "pid": "seiko-speedtimer-bullhead-6138-0040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコーSEIKO 5スポーツ 5SPORTS スピードタイマーSpeedTimer クロノグラフ 茶馬 ブルヘッド 6138-0040 腕時計 ブランド時計 管理24005",
+   "price": 298000.0,
+   "cur": "JPY",
+   "aud": 3106,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb3MvabETzpd8S5LRpksz",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 3106
+    }
+   ]
+  },
+  "seiko-speedtimer-bullhead-6138-0040-mercari-2jzxubd8vnnvjvchv8yycj": {
+   "pid": "seiko-speedtimer-bullhead-6138-0040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー スピードタイマー 6138-0040 SS メンズ 自動巻き 時計 SEIKO",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZXuBd8VNnvjVChv8yyCJ",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-bullhead-6138-0040-mercari-2jm6jcxh2qyvyvvevi6h9f": {
+   "pid": "seiko-speedtimer-bullhead-6138-0040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【441301067212】名機 SEIKO セイコー 5スポーツ スピードタイマー 時計 茶馬6138-0040  ツノクロノ 自動巻",
+   "price": 220000.0,
+   "cur": "JPY",
+   "aud": 2293,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JM6Jcxh2QYvyVVeVi6h9F",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2293
+    }
+   ]
+  },
+  "seiko-speedtimer-bullhead-6138-0040-mercari-yqww2wumdr4yac5pzykqdk": {
+   "pid": "seiko-speedtimer-bullhead-6138-0040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "デッドストック級 稼働 良品 セイコー スピードタイマー 6138-0040 402668 AT/自動巻き 黒文字盤 メンズ腕時計 OGH 7512ABC0507210",
+   "price": 190000.0,
+   "cur": "JPY",
+   "aud": 1980,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/yqWW2wUMdr4YaC5PZYkQDK",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1980
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-mercari-m38949477426": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "OH済みSEIKO スピードタイマー　6139-6002 ゴールド文字盤　クロノ",
+   "price": 169800.0,
+   "cur": "JPY",
+   "aud": 1770,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m38949477426",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1770
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-mercari-m10787583035": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー スピードタイマー 6139-6002 自動巻 ペプシベゼル",
+   "price": 89000.0,
+   "cur": "JPY",
+   "aud": 928,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m10787583035",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 928
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-mercari-2jyv3p4y4hnlng4vdmfyt5": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼働 セイコー スピードマスター 6139-6002 AT/自動巻 デイデイト ペプシ ブルー文字盤 メンズ腕時計 10JWY SMB ABC33897",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYV3P4y4HnLnG4vDMfYt5",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-pogue-6139-6002-mercari-m54323275849": {
+   "pid": "seiko-speedtimer-pogue-6139-6002",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "OH済 希少美品　ブルー文字盤　SEIKO スピードタイマー　6139-6002",
+   "price": 184800.0,
+   "cur": "JPY",
+   "aud": 1926,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m54323275849",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1926
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-mercari-2jnqacqxdn3bzxobz9bar3": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼働 セイコー クロノグラフ 6139-7100 725431 AT/自動巻 ブラック/ゴールド文字盤 メンズ腕時計 0445500 3NBT MST ABC19442",
+   "price": 128000.0,
+   "cur": "JPY",
+   "aud": 1334,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JNqACqXdN3bZXobZ9bar3",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1334
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-mercari-2jaiqeceeeu7zcy42cvq6i": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "美品 稼働 セイコー 6139-7100 ヘルメット フジツボ  AT/自動巻 デイデイト ホワイト文字盤 メンズ腕時計 LOG MTM ABC35854",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiqEceeeu7ZcY42cvq6i",
+   "dial": "White",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-mercari-2jbg5ba4umy3dxpsn4pwm2": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO 腕時計 メンズ 6139-7100 ヘルメット ダースベイダー 自動巻きクロノグラフ 6139-7100 1977年3月製",
+   "price": 142780.0,
+   "cur": "JPY",
+   "aud": 1488,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbG5BA4Umy3DxpsN4pwM2",
+   "year": 1977,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1488
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-mercari-rjk9aessamgbxzkdrktnjo": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "デットストック級 稼働 セイコー クロノグラフ 6139-7100 AT ブラック文字盤 メンズ腕時計 0091300 7BJT ABC 16356",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/rJK9aESsAMgBXZkdrKtNJo",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-mercari-2ja6mlfxfud3rrhjjmmfx6": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO 6139-7100 ヴィンテージ フジツボ クロノグラフ ブラック 自動巻 メンズ 腕時計 A#151432",
+   "price": 128400.0,
+   "cur": "JPY",
+   "aud": 1338,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Ja6MLFXFUD3RRHjJmmfX6",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1338
+    }
+   ]
+  },
+  "seiko-speedtimer-helmet-6139-7100-mercari-2jymcvmayqfwzzwvzhddfh": {
+   "pid": "seiko-speedtimer-helmet-6139-7100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼働 セイコー クロノグラフ 6139-7100 AT/自動巻 デイト ブラック文字盤 メンズ腕時計 LOG IGW ABC34260",
+   "price": 128000.0,
+   "cur": "JPY",
+   "aud": 1334,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYmcvMaYQfwZzWvZHDDfh",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1334
+    }
+   ]
+  },
+  "citizen-challenge-timer-bullhead-67-9011-mercari-m90442055412": {
+   "pid": "citizen-challenge-timer-bullhead-67-9011",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働】シチズン チャレンジタイマー 67-9011 ツノクロノ 自動巻き",
+   "price": 90200.0,
+   "cur": "JPY",
+   "aud": 940,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m90442055412",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 940
+    }
+   ]
+  },
+  "seiko-flyback-chronograph-7018-7000-mercari-2jyyjubnpv7aek2fjzkvnn": {
+   "pid": "seiko-flyback-chronograph-7018-7000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO 7018-7000 ヴィンテージ シングルクロノグラフ シルバー 自動巻 メンズ 腕時計 N#149692",
+   "price": 110300.0,
+   "cur": "JPY",
+   "aud": 1150,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYYJubnPV7AEk2Fjzkvnn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1150
+    }
+   ]
+  },
+  "seiko-flyback-chronograph-7018-7000-mercari-2jzzpskwvf6xwturzjf6el": {
+   "pid": "seiko-flyback-chronograph-7018-7000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "1円 稼働 セイコー クロノグラフ 7018-7000 AT/自動巻 23石 デイデイト ブラック文字盤 メンズ腕時計 2502500 11ANT NAM ABC35672",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZzPskwVf6xwtUrZjf6eL",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "jaeger-lecoultre-memovox-speed-beat-875-42-mercari-m79390238629": {
+   "pid": "jaeger-lecoultre-memovox-speed-beat-875-42",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "ジャガールクルト　Memovox 875.42 希少ブルー　70s",
+   "price": 850000.0,
+   "cur": "JPY",
+   "aud": 8859,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m79390238629",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8859
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-mercari-m40088696990": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【1994年8月 メンズ 稼働 】SEIKO CREDOR 8J82-6A00",
+   "price": 117800.0,
+   "cur": "JPY",
+   "aud": 1228,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m40088696990",
+   "year": 1994,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1228
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-mercari-2jzpej3hmwirnsmrcxszgv": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO GCAX997/8J82-6A00 クレドール パシフィーク デイト クォーツ メンズ _990408",
+   "price": 87200.0,
+   "cur": "JPY",
+   "aud": 909,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZPeJ3hMWirnsmRCXSZgV",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 909
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-mercari-2jw8ydzjgeg6jm3vksfu3m": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー クレドール パシフィーク GCAX997/8J82-6A00 SEIKO CREDOR Pacifique メンズ クォーツ 38mm 1994年 OH済 【6ヶ月保証】 CH810",
+   "price": 133100.0,
+   "cur": "JPY",
+   "aud": 1387,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JW8yDZJgeG6JM3vKSFu3M",
+   "year": 1994,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1387
+    }
+   ]
+  },
+  "credor-pacifique-8j82-6a00-mercari-2ja8ytphdysebuhtqs95wq": {
+   "pid": "credor-pacifique-8j82-6a00",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品仕上げ】CREDOR クレドール☆パシフィーク デイト☆GCAX997 セイコー SEIKO クオーツ 8J82-6A00 中古 メンズ腕時計",
+   "price": 138000.0,
+   "cur": "JPY",
+   "aud": 1438,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Ja8yTPHDYSEBUhTqs95wQ",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1438
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m66631109310": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【1978年製/梨地文字盤/稼働】セイコー 9943-8030 グランドクォーツ",
+   "price": 42000.0,
+   "cur": "JPY",
+   "aud": 438,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m66631109310",
+   "year": 1978,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 438
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m46069662262": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "美品 稼働 梨地 セイコー グランドツインクォーツ 78年製 9943-8030",
+   "price": 48900.0,
+   "cur": "JPY",
+   "aud": 510,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m46069662262",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 510
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m83486151468": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO GRAND QUARTZ グランドクォーツ9943-8030腕時計",
+   "price": 67000.0,
+   "cur": "JPY",
+   "aud": 698,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m83486151468",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 698
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m46005154279": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドクオーツ 9943-8030 ツインクオーツ 青文字盤 OH済",
+   "price": 64600.0,
+   "cur": "JPY",
+   "aud": 673,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m46005154279",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 673
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m36913991598": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【78年製 稼働】SEIKO グランドクォーツ 9943-8030 ツイン QZ",
+   "price": 42800.0,
+   "cur": "JPY",
+   "aud": 446,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m36913991598",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 446
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m85039344145": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "78年製/稼働 セイコー グランドツインクォーツ ギョーシェ 9943-8030",
+   "price": 59700.0,
+   "cur": "JPY",
+   "aud": 622,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m85039344145",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 622
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-2jwzj6ztfmxgv5lw2jqiv9": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【中古】SEIKO GRAND QUARTZ 9943-8030 腕時計",
+   "price": 35500.0,
+   "cur": "JPY",
+   "aud": 370,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JWzJ6ZtFmXGv5Lw2Jqiv9",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 370
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-2jyynznvrwsl4uwguuagzb": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "TEC-63\tSEIKO セイコー グランドクオーツ 9943-8030 デイデイト 高精度クォーツ シルバー文字盤 ヴィンテージ メンズ腕時計 純正ブレス 銀座サコム堂【中古】",
+   "price": 82500.0,
+   "cur": "JPY",
+   "aud": 860,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYyNzNVrwsL4uWGUuagzb",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 860
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m91083481118": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "78年製/新品電池/稼働 セイコー グランドツインクォーツ 9943-8030",
+   "price": 68200.0,
+   "cur": "JPY",
+   "aud": 711,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m91083481118",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 711
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m15963009444": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【希少/78年製】SEIKO GRANDQUARTZ 9943-8030 腕時計",
+   "price": 34600.0,
+   "cur": "JPY",
+   "aud": 361,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m15963009444",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 361
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m26315694380": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー　グランドクォーツ 9943-8030 デイデイト　1978年製",
+   "price": 41000.0,
+   "cur": "JPY",
+   "aud": 427,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m26315694380",
+   "year": 1978,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 427
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m85140634154": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品電池/稼働】SEIKO GRANDQUARTZ 9943-8030 腕時計",
+   "price": 51300.0,
+   "cur": "JPY",
+   "aud": 535,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m85140634154",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 535
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m90932267871": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品電池/稼働】SEIKO GRANDQUARTZ 9943-8030 腕時計",
+   "price": 54500.0,
+   "cur": "JPY",
+   "aud": 568,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m90932267871",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 568
+    }
+   ]
+  },
+  "seiko-grand-quartz-9943-8030-mercari-m34850387428": {
+   "pid": "seiko-grand-quartz-9943-8030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO GRAND QUARTZ 9943-8030 腕時計稼働品",
+   "price": 30200.0,
+   "cur": "JPY",
+   "aud": 315,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m34850387428",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 315
+    }
+   ]
+  },
+  "tissot-prx-powermatic-80-t137-407-mercari-2jbthqspmxalwab5icdpdp": {
+   "pid": "tissot-prx-powermatic-80-t137-407",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "ティソ PRX 40mm パワーマティック80 T137.407.11.041.00 ブルー文字盤 100m防水 自動巻き メンズ TISSOT 腕時計",
+   "price": 87920.0,
+   "cur": "JPY",
+   "aud": 916,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbTHQSPMXALwAb5iCDpDp",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 916
+    }
+   ]
+  },
+  "tissot-prx-powermatic-80-t137-407-mercari-2jx9bqmzloo7s9wenyghcv": {
+   "pid": "tissot-prx-powermatic-80-t137-407",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働品】TISSOT ティソ PRX POWERMATIC 80 パワーマティック80 T137.407.11.041.00 ブルー文字盤 40mm 自動巻き デイト メンズ腕時計 中古",
+   "price": 109800.0,
+   "cur": "JPY",
+   "aud": 1144,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JX9BQmZLoo7s9WenYGHcv",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1144
+    }
+   ]
+  },
+  "tissot-prx-powermatic-80-t137-407-mercari-2jvn4k7zbhbslsaabichsp": {
+   "pid": "tissot-prx-powermatic-80-t137-407",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "ティソ TISSOT T137.407.11.041.00 PRX デイト 自動巻き メンズ 良品 内箱・保証書付き_973059",
+   "price": 92900.0,
+   "cur": "JPY",
+   "aud": 968,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVN4k7ZbHBsLSaaBiCHSp",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 968
+    }
+   ]
+  },
+  "seiko-5-sports-5126-6010-yahoojp-v1245658266": {
+   "pid": "seiko-5-sports-5126-6010",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼働 セイコー 5スポーツ 5126-6010 AT/自動巻 23石 デイデイト オレンジ文字盤 メンズ腕時計 0061600 9BJK IGW ABC31323",
+   "price": 188001.0,
+   "cur": "JPY",
+   "aud": 1959,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1245658266",
+   "dial": "Orange",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1959
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6010-yahoojp-b1237064936": {
+   "pid": "seiko-lord-matic-special-5216-6010",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼働 セイコー LMスペシャル 5216-6010 AT/自動巻 デイデイト25石 メンズ腕時計 7251200 7APT MYT ABC26925",
+   "price": 48000.0,
+   "cur": "JPY",
+   "aud": 500,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1237064936",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 500
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahoojp-o1255726897": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼働 セイコー ロードマチック スペシャル 438429 5216-7020 AT/自動巻 23石 デイデイト 青文字盤 メンズ 0280500 11PRT IGW ABC35747",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1255726897",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5256-6000-yahoojp-j1256512602": {
+   "pid": "seiko-king-seiko-vanac-special-5256-6000",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【希少・新品ガラス】キングセイコー バナック スペシャル 5256-6000 歩度調整済 ハイビート 稼働良好 アンティーク",
+   "price": 120000.0,
+   "cur": "JPY",
+   "aud": 1251,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1256512602",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1251
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5256-6010-yahoojp-u1255738610": {
+   "pid": "seiko-king-seiko-vanac-special-5256-6010",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "箱付 セイコー キングセイコー バナック スペシャル 5256-6010 AT/自動巻 デイデイト 青文字盤 メンズ腕時計 5073420 11PRT IGW ABC35755",
+   "price": 555000.0,
+   "cur": "JPY",
+   "aud": 5785,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1255738610",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5785
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-6040-yahoojp-r1227370652": {
+   "pid": "seiko-lord-matic-5606-6040",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー ロードマチック 5606-6040 AT/自動巻 グリーンマーブル文字盤 デイデイト 25石 メンズ腕時計 2000000 NSK ABC21367 TAM",
+   "price": 98000.0,
+   "cur": "JPY",
+   "aud": 1021,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1227370652",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1021
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-yahoojp-l1252862332": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー　ロードマチック　5606-7190 クイックチェンジ可能　 自動巻き　1971年10月製　日本製　 デイデイト 25石 稼働品　風防新品！",
+   "price": 34800.0,
+   "cur": "JPY",
+   "aud": 363,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1252862332",
+   "year": 1971,
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 363
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-yahoojp-q1250941212": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "656/稼働 71年 セイコー LM ロードマチック 5606-7190 自動巻 メンズ ビンテージ",
+   "price": 21000.0,
+   "cur": "JPY",
+   "aud": 219,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1250941212",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 219
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-yahoojp-x1228780404": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー ロードマチック 5606-7190 AT/自動巻 シルバー文字盤 デイデイト メンズ腕時計 2000000 NSK ABC22289 TAM",
+   "price": 28000.0,
+   "cur": "JPY",
+   "aud": 292,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1228780404",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 292
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-yahoojp-c1238914186": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー ロードマチック 25石 5606-7230 AT/自動巻 デイデイト カットガラス グリーン文字盤 メンズ腕時計 2000000 NSK KZK ABC27585",
+   "price": 27000.0,
+   "cur": "JPY",
+   "aud": 281,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1238914186",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 281
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-5050-yahoojp-l1202629417": {
+   "pid": "seiko-king-seiko-vanac-5626-5050",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "★即決★超希少★美品★セイコーバナック5626-5050★スクエア カットガラス★大人気ブラウン文字盤★",
+   "price": 76900.0,
+   "cur": "JPY",
+   "aud": 801,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1202629417",
+   "dial": "Brown",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 801
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-yahoojp-q1250491001": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働品 美品 送料無料 オールドセイコー 腕時計 キングクォーツ メンズ 5856-5000 茶色 スクエア 70s パティナ モザイク文字盤 レア X723",
+   "price": 23980.0,
+   "cur": "JPY",
+   "aud": 250,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1250491001",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 250
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-yahoojp-j1251227860": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン 6106-7570 AT/自動巻 デイデイト グリーン文字盤 メンズ腕時計 0310200 10ERT MYT ABC35196",
+   "price": 36000.0,
+   "cur": "JPY",
+   "aud": 375,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1251227860",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 375
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-yahoojp-f1251814470": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "良品 稼動 セイコー セイコー5スポーツ 6106-7670 AT/自動巻 デイデイト 23石 ブラック文字盤 メンズ腕時計 0566500 10KHT KUT ABC35404",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1251814470",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-advan-7019-7250-yahoojp-k1242064053": {
+   "pid": "seiko-advan-7019-7250",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン 7019-7250 AT/自動巻 デイデイト 21石 ブルー文字盤 メンズ腕時計 0851400 8PRT NGC ABC29416",
+   "price": 77000.0,
+   "cur": "JPY",
+   "aud": 803,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1242064053",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 803
+    }
+   ]
+  },
+  "seiko-advan-7019-7250-yahoojp-s1228794059": {
+   "pid": "seiko-advan-7019-7250",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー アドバン 7019-7250 デイデイト AT/自動巻 ブルー文字盤 メンズ腕時計 2000000 NSK MTM ABC22258",
+   "price": 128000.0,
+   "cur": "JPY",
+   "aud": 1334,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1228794059",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1334
+    }
+   ]
+  },
+  "seiko-advan-7019-7290-yahoojp-h1241591911": {
+   "pid": "seiko-advan-7019-7290",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン 7019-7290 デイデイト AT/自動巻 ブルー文字盤 メンズ腕時計 0068200 8ANT MTM ABC29305",
+   "price": 98000.0,
+   "cur": "JPY",
+   "aud": 1021,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1241591911",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1021
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-yahoojp-e1236277699": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー5 アクタス 7019-7350 AT/自動巻 デイデイト 21石 グリーン文字盤 メンズ腕時計 2000000 6BGY MYT ABC26268",
+   "price": 36000.0,
+   "cur": "JPY",
+   "aud": 375,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1236277699",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 375
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-yahoojp-f1240641412": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 セイコー セイコー5 アクス 7019-7350 AT/自動巻 21石 デイデイト グリーン文字盤 メンズ腕時計 2000000 8NSY NAM ABC28954",
+   "price": 55000.0,
+   "cur": "JPY",
+   "aud": 573,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1240641412",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 573
+    }
+   ]
+  },
+  "credor-locomotive-dawn-blue-gccr995-yahoojp-m1251674130": {
+   "pid": "credor-locomotive-dawn-blue-gccr995",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "クレドール ロコモティブ 腕時計 GCCR995 ブルー メンズ 未使用品",
+   "price": 1838000.0,
+   "cur": "JPY",
+   "aud": 19157,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1251674130",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 19157
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-yahoojp-j1239151801": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "クレドール ロコモティブ 腕時計 GCCR997 グリーン メンズ 未使用品",
+   "price": 1766000.0,
+   "cur": "JPY",
+   "aud": 18406,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1239151801",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18406
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-yahoojp-u1254436658": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー クレドール ロコモティブ GCCR997 中古 メンズ 腕時計 006XSEAU0107",
+   "price": 1768000.0,
+   "cur": "JPY",
+   "aud": 18427,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1254436658",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18427
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-yahoojp-d1257889484": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "[WS][中古]セイコー クレドール ロコモティブ クレドール 50周年記念 世界限定300本 GCCR999(CR01-00A0) グレー メンズ 腕時計",
+   "price": 2171300.0,
+   "cur": "JPY",
+   "aud": 22631,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1257889484",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 22631
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-yahoojp-m1256718473": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー クレドール ロコモティブ ウォッチ 50周年記念モデル 世界限定300本 GCCR999/CR01-00A0 箱 保証書",
+   "price": 2378000.0,
+   "cur": "JPY",
+   "aud": 24785,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1256718473",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 24785
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-yahoojp-1256701622": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー クレドール ロコモティブ ウォッチ 50周年記念モデル 世界限定300本 GCCR999/CR01-00A0 箱 保証書",
+   "price": 2378000.0,
+   "cur": "JPY",
+   "aud": 24785,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1256701622",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 24785
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-yahooflea-z749314330": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "稼働品 美品 オールドセイコー 腕時計 キングクォーツ メンズ 5856-5000 茶色 スクエア 70s パティナ モザイク盤",
+   "price": 23980.0,
+   "cur": "JPY",
+   "aud": 250,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z749314330",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 250
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-yahooflea-z728146428": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【1974年製/稼働】セイコー 5 アクタス 7019-7350 21石 自動巻き カットガラス ブルー文字盤 デイデイト メンズ",
+   "price": 27460.0,
+   "cur": "JPY",
+   "aud": 286,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z728146428",
+   "dial": "Blue",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 286
+    }
+   ]
+  },
+  "seiko-5-sports-5126-6010-mercari-2jxc2dmx7mas3vu7devdke": {
+   "pid": "seiko-5-sports-5126-6010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼働 セイコー 5スポーツ 5126-6010 AT/自動巻 23石 デイデイト オレンジ文字盤 メンズ腕時計 0061600 9BJK IGW ABC31323",
+   "price": 188000.0,
+   "cur": "JPY",
+   "aud": 1959,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXC2DMx7mas3VU7devDKe",
+   "dial": "Orange",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1959
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6010-mercari-2jtx4mh6evhb2csvjy7znc": {
+   "pid": "seiko-lord-matic-special-5216-6010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼働 セイコー LMスペシャル 5216-6010 AT/自動巻 デイデイト25石 メンズ腕時計 7251200 7APT MYT ABC26925",
+   "price": 48000.0,
+   "cur": "JPY",
+   "aud": 500,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JTx4mH6eVHb2csvJY7ZNC",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 500
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6040-mercari-m88074000425": {
+   "pid": "seiko-lord-matic-special-5216-6040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働】セイコー ロードマチックスペシャル 5216-6040 緑文字盤 自動巻",
+   "price": 80000.0,
+   "cur": "JPY",
+   "aud": 834,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m88074000425",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 834
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-mercari-m97544550979": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "74年製/デッドストック/AT/稼働 セイコーLMスペシャル 5216-7020",
+   "price": 399700.0,
+   "cur": "JPY",
+   "aud": 4166,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m97544550979",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4166
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-mercari-2jaiqbh3nik8bwreagwg6k": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼働 セイコー ロードマチック スペシャル 438429 5216-7020 AT/自動巻 23石 デイデイト 青文字盤 メンズ 0280500 11PRT IGW ABC35747",
+   "price": 88000.0,
+   "cur": "JPY",
+   "aud": 917,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiqBH3Nik8bwReAGWG6k",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 917
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-mercari-m61754042562": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働/1974年】セイコー LMスペシャル 5216-7070ブラウン 自動巻",
+   "price": 49980.0,
+   "cur": "JPY",
+   "aud": 521,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m61754042562",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 521
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-mercari-m89330371762": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【希少/稼働】セイコー LM スペシャル 5216-7070 23石 自動巻き",
+   "price": 58100.0,
+   "cur": "JPY",
+   "aud": 606,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m89330371762",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 606
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-mercari-m42311186244": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "76年製/自動巻き/稼働 セイコーLMスペシャル 絹目文字盤 5216-8020",
+   "price": 52200.0,
+   "cur": "JPY",
+   "aud": 544,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m42311186244",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 544
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5256-6010-mercari-2jaiqbuankhpxwh6d2y7pv": {
+   "pid": "seiko-king-seiko-vanac-special-5256-6010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "箱付 セイコー キングセイコー バナック スペシャル 5256-6010 AT/自動巻 デイデイト 青文字盤 メンズ腕時計 5073420 11PRT IGW ABC35755",
+   "price": 555000.0,
+   "cur": "JPY",
+   "aud": 5785,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiqBUaNKHPxWh6D2y7PV",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5785
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-6040-mercari-2jq9y7mwgnujgvntsd5wzt": {
+   "pid": "seiko-lord-matic-5606-6040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー ロードマチック 5606-6040 AT/自動巻 グリーンマーブル文字盤 デイデイト 25石 メンズ腕時計 2000000 NSK ABC21367 TAM",
+   "price": 98000.0,
+   "cur": "JPY",
+   "aud": 1021,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JQ9y7MwGnuJGVnTSd5wZT",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1021
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-mercari-2jqjgxmtmcvhhvyfryywfe": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー ロードマチック 5606-7190 AT/自動巻 シルバー文字盤 デイデイト メンズ腕時計 2000000 NSK ABC22289 TAM",
+   "price": 28000.0,
+   "cur": "JPY",
+   "aud": 292,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JQjGxmTMcvHhVYFRyywFe",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 292
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-2jue3yrgohjsjyzd9iakqz": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー ロードマチック 25石 5606-7230  AT/自動巻 デイデイト カットガラス グリーン文字盤 メンズ腕時計 2000000 NSK KZK ABC27585",
+   "price": 27000.0,
+   "cur": "JPY",
+   "aud": 281,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JUe3YrgoHjSJyZD9iaKqZ",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 281
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7320-mercari-m55930063948": {
+   "pid": "seiko-lord-matic-5606-7320",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【73年11月製造】セイコー LM 5606-7320 自動巻き カットガラス",
+   "price": 66300.0,
+   "cur": "JPY",
+   "aud": 691,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m55930063948",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 691
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-8110-mercari-m12289479676": {
+   "pid": "seiko-lord-matic-5606-8110",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー LM 5606-8110 カットガラス グリーン AT 腕時計",
+   "price": 32000.0,
+   "cur": "JPY",
+   "aud": 334,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m12289479676",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 334
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-5050-mercari-m20964745857": {
+   "pid": "seiko-king-seiko-vanac-5626-5050",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "キングセイコー バナック 5626-5050　　　　　　　　　【稼働品】",
+   "price": 50000.0,
+   "cur": "JPY",
+   "aud": 521,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m20964745857",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 521
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-5050-mercari-m33480988033": {
+   "pid": "seiko-king-seiko-vanac-5626-5050",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "72年製/AT/稼働 キングセイコー バナック YG文字盤 5626-5050",
+   "price": 93500.0,
+   "cur": "JPY",
+   "aud": 975,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m33480988033",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 975
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-7180-mercari-m67097263673": {
+   "pid": "seiko-king-seiko-vanac-5626-7180",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "73年製/AT/稼働 キングセイコー バナック ブルー文字盤 5626-7180",
+   "price": 174700.0,
+   "cur": "JPY",
+   "aud": 1821,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m67097263673",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1821
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-mercari-m26035472026": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "77年製/稼働 セイコー キングクォーツ 5856-5000 雪目文字盤 KQ",
+   "price": 37800.0,
+   "cur": "JPY",
+   "aud": 394,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m26035472026",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 394
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-mercari-2jyuupvpdzdwjwf9qxk3rc": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働品 美品 送料無料 オールドセイコー 腕時計 キングクォーツ メンズ 5856-5000 茶色 シルバー スクエア ヴィンテージ 70s レトロ パティナ モザイク文字盤 ロゴ マーク ビジネス ハイブランド 珍しい 人気 おしゃれ 日",
+   "price": 23980.0,
+   "cur": "JPY",
+   "aud": 250,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYuUpvpDZDwJWf9qXK3rC",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 250
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-m38089363731": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン AT 6106-7570 ゴールド文字盤 カットガラス",
+   "price": 57100.0,
+   "cur": "JPY",
+   "aud": 595,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m38089363731",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 595
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-2jz9qfrgutxir8eoz7sbye": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン 6106-7570 AT/自動巻 デイデイト グリーン文字盤 メンズ腕時計 0310200 10ERT MYT ABC35196",
+   "price": 36000.0,
+   "cur": "JPY",
+   "aud": 375,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZ9QfrgUTxiR8eoZ7sbye",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 375
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-mercari-m74483175767": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "希少セイコー アドバン6106-7670 デッドストック級",
+   "price": 190000.0,
+   "cur": "JPY",
+   "aud": 1980,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m74483175767",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1980
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-mercari-m83358131138": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "1973年製/デッドストック/AT/稼働 セイコー アドバン 6106-7670",
+   "price": 93300.0,
+   "cur": "JPY",
+   "aud": 972,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m83358131138",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 972
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-mercari-m34715998940": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "1974年製/自動巻き/稼働 セイコー アドバン ブルー文字盤6106-7670",
+   "price": 76200.0,
+   "cur": "JPY",
+   "aud": 794,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m34715998940",
+   "dial": "Blue",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 794
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-mercari-2jznhl9qwp6sqhwz6nhzqb": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "良品 稼動 セイコー セイコー5スポーツ 6106-7670 AT/自動巻 デイデイト 23石 ブラック文字盤 メンズ腕時計 0566500 10KHT KUT ABC35404",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2064,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZNHL9QWp6sqhwZ6Nhzqb",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2064
+    }
+   ]
+  },
+  "seiko-advan-6106-7710-mercari-m60004783440": {
+   "pid": "seiko-advan-6106-7710",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "73年製/自動巻き/稼働 セイコー アドバン グリーン文字盤 6106-7710",
+   "price": 93800.0,
+   "cur": "JPY",
+   "aud": 978,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m60004783440",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 978
+    }
+   ]
+  },
+  "seiko-advan-7019-7230-mercari-m63739127312": {
+   "pid": "seiko-advan-7019-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "73年製/稼働 セイコー アドバン プリズムグリーン文字盤 7019-7230",
+   "price": 147400.0,
+   "cur": "JPY",
+   "aud": 1536,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m63739127312",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1536
+    }
+   ]
+  },
+  "seiko-advan-7019-7250-mercari-2jvs7ns7nzv4aj4q9vm4vo": {
+   "pid": "seiko-advan-7019-7250",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン 7019-7250 AT/自動巻 デイデイト 21石 ブルー文字盤 メンズ腕時計 0851400 8PRT NGC ABC29416",
+   "price": 77000.0,
+   "cur": "JPY",
+   "aud": 803,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVs7Ns7nZv4AJ4q9Vm4Vo",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 803
+    }
+   ]
+  },
+  "seiko-advan-7019-7250-mercari-2jqjgthwwbkpnnc5mkgwpb": {
+   "pid": "seiko-advan-7019-7250",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー アドバン 7019-7250 デイデイト AT/自動巻 ブルー文字盤 メンズ腕時計 2000000 NSK MTM ABC22258",
+   "price": 128000.0,
+   "cur": "JPY",
+   "aud": 1334,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JQjGthWwbKpnnc5mKgWpb",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1334
+    }
+   ]
+  },
+  "seiko-advan-7019-7290-mercari-m53511589871": {
+   "pid": "seiko-advan-7019-7290",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー　アドバン　ヴィンテージ　7019-7290 レア",
+   "price": 58000.0,
+   "cur": "JPY",
+   "aud": 605,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m53511589871",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 605
+    }
+   ]
+  },
+  "seiko-advan-7019-7290-mercari-2jvgiyp6ex6844qat7ikgw": {
+   "pid": "seiko-advan-7019-7290",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー アドバン 7019-7290 デイデイト AT/自動巻 ブルー文字盤 メンズ腕時計 0068200 8ANT MTM ABC29305",
+   "price": 98000.0,
+   "cur": "JPY",
+   "aud": 1021,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVgiyP6Ex6844qAt7ikGw",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1021
+    }
+   ]
+  },
+  "seiko-advan-7019-7300-mercari-m48543417978": {
+   "pid": "seiko-advan-7019-7300",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "73年製/稼働 セイコーアドバン グリーン文字盤 カットガラス7019-7300",
+   "price": 77900.0,
+   "cur": "JPY",
+   "aud": 812,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m48543417978",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 812
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-mercari-m44006000953": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【1974年製/稼働】セイコー 5 アクタス 7019-7350 自動巻き",
+   "price": 24100.0,
+   "cur": "JPY",
+   "aud": 251,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m44006000953",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 251
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-mercari-2jtepzkh9dca9vr4j8mche": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー5 アクタス 7019-7350 AT/自動巻 デイデイト 21石 グリーン文字盤 メンズ腕時計 2000000 6BGY MYT ABC26268",
+   "price": 36000.0,
+   "cur": "JPY",
+   "aud": 375,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JTePzKh9DcA9VR4j8mchE",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 375
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-mercari-2jvlebcanstxatctfepvys": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 セイコー セイコー5 アクス 7019-7350 AT/自動巻 21石 デイデイト グリーン文字盤 メンズ腕時計 2000000 8NSY NAM ABC28954",
+   "price": 55000.0,
+   "cur": "JPY",
+   "aud": 573,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVLEBcaNSTxATctfEPVYs",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 573
+    }
+   ]
+  },
+  "credor-locomotive-dawn-blue-gccr995-mercari-2jvcscc6j4j4r4zdiyqtz8": {
+   "pid": "credor-locomotive-dawn-blue-gccr995",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー クレドールロコモティブ TI CR01-00B0/GCCR995 TI 自動巻",
+   "price": 1744800.0,
+   "cur": "JPY",
+   "aud": 18185,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVCSCC6j4j4r4zDiYQTz8",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18185
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-mercari-2ju7jybkbdhvfqzd6gctgk": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー クレドールロコモティブ TI CR01-00B0/GCCR997 TI 自動巻",
+   "price": 1785600.0,
+   "cur": "JPY",
+   "aud": 18611,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JU7JybkbDHvFqzD6gCtgK",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18611
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-mercari-2jajfzwmxfhfdxwsxou76f": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー クレドール ロコモティブ GCCR997 中古 メンズ",
+   "price": 1857000.0,
+   "cur": "JPY",
+   "aud": 19355,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaJfzwmxFhfDxWsXou76F",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 19355
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-mercari-2jyoqhzbbbvj6rxogbavcd": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー クレドール ロコモティブ ウォッチ 50周年記念モデル 世界限定300本 GCCR999/CR01-00A0 箱 保証書",
+   "price": 2419000.0,
+   "cur": "JPY",
+   "aud": 25212,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYoQhZbbBvJ6rxogbaVcD",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 25212
+    }
+   ]
   }
  },
  "meta": {
-  "lastRun": "2026-12-28T07:41:20+00:00",
+  "lastRun": "2026-12-28T08:04:19+00:00",
   "unread": [],
   "jpy": 0.00947508,
   "market": "2026-12-28"
