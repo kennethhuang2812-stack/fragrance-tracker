@@ -27,8 +27,9 @@ Helpers the daily price check can run in its cloud session.
   Farmers, Chemist Warehouse NZ, The Warehouse, Adore Beauty NZ and Sephora NZ refuse cloud servers,
   so they need Ken's browser or hand prices. Smith & Caughey's closed in 2025.
 - `watches.py` reads new and second-hand prices for the watches in `watches/data.json`, matched by
-  reference number (about two minutes). It also keeps what each watch has gone for and finds missing photos. `python3 tools/watches.py check watches/data.json` saves
+  reference number (about three minutes). It also keeps what each watch has gone for and finds missing photos. `python3 tools/watches.py check watches/data.json` saves
   today's prices, `find "Tudor" "79030N"` looks a reference up, and `add` puts a watch on the list.
+  `market` reads Chrono24 and Instagram through Apify, once a week at most.
 - `images.py` finds a product photo for each fragrance from the store pages it is already
   tracked at (Shopify product JSON, or the page's og:image / JSON-LD image), checking robots.txt
   first and skipping hand-only stores and bot checks. It saves `img`, `imgFrom` (store id) and,

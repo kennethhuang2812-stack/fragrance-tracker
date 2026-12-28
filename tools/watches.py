@@ -10,12 +10,16 @@ A watch is matched by its reference number, never by its name alone, because one
   Overseas:     Ookura, Tokei Medic and Regalo (Japan), The Paleh (Singapore), Atelier Victor (UAE), Bulang and Sons (Netherlands), Sabi Watches (France), and from
                 the USA Belmont Watches, Craft and Tailored, Oliver and Clarke, Analog Shift and Hairspring
 
-robots.txt of each allows these pages (checked 2026-12-28), and it is checked again on every run.
-Not read: Chrono24 (refuses automated reads), eBay, Subdial, WatchBox and Bob's Watches (robots.txt bars AI agents),
-WatchCharts (bot check). The app links to Chrono24 and eBay searches instead.
+  Marketplaces: Yahoo Auctions (buy-now only), Yahoo Flea Market and Mercari in Japan, daily, for the Japanese watches.
+                Once a week through Apify, which Ken asked for on 2026-12-28: Chrono24 and the Instagram seller _goldenepoch_
+
+robots.txt of each store allows these pages (checked 2026-12-28), and it is checked again on every run.
+Not read: eBay, Subdial, WatchBox and Bob's Watches (robots.txt bars AI agents), WatchCharts (bot check).
 
 Usage:
   python3 tools/watches.py check watches/data.json     read the stores and save today's prices (about 2 min)
+  python3 tools/watches.py market watches/data.json    read Chrono24 and Instagram through Apify (needs APIFY_TOKEN, at most
+                                                       US$0.40 a run, skipped when the month's credit is mostly used)
   python3 tools/watches.py find "Tudor" "79030N" ...   look up a brand and its reference numbers, change nothing
   python3 tools/watches.py add watches/data.json '{"brand":"Tudor","name":"Black Bay 58","ref":"79030N"}'
                                                        put a watch on the list, then run check
@@ -30,6 +34,7 @@ Optional fields for a watch:
   look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet
 """
 import collections, datetime, functools, html, json, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
 UA = "Mozilla/5.0 (compatible; Claude-User; personal price tracker)"  # honest: never disguise as a browser
@@ -66,8 +71,17 @@ STORES = {
     "sabi": ("used", "shopify", "www.sabiwatches.com", "Sabi Watches", None),
     "analogshift": ("used", "shopify", "www.analogshift.com", "Analog Shift", None),
     "hairspring": ("used", "shopify", "www.hairspring.com", "Hairspring", None),
+    "yahoojp": ("used", "japan", "auctions.yahoo.co.jp", "Yahoo Auctions", None),
+    "yahooflea": ("used", "japan", "paypayfleamarket.yahoo.co.jp", "Yahoo Flea Market", None),
+    "mercari": ("used", "japan", "jp.mercari.com", "Mercari", None),
+    "chrono24": ("used", "apify", "www.chrono24.com", "Chrono24", None),
+    "goldenepoch": ("used", "apify", "www.instagram.com/_goldenepoch_", "Goldenepoch on Instagram", None),
 }
-ABROAD = {"ookura": ("JP", "JPY"), "tokeimedic": ("JP", "JPY"), "regalo": ("JP", "JPY"), "paleh": ("SG", "SGD"), "ateliervictor": ("AE", "AED"), "bulang": ("NL", "EUR"), "sabi": ("FR", "EUR"),
+APIFY = "https://api.apify.com/v2"
+RUN_USD, STOP_USD = 0.40, 4.00  # most a weekly run may cost; no run once the month is past this, so the flight check keeps its share of the US$5
+PER_WATCH = 3  # Chrono24 listings read for each watch
+JP_BRANDS = ("seiko", "credor", "citizen")  # looked up on the Japanese marketplaces, where Swiss names draw too many fakes
+ABROAD = {"yahoojp": ("JP", "JPY"), "yahooflea": ("JP", "JPY"), "mercari": ("JP", "JPY"), "ookura": ("JP", "JPY"), "tokeimedic": ("JP", "JPY"), "regalo": ("JP", "JPY"), "paleh": ("SG", "SGD"), "ateliervictor": ("AE", "AED"), "bulang": ("NL", "EUR"), "sabi": ("FR", "EUR"),
           **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring")}}
 PAST = 3 * 365  # days back that a sold listing still says something about the price
 KEEP_GONE = 90  # days a second-hand watch stays in the file after its listing goes
@@ -87,6 +101,9 @@ ALIAS = {"tagheuer": ["tagheuer", "heuer"], "iwc": ["iwc"], "iwcschaffhausen": [
          "credor": ["credor", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
 # Things sold beside watches that quote the same reference.
 NOT_A_WATCH = re.compile(r"\b(straps?|bracelet|band|links?|buckle|clasp|bezel|insert|crystal|winder|box|booklet|manual|card) (only|for|to suit|to fit)\b|\b(replacement|spare|aftermarket|custom|modded|replica|homage)\b", re.I)
+PARTS = re.compile("部品|パーツ|ジャンク|のみ|不動|説明書|カタログ|広告|リダン|まとめ|純正文字盤|腕時計用|巻真|難あり|要修理|動作未確認|未稼働|訳あり|不良|レディース")
+LOOSE = re.compile("ガラス|風防|ベルト|ブレス|バンド|リューズ|ベゼル|純正|社外|未使用")
+WHOLE = re.compile("腕時計|稼働|稼動|自動巻|オートマ|automatic|手巻|クォーツ|クオーツ|動作|文字盤|デイデイト", re.I)
 WARRANTY = re.compile("保証プラン|proteger", re.I)  # Ookura sells one per watch, under the watch's own reference
 STATED = re.compile(r"\bref(?:erence)?\b[.\s]*(?:no\.?\s*)?[a-z]{0,3}[.\s]?\d{3}")
 MIN = 100  # AUD: anything cheaper is a part, a strap or a deposit
@@ -154,9 +171,12 @@ def details(text):
     t = fold(text).replace("_", " ").replace("&amp;", "&")
     out = {}
     m = re.search(r"(?<![\d.\-/])(19[4-9]\d|20[0-4]\d)(?![\d.\-/])", t)
+    m = re.search(r"(19[4-9]\d|20[0-4]\d)年", text) or m
     if m and int(m.group(1)) <= int(TODAY[:4]) + 1:
         out["year"] = int(m.group(1))
-    if "未使用" in text or "新品" in text or re.search(r"\b(unworn|bnib|lnib|brand new)\b", t):
+    if "現状" in text:
+        out["cond"] = "Sold as is"
+    elif re.search("未使用|新品(?!ガラス|風防|ベルト|バンド|仕上|同様)", text) or re.search(r"\b(unworn|bnib|lnib|brand new)\b", t):
         out["cond"] = "Unworn"
     elif re.search(r"\b(near mint|mint|like new)\b", t):
         out["cond"] = "Like new"
@@ -174,8 +194,15 @@ def details(text):
 COLOURS = "silver white blue green brown purple red gold black grey teal orange".split()
 
 
+JP_COLOURS = {"シルバー": "silver", "ホワイト": "white", "白": "white", "ブルー": "blue", "青": "blue", "グリーン": "green", "緑": "green", "ブラウン": "brown", "茶": "brown", "パープル": "purple", "紫": "purple",
+              "ボルドー": "red", "レッド": "red", "赤": "red", "ゴールド": "gold", "ブラック": "black", "黒": "black", "グレー": "grey", "オレンジ": "orange"}
+
+
 def dial(text):
     """The dial colour a listing gives, such as "Purple and blue"."""
+    jp = re.search("(" + "|".join(JP_COLOURS) + ")(?:色|系|グラデーション|/| )*文字盤", text)
+    if jp:
+        return JP_COLOURS[jp.group(1)].capitalize()
     s = next((s for s in re.split(r"[.!;\n]", fold(text)) if re.search(r"\bdials?\b", s)), "")
     return " and ".join([c for c in COLOURS if re.search(r"\b" + c, s)][:2]).capitalize()
 
@@ -301,12 +328,127 @@ def read_wristies(host, brands):
     return out
 
 
-READ = {"shopify": (read_shopify, "/products.json"), "abovetime": (read_abovetime, "/watches"), "wristies": (read_wristies, "/shop/omega")}
+def next_data(page):
+    return json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))["props"]
 
 
-def read_all(brands):
+def a_watch(title):
+    """False for the parts, broken watches and lone crystals sold beside them under the same reference."""
+    return not PARTS.search(title) and not (LOOSE.search(title) and not WHOLE.search(title))
+
+
+def yahoo_items(page):
+    """Buy-now listings only: a running auction's bid isn't a price anyone can pay yet."""
+    got = next_data(page)["pageProps"]["initialState"]["search"]["items"]["listing"]["items"]
+    return [{"title": x["title"], "price": float(x["buyNowPrice"]), "in": True, "photo": x.get("imageUrl"), "url": "https://auctions.yahoo.co.jp/jp/auction/" + x["auctionId"]}
+            for x in got if x.get("buyNowPrice") and not x.get("isFleamarketItem") and any(c["name"] == "ブランド腕時計" for c in x.get("categoryPath") or [])]
+
+
+def flea_items(page):
+    got = next_data(page)["initialState"]["searchState"]["search"]["result"]["items"]
+    return [{"title": x["title"], "price": float(x["price"]), "in": True, "photo": x.get("thumbnailImageUrl"), "url": "https://paypayfleamarket.yahoo.co.jp/item/" + x["id"]}
+            for x in got if x.get("itemStatus") == "OPEN" and "腕時計" in str(x.get("category"))]
+
+
+def mercari_items(page):
+    out = []
+    for c in page.split('data-testid="item-cell"')[1:]:
+        url, name, price = re.search(r'href="(/(?:item|shops/product)/[^"?]+)', c), re.search(r'thumbnail-item-name"[^>]*>([^<]*)', c), re.search(r">([\d,]+)</span>", c)
+        if url and name and price:
+            out.append({"title": html.unescape(name.group(1)), "price": float(price.group(1).replace(",", "")), "in": "売り切れ" not in c, "url": "https://jp.mercari.com" + url.group(1)})
+    return out
+
+
+JAPAN = {"auctions.yahoo.co.jp": ("/search/search?p=", yahoo_items), "paypayfleamarket.yahoo.co.jp": ("/search/", flea_items), "jp.mercari.com": ("/search?keyword=", mercari_items)}
+
+
+def read_japan(host, products):
+    """Look each Japanese watch up by its reference."""
+    path, items = JAPAN[host]
+
+    def look(ref):
+        try:
+            page = get(f"https://{host}{path}{urllib.parse.quote(ref)}")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:  # Yahoo Flea Market answers this when nothing matches
+                return []
+            raise
+        time.sleep(0.6)
+        return items(page)
+
+    refs = sorted({p["ref"] for p in products if squash(p["brand"]) in JP_BRANDS and p.get("ref")})
+    with ThreadPoolExecutor(3) as pool:
+        out = {it["url"]: {**it, "brand": "", "extra": "", "was": None, "cur": "JPY"} for got in pool.map(look, refs) for it in got if a_watch(it["title"])}
+    return list(out.values())
+
+
+# ---------- marketplaces, through Apify ----------
+def apify(path, body=None):
+    req = urllib.request.Request(APIFY + path, json.dumps(body).encode() if body else None,
+                                 {"Authorization": "Bearer " + os.environ["APIFY_TOKEN"], "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=150) as r:
+        return json.load(r)
+
+
+def actor(name, body, usd):
+    return apify(f"/acts/{name}/run-sync-get-dataset-items?timeout=120&maxTotalChargeUsd={usd}", body)
+
+
+def chrono24_items(rows):
+    out = []
+    for x in rows:
+        d = x.get("detail") or {}
+        title = f"{x.get('brand') or ''} {x.get('subtitle') or x.get('title') or ''}".strip()
+        body = re.sub(r"<[^>]+>", " ", html.unescape(d.get("description") or ""))
+        if not x.get("price") or not x.get("listingUrl") or d.get("sold") or d.get("reserved") or re.search(r"only ships? (in|to) (the )?us", title, re.I):
+            continue
+        year = re.match(r"(19|20)\d\d$", str(d.get("yearOfProduction") or ""))
+        cond = "Unworn" if d.get("conditionNew") else (re.search(r"\((.+)\)", d.get("condition") or "") or ["", ""])[1].capitalize()
+        out.append({"title": title, "brand": x.get("brand"), "extra": d.get("referenceNumber") or "", "body": body[:1500], "price": float(x["price"]), "cur": x["currency"],
+                    "was": None, "in": True, "url": x["listingUrl"], "country": (x.get("location") or {}).get("countryCode") or "",
+                    "dial": dial(title + ". " + body) or (d.get("dialColor") or ""), "year": year and int(year.group(0)), "cond": cond})
+    return out
+
+
+def instagram_items(posts):
+    """Posts with a price in US dollars, which this seller gives with shipping, tax and duty included. Sold ones lose their price."""
+    out = []
+    for x in posts:
+        text = x.get("caption") or ""
+        m = re.search(r"\$\s?([\d,]+)(?:\.\d\d)?\s*USD", text)
+        if m and x.get("url") and not re.search(r"sold\s*out", text, re.I):
+            out.append({"title": " ".join(text.split("\n\n")[0].split()), "brand": "", "extra": "", "body": text[:1500], "price": float(m.group(1).replace(",", "")),
+                        "cur": "USD", "was": None, "in": True, "landed": True, "url": x["url"]})
+    return out
+
+
+def read_market(products, usd=RUN_USD):
+    """(items per store, ids of the watches looked up in each). Ken's own list goes first, then the ideas, until the money is spent."""
+    posts = actor("apify~instagram-scraper", {"directUrls": ["https://www.instagram.com/_goldenepoch_/"], "resultsType": "posts", "resultsLimit": 12}, 0.04)
+    rows, done, left = [], [], usd - 0.04
+    for p in sorted(products.values(), key=lambda p: (bool(p.get("idea")), p.get("order", 99))):
+        if left < PER_WATCH * 0.0025:
+            break
+        known = [x["a"] for x in p.get("market", {}).get("used", [])[-1:]] + sorted(x["aud"] for x in p.get("past") or [])[:1]
+        # With a known price the cheapest come first, from half of it up, which leaves out parts and straps.
+        body = {"searchQueries": [p["brand"] + " " + (p.get("ref") or p["name"])], "maxResults": PER_WATCH, "enrichDetails": True, "currency": "AUD",
+                **({"sortOrder": "1", "priceFrom": round(min(known) / 2)} if known else {"sortOrder": "0"})}
+        try:
+            got = actor("epicscrapers~chrono24-scraper", body, 0.01)
+        except Exception as e:
+            print(f"Chrono24, {p['name']}: couldn't read ({e})", file=sys.stderr)
+            continue
+        rows, left = rows + got, left - len(got) * 0.0025
+        done.append(p["id"])
+    return {"chrono24": chrono24_items(rows), "goldenepoch": instagram_items(posts)}, {"chrono24": set(done), "goldenepoch": set()}
+
+
+READ = {"japan": (read_japan, "/search/seiko"), "shopify": (read_shopify, "/products.json"), "abovetime": (read_abovetime, "/watches"), "wristies": (read_wristies, "/shop/omega")}
+
+
+def read_all(products):
     """{store: items}. None means the store couldn't be read, [] or a missing store means it had nothing to read."""
-    got = {}
+    got, brands = {}, list(dict.fromkeys(p["brand"] for p in products))
 
     def one(rid):
         kind, how, host, name, only = STORES[rid]
@@ -314,13 +456,13 @@ def read_all(brands):
         try:
             if not allowed(host, path):
                 raise RuntimeError("robots.txt doesn't allow it")
-            got[rid] = fn(host, brands)
-            if not got[rid] and how != "wristies":
+            got[rid] = fn(host, products if how == "japan" else brands)
+            if not got[rid] and how not in ("wristies", "japan"):
                 raise RuntimeError("no products came back")
         except Exception as e:
             print(f"{name}: couldn't read ({e})", file=sys.stderr)
             got[rid] = None
-    want = [r for r, s in STORES.items() if s[4] is None or {squash(b).replace("-", "") for b in brands} & set(s[4].split())]
+    want = [r for r, s in STORES.items() if s[1] != "apify" and (s[4] is None or {squash(b).replace("-", "") for b in brands} & set(s[4].split()))]
     ts = [threading.Thread(target=one, args=(r,)) for r in want]
     [t.start() for t in ts]
     [t.join() for t in ts]
@@ -336,16 +478,16 @@ def found(products, got, fx=None):
         kind = STORES[rid][0]
         for it in items or []:
             cur = it.get("cur") or ABROAD.get(rid, ("AU", "AUD"))[1]
-            abroad = rid in ABROAD
+            abroad = not it.get("landed") and (rid in ABROAD or it.get("country", "AU") != "AU")
             if cur != "AUD" and not fx.get(cur):
                 continue
-            aud = lambda v: v if not abroad and cur == "AUD" else round(v * (fx[cur] if cur != "AUD" else 1) * 1.1)  # 1.1: GST on import
+            aud = lambda v: v if not abroad and cur == "AUD" else round(v * (fx[cur] if cur != "AUD" else 1) * (1.1 if abroad else 1))  # 1.1: GST on import
             if aud(it["price"]) < MIN:
                 continue
             for pid, p in products.items():
                 if not matches(p, it):
                     continue
-                key = re.sub(r"[^a-z0-9]+", "-", fold(urllib.parse.urlsplit(it["url"]).path.rsplit("/", 1)[-1] + (it["url"].split("variant=")[1] if "variant=" in it["url"] else ""))).strip("-")
+                key = re.sub(r"[^a-z0-9]+", "-", fold(urllib.parse.urlsplit(it["url"]).path.rstrip("/").rsplit("/", 1)[-1] + (it["url"].split("variant=")[1] if "variant=" in it["url"] else ""))).strip("-")
                 l = {"pid": pid, "rid": rid, "kind": kind, "title": it["title"][:120], "price": it["price"], "cur": cur, "aud": aud(it["price"]),
                      "stock": "in" if it["in"] else "out", "url": it["url"]}
                 if it["was"]:
@@ -354,8 +496,7 @@ def found(products, got, fx=None):
                     if dial(it["title"] + ". " + (it.get("body") or "")):
                         l["dial"] = dial(it["title"] + ". " + (it.get("body") or ""))
                     l.update(details(it["title"] + " | " + it.get("extra", "")))
-                    if it.get("set"):
-                        l["set"] = it["set"]
+                    l.update({k: it[k] for k in ("set", "dial", "year", "cond", "country", "landed") if it.get(k)})
                 out[f"{pid}-{rid}-{key}"] = l
     # Wristies lists other dealers' watches, so the same one can turn up at the dealer too.
     direct = {(l["pid"], l["price"]) for l in out.values() if l["kind"] == "used" and l["rid"] != "wristies" and l["stock"] == "in"}
@@ -370,6 +511,9 @@ def photos(products, got, measure=None):
     """Give each watch without a photo one from a store that has, or once had, that exact watch. New-watch stores first: theirs are clean shots."""
     for pid, p in products.items():
         if p.get("img"):
+            live = [i["photo"] for i in got.get(p.get("imgFrom")) or [] if i["in"] and i.get("photo") and matches(p, i)] if STORES.get(p.get("imgFrom"), ("", ""))[1] == "japan" else []
+            if live and p["img"] not in live:  # a marketplace drops its photo some time after the sale
+                p["img"] = live[0]
             if measure and "imgBg" not in p:
                 p["imgBg"] = measure(p["img"])
             continue
@@ -386,7 +530,7 @@ def photos(products, got, measure=None):
 def past(products, got, fx, today=TODAY):
     """What each watch was last priced at in listings that have since sold: the best guide to the price of a rare one."""
     for pid, p in products.items():
-        seen = {x["url"]: x for x in p.get("past") or [] if x.get("auction") or got.get(x["rid"]) is None}
+        seen = {x["url"]: x for x in p.get("past") or [] if x.get("auction") or x.get("seen") or got.get(x["rid"]) is None}
         for rid, items in got.items():
             if STORES[rid][0] != "used":
                 continue
@@ -394,21 +538,27 @@ def past(products, got, fx, today=TODAY):
                 cur = it.get("cur") or ABROAD.get(rid, ("AU", "AUD"))[1]
                 if cur != "AUD" and not fx.get(cur):
                     continue
+                if STORES[rid][1] == "japan" and not it["in"] and it["url"] not in seen and matches(p, it):  # the day it sold isn't given
+                    seen[it["url"]] = {"d": today, "aud": round(it["price"] * fx[cur] * 1.1), "price": it["price"], "cur": cur, "rid": rid, "url": it["url"], "seen": True,
+                                       **({"dial": dial(it["title"])} if dial(it["title"]) else {}), **({"year": details(it["title"])["year"]} if details(it["title"]).get("year") else {})}
+                    continue
                 if it["in"] or not it.get("listed") or not it["price"] or not matches(p, it) or not 0 <= days(it["listed"], today) <= PAST:
                     continue
                 a = it["price"] if rid not in ABROAD else round(it["price"] * (fx[cur] if cur != "AUD" else 1) * 1.1)
                 if a >= MIN:
                     y, c = details(it["title"]).get("year"), dial(it["title"] + ". " + (it.get("body") or ""))
                     seen[it["url"]] = {"d": it["listed"], "aud": a, "price": it["price"], "cur": cur, "rid": rid, "url": it["url"], **({"year": y} if y else {}), **({"dial": c} if c else {})}
+        seen = {u: x for u, x in seen.items() if x["aud"] >= MIN}
         for x in seen.values():  # auction results were entered in their own currency
             if x.get("auction") and fx.get(x["cur"]):
                 x["aud"] = round(x["price"] * fx[x["cur"]] * 1.1)
         if seen:
             mid = sorted(x["aud"] for x in seen.values())[len(seen) // 2]
-            p["past"] = sorted((x for x in seen.values() if x.get("auction") or x["aud"] > mid * 0.5), key=lambda x: x["d"], reverse=True)[:12]  # under half is a deposit
+            p["past"] = sorted((x for x in seen.values() if x.get("auction") or x["aud"] > mid * 0.5), key=lambda x: x["d"], reverse=True)[:16]  # under half is a deposit
 
 
-def save(d, got, today=TODAY, fx=None):
+def save(d, got, today=TODAY, fx=None, looked=None):
+    """looked: {store: watches it was asked about}, for a marketplace that was only searched for some of them."""
     P, L = d["products"], d.setdefault("listings", {})
     past(P, got, fx or {}, today)
     now = found(P, got, fx)
@@ -433,7 +583,7 @@ def save(d, got, today=TODAY, fx=None):
     for k, l in list(L.items()):
         if l["pid"] not in P:
             del L[k]
-        elif k not in now and got.get(l["rid"]) is not None and l["stock"] != "out":
+        elif k not in now and got.get(l["rid"]) is not None and l["stock"] != "out" and l["pid"] in (looked or {}).get(l["rid"], P):
             l["stock"] = "out"
             l["gone"] = today
         if l.get("gone") and l["kind"] == "used" and days(l["gone"], today) > KEEP_GONE:
@@ -447,6 +597,10 @@ def save(d, got, today=TODAY, fx=None):
             if live and any(l["checked"] == today for l in live):
                 pts.append({"d": today, "a": live[0]["aud"], "at": live[0]["rid"], "n": len(live)})
             m[kind] = pts[-800:]
+    if (fx or {}).get("JPY"):
+        d.setdefault("meta", {})["jpy"] = fx["JPY"]
+    if looked:
+        return now
     d.setdefault("meta", {}).update(lastRun=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                                     unread=[STORES[r][3] for r, v in got.items() if v is None])
     return now
@@ -462,10 +616,10 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "find" and len(sys.argv) > 3:
         p = {"brand": sys.argv[2], "ref": sys.argv[3], "refs": sys.argv[4:]}
-        for l in sorted(found({"x": p}, read_all([p["brand"]]), rates()).values(), key=lambda l: (l["kind"], l["stock"] != "in", l["price"])):
+        for l in sorted(found({"x": p}, read_all([p]), rates()).values(), key=lambda l: (l["kind"], l["stock"] != "in", l["price"])):
             print(f"{l['kind']:5}{'' if l['stock'] == 'in' else 'sold ':5}${l['aud']:>9,.0f}  {STORES[l['rid']][3]:15} {l['title']}  {l['url']}")
         return
-    if cmd not in ("check", "add") or len(sys.argv) < 3:
+    if cmd not in ("check", "add", "market") or len(sys.argv) < 3:
         sys.exit(__doc__)
     path = sys.argv[2]
     d = json.load(open(path))
@@ -474,10 +628,20 @@ def main():
         pid = re.sub(r"[^a-z0-9]+", "-", fold(f"{p['brand']} {p['name']} {p.get('ref', '')}")).strip("-")[:60]
         d["products"][pid] = {**d["products"].get(pid, {}), "order": len(d["products"]), **p, "id": pid}
         print("added", pid)
+    elif cmd == "market":
+        used = apify("/users/me/limits")["data"]["current"]["monthlyUsageUsd"]
+        if used > STOP_USD:
+            return print(f"Skipped: US${used:.2f} of this month's US$5 Apify credit is used, and the rest is kept for the flight check.")
+        got, looked = read_market(d["products"])
+        now = save(d, got, fx=rates(), looked=looked)
+        d["meta"]["market"] = TODAY
+        print(f"Looked up {len(looked['chrono24'])} watches on Chrono24. Matched {len(now)} listings.")
+        for l in sorted(now.values(), key=lambda l: (l["pid"], l["aud"])):
+            print(f"{l['pid']}: ${l['aud']:,.0f} {STORES[l['rid']][3]} {l['title']}")
     else:
         if not d["products"]:
             return print("No watches on the list yet.")
-        got = read_all(list(dict.fromkeys(p["brand"] for p in d["products"].values())))
+        got = read_all(list(d["products"].values()))
         if not any(v is not None for v in got.values()):
             sys.exit("No store could be read, so nothing was saved.")
         save(d, got, fx=rates())

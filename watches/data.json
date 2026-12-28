@@ -15,12 +15,13 @@
    "img": "https://regalo-watch.com/cdn/shop/files/DSC_3378_5f8c8356-d664-428b-b8ef-012addca6188.jpg?width=900",
    "imgFrom": "Regalo",
    "id": "credor-locomotive-original-5932-5020",
-   "order": 0,
+   "order": 100,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#bfc1c3"
+   "imgBg": "#bfc1c3",
+   "idea": true
   },
   "credor-locomotive-black-gccr999": {
    "brand": "Credor",
@@ -31,12 +32,20 @@
    "img": "https://www.seikowatches.com/jp-ja/-/media/Images/Japan/Seiko/Home/news/2024/pr/20240530/ogp.png",
    "imgFrom": "Seiko",
    "id": "credor-locomotive-black-gccr999",
-   "order": 1,
+   "order": 101,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 25176,
+      "at": "mercari",
+      "n": 4
+     }
+    ]
    },
-   "imgBg": "#323338"
+   "imgBg": "#323338",
+   "idea": true
   },
   "credor-locomotive-green-gccr997": {
    "brand": "Credor",
@@ -45,7 +54,7 @@
    "img": "https://www.credor.com/collection/pro_upload/product/product_GCCR997_img_1.png",
    "group": "Credor Locomotive",
    "id": "credor-locomotive-green-gccr997",
-   "order": 2,
+   "order": 102,
    "market": {
     "new": [],
     "used": [
@@ -53,11 +62,23 @@
       "d": "2026-12-28",
       "a": 17025,
       "at": "ookura",
-      "n": 1
+      "n": 5
      }
     ]
    },
-   "imgBg": null
+   "imgBg": null,
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 17023,
+     "price": 1633280.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JUtGo2dr9dbWEmCwnZJxT",
+     "seen": true
+    }
+   ],
+   "idea": true
   },
   "credor-locomotive-dawn-blue-gccr995": {
    "brand": "Credor",
@@ -66,7 +87,7 @@
    "img": "https://www.credor.com/collection/pro_upload/product/product_GCCR995_img_1.png",
    "group": "Credor Locomotive",
    "id": "credor-locomotive-dawn-blue-gccr995",
-   "order": 3,
+   "order": 103,
    "market": {
     "new": [],
     "used": [
@@ -74,11 +95,12 @@
       "d": "2026-12-28",
       "a": 17771,
       "at": "ookura",
-      "n": 1
+      "n": 4
      }
     ]
    },
-   "imgBg": null
+   "imgBg": null,
+   "idea": true
   },
   "iwc-ingenieur-sl-1976-1832": {
    "brand": "IWC",
@@ -94,12 +116,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-2564IWCIngenieurSLJumboref1832_193_1x1_527d89c9-3081-4a0d-b1b7-604e8a506c25.jpg?width=900",
    "imgFrom": "bulang",
    "id": "iwc-ingenieur-sl-1976-1832",
-   "order": 4,
+   "order": 104,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#292a33"
+   "imgBg": "#292a33",
+   "idea": true
   },
   "iwc-ingenieur-sl-3506": {
    "brand": "IWC",
@@ -119,12 +142,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-3003IWCIngenieurSLautomaticref3506Greygraphpaperdial_446_1x1_3173628e-03a4-47ec-9303-2da32fb42228.jpg?width=900",
    "imgFrom": "bulang",
    "id": "iwc-ingenieur-sl-3506",
-   "order": 5,
+   "order": 105,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#e4d7cc"
+   "imgBg": "#e4d7cc",
+   "idea": true
   },
   "iwc-ingenieur-automatic-40-black-iw328901": {
    "brand": "IWC",
@@ -132,13 +156,15 @@
    "ref": "IW328901",
    "group": "IWC Ingenieur",
    "id": "iwc-ingenieur-automatic-40-black-iw328901",
-   "order": 6,
+   "order": 106,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/Artboard19.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "imgBg": null,
+   "idea": true
   },
   "iwc-ingenieur-automatic-40-aqua-iw328903": {
    "brand": "IWC",
@@ -146,7 +172,7 @@
    "ref": "IW328903",
    "group": "IWC Ingenieur",
    "id": "iwc-ingenieur-automatic-40-aqua-iw328903",
-   "order": 7,
+   "order": 107,
    "market": {
     "new": [],
     "used": [
@@ -160,7 +186,8 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046850644_1.jpg?width=900",
    "imgFrom": "ookura",
-   "imgBg": "#e1e1e0"
+   "imgBg": "#e1e1e0",
+   "idea": true
   },
   "universal-geneve-polerouter-20217-4": {
    "brand": "Universal Genève",
@@ -175,7 +202,7 @@
    "look": "Black gilt dial",
    "group": "Vintage Genta designs",
    "id": "universal-geneve-polerouter-20217-4",
-   "order": 8,
+   "order": 108,
    "past": [
     {
      "d": "2026-03-15",
@@ -201,7 +228,8 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0765/6138/3741/files/UG_POLE_ROUTER_BLK_STRAP_WEB_1_a2793242-9670-4a06-a8d1-19c73d3e6564.jpg?width=900",
    "imgFrom": "oliverclarke",
-   "imgBg": "#897a69"
+   "imgBg": "#897a69",
+   "idea": true
   },
   "omega-constellation-c-shape-168-017": {
    "brand": "Omega",
@@ -211,9 +239,9 @@
     "168.0017"
    ],
    "look": "Silver dial",
-   "group": "Vintage Genta designs",
+   "group": "Genta and other classics",
    "id": "omega-constellation-c-shape-168-017",
-   "order": 9,
+   "order": 45,
    "past": [
     {
      "d": "2026-06-22",
@@ -250,12 +278,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/1968OmegaConstellation168.027.jpg?width=900",
    "imgFrom": "belmont",
    "id": "omega-constellation-c-shape-linen-168-027",
-   "order": 10,
+   "order": 109,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#c7c6c9"
+   "imgBg": "#c7c6c9",
+   "idea": true
   },
   "bulgari-bulgari-bulgari-33mm-bb33ss": {
    "brand": "Bulgari",
@@ -281,14 +310,15 @@
    "look": "Automatic, black dial",
    "group": "Vintage Genta designs",
    "id": "bulgari-bulgari-bulgari-33mm-bb33ss",
-   "order": 11,
+   "order": 110,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/montre-bvlgari-diagono-bb33ss-acier-annees-2000-automatique-and-cadran-noir-atelier-victor-1.jpg?width=900",
    "imgFrom": "ateliervictor",
-   "imgBg": "#605650"
+   "imgBg": "#605650",
+   "idea": true
   },
   "bulgari-bulgari-bulgari-38mm-bb38ss": {
    "brand": "Bulgari",
@@ -316,12 +346,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0809/1255/files/AS08875_40991541_BULGARI_DIAGONO_BB38SS-21.jpg?width=900",
    "imgFrom": "analogshift",
    "id": "bulgari-bulgari-bulgari-38mm-bb38ss",
-   "order": 12,
+   "order": 111,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#56383a"
+   "imgBg": "#56383a",
+   "idea": true
   },
   "cartier-pasha-35mm-2324": {
    "brand": "Cartier",
@@ -333,9 +364,9 @@
     ]
    ],
    "look": "Automatic",
-   "group": "Vintage Genta designs",
+   "group": "Genta and other classics",
    "id": "cartier-pasha-35mm-2324",
-   "order": 13,
+   "order": 46,
    "past": [
     {
      "d": "2024-06-25",
@@ -388,12 +419,13 @@
    "img": "https://images-catalog.antiquorum.swiss/images/373/lots/19/19.jpg",
    "imgFrom": "Antiquorum",
    "id": "gerald-genta-retro-fantasy-mickey-mouse-g-3632",
-   "order": 14,
+   "order": 112,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": null
+   "imgBg": null,
+   "idea": true
   },
   "universal-geneve-white-shadow-866101": {
    "brand": "Universal Genève",
@@ -409,12 +441,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0809/1255/products/AS07982_40991183_UNIVERSALGENEVE_WHITESHADOW_866101-9-6.jpg?width=900",
    "imgFrom": "analogshift",
    "id": "universal-geneve-white-shadow-866101",
-   "order": 15,
+   "order": 113,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#d2d5da"
+   "imgBg": "#d2d5da",
+   "idea": true
   },
   "gerald-genta-success-perpetual-calendar-g-3404-7": {
    "brand": "Gérald Genta",
@@ -425,12 +458,13 @@
    "img": "https://a.1stdibscdn.com/gerald-genta-success-stainless-steel-swiss-quartz-mens-watch-g34047-for-sale/1121189/j_82394421575692814726/8239442_master.jpg?width=768",
    "imgFrom": "1stDibs",
    "id": "gerald-genta-success-perpetual-calendar-g-3404-7",
-   "order": 16,
+   "order": 114,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": null
+   "imgBg": null,
+   "idea": true
   },
   "gerald-genta-success-automatic-perpetual-g-3374-7": {
    "brand": "Gérald Genta",
@@ -440,12 +474,13 @@
    "img": "https://images-catalog.antiquorum.swiss/images/331/lots/41/41.jpg",
    "imgFrom": "Antiquorum",
    "id": "gerald-genta-success-automatic-perpetual-g-3374-7",
-   "order": 17,
+   "order": 115,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#e0dedc"
+   "imgBg": "#e0dedc",
+   "idea": true
   },
   "gerald-genta-gefica-bi-retro-safari-gbs-y-98": {
    "brand": "Gérald Genta",
@@ -456,12 +491,13 @@
    "img": "https://img.everywatch.com/media/2023/09/18/gerald-genta-gbs-y-987493540.webp",
    "imgFrom": "EveryWatch",
    "id": "gerald-genta-gefica-bi-retro-safari-gbs-y-98",
-   "order": 18,
+   "order": 116,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#e7e8ec"
+   "imgBg": "#e7e8ec",
+   "idea": true
   },
   "patek-philippe-nautilus-1976-3700-1a": {
    "brand": "Patek Philippe",
@@ -487,7 +523,7 @@
    "img": "https://cdn.shopify.com/s/files/1/1104/9180/products/DSC00074_d032d83a-dae3-498e-a0e4-bfe038ad263a.jpg?width=900",
    "imgFrom": "craftandtailored",
    "id": "patek-philippe-nautilus-1976-3700-1a",
-   "order": 19,
+   "order": 117,
    "past": [
     {
      "d": "2025-03-20",
@@ -509,7 +545,8 @@
      }
     ]
    },
-   "imgBg": "#323132"
+   "imgBg": "#323132",
+   "idea": true
   },
   "patek-philippe-nautilus-blue-steel-5711-1a-010": {
    "brand": "Patek Philippe",
@@ -526,7 +563,7 @@
    ],
    "group": "Grail watches",
    "id": "patek-philippe-nautilus-blue-steel-5711-1a-010",
-   "order": 20,
+   "order": 118,
    "past": [
     {
      "d": "2026-06-11",
@@ -549,7 +586,9 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_3180.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "imgBg": null,
+   "idea": true
   },
   "patek-philippe-nautilus-blue-white-gold-5811-1g-001": {
    "brand": "Patek Philippe",
@@ -560,13 +599,15 @@
    ],
    "group": "Grail watches",
    "id": "patek-philippe-nautilus-blue-white-gold-5811-1g-001",
-   "order": 21,
+   "order": 119,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/5811_1G_001_1_20Front_20800x800_59f77379-c974-4f44-95da-79bb9ef3e8d1.jpg?width=900",
-   "imgFrom": "jfarren"
+   "imgFrom": "jfarren",
+   "imgBg": null,
+   "idea": true
   },
   "rolex-king-midas-9630": {
    "brand": "Rolex",
@@ -582,12 +623,13 @@
    "img": "https://dist.phillips.com/auction-assets/NY080126/229776_001.jpg?fit=bounds&optimize=medium&width=900&height=1400",
    "imgFrom": "Phillips",
    "id": "rolex-king-midas-9630",
-   "order": 22,
+   "order": 120,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#47434d"
+   "imgBg": "#47434d",
+   "idea": true
   },
   "vacheron-constantin-historiques-222-steel-4200h-222a-b934": {
    "brand": "Vacheron Constantin",
@@ -600,12 +642,13 @@
    "img": "https://wristaficionado.com/cdn/shop/files/vacheron-constantin-historiques-222-4200h-222a-b934-stainless-steel-blue-dial-vacheron-constantin-1251852907.jpg?width=900",
    "imgFrom": "Wrist Aficionado",
    "id": "vacheron-constantin-historiques-222-steel-4200h-222a-b934",
-   "order": 23,
+   "order": 121,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": null
+   "imgBg": null,
+   "idea": true
   },
   "vacheron-constantin-overseas-blue-4520v-210a-b128": {
    "brand": "Vacheron Constantin",
@@ -613,7 +656,7 @@
    "ref": "4520V/210A-B128",
    "group": "Similar sports watches",
    "id": "vacheron-constantin-overseas-blue-4520v-210a-b128",
-   "order": 24,
+   "order": 122,
    "market": {
     "new": [],
     "used": [
@@ -627,7 +670,8 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046682467_2.jpg?width=900",
    "imgFrom": "ookura",
-   "imgBg": "#edeeec"
+   "imgBg": "#edeeec",
+   "idea": true
   },
   "girard-perregaux-laureato-38-copper-81005-11-3154-1cm": {
    "brand": "Girard-Perregaux",
@@ -635,14 +679,15 @@
    "ref": "81005-11-3154-1CM",
    "group": "Similar sports watches",
    "id": "girard-perregaux-laureato-38-copper-81005-11-3154-1cm",
-   "order": 25,
+   "order": 123,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/GirardPerregauxLaureatoCopperDial38mm81005-11-3154-1CM-2023WatchVault01.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#85878a"
+   "imgBg": "#85878a",
+   "idea": true
   },
   "bulgari-octo-finissimo-black-steel-103297": {
    "brand": "Bulgari",
@@ -652,12 +697,13 @@
    "img": "https://watchbox-cdn.imgix.net/posted-product-images/639153756979116372_bulg_5053374_40-16.png?auto=format,compress&w=900&h=900&fit=crop",
    "imgFrom": "The 1916 Company",
    "id": "bulgari-octo-finissimo-black-steel-103297",
-   "order": 26,
+   "order": 124,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": null
+   "imgBg": null,
+   "idea": true
   },
   "chopard-alpine-eagle-41-blue-298600-3001": {
    "brand": "Chopard",
@@ -665,7 +711,7 @@
    "ref": "298600-3001",
    "group": "Similar sports watches",
    "id": "chopard-alpine-eagle-41-blue-298600-3001",
-   "order": 27,
+   "order": 125,
    "past": [
     {
      "d": "2025-03-17",
@@ -698,7 +744,9 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/WAG298600-3001_20Front.jpg?width=900",
-   "imgFrom": "jfarren"
+   "imgFrom": "jfarren",
+   "imgBg": null,
+   "idea": true
   },
   "zenith-defy-skyline-blue-03-9300-3620-51-i001": {
    "brand": "Zenith",
@@ -708,12 +756,13 @@
    "img": "https://cms.gphg.org/uploads/photothumbnail_gphg2022_defy_skyline_001_45396afc5b.jpg",
    "imgFrom": "GPHG",
    "id": "zenith-defy-skyline-blue-03-9300-3620-51-i001",
-   "order": 28,
+   "order": 126,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#ececec"
+   "imgBg": "#ececec",
+   "idea": true
   },
   "h-moser-cie-streamliner-centre-seconds-6201-1200": {
    "brand": "H. Moser & Cie",
@@ -724,12 +773,13 @@
    "img": "https://www.cortinawatch.com/wp-content/uploads/2025/02/HMoser_6201-1200_Streamliner-Centre-Seconds-Matrix-Green_Cortina-Watch.webp",
    "imgFrom": "Cortina Watch",
    "id": "h-moser-cie-streamliner-centre-seconds-6201-1200",
-   "order": 29,
+   "order": 127,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": null
+   "imgBg": null,
+   "idea": true
   },
   "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001": {
    "brand": "Parmigiani Fleurier",
@@ -738,7 +788,7 @@
    "look": "Guilloché grey",
    "group": "Similar sports watches",
    "id": "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001",
-   "order": 30,
+   "order": 128,
    "market": {
     "new": [
      {
@@ -751,7 +801,9 @@
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/pfc914-1020001-100182-1.jpg?width=900",
-   "imgFrom": "kennedy"
+   "imgFrom": "kennedy",
+   "imgBg": null,
+   "idea": true
   },
   "czapek-antarctique-passage-de-drake": {
    "brand": "Czapek",
@@ -768,14 +820,15 @@
    "look": "Aqua Blue",
    "group": "Similar sports watches",
    "id": "czapek-antarctique-passage-de-drake",
-   "order": 31,
+   "order": 129,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/CzapekAntarctiquePassageDeDrakeGlacierBlue-2022WatchVault01.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#656462"
+   "imgBg": "#656462",
+   "idea": true
   },
   "tudor-prince-oysterdate-74000n": {
    "brand": "Tudor",
@@ -792,14 +845,15 @@
    "look": "Linen dial, 34mm",
    "group": "Other wishlist",
    "id": "tudor-prince-oysterdate-74000n",
-   "order": 32,
+   "order": 130,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/b_s_w513_tudor_prince_oysterdate_base_1.jpg?width=900",
    "imgFrom": "bulang",
-   "imgBg": "#b5b5b5"
+   "imgBg": "#b5b5b5",
+   "idea": true
   },
   "tudor-prince-date-day-94500": {
    "brand": "Tudor",
@@ -815,12 +869,13 @@
    "img": "https://img.everywatch.com/media/2024/11/27/tudor-prince-date-day-9451030592311.webp",
    "imgFrom": "EveryWatch",
    "id": "tudor-prince-date-day-94500",
-   "order": 33,
+   "order": 131,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#6d4a52"
+   "imgBg": "#6d4a52",
+   "idea": true
   },
   "rolex-gmt-master-ii-meteorite-pepsi-126719blro-0002": {
    "brand": "Rolex",
@@ -837,13 +892,15 @@
    "look": "Discontinued in 2026",
    "group": "Other wishlist",
    "id": "rolex-gmt-master-ii-meteorite-pepsi-126719blro-0002",
-   "order": 34,
+   "order": 132,
    "market": {
     "new": [],
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_9964.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "imgBg": null,
+   "idea": true
   },
   "rolex-land-dweller-36-127234-0001": {
    "brand": "Rolex",
@@ -858,7 +915,7 @@
    "look": "White honeycomb dial",
    "group": "Other wishlist",
    "id": "rolex-land-dweller-36-127234-0001",
-   "order": 35,
+   "order": 133,
    "past": [
     {
      "d": "2026-06-11",
@@ -876,7 +933,9 @@
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_8987_e271804a-951c-438e-ac7d-746b4f83cee8.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "imgBg": null,
+   "idea": true
   },
   "rolex-land-dweller-40-127334-0001": {
    "brand": "Rolex",
@@ -891,7 +950,7 @@
    "look": "White honeycomb dial",
    "group": "Other wishlist",
    "id": "rolex-land-dweller-40-127334-0001",
-   "order": 36,
+   "order": 134,
    "market": {
     "new": [],
     "used": [
@@ -904,15 +963,17 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_4406_f671575f-1e33-48a4-99b4-a0ba43894e67.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "imgBg": null,
+   "idea": true
   },
   "rolex-oysterquartz-datejust-17014": {
    "brand": "Rolex",
    "name": "Oysterquartz Datejust",
    "ref": "17014",
-   "group": "Other wishlist",
+   "group": "Genta and other classics",
    "id": "rolex-oysterquartz-datejust-17014",
-   "order": 37,
+   "order": 47,
    "past": [
     {
      "d": "2024-06-10",
@@ -944,8 +1005,17 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250717_144331.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "1970s Japanese",
+   "group": "King Seiko Vanac",
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 573,
+     "price": 55000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65803122435",
+     "seen": true
+    },
     {
      "d": "2026-11-20",
      "price": 401,
@@ -1011,10 +1081,17 @@
     }
    ],
    "id": "seiko-king-seiko-vanac-5626-5050",
-   "order": 38,
+   "order": 0,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1042,
+      "at": "yahoojp",
+      "n": 3
+     }
+    ]
    },
    "imgBg": "#cccdcf"
   },
@@ -1030,12 +1107,20 @@
    "imgFrom": "Seikata",
    "group": "1970s Japanese",
    "id": "seiko-advan-6106-7660",
-   "order": 39,
+   "order": 135,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 905,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
    },
-   "imgBg": "#dee0e0"
+   "imgBg": "#dee0e0",
+   "idea": true
   },
   "seiko-advan-7019-7220": {
    "brand": "Seiko",
@@ -1047,7 +1132,7 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/advan-312736/SEI-AXX-0015_001_1788617487712.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "Advan",
    "past": [
     {
      "d": "2026-11-18",
@@ -1083,10 +1168,17 @@
     }
    ],
    "id": "seiko-advan-7019-7220",
-   "order": 40,
+   "order": 8,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 204,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
    },
    "imgBg": "#493c37"
   },
@@ -1103,7 +1195,7 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/advan---2d2259-/SEI-ADX-0001_001_1777983852532.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "Advan",
    "past": [
     {
      "d": "2026-07-19",
@@ -1146,10 +1238,17 @@
     }
    ],
    "id": "seiko-advan-6106-7570",
-   "order": 41,
+   "order": 9,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 417,
+      "at": "mercari",
+      "n": 13
+     }
+    ]
    },
    "imgBg": "#3d322e"
   },
@@ -1163,7 +1262,7 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/advan--433962-/SEI-AXX-0001_001_1783416413772.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "Advan",
    "past": [
     {
      "d": "2026-07-19",
@@ -1177,10 +1276,17 @@
     }
    ],
    "id": "seiko-advan-7019-7310",
-   "order": 42,
+   "order": 10,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1437,
+      "at": "yahooflea",
+      "n": 3
+     }
+    ]
    },
    "imgBg": "#312621"
   },
@@ -1201,12 +1307,13 @@
    "imgFrom": "paleh",
    "group": "1970s Japanese",
    "id": "seiko-king-seiko-vanac-5626-7120",
-   "order": 43,
+   "order": 136,
    "market": {
     "new": [],
     "used": []
    },
-   "imgBg": "#a1a2a1"
+   "imgBg": "#a1a2a1",
+   "idea": true
   },
   "seiko-king-seiko-vanac-special-5246-6030": {
    "brand": "Seiko",
@@ -1218,7 +1325,7 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/vanac-auto-ks--331673-/SEI-VAK-0003_001_1790669243294.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "King Seiko Vanac",
    "past": [
     {
      "d": "2026-10-07",
@@ -1278,10 +1385,17 @@
     }
    ],
    "id": "seiko-king-seiko-vanac-special-5246-6030",
-   "order": 44,
+   "order": 1,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1251,
+      "at": "mercari",
+      "n": 7
+     }
+    ]
    },
    "imgBg": "#271f1b"
   },
@@ -1295,8 +1409,17 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/auto-lm-25j--413152-/SEI-ALJ-0004_008_1783413879506.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "Lord Matic",
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 293,
+     "price": 28080.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m31983328282",
+     "seen": true
+    },
     {
      "d": "2026-07-19",
      "price": 456,
@@ -1349,10 +1472,17 @@
     }
    ],
    "id": "seiko-lord-matic-5606-7300",
-   "order": 45,
+   "order": 17,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 535,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
    },
    "imgBg": "#302420"
   },
@@ -1366,8 +1496,17 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/lmm-special-25j--3n1603-/SEI-LSJ-0003_009_1781618684160.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "Lord Matic",
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 521,
+     "price": 50000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m12795999123",
+     "seen": true
+    },
     {
      "d": "2026-08-23",
      "price": 193,
@@ -1411,10 +1550,17 @@
     }
    ],
    "id": "seiko-lord-matic-special-5216-6010",
-   "order": 46,
+   "order": 18,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 387,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
    },
    "imgBg": "#342a28"
   },
@@ -1428,7 +1574,7 @@
    ],
    "img": "https://img.secondvintage.com/watches/seiko/lm-25j-3n2680/SEI-LJN-0002_007_1788190848356.jpg?height=900",
    "imgFrom": "secondvintage",
-   "group": "1970s Japanese",
+   "group": "Lord Matic",
    "past": [
     {
      "d": "2026-10-17",
@@ -1495,10 +1641,17 @@
     }
    ],
    "id": "seiko-lord-matic-special-5216-6020",
-   "order": 47,
+   "order": 19,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 261,
+      "at": "mercari",
+      "n": 5
+     }
+    ]
    },
    "imgBg": "#493933"
   },
@@ -1513,7 +1666,7 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/Lumii-20250213_120903586.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "1970s Japanese",
+   "group": "Lord Matic",
    "past": [
     {
      "d": "2026-10-28",
@@ -1559,10 +1712,17 @@
     }
    ],
    "id": "seiko-lord-matic-special-5216-7040",
-   "order": 48,
+   "order": 20,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 401,
+      "at": "mercari",
+      "n": 4
+     }
+    ]
    },
    "imgBg": "#949495"
   },
@@ -1577,8 +1737,18 @@
    ],
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260909_144823.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "1970s Japanese",
+   "group": "Other Japanese",
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 261,
+     "price": 25000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m33511769166",
+     "seen": true,
+     "year": 1974
+    },
     {
      "d": "2026-10-08",
      "price": 202,
@@ -1612,10 +1782,17 @@
     }
    ],
    "id": "seiko-5-actus-7019-7350",
-   "order": 49,
+   "order": 41,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 175,
+      "at": "yahooflea",
+      "n": 6
+     }
+    ]
    },
    "imgBg": "#958680"
   },
@@ -1630,10 +1807,9 @@
    "why": "The purple Vanac in your first photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261211_165104.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "King Seiko Vanac",
    "id": "seiko-king-seiko-vanac-5626-7150",
-   "order": 50,
+   "order": 2,
    "past": [
     {
      "d": "2026-05-08",
@@ -1681,9 +1857,9 @@
     "used": [
      {
       "d": "2026-12-28",
-      "a": 2189,
-      "at": "tokeimedic",
-      "n": 1
+      "a": 1506,
+      "at": "mercari",
+      "n": 2
      }
     ]
    },
@@ -1700,10 +1876,9 @@
    "why": "The deep purple Lord Matic. Your list has 5606-7300, but dealers show purple under this number.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250423_201450.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Lord Matic",
    "id": "seiko-lord-matic-5606-7330",
-   "order": 51,
+   "order": 21,
    "past": [
     {
      "d": "2025-04-24",
@@ -1744,8 +1919,7 @@
    "why": "The two gold-bezel Vanacs with block markers in your fourth photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20261010_002457.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "King Seiko Vanac",
    "past": [
     {
      "d": "2026-11-18",
@@ -1864,13 +2038,59 @@
      "rid": "tokeimedic",
      "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7191",
      "year": 1973
+    },
+    {
+     "d": "2025-07-09",
+     "aud": 2241,
+     "price": 215000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7189",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2025-06-23",
+     "aud": 1688,
+     "price": 162000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7188",
+     "year": 1973,
+     "dial": "Blue"
+    },
+    {
+     "d": "2025-02-02",
+     "aud": 1616,
+     "price": 155000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7187",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2025-01-07",
+     "aud": 1199,
+     "price": 115000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-vanac-ks-5626-7186",
+     "year": 1973
     }
    ],
    "id": "seiko-king-seiko-vanac-5626-7180",
-   "order": 52,
+   "order": 3,
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1876,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
    },
    "imgBg": "#97a1a5"
   },
@@ -1885,11 +2105,19 @@
    "why": "The star-shaped crystal in your fourth photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250629_225915.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "King Seiko Vanac",
    "id": "seiko-king-seiko-vanac-special-5256-6010",
-   "order": 53,
+   "order": 4,
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 2345,
+     "price": 225000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m56228994039",
+     "seen": true
+    },
     {
      "d": "2025-06-29",
      "aud": 1376,
@@ -1957,8 +2185,7 @@
    "why": "The green and brown pair at the top of your fourth photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260117_041221.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "King Seiko Vanac",
    "past": [
     {
      "d": "2026-08-02",
@@ -2023,7 +2250,7 @@
     }
    ],
    "id": "seiko-king-seiko-vanac-special-5256-6000",
-   "order": 54,
+   "order": 5,
    "market": {
     "new": [],
     "used": []
@@ -2041,10 +2268,9 @@
    "why": "The six-sided green one in your third photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260109_125335.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "King Seiko Vanac",
    "id": "seiko-king-seiko-vanac-special-5256-5000",
-   "order": 55,
+   "order": 6,
    "past": [
     {
      "d": "2026-01-09",
@@ -2076,7 +2302,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1949,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
    },
    "imgBg": "#bebcbe"
   },
@@ -2092,10 +2325,9 @@
    "why": "The blue and green pair with gold bezels in your second photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20251016_211155.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "King Seiko Vanac",
    "id": "seiko-king-seiko-vanac-5626-7190",
-   "order": 56,
+   "order": 7,
    "past": [
     {
      "d": "2026-03-14",
@@ -2120,7 +2352,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 509,
+      "at": "yahooflea",
+      "n": 1
+     }
+    ]
    },
    "imgBg": "#acabb0"
   },
@@ -2135,9 +2374,17 @@
    "why": "The blue grid dial in your first and fifth photos.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261225_231405.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Lord Matic",
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 1453,
+     "price": 139376.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/bzepf4mKCMusKzYpzvyoR6",
+     "seen": true
+    },
     {
      "d": "2026-12-26",
      "aud": 1146,
@@ -2220,7 +2467,7 @@
     }
    ],
    "id": "seiko-lord-matic-special-5216-6030",
-   "order": 57,
+   "order": 22,
    "market": {
     "new": [],
     "used": []
@@ -2238,10 +2485,9 @@
    "why": "The deep blue woven dial in your fifth photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260605_191906.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Lord Matic",
    "id": "seiko-lord-matic-special-5216-7070",
-   "order": 58,
+   "order": 23,
    "past": [
     {
      "d": "2026-06-05",
@@ -2275,7 +2521,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 529,
+      "at": "yahooflea",
+      "n": 6
+     }
+    ]
    },
    "imgBg": "#b9b9b9"
   },
@@ -2293,10 +2546,9 @@
    "why": "The square one in your fifth photo, and it comes with a linen dial.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260904_153354.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Lord Matic",
    "id": "seiko-lord-matic-special-5206-5050",
-   "order": 59,
+   "order": 24,
    "past": [
     {
      "d": "2026-09-05",
@@ -2334,10 +2586,9 @@
    "why": "The same family as 5216-6010 and 6020 on your list.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261225_231621.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Lord Matic",
    "id": "seiko-lord-matic-special-5216-6000",
-   "order": 60,
+   "order": 25,
    "past": [
     {
      "d": "2026-10-03",
@@ -2385,11 +2636,19 @@
    "why": "The green and red Advans with the angular bezel in your second and fifth photos.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260612_180314.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Advan",
    "id": "seiko-advan-6106-7710",
-   "order": 61,
+   "order": 11,
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 553,
+     "price": 53100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JXBdtTzsE9JMcyFy7ssSH",
+     "seen": true
+    },
     {
      "d": "2026-08-29",
      "aud": 803,
@@ -2413,7 +2672,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 727,
+      "at": "yahoojp",
+      "n": 3
+     }
+    ]
    },
    "imgBg": "#b7b7b9"
   },
@@ -2429,9 +2695,17 @@
    "why": "The turquoise and the yellow-to-teal Advans in your fifth photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250402_224058.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Advan",
    "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 438,
+     "price": 42000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m85538467945",
+     "seen": true
+    },
     {
      "d": "2026-05-31",
      "price": 200,
@@ -2454,7 +2728,7 @@
     }
    ],
    "id": "seiko-advan-7019-7290",
-   "order": 62,
+   "order": 12,
    "market": {
     "new": [],
     "used": []
@@ -2475,7 +2749,7 @@
    "group": "Like your photos",
    "idea": true,
    "id": "seiko-advan-7019-7240",
-   "order": 63,
+   "order": 137,
    "market": {
     "new": [],
     "used": [
@@ -2500,10 +2774,9 @@
    "why": "A shifting blue dial close to your iridescent Advan.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260312_142457.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Lord Matic",
    "id": "seiko-lord-matic-5606-7340",
-   "order": 64,
+   "order": 26,
    "past": [
     {
      "d": "2026-03-14",
@@ -2538,7 +2811,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 547,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
    },
    "imgBg": "#c5c4c4"
   },
@@ -2554,10 +2834,9 @@
    "why": "The two square King Quartz watches in your second photo.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250724_184538.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Other Japanese",
    "id": "seiko-king-quartz-5856-5000",
-   "order": 65,
+   "order": 42,
    "past": [
     {
      "d": "2025-12-01",
@@ -2612,7 +2891,14 @@
    ],
    "market": {
     "new": [],
-    "used": []
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 255,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
    },
    "imgBg": "#a9a7a8"
   },
@@ -2628,10 +2914,9 @@
    "why": "The Citizen answer to these Seikos.",
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260918_191211.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "group": "Like your photos",
-   "idea": true,
+   "group": "Other Japanese",
    "id": "citizen-cosmotron-special-7800-870026",
-   "order": 66,
+   "order": 43,
    "past": [
     {
      "d": "2026-09-19",
@@ -2668,7 +2953,7 @@
    "group": "Like your Genta picks",
    "idea": true,
    "id": "audemars-piguet-royal-oak-36-14790st",
-   "order": 67,
+   "order": 138,
    "past": [
     {
      "d": "2026-10-14",
@@ -2766,7 +3051,7 @@
    "group": "Like your Genta picks",
    "idea": true,
    "id": "audemars-piguet-cobra",
-   "order": 68,
+   "order": 139,
    "past": [
     {
      "d": "2026-07-23",
@@ -2810,7 +3095,7 @@
    "group": "Like your Genta picks",
    "idea": true,
    "id": "patek-philippe-golden-ellipse-3738",
-   "order": 69,
+   "order": 140,
    "past": [
     {
      "d": "2026-02-20",
@@ -2892,7 +3177,7 @@
    "group": "Like your Genta picks",
    "idea": true,
    "id": "iwc-ingenieur-automatic-2005-iw322701",
-   "order": 70,
+   "order": 141,
    "market": {
     "new": [],
     "used": [
@@ -2922,10 +3207,9 @@
    ],
    "look": "Linen dial",
    "why": "The day-date sister of your 168.017 and 168.027.",
-   "group": "Like your Genta picks",
-   "idea": true,
+   "group": "Genta and other classics",
    "id": "omega-constellation-c-shape-day-date-168-019",
-   "order": 71,
+   "order": 48,
    "past": [
     {
      "d": "2026-07-07",
@@ -2955,10 +3239,9 @@
    ],
    "look": "Linen dial",
    "why": "The classic linen dial, with a fluted bezel like your Omega 168.027.",
-   "group": "Like your Genta picks",
-   "idea": true,
+   "group": "Genta and other classics",
    "id": "rolex-datejust-linen-dial-1601",
-   "order": 72,
+   "order": 49,
    "past": [
     {
      "d": "2026-11-16",
@@ -3064,7 +3347,7 @@
    "group": "Like your Genta picks",
    "idea": true,
    "id": "rolex-date-with-integrated-bracelet-1530",
-   "order": 73,
+   "order": 142,
    "past": [
     {
      "d": "2026-04-21",
@@ -3112,7 +3395,7 @@
    "group": "Like your Genta picks",
    "idea": true,
    "id": "chopard-st-moritz",
-   "order": 74,
+   "order": 143,
    "market": {
     "new": [],
     "used": []
@@ -3120,6 +3403,1035 @@
    "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/chopard-st-moritz-8023-luc-acier-diamants-32mm-1990s-atelier-victor-1.jpg?width=900",
    "imgFrom": "ateliervictor",
    "imgBg": "#98a190"
+  },
+  "seiko-lord-matic-5606-7230": {
+   "id": "seiko-lord-matic-5606-7230",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7230",
+   "group": "Lord Matic",
+   "why": "The grey, blue and green trio with block markers at the top of your sixth photo.",
+   "order": 27,
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/ddd5e217d8c462c1973e562f7f79ed5e8d6c6983ab14d33a2a93bb936244a39d/i-img1200x800-17528405339582tllxzc17841.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahoojp",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 135,
+      "at": "mercari",
+      "n": 9
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 261,
+     "price": 25000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m15569814664",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 212,
+     "price": 20300.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m61258000314",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 121,
+     "price": 11600.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65153422364",
+     "seen": true
+    }
+   ],
+   "imgBg": "#786d62"
+  },
+  "seiko-lord-matic-5606-8110": {
+   "id": "seiko-lord-matic-5606-8110",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-8110",
+   "group": "From your latest photos",
+   "why": "The faceted champagne one in your sixth photo and the green one in your seventh.",
+   "idea": true,
+   "order": 144,
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/e838192768fa00c68323adfaa05247cf017fe67e377acd424f8d9ed8c6c0ad91/i-img886x886-17927593097992waejx25940.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahoojp",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 258,
+      "at": "yahooflea",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#8a8a84"
+  },
+  "seiko-emblem-5606-5190": {
+   "id": "seiko-emblem-5606-5190",
+   "brand": "Seiko",
+   "name": "Emblem",
+   "ref": "5606-5190",
+   "group": "From your latest photos",
+   "why": "The square green Emblem in your sixth photo.",
+   "idea": true,
+   "order": 145,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20230701_175035.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#ebeeec"
+  },
+  "seiko-lord-matic-5606-7360": {
+   "id": "seiko-lord-matic-5606-7360",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7360",
+   "group": "Lord Matic",
+   "why": "The wide polished bezel, green in your sixth photo and copper in your eighth.",
+   "order": 28,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261106_140404.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 839,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 175,
+     "price": 16800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m21750923494",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 224,
+     "price": 21528.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m29861613245",
+     "seen": true
+    },
+    {
+     "d": "2026-11-07",
+     "aud": 896,
+     "price": 86000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-5606-7360",
+     "year": 1975,
+     "dial": "Red"
+    }
+   ],
+   "imgBg": "#bac2c4"
+  },
+  "seiko-lord-matic-special-5216-6040": {
+   "id": "seiko-lord-matic-special-5216-6040",
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-6040",
+   "group": "Lord Matic",
+   "why": "The green striped dial in your sixth photo.",
+   "order": 29,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250420_192902.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 764,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2025-04-20",
+     "aud": 813,
+     "price": 78000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6041",
+     "year": 1973,
+     "dial": "Brown"
+    },
+    {
+     "d": "2025-04-14",
+     "aud": 886,
+     "price": 85000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-6042",
+     "year": 1974,
+     "dial": "Green"
+    },
+    {
+     "d": "2024-11-11",
+     "aud": 813,
+     "price": 78000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-6040",
+     "year": 1973
+    },
+    {
+     "d": "2024-05-22",
+     "aud": 750,
+     "price": 72000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-6041",
+     "year": 1974,
+     "dial": "Green"
+    }
+   ],
+   "imgBg": "#b9b9ba"
+  },
+  "seiko-lord-matic-special-5216-8020": {
+   "id": "seiko-lord-matic-special-5216-8020",
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-8020",
+   "group": "Lord Matic",
+   "why": "Comes with a white linen dial, like the one in your sixth photo.",
+   "order": 30,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261113_232344.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 417,
+      "at": "yahoojp",
+      "n": 7
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-10-03",
+     "aud": 1146,
+     "price": 110000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8026",
+     "year": 1975,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-05-18",
+     "aud": 1146,
+     "price": 110000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8020-l",
+     "year": 1975,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-04-25",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8025",
+     "year": 1975
+    },
+    {
+     "d": "2025-07-19",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8024",
+     "year": 1975,
+     "dial": "Brown"
+    },
+    {
+     "d": "2024-08-13",
+     "aud": 771,
+     "price": 74000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8023",
+     "year": 1975,
+     "dial": "White"
+    },
+    {
+     "d": "2024-02-28",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8021",
+     "year": 1975,
+     "dial": "Brown"
+    },
+    {
+     "d": "2024-02-27",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1975-seiko-lm-special-5216-8022",
+     "year": 1975,
+     "dial": "Blue"
+    },
+    {
+     "d": "2024-02-17",
+     "aud": 709,
+     "price": 68000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1976-seiko-lm-special-5216-8022",
+     "year": 1976
+    }
+   ],
+   "imgBg": "#c1c5c6"
+  },
+  "seiko-quartz-stone-dial-0842-7000": {
+   "id": "seiko-quartz-stone-dial-0842-7000",
+   "brand": "Seiko",
+   "name": "Quartz, stone dial",
+   "ref": "0842-7000",
+   "group": "From your latest photos",
+   "why": "A real stone dial with Roman numerals, the closest match to the gold Seiko in your sixth photo.",
+   "idea": true,
+   "order": 146,
+   "img": "https://cdn.shopify.com/s/files/1/0268/0930/3084/products/2021_1203_17032300-01.jpg?width=900",
+   "imgFrom": "paleh",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#bdbcbc"
+  },
+  "seiko-lord-matic-5606-7270": {
+   "id": "seiko-lord-matic-5606-7270",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7270",
+   "group": "Lord Matic",
+   "why": "The green dial with a gold ring in your seventh photo.",
+   "order": 31,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260904_152910.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 511,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 313,
+     "price": 30000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m38226533343",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 167,
+     "price": 16000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m40791705677",
+     "seen": true
+    },
+    {
+     "d": "2026-09-05",
+     "aud": 782,
+     "price": 75000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-5606-7271",
+     "year": 1973,
+     "dial": "Blue"
+    }
+   ],
+   "imgBg": "#b3b8b9"
+  },
+  "seiko-advan-7019-7300": {
+   "id": "seiko-advan-7019-7300",
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7300",
+   "group": "Advan",
+   "why": "The green one with gold rings and round markers in your seventh photo.",
+   "order": 13,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250614_224753.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 834,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2025-06-16",
+     "aud": 521,
+     "price": 50000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-advan-7019-7300",
+     "year": 1973,
+     "dial": "Purple"
+    }
+   ],
+   "imgBg": "#b8b8b9"
+  },
+  "seiko-lord-matic-5606-7310": {
+   "id": "seiko-lord-matic-5606-7310",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7310",
+   "group": "Lord Matic",
+   "why": "Close to the faceted green one with block markers in your seventh photo.",
+   "order": 32,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20261002_224706.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 208,
+      "at": "mercari",
+      "n": 4
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 224,
+     "price": 21499.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m18737085722",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 137,
+     "price": 13100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m87760861075",
+     "seen": true
+    },
+    {
+     "d": "2026-10-03",
+     "aud": 875,
+     "price": 84000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-5606-7310",
+     "year": 1973
+    }
+   ],
+   "imgBg": "#d8dde0"
+  },
+  "seiko-lord-matic-5606-6040": {
+   "id": "seiko-lord-matic-5606-6040",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-6040",
+   "group": "Lord Matic",
+   "why": "The green one in the heavy, smooth case in your eighth photo.",
+   "order": 33,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260815_020615.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 1032,
+     "price": 99000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JXwwBDqtMn6BZi5MB9AP4",
+     "seen": true,
+     "year": 1972
+    },
+    {
+     "d": "2026-08-15",
+     "aud": 563,
+     "price": 54000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-lm-5606-6041",
+     "year": 1972,
+     "dial": "Green"
+    },
+    {
+     "d": "2024-06-25",
+     "aud": 521,
+     "price": 50000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-lm-5606-6040",
+     "year": 1972,
+     "dial": "Gold"
+    }
+   ],
+   "imgBg": "#989898"
+  },
+  "seiko-advan-7019-7230": {
+   "id": "seiko-advan-7019-7230",
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7230",
+   "group": "Advan",
+   "why": "The green kaleidoscope dial with a gold bezel in your eighth photo.",
+   "order": 14,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/Lumii-20250112_132824927.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1563,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 332,
+     "price": 31900.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JUdVu7qUZFuGw5eh5fYd8",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 438,
+     "price": 42000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m29965434379",
+     "seen": true
+    },
+    {
+     "d": "2025-01-12",
+     "aud": 646,
+     "price": 62000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-advan-7019-7230",
+     "year": 1973,
+     "dial": "Green"
+    }
+   ],
+   "imgBg": "#9e9ca2"
+  },
+  "seiko-advan-7019-7250": {
+   "id": "seiko-advan-7019-7250",
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7250",
+   "group": "Advan",
+   "why": "The dark green one with a gold track in your eighth photo.",
+   "order": 15,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX_20261218_173336.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1459,
+      "at": "yahooflea",
+      "n": 1
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-19",
+     "aud": 844,
+     "price": 81000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-advan-7019-7250",
+     "year": 1973,
+     "dial": "Green"
+    }
+   ],
+   "imgBg": "#b2b7bb"
+  },
+  "seiko-5-sports-5126-6010": {
+   "id": "seiko-5-sports-5126-6010",
+   "brand": "Seiko",
+   "name": "5 Sports",
+   "ref": "5126-6010",
+   "group": "Other Japanese",
+   "why": "Close to the orange 5 Sports in your sixth photo.",
+   "order": 44,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20251126_193226.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 740,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2025-11-26",
+     "aud": 1011,
+     "price": 97000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1969-seiko-5-sports-5126-6011",
+     "year": 1969,
+     "dial": "Black and orange"
+    },
+    {
+     "d": "2025-04-24",
+     "aud": 990,
+     "price": 95000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1969-seiko-5-sports-5126-6010",
+     "year": 1969,
+     "dial": "Orange"
+    }
+   ],
+   "imgBg": "#babcc0"
+  },
+  "seiko-lord-matic-5606-7190": {
+   "id": "seiko-lord-matic-5606-7190",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7190",
+   "group": "Lord Matic",
+   "why": "Close to the teal one in your eighth photo.",
+   "order": 34,
+   "img": "https://cdn.shopify.com/s/files/1/0268/0930/3084/products/IMG_20210115_143609.jpg?width=900",
+   "imgFrom": "paleh",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 188,
+      "at": "mercari",
+      "n": 5
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 151,
+     "price": 14500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m38951736472",
+     "seen": true
+    }
+   ],
+   "imgBg": "#afafb0"
+  },
+  "seiko-lord-matic-special-5216-7020": {
+   "id": "seiko-lord-matic-special-5216-7020",
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-7020",
+   "group": "More in that style",
+   "why": "A tiger-eye dial in orange or blue under faceted glass.",
+   "idea": true,
+   "order": 147,
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/87742dca33d4a013987435a0c9f8a6f85b89fd4294267289ce96ed547fba52d8/i-img1200x1200-179726725857477ejgvw1125.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahoojp",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1136,
+      "at": "yahoojp",
+      "n": 8
+     }
+    ]
+   },
+   "imgBg": "#d3d4d0"
+  },
+  "seiko-advan-6106-7670": {
+   "id": "seiko-advan-6106-7670",
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "6106-7670",
+   "group": "More in that style",
+   "why": "A cloudy blue dial that shifts with the light, like the Advan you started with.",
+   "idea": true,
+   "order": 148,
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/bb9ac70255c1688f8c9b01d77450da0464a9009c21880cf17fe69ac3fd7c0a51/i-img1200x1200-17911031811995l6xq9t57061.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahoojp",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 483,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#9ca0a1"
+  },
+  "seiko-lord-matic-5606-7320": {
+   "id": "seiko-lord-matic-5606-7320",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7320",
+   "group": "Lord Matic",
+   "why": "A deep red or blue gradient under faceted glass.",
+   "order": 35,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260328_145136.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 281,
+     "price": 27000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m31698619292",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 154,
+     "price": 14800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m47896085224",
+     "seen": true,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-03-29",
+     "aud": 1303,
+     "price": 125000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-5606-7320",
+     "year": 1973,
+     "dial": "Red"
+    }
+   ],
+   "imgBg": "#b6b8b9"
+  },
+  "seiko-lord-matic-special-5206-5080": {
+   "id": "seiko-lord-matic-special-5206-5080",
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5206-5080",
+   "group": "Lord Matic",
+   "why": "An eight-sided case with a glowing blue or green dial.",
+   "order": 36,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20260516_201416.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 2574,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2026-05-16",
+     "aud": 698,
+     "price": 67000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5206-5082",
+     "year": 1973,
+     "dial": "Green"
+    },
+    {
+     "d": "2026-03-28",
+     "aud": 1355,
+     "price": 130000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5206-5081",
+     "year": 1973,
+     "dial": "Blue and black"
+    },
+    {
+     "d": "2024-03-09",
+     "aud": 730,
+     "price": 70000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5206-5080",
+     "year": 1973,
+     "dial": "Green and black"
+    }
+   ],
+   "imgBg": "#a8a7a9"
+  },
+  "seiko-lord-matic-5606-5180": {
+   "id": "seiko-lord-matic-5606-5180",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-5180",
+   "group": "Lord Matic",
+   "why": "A square case with a striped blue or green dial.",
+   "order": 37,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20251217_180305_91471816-9ee9-4dc7-81b9-4f9da717ae95.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "past": [
+    {
+     "d": "2025-12-17",
+     "aud": 719,
+     "price": 69000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-lm-5606-5180",
+     "year": 1974,
+     "dial": "Blue"
+    }
+   ],
+   "imgBg": "#b6b4b6"
+  },
+  "seiko-lord-matic-special-5216-5000": {
+   "id": "seiko-lord-matic-special-5216-5000",
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5216-5000",
+   "group": "Lord Matic",
+   "why": "A square case with a teal striped dial.",
+   "order": 38,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250531_221719.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 990,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2025-05-31",
+     "aud": 1032,
+     "price": 99000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1974-seiko-lm-special-5216-5000",
+     "year": 1974,
+     "dial": "Green and gold"
+    },
+    {
+     "d": "2025-05-17",
+     "aud": 1094,
+     "price": 105000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-special-5216-5000",
+     "year": 1974,
+     "dial": "Red and gold"
+    }
+   ],
+   "imgBg": "#c3c2c4"
+  },
+  "seiko-advan-7019-7320": {
+   "id": "seiko-advan-7019-7320",
+   "brand": "Seiko",
+   "name": "Advan",
+   "ref": "7019-7320",
+   "group": "Advan",
+   "why": "A purple dial that shifts between violet and blue. Goldenepoch sold one this month.",
+   "order": 16,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/products/PSX_20230325_002024.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 730,
+     "price": 70000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m30158342953",
+     "seen": true
+    }
+   ],
+   "imgBg": "#e0e6e3"
+  },
+  "seiko-5-actus-ss-6106-7740": {
+   "id": "seiko-5-actus-ss-6106-7740",
+   "brand": "Seiko",
+   "name": "5 Actus SS",
+   "ref": "6106-7740",
+   "group": "More in that style",
+   "why": "A green gradient that usually costs less than an Advan.",
+   "idea": true,
+   "order": 149,
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/87742dca33d4a013987435a0c9f8a6f85b89fd4294267289ce96ed547fba52d8/i-img1200x1200-17968381502758lqxkkk35.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "imgFrom": "yahoojp",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 146,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#d6d7d1"
+  },
+  "seiko-lord-matic-5606-7280": {
+   "id": "seiko-lord-matic-5606-7280",
+   "brand": "Seiko",
+   "name": "Lord Matic",
+   "ref": "5606-7280",
+   "group": "Lord Matic",
+   "why": "A blue marble dial.",
+   "order": 39,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20241115_230056.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 204,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2024-11-15",
+     "aud": 896,
+     "price": 86000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1973-seiko-lm-5606-7281",
+     "year": 1973,
+     "dial": "Blue"
+    }
+   ],
+   "imgBg": "#8b898b"
+  },
+  "seiko-lord-matic-special-5206-6100": {
+   "id": "seiko-lord-matic-special-5206-6100",
+   "brand": "Seiko",
+   "name": "Lord Matic Special",
+   "ref": "5206-6100",
+   "group": "Lord Matic",
+   "why": "A textured blue or green dial, 1972.",
+   "order": 40,
+   "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20240521_211520.jpg?width=900",
+   "imgFrom": "tokeimedic",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 281,
+      "at": "mercari",
+      "n": 6
+     }
+    ]
+   },
+   "past": [
+    {
+     "d": "2024-05-21",
+     "aud": 730,
+     "price": 70000.0,
+     "cur": "JPY",
+     "rid": "tokeimedic",
+     "url": "https://tokeimedic.com/products/1972-seiko-lm-special-5206-6100",
+     "year": 1972,
+     "dial": "Blue"
+    }
+   ],
+   "imgBg": "#cacac9"
   }
  },
  "retailers": {
@@ -3278,6 +4590,36 @@
    "kind": "used",
    "country": "US",
    "site": "https://www.hairspring.com"
+  },
+  "yahoojp": {
+   "name": "Yahoo Auctions",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://auctions.yahoo.co.jp"
+  },
+  "yahooflea": {
+   "name": "Yahoo Flea Market",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://paypayfleamarket.yahoo.co.jp"
+  },
+  "mercari": {
+   "name": "Mercari",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://jp.mercari.com"
+  },
+  "chrono24": {
+   "name": "Chrono24",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://www.chrono24.com"
+  },
+  "goldenepoch": {
+   "name": "Goldenepoch on Instagram",
+   "kind": "used",
+   "country": "AU",
+   "site": "https://www.instagram.com/_goldenepoch_"
   },
   "secondvintage": {
    "name": "Second Vintage",
@@ -3808,10 +5150,2826 @@
      "a": 17025
     }
    ]
+  },
+  "seiko-lord-matic-special-5216-8020-paleh-seiko-lord-matic-special-5216-8020-from-1979": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "paleh",
+   "kind": "used",
+   "title": "Seiko Lord Matic Special 5216-8020 from 1975",
+   "price": 1350.0,
+   "cur": "SGD",
+   "aud": 1754,
+   "stock": "in",
+   "url": "https://www.thepaleh.com/products/seiko-lord-matic-special-5216-8020-from-1979",
+   "dial": "Blue and gold",
+   "year": 1975,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1754
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-tokeimedic-1976-seiko-lm-special-5216-8020": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "tokeimedic",
+   "kind": "used",
+   "title": "1976 Seiko LM Special 5216-8020",
+   "price": 72000.0,
+   "cur": "JPY",
+   "aud": 750,
+   "stock": "in",
+   "url": "https://tokeimedic.com/products/1976-seiko-lm-special-5216-8020",
+   "dial": "White",
+   "year": 1976,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 750
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-5080-yahoojp-b1254937305": {
+   "pid": "seiko-lord-matic-special-5206-5080",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【激レア】SEIKO LORD MATIC SPECIAL セイコー ロードマチック スペシャル LM 5206-5080 自動巻き 23石 モルフォ蝶 ブルー文字盤",
+   "price": 247000.0,
+   "cur": "JPY",
+   "aud": 2574,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1254937305",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2574
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-6100-yahoojp-t1244794713": {
+   "pid": "seiko-lord-matic-special-5206-6100",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働　SEIKO　セイコー　LM　ロードマチック スペシャル　腕時計　5206-6100　自動巻き　23石　デイデイト　純正ベルト　グリーン【bt2】",
+   "price": 40338.0,
+   "cur": "JPY",
+   "aud": 420,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1244794713",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 420
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-6100-yahoojp-c1246459391": {
+   "pid": "seiko-lord-matic-special-5206-6100",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働　SEIKO　セイコー　LM　ロードマチック スペシャル　腕時計　5206-6100　自動巻き　23石　デイデイト　純正ベルト　グリーン【cd11】",
+   "price": 40338.0,
+   "cur": "JPY",
+   "aud": 420,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1246459391",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 420
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6040-yahoojp-e1232345682": {
+   "pid": "seiko-lord-matic-special-5216-6040",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【中古】セイコー　SEIKO　5216-6040　ロードマチックスペシャル　グリーングラデーション文字盤　OH済み",
+   "price": 73290.0,
+   "cur": "JPY",
+   "aud": 764,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1232345682",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 764
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahoojp-b1256248367": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【希少/1974年製】SEIKO セイコー ロードマチック スペシャル LM 5216-7020 オレンジグラデーション文字盤 多面カットガラス 自動巻き",
+   "price": 109000.0,
+   "cur": "JPY",
+   "aud": 1136,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1256248367",
+   "dial": "Orange",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1136
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahoojp-h1252456819": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【デットストック　稼働】セイコー　SEIKO LM SPECIAL 5216-7020 スペシャル ブルーグラデーション　自動巻き　デイデイト　カットガラス",
+   "price": 185000.0,
+   "cur": "JPY",
+   "aud": 1928,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1252456819",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1928
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahoojp-u1247153151": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "『VRW-2241』☆時計☆SEIKO (セイコー)☆5216-7020☆ロードマチック スペシャルLM☆BL文字盤 メンズ 自動巻き 腕時計 稼働品☆",
+   "price": 110000.0,
+   "cur": "JPY",
+   "aud": 1146,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1247153151",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1146
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahoojp-o1246002089": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "希少　稼働品　セイコー　SEIKO LM SPECIAL スペシャル ブルーグラデーション　自動巻き　デイデイト　5216-7020 1974年3月　カットガラス",
+   "price": 155000.0,
+   "cur": "JPY",
+   "aud": 1616,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1246002089",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1616
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahoojp-o1244788244": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1974年製/デッドストック/自動巻き/稼働 SEIKO LM セイコー ロードマチック スペシャル 5216-7020 オレンジグラデーション文字盤 腕時計 AT",
+   "price": 450000.0,
+   "cur": "JPY",
+   "aud": 4690,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1244788244",
+   "dial": "Orange",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4690
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7040-yahoojp-m1229475766": {
+   "pid": "seiko-lord-matic-special-5216-7040",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO/セイコー LORD MATIC/ロードマチック スペシャル 5216-7040 自動巻 ブルー カットガラス 中古",
+   "price": 51800.0,
+   "cur": "JPY",
+   "aud": 540,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1229475766",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 540
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-yahoojp-b1243194262": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【希少/稼働】SEIKO セイコー LM スペシャル 5216-7070 23石 自動巻き カットガラス ブラウン文字盤 ヴィンテージウォッチ メンズ",
+   "price": 69800.0,
+   "cur": "JPY",
+   "aud": 727,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1243194262",
+   "dial": "Brown",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 727
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-yahoojp-b1247683284": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1976年製/自動巻き/稼働 SEIKO LORD MATIC LM SPECIAL セイコー ロードマチック スペシャル 5216-8020 絹目文字盤 ハイビート メンズ腕時計",
+   "price": 60000.0,
+   "cur": "JPY",
+   "aud": 625,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1247683284",
+   "year": 1976,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 625
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-yahoojp-n1241898128": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1976年製/自動巻き/稼働 SEIKO LORD MATIC LM SPECIAL セイコー ロードマチック スペシャル 5216-8020 ブラウン絹目文字盤 腕時計 メンズ",
+   "price": 40000.0,
+   "cur": "JPY",
+   "aud": 417,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1241898128",
+   "year": 1976,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 417
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-yahoojp-j1231256356": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "『VRW-1860』☆時計☆SEIKO (セイコー)☆5216-8020☆ ロードマチック スペシャル デイデイト☆BRN文字盤 メンズ 自動巻き 腕時計 稼働品☆",
+   "price": 49800.0,
+   "cur": "JPY",
+   "aud": 519,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1231256356",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 519
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-yahoojp-p1251231907": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "『VRW-2338』☆時計☆SEIKO (セイコー)☆5246-6030☆キングセイコー バナック スペシャル☆SL文字盤 メンズ 自動巻き 腕時計 稼働品☆",
+   "price": 168000.0,
+   "cur": "JPY",
+   "aud": 1751,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1251231907",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1751
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-yahoojp-c1251801715": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "中級機の王者　1971年製 SEIKO セイコー ロードマチック 56系優秀機械 5606-7190 　25石 自動巻紳士腕時計 諏訪工場製　極美品 ｂ1014ｎ",
+   "price": 75000.0,
+   "cur": "JPY",
+   "aud": 782,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1251801715",
+   "year": 1971,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 782
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-yahoojp-o1193196200": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "準高級品☆1973年製 SEIKO セイコー ロードマチック 5606-7230 6面カットガラス 25石 自動巻紳士腕時計 SEIKOベルト 代用箱付　美品",
+   "price": 95000.0,
+   "cur": "JPY",
+   "aud": 990,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1193196200",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 990
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-yahoojp-q1257530384": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー Seiko ロードマチック Lord Matic 5606-7230 自動巻き 腕時計 32mm メンズ 青文字盤 デイ",
+   "price": 25000.0,
+   "cur": "JPY",
+   "aud": 261,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1257530384",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 261
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-yahoojp-d1255569413": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働品】 SEIKO セイコー ロードマチック 5606-7230 ブルー文字盤 自動巻き メンズ 腕時計 #18015",
+   "price": 49800.0,
+   "cur": "JPY",
+   "aud": 519,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1255569413",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 519
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7270-yahoojp-k1209104678": {
+   "pid": "seiko-lord-matic-5606-7270",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "☆☆☆１９７３年製 SEIKO 5606-7270 ロードマチック ２３石 自動巻紳士腕時計 純正SEIKO(LM) ベルト付き お洒落逸品 a2k018",
+   "price": 78000.0,
+   "cur": "JPY",
+   "aud": 813,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1209104678",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 813
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7270-yahoojp-l1193170399": {
+   "pid": "seiko-lord-matic-5606-7270",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "国産名機☆1972年製 SEIKO 5606-7270 ロードマチック ２３石 9面カット ツートンダイアル自動巻紳士腕時計　SEIKO ベルトお洒落逸品b1k002",
+   "price": 78000.0,
+   "cur": "JPY",
+   "aud": 813,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1193170399",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 813
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7310-yahoojp-x1255148212": {
+   "pid": "seiko-lord-matic-5606-7310",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働】 セイコー SEIKO ロードマチック 5606-7310 デイデイト LM グリーン文字盤 カットガラス 自動巻 腕時計",
+   "price": 49801.0,
+   "cur": "JPY",
+   "aud": 519,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1255148212",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 519
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-8110-yahoojp-o1249482530": {
+   "pid": "seiko-lord-matic-5606-8110",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 SEIKO LM セイコー ロードマチック 5606-8110 AT 腕時計 緑 グリーン文字盤 九面 カットガラス メンズ 1975年7月製造 Japan vintage",
+   "price": 30000.0,
+   "cur": "JPY",
+   "aud": 313,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1249482530",
+   "dial": "Green",
+   "year": 1975,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 313
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-5050-yahoojp-d1249186923": {
+   "pid": "seiko-king-seiko-vanac-5626-5050",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1972年製/自動巻き/稼働 KING SEIKO VANAC キングセイコー バナック 5626-5050 ハイビート イエローゴールド文字盤 カットガラス 腕時計 AT",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1042,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1249186923",
+   "dial": "Gold",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1042
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-7180-yahoojp-j1250860452": {
+   "pid": "seiko-king-seiko-vanac-5626-7180",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1973年製/自動巻き/稼働 KING SEIKO VANAC 56KS キングセイコー バナック 5626-7180 ハイビート ブルー文字盤 亀甲型カットガラス 腕時計",
+   "price": 180000.0,
+   "cur": "JPY",
+   "aud": 1876,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1250860452",
+   "dial": "Blue",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1876
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-yahoojp-u1250877040": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "稼働 SEIKO セイコー アドバン 6106-7570 AT 腕時計 メンズ オレンジ ゴールド文字盤 カットガラス 純正ベルト 1973年2月 Japan vintage",
+   "price": 55000.0,
+   "cur": "JPY",
+   "aud": 573,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1250877040",
+   "dial": "Gold",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 573
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-yahoojp-h1248304602": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働品】 SEIKO セイコー アドバン 6106-7570 ゴールド文字盤 自動巻き メンズ 腕時計 #18035",
+   "price": 87800.0,
+   "cur": "JPY",
+   "aud": 915,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1248304602",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 915
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-yahoojp-r1248145761": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働品】 SEIKO セイコー アドバン 6106-7570 ゴールド文字盤 自動巻き メンズ 腕時計 #18036",
+   "price": 94800.0,
+   "cur": "JPY",
+   "aud": 988,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1248145761",
+   "dial": "Gold",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 988
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-yahoojp-n1246002456": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働/1973年3月製造】SEIKO セイコー Advan アドバン 自動巻き デイデイト 腕時計 メンズ ラウンド ヴィンテージ ゴールド文字 6106-7570",
+   "price": 57800.0,
+   "cur": "JPY",
+   "aud": 602,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1246002456",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 602
+    }
+   ]
+  },
+  "seiko-advan-6106-7660-yahoojp-s1253708484": {
+   "pid": "seiko-advan-6106-7660",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働/1973年製】SEIKO セイコー advan アドバン 6106-7660 自動巻き グリーングラデーション文字盤 カットガラス ヴィンテージ メンズ",
+   "price": 86800.0,
+   "cur": "JPY",
+   "aud": 905,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1253708484",
+   "dial": "Green",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 905
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-yahoojp-t1252955548": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1974年製/自動巻き/稼働 SEIKO advan セイコー アドバン 6106-7670 ブルーグラデーション文字盤 カットガラス 純正ベルト 腕時計 メンズ AT",
+   "price": 80000.0,
+   "cur": "JPY",
+   "aud": 834,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1252955548",
+   "dial": "Blue",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 834
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-yahoojp-f1247026679": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1973年製/デッドストック/自動巻き/稼働 SEIKO advan セイコー アドバン 6106-7670 ブルーグラデーション文字盤 カットガラス メンズ腕時計",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1042,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1247026679",
+   "dial": "Blue",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1042
+    }
+   ]
+  },
+  "seiko-advan-6106-7710-yahoojp-f1248452201": {
+   "pid": "seiko-advan-6106-7710",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO/セイコー advan/アドバン 6106-7710 デイデイト ブルー文字盤 ゴールドインデックス 自動巻 メンズ腕時計",
+   "price": 69800.0,
+   "cur": "JPY",
+   "aud": 727,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1248452201",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 727
+    }
+   ]
+  },
+  "seiko-advan-6106-7710-yahoojp-k1249692717": {
+   "pid": "seiko-advan-6106-7710",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1973年製/自動巻き/稼働 SEIKO advan セイコー アドバン 6106-7710 グリーングラデーション文字盤 9面カットガラス 腕時計 メンズ JAPAN QZ",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1042,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1249692717",
+   "dial": "Green",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1042
+    }
+   ]
+  },
+  "seiko-5-actus-ss-6106-7740-yahoojp-l1255615856": {
+   "pid": "seiko-5-actus-ss-6106-7740",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働/1974年製】SEIKO セイコー 5ACTUS 5アクタス SS 6106-7740 グリーングラデーション文字盤 自動巻き 諏訪精工舎 ヴィンテージ メンズ",
+   "price": 25800.0,
+   "cur": "JPY",
+   "aud": 269,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1255615856",
+   "dial": "Green",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 269
+    }
+   ]
+  },
+  "seiko-advan-7019-7230-yahoojp-t1254475167": {
+   "pid": "seiko-advan-7019-7230",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1973年製/自動巻き/稼働 SEIKO advan セイコー アドバン 7019-7230 プリズム グリーングラデーション文字盤 多面カットガラス 腕時計 AT",
+   "price": 150000.0,
+   "cur": "JPY",
+   "aud": 1563,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1254475167",
+   "dial": "Green",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1563
+    }
+   ]
+  },
+  "seiko-advan-7019-7300-yahoojp-x1255155337": {
+   "pid": "seiko-advan-7019-7300",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "1973年製/自動巻き/稼働 SEIKO advan セイコー アドバン 7019-7300 グリーングラデーション文字盤 5面カットガラス 腕時計 メンズ JAPAN AT",
+   "price": 80000.0,
+   "cur": "JPY",
+   "aud": 834,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1255155337",
+   "dial": "Green",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 834
+    }
+   ]
+  },
+  "seiko-advan-7019-7310-yahoojp-g1245991288": {
+   "pid": "seiko-advan-7019-7310",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "希少個体　美品　稼働品　SEIKO 　セイコー　ADVAN アドバン　ボルドー文字盤　レッド　7019-7310　３針　デイデイト　金ベゼル　JAPAN",
+   "price": 148000.0,
+   "cur": "JPY",
+   "aud": 1543,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1245991288",
+   "dial": "Red",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1543
+    }
+   ]
+  },
+  "credor-locomotive-dawn-blue-gccr995-yahoojp-c1252578626": {
+   "pid": "credor-locomotive-dawn-blue-gccr995",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "クレドール CREDOR ロコモティブ GCCR995(CR01-00BO) グレー チタン 腕時計 メンズ 中古",
+   "price": 1757000.0,
+   "cur": "JPY",
+   "aud": 18312,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1252578626",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18312
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-yahoojp-l1253937482": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー GCCR997 CREDOR Locomotive クレドール ロコモティブ J78119",
+   "price": 1705000.0,
+   "cur": "JPY",
+   "aud": 17771,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1253937482",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 17771
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-yahoojp-p1253585864": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "美品 SEIKO セイコー クレドール ロコモティブ GCCR997 CR01-00B0 ジェラルドジェンタ復刻 メンズ 腕時計",
+   "price": 1793000.0,
+   "cur": "JPY",
+   "aud": 18688,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1253585864",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18688
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-yahoojp-u1255976373": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "限定300本 CREDOR クレドール ロコモティブ 2024年8月印 中古美品 GCCR999",
+   "price": 2550000.0,
+   "cur": "JPY",
+   "aud": 26578,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1255976373",
+   "year": 2024,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 26578
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6040-yahooflea-z756968874": {
+   "pid": "seiko-lord-matic-special-5216-6040",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働】セイコー SEIKO ロードマチック スペシャル LM SPECIAL 5216-6040 自動巻き ハイビート 緑文字盤",
+   "price": 80000.0,
+   "cur": "JPY",
+   "aud": 834,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z756968874",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 834
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-yahooflea-h1252456819": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【デットストック　稼働】セイコー　SEIKO LM SPECIAL 5216-7020 スペシャル ブルーグラデーション　自動巻き　デイデイト　カットガラス",
+   "price": 185000.0,
+   "cur": "JPY",
+   "aud": 1928,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/h1252456819",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1928
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-yahooflea-z712469294": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働 74年製】SEIKO 5216-7070 ロードマチック スペシャル 純正ブレス 腕時計 デイデイト ヴィンテージ",
+   "price": 127800.0,
+   "cur": "JPY",
+   "aud": 1332,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z712469294",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1332
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-yahooflea-z697042528": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働/1974年】セイコー LMスペシャル 5216-7070 ブラウン 自動巻 腕時計 SEIKO",
+   "price": 50760.0,
+   "cur": "JPY",
+   "aud": 529,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z697042528",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 529
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7310-yahooflea-z731948408": {
+   "pid": "seiko-lord-matic-5606-7310",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働】 セイコー SEIKO ロードマチック 5606-7310 デイデイト LM グリーン文字盤 カットガラス 自動巻 腕時計",
+   "price": 45100.0,
+   "cur": "JPY",
+   "aud": 470,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z731948408",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 470
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7310-yahooflea-z679339826": {
+   "pid": "seiko-lord-matic-5606-7310",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【メンズ腕時計/ヴィンテージ】 セイコー (SEIKO)　ロードマチック 5606-7310　自動巻き　1973年10月製造",
+   "price": 29900.0,
+   "cur": "JPY",
+   "aud": 312,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z679339826",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 312
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-8110-yahooflea-z754897482": {
+   "pid": "seiko-lord-matic-5606-8110",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO ロードマチック LM 5606-8110 23石 9面カットガラス ブラウン文字盤 自動巻き メンズ腕時計",
+   "price": 24800.0,
+   "cur": "JPY",
+   "aud": 258,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z754897482",
+   "dial": "Brown",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 258
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-7190-yahooflea-z695923270": {
+   "pid": "seiko-king-seiko-vanac-5626-7190",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【稼働品】 SEIKO KS VANAC 5626-7190 自動巻き メンズ ヴィンテージ アンティーク 腕時計 管理K26て",
+   "price": 48800.0,
+   "cur": "JPY",
+   "aud": 509,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z695923270",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 509
+    }
+   ]
+  },
+  "seiko-advan-6106-7710-yahooflea-z711021300": {
+   "pid": "seiko-advan-6106-7710",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "デッドストック！未使用新品！SEIKO advan 6106-7710 グリーン文字盤　9面カットガラス　1970年代",
+   "price": 150000.0,
+   "cur": "JPY",
+   "aud": 1563,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z711021300",
+   "dial": "Green",
+   "year": 1970,
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1563
+    }
+   ]
+  },
+  "seiko-advan-7019-7250-yahooflea-z711031476": {
+   "pid": "seiko-advan-7019-7250",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "デッドストック！未使用新品！SEIKO advan 7019-7250 三面カット　青×シルバー文字盤　",
+   "price": 140000.0,
+   "cur": "JPY",
+   "aud": 1459,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z711031476",
+   "dial": "Silver",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1459
+    }
+   ]
+  },
+  "seiko-advan-7019-7310-yahooflea-z691230524": {
+   "pid": "seiko-advan-7019-7310",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "希少個体　稼働品　SEIKO ADVAN ボルドー文字盤　7019-7310",
+   "price": 137900.0,
+   "cur": "JPY",
+   "aud": 1437,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z691230524",
+   "dial": "Red",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1437
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-yahooflea-z755216114": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO 5 ACTUS セイコー 7019-7350 メンズ 腕時計 自動巻き カットガラス 赤文字盤 レッド ",
+   "price": 19200.0,
+   "cur": "JPY",
+   "aud": 200,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z755216114",
+   "dial": "Red",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 200
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-yahooflea-z713777156": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO 5 ACTUS セイコー アクタス 21石 自動巻き グリーン文字盤 デイト 3針 7019-7350 稼働",
+   "price": 16800.0,
+   "cur": "JPY",
+   "aud": 175,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z713777156",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 175
+    }
+   ]
+  },
+  "seiko-5-sports-5126-6010-mercari-2jacmrsdmrc2fuetcuhz2q": {
+   "pid": "seiko-5-sports-5126-6010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働】SEIKO 5スポーツ 5126-6010 デイデイト vintage SEIKO",
+   "price": 71000.0,
+   "cur": "JPY",
+   "aud": 740,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JacmrSDMRC2FuetcUhZ2Q",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 740
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-6100-mercari-2jxv9hn2kteebx6nbshotr": {
+   "pid": "seiko-lord-matic-special-5206-6100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働　SEIKO　セイコー　LM　ロードマチック スペシャル　腕時計　5206-6100　自動巻き　機械式　23石　デイデイト　カットガラス　アンティーク　ヴィンテージ　ラウンド　3針　メンズ　純正ベルト　グリーン文字盤　シルバー　メタルバ",
+   "price": 43927.0,
+   "cur": "JPY",
+   "aud": 458,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXV9Hn2KteEBX6nBShotr",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 458
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-6100-mercari-m85573068357": {
+   "pid": "seiko-lord-matic-special-5206-6100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO ロードマチック スペシャル 5206-6100 自動巻 9面 23石",
+   "price": 27000.0,
+   "cur": "JPY",
+   "aud": 281,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m85573068357",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 281
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-6100-mercari-m27096296265": {
+   "pid": "seiko-lord-matic-special-5206-6100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM Special ブルー 自動巻 腕時計 5206-6100",
+   "price": 37000.0,
+   "cur": "JPY",
+   "aud": 386,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m27096296265",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 386
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5206-6100-mercari-2jwrm9hky3ne7gxbtywl2a": {
+   "pid": "seiko-lord-matic-special-5206-6100",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働　SEIKO　セイコー　LM　ロードマチック スペシャル　腕時計　5206-6100　自動巻き　機械式　23石　デイデイト　カットガラス　アンティーク　ヴィンテージ　ラウンド　3針　メンズ　純正ベルト　グリーン文字盤　シルバー　メタルバ",
+   "price": 48495.0,
+   "cur": "JPY",
+   "aud": 505,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JWrM9HKY3ne7gxBtyWL2A",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 505
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-5000-mercari-2jzsgxfsgj5wsdljri93rp": {
+   "pid": "seiko-lord-matic-special-5216-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー LM スペシャル 5216ｰ5000 グリーン AT メンズ 腕時計 稼働品",
+   "price": 95000.0,
+   "cur": "JPY",
+   "aud": 990,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZSgxfsgJ5wsDLJri93RP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 990
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6010-mercari-m36120042282": {
+   "pid": "seiko-lord-matic-special-5216-6010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "1974年製　SEIKO ロードマチック　LM 5216-6010 自動巻腕時計",
+   "price": 37165.0,
+   "cur": "JPY",
+   "aud": 387,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m36120042282",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 387
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6020-mercari-2jauocfctspkthhxdmctwx": {
+   "pid": "seiko-lord-matic-special-5216-6020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマチック スペシャル 5216-6020 ブルー AT メンズ 腕時計 稼働品",
+   "price": 39100.0,
+   "cur": "JPY",
+   "aud": 408,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaUocfctSPKThHxDMcTwX",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 408
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6020-mercari-m42333984838": {
+   "pid": "seiko-lord-matic-special-5216-6020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM SPECIAL 5216-6020 自動巻き",
+   "price": 25000.0,
+   "cur": "JPY",
+   "aud": 261,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m42333984838",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 261
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-mercari-m98293595365": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【デッドストック級 稼働】SEIKO LM SPECIAL 5216-7020",
+   "price": 192800.0,
+   "cur": "JPY",
+   "aud": 2009,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m98293595365",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2009
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7020-mercari-2jxije32f7fmpadhfghwz7": {
+   "pid": "seiko-lord-matic-special-5216-7020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "『VRW-2241』☆時計☆SEIKO (セイコー)☆5216-7020☆ロードマチック スペシャルLM☆BL文字盤 メンズ 自動巻き 腕時計 稼働品☆",
+   "price": 110000.0,
+   "cur": "JPY",
+   "aud": 1146,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXiJe32F7FMpadHfGHWz7",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1146
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7040-mercari-m84514204173": {
+   "pid": "seiko-lord-matic-special-5216-7040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "極美 SEIKO LM SPECIAL 5216-7040 1974年 グリーン",
+   "price": 38500.0,
+   "cur": "JPY",
+   "aud": 401,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m84514204173",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 401
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7040-mercari-m68957095610": {
+   "pid": "seiko-lord-matic-special-5216-7040",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【超希少 稼働】SEIKO LM SPECIAL 5216-7040",
+   "price": 65400.0,
+   "cur": "JPY",
+   "aud": 682,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m68957095610",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 682
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-mercari-m73456364984": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働 74年製】SEIKO 5216-7070 ロードマチック スペシャル時計",
+   "price": 139500.0,
+   "cur": "JPY",
+   "aud": 1454,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m73456364984",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1454
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-mercari-2jae2mqzdm7shzykp7ykd9": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマチックスペシャル 5216-7070 SS ブルー AT メンズ 腕時計 稼働品",
+   "price": 124600.0,
+   "cur": "JPY",
+   "aud": 1299,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaE2MqZdm7SHZYKp7yKD9",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1299
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7070-mercari-m59448881103": {
+   "pid": "seiko-lord-matic-special-5216-7070",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【最速配送】SEIKO LM Lord Matic 5216-7070 自動巻き",
+   "price": 200000.0,
+   "cur": "JPY",
+   "aud": 2085,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m59448881103",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2085
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-mercari-2jb65wvnbkbuw2nagskfat": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマティック 5216-8020 腕時計 ステンレススチール/レザー シルバー 自動巻き シルバー文字盤 メンズ 1970年代製造【中古】",
+   "price": 43000.0,
+   "cur": "JPY",
+   "aud": 448,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb65WvnBKBuW2nAGsKFAT",
+   "dial": "Silver",
+   "year": 1970,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 448
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-8020-mercari-m13768681773": {
+   "pid": "seiko-lord-matic-special-5216-8020",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM SPECIAL 5216-8020",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1042,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m13768681773",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1042
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-mercari-m44865923892": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【デッドストック 稼働】KINGSEIKO VANAC 5246-6030",
+   "price": 246500.0,
+   "cur": "JPY",
+   "aud": 2569,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m44865923892",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2569
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-mercari-2jzb53p2vmlauwlmrpw773": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "『VRW-2338』☆時計☆SEIKO (セイコー)☆5246-6030☆キングセイコー バナック スペシャル☆SL文字盤 メンズ 自動巻き 腕時計 稼働品☆",
+   "price": 168000.0,
+   "cur": "JPY",
+   "aud": 1751,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZB53P2VmLAuWLmRpW773",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1751
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-mercari-2jytgbkzb6nyd8kvyth8af": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー 5246-6030 VANAC SPECIAL バナック スペシャル デイデイト 1973年製 OH済み 自動巻き時計",
+   "price": 120000.0,
+   "cur": "JPY",
+   "aud": 1251,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYtgbKZb6Nyd8kVYtH8aF",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1251
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5256-5000-mercari-2jzosajqgsfkqae3pelqjj": {
+   "pid": "seiko-king-seiko-vanac-special-5256-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "中古セイコー【SEIKO】 5256-5000 52KS キングセイコー バナック スペシャル オートマティック アンティーク OH済",
+   "price": 187000.0,
+   "cur": "JPY",
+   "aud": 1949,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZoSajQGsfkQaE3pELQJJ",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1949
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-mercari-2jbsfpdzwt2ebwmrs3w2ez": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO ロードマチック LM 5606-7190 自動巻き メンズ 漢字 デイデイト シルバー文字盤 25石",
+   "price": 45300.0,
+   "cur": "JPY",
+   "aud": 472,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbSFPdZWT2EBwMRS3W2ez",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 472
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-mercari-2jzbq35da3gp6woqnytd2w": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマチック LM 5606-7190 自動巻き メンズ",
+   "price": 25000.0,
+   "cur": "JPY",
+   "aud": 261,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZBQ35DA3gp6woQNYTD2W",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 261
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-mercari-m93696526404": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM 自動巻き 腕時計 5606-7190",
+   "price": 18000.0,
+   "cur": "JPY",
+   "aud": 188,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m93696526404",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 188
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7190-mercari-m23245409576": {
+   "pid": "seiko-lord-matic-5606-7190",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM 自動巻き 腕時計 5606-7190 稼働品",
+   "price": 18000.0,
+   "cur": "JPY",
+   "aud": 188,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m23245409576",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 188
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-2jy5ttwhqiz7tqb2wpqvrv": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO ロードマチック 5606-7230 自動巻き メンズ 稼働品 1972年製 デイデイト ブルー文字盤",
+   "price": 48800.0,
+   "cur": "JPY",
+   "aud": 509,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JY5TTwhQiZ7tQb2WPQVrv",
+   "dial": "Blue",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 509
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-m73898309819": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働品】SEIKO ロードマチック 5606-7230 カットガラス グリーン",
+   "price": 24700.0,
+   "cur": "JPY",
+   "aud": 257,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m73898309819",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 257
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-2jagoyklfcafszs8gzwvui": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー Seiko ロードマチック Lord Matic 5606-7230 自動巻き 腕時計 32mm メンズ 青文字盤 デイデイト",
+   "price": 25000.0,
+   "cur": "JPY",
+   "aud": 261,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaGoYkLFcAFSzs8GZwVui",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 261
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-m49592920360": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM 自動巻き 腕時計 5606-7230",
+   "price": 24300.0,
+   "cur": "JPY",
+   "aud": 253,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m49592920360",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 253
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-m13945921734": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO 5 5606-7230 自動巻き カットガラス 稼働品グリーン文字盤",
+   "price": 13000.0,
+   "cur": "JPY",
+   "aud": 135,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m13945921734",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 135
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7230-mercari-2jb65yk3yr7hgxcmqj8rwj": {
+   "pid": "seiko-lord-matic-5606-7230",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマティック 5606-7230 腕時計 ステンレススチール/レザー グリーン 自動巻き グリーン文字盤 メンズ【中古】",
+   "price": 65600.0,
+   "cur": "JPY",
+   "aud": 684,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb65YK3YR7hGxCMQj8rwj",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 684
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7270-mercari-m67819994184": {
+   "pid": "seiko-lord-matic-5606-7270",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー ★☆ SEIKO ロードマチック 5606-7270 自動巻き メンズ",
+   "price": 49000.0,
+   "cur": "JPY",
+   "aud": 511,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m67819994184",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 511
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7280-mercari-2jab32muhkyuf69bzn6mq2": {
+   "pid": "seiko-lord-matic-5606-7280",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー 23 JEWELS ロードマチック 5606-7280 ネイビー AT メンズ 腕時計 稼働品",
+   "price": 19600.0,
+   "cur": "JPY",
+   "aud": 204,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaB32muhKyUF69bZn6mQ2",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 204
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7280-mercari-m60118000139": {
+   "pid": "seiko-lord-matic-5606-7280",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO AUTOMATIC メンズ腕時計 5606-7280",
+   "price": 27500.0,
+   "cur": "JPY",
+   "aud": 287,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m60118000139",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 287
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7300-mercari-2juerpcgyr8a6vnye9tpjn": {
+   "pid": "seiko-lord-matic-5606-7300",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO ロードマチック 5606-7300",
+   "price": 51323.0,
+   "cur": "JPY",
+   "aud": 535,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JUErPcGyr8a6vNyE9tpJn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 535
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7310-mercari-m85701877463": {
+   "pid": "seiko-lord-matic-5606-7310",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO LM ロードマチック 自動巻き 5606-7310 動作品",
+   "price": 20000.0,
+   "cur": "JPY",
+   "aud": 208,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m85701877463",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 208
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7340-mercari-2jzapbxw79vvjcqaush72a": {
+   "pid": "seiko-lord-matic-5606-7340",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマチック 5606-7340 SS グリーン AT メンズ 腕時計 稼働品",
+   "price": 52500.0,
+   "cur": "JPY",
+   "aud": 547,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZapbxW79VvJCqAuSH72a",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 547
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7340-mercari-2jatxq38rtpfvjwjbsknqg": {
+   "pid": "seiko-lord-matic-5606-7340",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ロードマチック 9面カットガラス 5606-7340 グリーン文字盤 SS 自動巻 メンズ",
+   "price": 87800.0,
+   "cur": "JPY",
+   "aud": 915,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JatxQ38rtpFvJWJbsKNqg",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 915
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7360-mercari-2jbqrutexns4zxvxj9kbtu": {
+   "pid": "seiko-lord-matic-5606-7360",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO ロードマチック LORD MATIC 5606-7360 自動巻き メンズ 漢字 デイデイト グリーン文字盤",
+   "price": 80500.0,
+   "cur": "JPY",
+   "aud": 839,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbQRUtexnS4zxVXJ9KBTu",
+   "dial": "Green",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 839
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-8110-mercari-m46420167722": {
+   "pid": "seiko-lord-matic-5606-8110",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "稼働 23石 9面カットガラス SEIKO ロードマチック 5606-8110",
+   "price": 24800.0,
+   "cur": "JPY",
+   "aud": 258,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m46420167722",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 258
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-7150-mercari-2jbsekqdoqudmlgeupqlco": {
+   "pid": "seiko-king-seiko-vanac-5626-7150",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO キングセイコー バナック スペシャル 5626-7150 自動巻き メンズ デイデイト ブルー文字盤 25石 日本製",
+   "price": 144500.0,
+   "cur": "JPY",
+   "aud": 1506,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbSEKqdoQudmLgEUPqLCo",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1506
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-mercari-m90282106364": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO KQ キングクォーツ 5856-5000 デイデイト メンズ腕時計",
+   "price": 30800.0,
+   "cur": "JPY",
+   "aud": 321,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m90282106364",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 321
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-mercari-m81558592448": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【70’ メンズ 稼働】SEIKO KING QUARTZ 5856-5000",
+   "price": 51800.0,
+   "cur": "JPY",
+   "aud": 540,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m81558592448",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 540
+    }
+   ]
+  },
+  "seiko-king-quartz-5856-5000-mercari-2jlrwp49uzm9nrfdcbhjgm": {
+   "pid": "seiko-king-quartz-5856-5000",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO キングクォーツ 5856-5000 文字盤ブルー",
+   "price": 24480.0,
+   "cur": "JPY",
+   "aud": 255,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JLrWP49uZm9NrFdcBhjGM",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 255
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-m41543768769": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO Advan 自動巻き腕時計 6106-7570",
+   "price": 40000.0,
+   "cur": "JPY",
+   "aud": 417,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m41543768769",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 417
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-2jy5u9j35nsbmrqvkmwcdu": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO アドバン 6106-7570 自動巻き メンズ 稼働品 1973年製 デイデイト ゴールド文字盤",
+   "price": 89800.0,
+   "cur": "JPY",
+   "aud": 936,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JY5U9j35NSBmrQvKmwCdU",
+   "dial": "Gold",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 936
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-m21851227410": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO ADVAN 6106-7570 セイコー 自動巻き 腕時計 メンズ",
+   "price": 50000.0,
+   "cur": "JPY",
+   "aud": 521,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m21851227410",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 521
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-2jy5wxftnzbsylzydkncvd": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO アドバン 6106-7570 自動巻き メンズ 稼働品 1972年製 デイデイト ゴールド文字盤",
+   "price": 76800.0,
+   "cur": "JPY",
+   "aud": 800,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JY5wxfTNZBsYLZyDkncVD",
+   "dial": "Gold",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 800
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-2jafcuutg3rk6n4mlveorf": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO ヴィンテージ 1972年 Advan 6106-7570 39mm オレンジ 文字盤 クォーツ メンズ 腕時計 良品 25000572",
+   "price": 67980.0,
+   "cur": "JPY",
+   "aud": 709,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JafcUUTg3Rk6N4MLvEorf",
+   "dial": "Orange",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 709
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-mercari-m73590935081": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "1972年製　Seiko advan 自動巻き　メンズ腕時計　6106-7570",
+   "price": 41499.0,
+   "cur": "JPY",
+   "aud": 433,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m73590935081",
+   "year": 1972,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 433
+    }
+   ]
+  },
+  "seiko-advan-6106-7670-mercari-m52894931074": {
+   "pid": "seiko-advan-6106-7670",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "1974年製　Seiko Advan 6106-7670 自動巻き腕時計",
+   "price": 46299.0,
+   "cur": "JPY",
+   "aud": 483,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m52894931074",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 483
+    }
+   ]
+  },
+  "seiko-5-actus-ss-6106-7740-mercari-2jafcscbxqxkk5brevdhpr": {
+   "pid": "seiko-5-actus-ss-6106-7740",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO ヴィンテージ 1974年 5 Actus 6106-7740 シルバー 文字盤 自動巻き メンズ 腕時計 良品 25000769",
+   "price": 35980.0,
+   "cur": "JPY",
+   "aud": 375,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JafcScbXQxkK5BReVdhPR",
+   "dial": "Silver",
+   "year": 1974,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 375
+    }
+   ]
+  },
+  "seiko-5-actus-ss-6106-7740-mercari-m54894170506": {
+   "pid": "seiko-5-actus-ss-6106-7740",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO 5 ACTUS 6106-7740 自動巻き腕時計",
+   "price": 14000.0,
+   "cur": "JPY",
+   "aud": 146,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m54894170506",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 146
+    }
+   ]
+  },
+  "seiko-advan-7019-7220-mercari-2jqdkkssolrlmtdsvca2h8": {
+   "pid": "seiko-advan-7019-7220",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー advan アドヴァン 7019-7220 シルバー AT メンズ 現状品 腕時計 稼働品",
+   "price": 19600.0,
+   "cur": "JPY",
+   "aud": 204,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JQdKKsSoLRLMTdSvCA2H8",
+   "cond": "Sold as is",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 204
+    }
+   ]
+  },
+  "seiko-advan-7019-7300-mercari-2ja3jscmutd4wir4atjf29": {
+   "pid": "seiko-advan-7019-7300",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー アドバン パープル AT メンズ 7019-7300 希少文字盤 腕時計 稼働品",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1042,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Ja3jscmUTd4Wir4atJF29",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1042
+    }
+   ]
+  },
+  "seiko-advan-7019-7310-mercari-m73457898159": {
+   "pid": "seiko-advan-7019-7310",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "希少個体　稼働品　SEIKO ADVAN ボルドー文字盤　7019-7310",
+   "price": 147000.0,
+   "cur": "JPY",
+   "aud": 1532,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m73457898159",
+   "dial": "Red",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1532
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-mercari-m69516391638": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO 5 ACTUS 7019-7350 青文字盤 自動巻き 腕時計",
+   "price": 36300.0,
+   "cur": "JPY",
+   "aud": 378,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m69516391638",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 378
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-mercari-m44034735835": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO 5ACTUS 7019-7350メンズ 自動巻き 赤文字盤 レッド",
+   "price": 19200.0,
+   "cur": "JPY",
+   "aud": 200,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m44034735835",
+   "dial": "Red",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 200
+    }
+   ]
+  },
+  "credor-locomotive-dawn-blue-gccr995-mercari-2jzmouzbtbzv936tjopgps": {
+   "pid": "credor-locomotive-dawn-blue-gccr995",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CREDOR クレドール 腕時計 ロコモティブ GCCR995",
+   "price": 2018000.0,
+   "cur": "JPY",
+   "aud": 21033,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZMouzbTbZv936tjoPgps",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 21033
+    }
+   ]
+  },
+  "credor-locomotive-dawn-blue-gccr995-mercari-2jxm92nvmqucxgonwxgjwk": {
+   "pid": "credor-locomotive-dawn-blue-gccr995",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "クレドール CREDOR ロコモティブ GCCR995(CR01-00BO) グレー チタン 自動巻き メンズ 腕時計",
+   "price": 1791000.0,
+   "cur": "JPY",
+   "aud": 18667,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXm92nvMquCxgoNWxgJwk",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 18667
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-mercari-2jykmvdm8swxy2yvcw27vf": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO クレドール ロコモティブ GCCR997 CR01-00B0 グリーン チタン ジェラルドジェンタ 箱・保証書付き 腕時計 メンズ 自動巻 101903055",
+   "price": 1716000.0,
+   "cur": "JPY",
+   "aud": 17885,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYKMVDm8SwXy2YvCW27Vf",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 17885
+    }
+   ]
+  },
+  "credor-locomotive-green-gccr997-mercari-scgajlixtvzaeyjmzqb2ek": {
+   "pid": "credor-locomotive-green-gccr997",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "クレドール CREDOR ロコモティブ GCCR997 グリーン チタン 自動巻き メンズ 腕時計",
+   "price": 1716000.0,
+   "cur": "JPY",
+   "aud": 17885,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/sCgajLixtvzaEyjMzQB2EK",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 17885
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-mercari-2jy2wdhfgpyhkxwgwcekzs": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO GCCR999/CR01-00A0 クレドール ロコモティブ デイト 自動巻き メンズ 箱・保証書付き_986858",
+   "price": 2415500.0,
+   "cur": "JPY",
+   "aud": 25176,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JY2wDhFgpYHKxWgwcEKZS",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 25176
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-mercari-m78884594386": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CREDOR クレドール ロコモティブ　GCCR999",
+   "price": 2880000.0,
+   "cur": "JPY",
+   "aud": 30017,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m78884594386",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 30017
+    }
+   ]
+  },
+  "credor-locomotive-black-gccr999-mercari-2jap8feygb2xrefmg8zglp": {
+   "pid": "credor-locomotive-black-gccr999",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "限定300本 CREDOR クレドール ロコモティブ 2024年8月印 中古美品 GCCR999",
+   "price": 2550000.0,
+   "cur": "JPY",
+   "aud": 26578,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jap8FeYgB2XReFmg8ZgLp",
+   "year": 2024,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 26578
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-5050-chrono24-king-seiko-vanac-id49964203-htm": {
+   "pid": "seiko-king-seiko-vanac-5626-5050",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko VANAC Excellent Condition Original Bracelet",
+   "price": 2210.0,
+   "cur": "AUD",
+   "aud": 2431,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/king-seiko-vanac--id49964203.htm",
+   "dial": "Gold",
+   "cond": "Good",
+   "year": 1973,
+   "country": "JP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2431
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-5626-5050-chrono24-king-id48036323-htm": {
+   "pid": "seiko-king-seiko-vanac-5626-5050",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko KS Vanac 1972 - Fully overhauled",
+   "price": 1346.0,
+   "cur": "AUD",
+   "aud": 1481,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/king--id48036323.htm",
+   "year": 1972,
+   "dial": "Blue",
+   "cond": "Fair",
+   "country": "IT",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1481
+    }
+   ]
+  },
+  "seiko-advan-7019-7220-chrono24-advan-7019-7220-38mm-blue-dial-day-date-automatic-mens-watch-id49826125-htm": {
+   "pid": "seiko-advan-7019-7220",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Advan 7019-7220 38mm Blue Dial Day Date Automatic Men's Watch",
+   "price": 482.0,
+   "cur": "AUD",
+   "aud": 530,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/advan-7019-7220-38mm-blue-dial-day-date-automatic-mens-watch--id49826125.htm",
+   "dial": "Blue",
+   "cond": "Good",
+   "country": "JP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 530
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-chrono24-advan-soft-hexagonal-with-gold-sunburst-dial-6106-7570-id50498491-htm": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Advan Soft Hexagonal with Gold Sunburst dial 6106-7570 Vintage JDM in very good condition",
+   "price": 768.0,
+   "cur": "AUD",
+   "aud": 845,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/advan-soft-hexagonal-with-gold-sunburst-dial-6106-7570--id50498491.htm",
+   "dial": "Gold",
+   "cond": "Very good",
+   "year": 1972,
+   "country": "ID",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 845
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-chrono24-advan-id46506513-htm": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko advan Seiko ad advan otomatik 6106-7570",
+   "price": 718.0,
+   "cur": "AUD",
+   "aud": 790,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/advan--id46506513.htm",
+   "cond": "Good",
+   "country": "TR",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 790
+    }
+   ]
+  },
+  "seiko-advan-6106-7570-chrono24-near-mint-seiko-6106-7570-day-date-gold-dial-automatic-38mm-mens-watch-1973-id49180650-htm": {
+   "pid": "seiko-advan-6106-7570",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Near MINT SEIKO 6106-7570 Day Date Gold Dial Automatic 38mm Men's Watch 1973",
+   "price": 930.0,
+   "cur": "AUD",
+   "aud": 1023,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/near-mint-seiko-6106-7570-day-date-gold-dial-automatic-38mm-mens-watch-1973--id49180650.htm",
+   "dial": "Gold",
+   "year": 1973,
+   "cond": "Good",
+   "country": "JP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1023
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-chrono24-vanac-special-king-id47655755-htm": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Vanac Special King Blue Gradient Dial | 52KS Hi-Beat | JDM | April 197",
+   "price": 4160.0,
+   "cur": "AUD",
+   "aud": 4576,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/vanac-special-king--id47655755.htm",
+   "dial": "Blue",
+   "cond": "Very good",
+   "country": "US",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4576
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-chrono24-king-seiko-5246-6030-vanac-special-day-date-manufactured-in-1973-serviced-automatic-watch-id49849751-htm": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko 5246-6030 VANAC SPECIAL Day-Date Manufactured in 1973 Serviced Automatic Watch",
+   "price": 1165.0,
+   "cur": "AUD",
+   "aud": 1282,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/king-seiko-5246-6030-vanac-special-day-date-manufactured-in-1973-serviced-automatic-watch--id49849751.htm",
+   "year": 1973,
+   "dial": "Green",
+   "cond": "Fair",
+   "country": "JP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1282
+    }
+   ]
+  },
+  "seiko-king-seiko-vanac-special-5246-6030-chrono24-king-seiko-vanac-5246-6030-id46041447-htm": {
+   "pid": "seiko-king-seiko-vanac-special-5246-6030",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Vanac 5246-6030",
+   "price": 3190.0,
+   "cur": "AUD",
+   "aud": 3509,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/king-seiko-vanac-5246-6030--id46041447.htm",
+   "dial": "Blue and gold",
+   "year": 1973,
+   "cond": "Good",
+   "country": "US",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 3509
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7300-chrono24-overhauledexc5seiko-lord-matic-lm-5606-7300-cut-glass-brown-auto-mens-japan-id50444425-htm": {
+   "pid": "seiko-lord-matic-5606-7300",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Overhauled Exc+5 SEIKO Lord Matic LM 5606-7300 Cut Glass Brown Auto Men's JAPAN",
+   "price": 563.0,
+   "cur": "AUD",
+   "aud": 619,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/overhauledexc5seiko-lord-matic-lm-5606-7300-cut-glass-brown-auto-mens-japan--id50444425.htm",
+   "dial": "Brown",
+   "cond": "Good",
+   "country": "JP",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 619
+    }
+   ]
+  },
+  "seiko-lord-matic-5606-7300-chrono24-seiko-lord-matic-id49951469-htm": {
+   "pid": "seiko-lord-matic-5606-7300",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko (SERVICED) Rare Vintage 1973 Seiko Lord Matic LM 25 Jewels",
+   "price": 579.0,
+   "cur": "AUD",
+   "aud": 637,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/seiko-lord-matic--id49951469.htm",
+   "year": 1973,
+   "dial": "Brown",
+   "cond": "Very good",
+   "country": "VN",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 637
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6020-chrono24-seiko-lord-matic-lm-special-automatic-25-jewels-ref-5216-6020-faceted-crystal-cal-5216a-id50512361-htm": {
+   "pid": "seiko-lord-matic-special-5216-6020",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko LM Special Automatic 25 Jewels / Ref. 5216-6020 / Faceted Crystal / Cal. 5216A",
+   "price": 455.0,
+   "cur": "AUD",
+   "aud": 501,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/seiko-lord-matic-lm-special-automatic-25-jewels--ref-5216-6020--faceted-crystal--cal-5216a--id50512361.htm",
+   "dial": "Brown",
+   "year": 1974,
+   "cond": "Good",
+   "country": "VN",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 501
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6020-chrono24-lord-matic-special-lm-id49548040-htm": {
+   "pid": "seiko-lord-matic-special-5216-6020",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Special Lm Seiko Lord Matic Special 5216-6020",
+   "price": 483.0,
+   "cur": "AUD",
+   "aud": 531,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/lord-matic-special-lm--id49548040.htm",
+   "dial": "Blue",
+   "year": 1974,
+   "cond": "Good",
+   "country": "RO",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 531
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-6020-chrono24-lm-special-5216-6020-hi-beat-vintage-blue-sunburst-dial-facetted-glass-1974-id50214320-htm": {
+   "pid": "seiko-lord-matic-special-5216-6020",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko LM Special - 5216-6020 - Hi-beat vintage - Blue sunburst dial & Facetted glass (1974)",
+   "price": 993.0,
+   "cur": "AUD",
+   "aud": 1092,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/lm-special---5216-6020---hi-beat-vintage---blue-sunburst-dial--facetted-glass-1974--id50214320.htm",
+   "dial": "Blue",
+   "year": 1974,
+   "cond": "Very good",
+   "country": "FR",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1092
+    }
+   ]
+  },
+  "seiko-lord-matic-special-5216-7040-chrono24-seiko-lord-matic-lm-special-23-jewels-automatic-faceted-crystal-ref-5216-7040-cal-5216a-id50480031-htm": {
+   "pid": "seiko-lord-matic-special-5216-7040",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko LM Special 23 Jewels Automatic / Faceted Crystal / Ref. 5216-7040 / Cal. 5216A",
+   "price": 455.0,
+   "cur": "AUD",
+   "aud": 501,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/seiko-lord-matic-lm-special-23-jewels-automatic--faceted-crystal--ref-5216-7040--cal-5216a--id50480031.htm",
+   "dial": "Brown",
+   "year": 1974,
+   "cond": "Good",
+   "country": "VN",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 501
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-chrono24-5-actus-id50569080-htm": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Actus (Serviced) Faceted Glass - Green Dial",
+   "price": 425.0,
+   "cur": "AUD",
+   "aud": 468,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/5-actus--id50569080.htm",
+   "dial": "Green",
+   "cond": "Good",
+   "country": "ID",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 468
+    }
+   ]
+  },
+  "seiko-5-actus-7019-7350-chrono24-5-actus-id50581617-htm": {
+   "pid": "seiko-5-actus-7019-7350",
+   "rid": "chrono24",
+   "kind": "used",
+   "title": "Seiko Actus seiko 5 Actus 7019-7350 Cadran Vert",
+   "price": 306.0,
+   "cur": "AUD",
+   "aud": 337,
+   "stock": "in",
+   "url": "https://www.chrono24.com/seiko/5-actus--id50581617.htm",
+   "dial": "Green",
+   "cond": "Fair",
+   "country": "DE",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 337
+    }
+   ]
   }
  },
  "meta": {
-  "lastRun": "2026-12-28T07:09:09+00:00",
-  "unread": []
+  "lastRun": "2026-12-28T07:41:20+00:00",
+  "unread": [],
+  "jpy": 0.00947508,
+  "market": "2026-12-28"
  }
 }
