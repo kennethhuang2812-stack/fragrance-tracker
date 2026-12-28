@@ -31,7 +31,7 @@ Optional fields for a watch:
   avoid  words in a title that mean a different watch (need and avoid can be Japanese)
   past   what it went for before: filled in from dealers' sold listings, plus auction results added by hand (auction: true)
   dial   dial colours that count towards its usual second-hand price, such as ["blue", "purple"]
-  look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet
+  look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet; jp  look a watch that isn't Japanese up on the Japanese sites too
 """
 import collections, datetime, functools, html, json, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
@@ -101,7 +101,7 @@ ALIAS = {"tagheuer": ["tagheuer", "heuer"], "iwc": ["iwc"], "iwcschaffhausen": [
          "credor": ["credor", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
 # Things sold beside watches that quote the same reference.
 NOT_A_WATCH = re.compile(r"\b(straps?|bracelet|band|links?|buckle|clasp|bezel|insert|crystal|winder|box|booklet|manual|card) (only|for|to suit|to fit)\b|\b(replacement|spare|aftermarket|custom|modded|replica|homage)\b", re.I)
-PARTS = re.compile("部品|パーツ|ジャンク|のみ|不動|説明書|カタログ|広告|リダン|まとめ|純正文字盤|腕時計用|巻真|難あり|要修理|動作未確認|未稼働|訳あり|不良|レディース")
+PARTS = re.compile("(?i:holder|spacer)|部品|パーツ|ジャンク|のみ|不動|説明書|カタログ|広告|リダン|まとめ|純正文字盤|腕時計用|巻真|難あり|要修理|動作未確認|未稼働|訳あり|不良|レディース")
 LOOSE = re.compile("ガラス|風防|ベルト|ブレス|バンド|リューズ|ベゼル|純正|社外|未使用")
 WHOLE = re.compile("腕時計|稼働|稼動|自動巻|オートマ|automatic|手巻|クォーツ|クオーツ|動作|文字盤|デイデイト", re.I)
 WARRANTY = re.compile("保証プラン|proteger", re.I)  # Ookura sells one per watch, under the watch's own reference
@@ -332,6 +332,14 @@ def next_data(page):
     return json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))["props"]
 
 
+KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre"}
+
+
+def kana_brand(title):
+    """The brand in our letters, for the many titles that only write it in Japanese."""
+    return next((b for k, b in KANA.items() if k in unicodedata.normalize("NFKC", title)), "")
+
+
 def a_watch(title):
     """False for the parts, broken watches and lone crystals sold beside them under the same reference."""
     return not PARTS.search(title) and not (LOOSE.search(title) and not WHOLE.search(title))
@@ -376,9 +384,9 @@ def read_japan(host, products):
         time.sleep(0.6)
         return items(page)
 
-    refs = sorted({p["ref"] for p in products if squash(p["brand"]) in JP_BRANDS and p.get("ref")})
+    refs = sorted({p["ref"] for p in products if (squash(p["brand"]) in JP_BRANDS or p.get("jp")) and p.get("ref")})
     with ThreadPoolExecutor(3) as pool:
-        out = {it["url"]: {**it, "brand": "", "extra": "", "was": None, "cur": "JPY"} for got in pool.map(look, refs) for it in got if a_watch(it["title"])}
+        out = {it["url"]: {**it, "brand": kana_brand(it["title"]), "extra": "", "was": None, "cur": "JPY"} for got in pool.map(look, refs) for it in got if a_watch(it["title"])}
     return list(out.values())
 
 
@@ -564,7 +572,7 @@ def save(d, got, today=TODAY, fx=None, looked=None):
     now = found(P, got, fx)
     for k, l in list(now.items()):  # a deposit or a typing slip, not the price of the watch
         usual = sorted(x["aud"] for x in P[l["pid"]].get("past") or [])
-        if l["kind"] == "used" and len(usual) > 2 and l["aud"] < usual[len(usual) // 2] * 0.3:
+        if l["kind"] == "used" and usual and l["aud"] < usual[len(usual) // 2] * (0.3 if len(usual) > 2 else 0.2):
             del now[k]
     d["retailers"] = {r: {"name": s[3], "kind": s[0], "country": ABROAD.get(r, ("AU",))[0], "site": "https://" + s[2]} for r, s in STORES.items()}
     d["retailers"]["secondvintage"] = {"name": "Second Vintage", "kind": "past", "country": "DK", "site": "https://secondvintage.com"}

@@ -56,7 +56,7 @@ const bar=(b,l,top,on)=>`<span class="vs${on?' on':''}">${b?`<i style="width:${M
 const one=b=>`<div class="end"><div class="p">${money(b.aud)}</div><div class="s">${b.kind==='used'?'Second-hand':'New'}</div></div>`;
 const bars=({n,u})=>{const top=Math.max(n?n.aud:0,u?u.aud:0);return bar(n,'New',top,!!(n&&u&&n.aud<u.aud))+bar(u,'Second-hand',top,!!(n&&u&&u.aud<n.aud))};
 function row(pid){const p=S.products[pid],x=pair(pid),h=hitOf(pid),pc=x.pct==null?0:Math.round(Math.abs(x.pct)*100);
-  const both=x.n&&x.u,us=both||x.n||x.u?null:usualOf(pid),idea=isIdea(pid),hit=h&&h.hit?'<span class="tag hit">Target hit</span>':'',sub=`<div class="s">${esc(label(p))}</div>${(!idea||!p.why)&&p.look?`<div class="s">${esc(p.look)}</div>`:''}`,why=idea&&p.why?`<div class="why">${esc(p.why)}</div>`:'';
+  const both=x.n&&x.u,us=both||x.n||x.u?null:usualOf(pid),idea=isIdea(pid),hit=h&&h.hit?'<span class="tag hit">Target hit</span>':'',sub=`<div class="s">${esc(label(p))}</div>${(!idea||!p.why)&&p.look?`<div class="s">${esc(p.look)}</div>`:''}`,why=p.why&&(idea||p.group==='Latest finds')?`<div class="why">${esc(p.why)}</div>`:'';
   if(both)return`<a class="row li duty" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="top"><div class="t">${esc(p.name)}</div>${hit||(pc&&x.gap>0?`<div class="best">${pc}% less</div>`:'')}</div>${sub}${bars(x)}</div>${why}</a>`;
   return`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div>${sub}${hit}</div>${x.n||x.u?one(x.n||x.u):`<div class="end"><div class="p none">${us?'About '+about$(us.v):'None for sale'}</div>${us?'<div class="s">None for sale</div>':''}</div>`}${why}</a>`}
 const rows=ids=>`<div class="group">${ids.map(row).join('')}</div>`;
@@ -99,7 +99,7 @@ function detail(pid){const p=Object.hasOwn(S.products,pid)?S.products[pid]:null;
   return`<div class="wrap item">${App.navBar()}
   <button type="button" class="ph pic" style="--c:${App.okHex(p.color)}" data-zoom aria-label="View photo">${photo(p,'watches','',900,false).replace(/^<span[^>]*>|<\/span>$/g,'')}</button>
   <div class="dh"><div class="brand">${esc([p.brand,p.ref].filter(Boolean).join(', '))}</div><h1>${esc(p.name)}</h1>${p.look?`<div class="look">${esc(p.look)}</div>`:''}</div>
-  ${idea?`<section class="card">${p.why?`<p class="whyt">${esc(p.why)}</p>`:''}<button type="button" class="btn" id="wtadd">Add to my list</button></section>`:''}
+  ${idea||p.why?`<section class="card">${p.why?`<p class="whyt">${esc(p.why)}</p>`:''}${idea?'<button type="button" class="btn" id="wtadd">Add to my list</button>':''}</section>`:''}
   ${answer(pid,x)}
   <div style="margin-top:28px">${App.seg('wkind',KINDS,k)}</div>
   ${App.gaugeBig(rangeOf(pid,k))}
