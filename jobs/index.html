@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Job Radar</title>
-<meta name="description" content="Internships, micro-internships, grad programs and casual work found for you every night, plus one search across job boards and an application tracker.">
+<meta name="description" content="Internships, micro-internships, grad programs and casual work found for you twice a week, plus one search across job boards and an application tracker.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -217,14 +217,14 @@ nav .badge.on{display:block}
   <section class="tab" id="t-picks">
     <div class="hero phero">
       <h2>Internships &amp; openings</h2>
-      <p id="pickInfo">Loading tonight's picks…</p>
+      <p id="pickInfo">Loading your picks…</p>
     </div>
     <div class="sect" id="dlLbl" style="display:none">Closing soon</div>
     <div class="dl" id="deadlines"></div>
     <div class="chips" id="pickCats"></div>
     <div class="meta"><span id="pickCount"></span><span id="pickHid"></span></div>
     <div class="list" id="picks"></div>
-    <p class="hint" style="color:var(--muted);font-size:12.5px;text-align:center;margin:16px 8px">Searched for you every night around 3 AM (Melbourne time). Always check a listing on the employer's own site before you apply, and never pay to get a job.</p>
+    <p class="hint" style="color:var(--muted);font-size:12.5px;text-align:center;margin:16px 8px">Searched for you every Monday and Thursday around 3 AM (Melbourne time). Always check a listing on the employer's own site before you apply, and never pay to get a job.</p>
   </section>
 
   <!-- DESK: roles worth applying for, with a fit verdict -->
@@ -1058,7 +1058,7 @@ $('#imp').onchange = async e => {
 };
 $('#wipe').onclick = () => { if (!confirm('Clear cached listings? Your tracker, sources and saved searches stay.')) return; jobs = []; firstSeen = {}; meta = { lastRefresh: 0, prevRefresh: 0, sources: {} }; persist(); renderAll(); };
 
-// ---------- picks: found overnight (picks.json, written by the nightly search) ----------
+// ---------- picks: found overnight (picks.json, written by the twice-weekly search) ----------
 const CATS = [['all', 'All'], ['internship', 'Internships'], ['micro', 'Micro-internships'], ['casual', 'Casual & part-time'], ['grad', 'Grad programs'], ['entry', 'Entry level'], ['remote', 'Remote / NZ']];
 let picks = LS.get('picks', null);           // last picks.json
 let pickSeen = LS.get('pickSeen', {});       // id -> first time this phone saw it
@@ -1069,7 +1069,7 @@ async function loadPicks() {
     const d = await getJSON('picks.json?t=' + Math.floor(now() / 6e4), 15000);
     if (!d || !Array.isArray(d.items)) throw new Error('bad file');
     picks = d; LS.set('picks', d); renderStatus();
-  } catch (e) { if (!picks) $('#pickInfo').textContent = "Couldn't load tonight's picks. Check your connection."; }
+  } catch (e) { if (!picks) $('#pickInfo').textContent = "Couldn't load your picks. Check your connection."; }
   renderPicks();
 }
 const dayOf = s => s ? Date.parse(s + 'T23:59:59') : 0;
@@ -1094,7 +1094,7 @@ function renderPicks() {
   $('#deadlines').style.display = $('#dlLbl').style.display = soon.length ? '' : 'none';
   const rank = { internship: 0, micro: 1, grad: 2, entry: 3, casual: 4 };
   const list = all.filter(p => inCat(p, pickCat)).sort((a, b) => (b.first || '').localeCompare(a.first || '') || (rank[a.cat] ?? 5) - (rank[b.cat] ?? 5) || (b.score || 0) - (a.score || 0));
-  if (!picks) $('#pickInfo').textContent = 'Loading tonight\'s picks…';
+  if (!picks) $('#pickInfo').textContent = 'Loading your picks…';
   else {
     const up = toTime(picks.updated), nNew = all.filter(isFresh).length;
     $('#pickInfo').innerHTML = `${up ? 'Found ' + (now() - up < DAY ? 'overnight' : ago(up)) + ' · ' : ''}<b style="color:#fff">${all.length}</b> open${nNew && latest ? ` · <b style="color:#fff">${nNew}</b> new` : ''}${picks.note ? '<br>' + esc(picks.note) : ''}`;
