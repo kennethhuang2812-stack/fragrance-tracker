@@ -80,7 +80,8 @@ function photo(p,kind,cls='',w=420,lazy=true){const u=okUrl(p.img),bg=/^#[0-9a-f
 document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.dataset.u){BAD.add(i.dataset.u);const h=i.closest('.ph');if(h){h.classList.add('bad');h.classList.remove('tint');h.style.background=''}}},true);
 /* One product: {w, id, p, brand, name, now, was, extra, meta, pct, ml} — brand, name, extra and meta are plain text. */
 const href=t=>(t.w==='drinks'?'#d/':'#')+esc(t.id);
-const star=t=>`<button type="button" class="star" data-watch="${t.w}:${esc(t.id)}" aria-pressed="${!!t.p.fav}" aria-label="${t.p.fav?'Stop watching':'Watch'} ${esc(t.name)}">${STAR}</button>`;
+/* A section that calls it something else gives its own words: the button's name, then what is said when it goes on and off. */
+const star=t=>`<button type="button" class="star" data-watch="${t.w}:${esc(t.id)}" aria-pressed="${!!t.p.fav}" aria-label="${MODS[t.w].says?MODS[t.w].says[0]:t.p.fav?'Stop watching':'Watch'} ${esc(t.name)}">${STAR}</button>`;
 const price=t=>`<div class="pr"><b>${t.now==null?'<small>No price yet</small>':money(t.now)}</b>${t.was?`<s aria-label="usually ${esc(money(t.was))}">${money(t.was)}</s>`:''}</div>`;
 const pctTag=t=>t.pct>=1?`<span class="pc">${t.pct}% off</span>`:'';
 const opens=t=>`href="${href(t)}"${t.size!=null?` data-dsize="${esc(t.size)}" data-id="${esc(t.id)}" data-w="${t.w}"`:''}`;
@@ -203,7 +204,7 @@ document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;if(q(
   if((b=q('[data-go]'))){if(tab===b.dataset.go&&route().page==='home'){scrollTo({top:0,behavior:calm()?'auto':'smooth'});return}{const a=TABS.indexOf(tab),z=TABS.indexOf(b.dataset.go);enter=z>a?'enter from-r':'enter from-l'}tab=b.dataset.go;ls('app-tab',tab);document.body.classList.remove('tuck');if(location.hash.slice(1)){location.hash='';return}render();scrollTo(0,POS['home:'+tab]||0);return}
   if((b=q('[data-sheet]'))){sheet(b.dataset.sheet);return}
   if((b=q('[data-mode]'))){P.mode=b.dataset.mode==='list'?'list':'del';ls('fpt-mode',P.mode);document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.mode===P.mode));render();return}
-  if((b=q('[data-watch]'))){const[w,i]=b.dataset.watch.split(':'),m=MODS[w],on=!m.watching(i);m.watch(i,on);b.setAttribute('aria-pressed',on);toast(on?'Watching the price':'Stopped watching',()=>m.watch(i,!on));if(route().w==='saved'||route().page==='item'){const y=scrollY;render();scrollTo(0,y)}return}
+  if((b=q('[data-watch]'))){const[w,i]=b.dataset.watch.split(':'),m=MODS[w],on=!m.watching(i);m.watch(i,on);b.setAttribute('aria-pressed',on);toast((m.says||['','Watching the price','Stopped watching'])[on?1:2],()=>m.watch(i,!on));if(route().w==='saved'||route().page==='item'||(route().w===w&&m.redraw&&m.redraw())){const y=scrollY;render();scrollTo(0,y)}return}
   if((b=q('[data-code]'))){const c=b.querySelector('.c'),done=t=>{c.textContent=t;setTimeout(()=>{c.textContent='Copy'},1600)};try{navigator.clipboard.writeText(b.dataset.code).then(()=>done('Copied'),()=>done('Hold to copy'))}catch(_){done('Hold to copy')}return}
   if((b=q('[data-dsize]')))MODS[b.dataset.w].pickSize(b.dataset.id,b.dataset.dsize);
   if((b=q('[data-zoom]'))){const r=route(),z=MODS[r.w].zoom(r.id);if(!z||!okUrl(z.p.img))return;const d=document.createElement('div');d.className='zoom';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Photo');

@@ -5,10 +5,12 @@ const ls$=App.ls,money=v=>v==null||!isFinite(v)?'—':App.money0(v);/* watches c
 const S={products:{},retailers:{},listings:{},meta:{},loaded:false,kind:null,kindFor:null,sort:'order',list:'mine',sale:false,jsort:'deal',tmsg:'',mmsg:''};
 const KINDS=[['new','New'],['used','Second-hand']],KN={new:'New',used:'Second-hand'};
 const SORTS=[['order','Your order'],['gap','Biggest gap'],['price','Price: low to high'],['name','Name A to Z']];S.sort=SORTS.some(s=>s[0]===ls$('wt-sort'))?ls$('wt-sort'):'order';
-/* Targets and prices typed in are kept on this phone only. */
+/* Favourites, targets and prices typed in are kept on this phone only. */
 let LOCAL=jget('wt-local',{}),MAN=jget('wt-manual',[]);
 /* Ideas are suggestions kept apart from the list. Adding one, or taking it off again, is remembered on this phone. */
 const isIdea=pid=>!!S.products[pid].idea&&!(LOCAL[pid]||{}).add;
+const isFav=pid=>!!(LOCAL[pid]||{}).fav;
+function setLocal(id,k,v){const o=Object.assign({},LOCAL[id],{[k]:v});if(!v)delete o[k];if(Object.keys(o).length)LOCAL[id]=o;else delete LOCAL[id];ls$('wt-local',JSON.stringify(LOCAL))}
 const LAND={JP:'Japan',SG:'Singapore',AE:'UAE',NL:'Netherlands',FR:'France',US:'USA',DK:'Denmark'},SIGN={AUD:'$',JPY:'¥',USD:'US$',EUR:'€',SGD:'S$',AED:'AED '};
 const land=c=>{try{return LAND[c]||new Intl.DisplayNames(['en-AU'],{type:'region'}).of(c)}catch(e){return c}};
 const label=p=>[p.brand,p.ref].filter(Boolean).join(' ');
@@ -41,11 +43,14 @@ function dealOf(pid,l){const all=past(pid),c=(l.dial||'').toLowerCase().split(' 
   const use=same.length>1?same:all.length>2?all:ask.length>2?ask:null;if(!use)return null;const v=median(use.map(x=>x.aud));return{v,off:Math.round((1-l.aud/v)*100),asking:use===ask}}
 const inJapan=l=>(l.country||(S.retailers[l.rid]||{}).country)==='JP';
 const yen=l=>{const r=S.listings&&S.meta.jpy;return l.cur==='JPY'?l.price:r?Math.round(l.aud/1.1/r/100)*100:null};
+/* The bookmark sits beside the link, under the photo, because a button can't go inside a link. */
+const mark=pid=>App.star({w:'watches',id:pid,name:S.products[pid].name,p:{fav:isFav(pid)}});
+const faved=(pid,a)=>`<div class="lw">${a}${mark(pid)}</div>`;
 /* The best offer in Japan for each watch, best deal first. */
 function japan(){return Object.keys(S.products).filter(okId).map(pid=>{const a=live(listingsOf(pid,'used')).filter(inJapan).map(l=>({pid,l,deal:dealOf(pid,l)}));return a.sort((x,y)=>(y.deal?y.deal.off:-999)-(x.deal?x.deal.off:-999)||x.l.aud-y.l.aud)[0]}).filter(Boolean)
   .sort((x,y)=>S.jsort==='price'?x.l.aud-y.l.aud:(y.deal?y.deal.off:-999)-(x.deal?x.deal.off:-999)||x.l.aud-y.l.aud)}
 function jrow({pid,l,deal}){const p=S.products[pid],y=yen(l),off=deal&&deal.off>=5?deal.off:0;
-  return`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div><div class="s">${esc(label(p))}</div><div class="s">${esc([l.at,l.dial&&l.dial+' dial',l.year,l.cond].filter(Boolean).join(', '))}</div></div><div class="end"><div class="p">${y?'¥'+y.toLocaleString('en-AU'):money(l.aud/1.1)}</div><div class="s">${y?'About '+money(l.aud/1.1):''}</div>${off?`<div class="best">${off}% less</div>`:''}</div></a>`}
+  return faved(pid,`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div><div class="s">${esc(label(p))}</div><div class="s">${esc([l.at,l.dial&&l.dial+' dial',l.year,l.cond].filter(Boolean).join(', '))}</div></div><div class="end"><div class="p">${y?'¥'+y.toLocaleString('en-AU'):money(l.aud/1.1)}</div><div class="s">${y?'About '+money(l.aud/1.1):''}</div>${off?`<div class="best">${off}% less</div>`:''}</div></a>`)}
 const about$=v=>{const s=v>=1e4?500:v>=2000?100:v>=500?50:10;return money(Math.round(v/s)*s)};
 /* Both markets side by side. gap = how much less second-hand costs than new. */
 function pair(pid){const n=best(pid,'new'),u=best(pid,'used');return{n,u,low:n&&u?Math.min(n.aud,u.aud):(n||u||{}).aud??null,gap:n&&u?n.aud-u.aud:null,pct:n&&u?(n.aud-u.aud)/n.aud:null}}
@@ -57,18 +62,18 @@ const one=b=>`<div class="end"><div class="p">${money(b.aud)}</div><div class="s
 const bars=({n,u})=>{const top=Math.max(n?n.aud:0,u?u.aud:0);return bar(n,'New',top,!!(n&&u&&n.aud<u.aud))+bar(u,'Second-hand',top,!!(n&&u&&u.aud<n.aud))};
 function row(pid){const p=S.products[pid],x=pair(pid),h=hitOf(pid),pc=x.pct==null?0:Math.round(Math.abs(x.pct)*100);
   const both=x.n&&x.u,us=both||x.n||x.u?null:usualOf(pid),idea=isIdea(pid),hit=h&&h.hit?'<span class="tag hit">Target hit</span>':'',sub=`<div class="s">${esc(label(p))}</div>${(!idea||!p.why)&&p.look?`<div class="s">${esc(p.look)}</div>`:''}`,why=p.why&&(idea||['Latest finds','Skeleton','Worldtimers','GMT'].includes(p.group))?`<div class="why">${esc(p.why)}</div>`:'';
-  if(both)return`<a class="row li duty" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="top"><div class="t">${esc(p.name)}</div>${hit||(pc&&x.gap>0?`<div class="best">${pc}% less</div>`:'')}</div>${sub}${bars(x)}</div>${why}</a>`;
-  return`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div>${sub}${hit}</div>${x.n||x.u?one(x.n||x.u):`<div class="end"><div class="p none">${us?'About '+about$(us.v):'None for sale'}</div>${us?'<div class="s">None for sale</div>':''}</div>`}${why}</a>`}
+  if(both)return faved(pid,`<a class="row li duty" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="top"><div class="t">${esc(p.name)}</div>${hit||(pc&&x.gap>0?`<div class="best">${pc}% less</div>`:'')}</div>${sub}${bars(x)}</div>${why}</a>`);
+  return faved(pid,`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div>${sub}${hit}</div>${x.n||x.u?one(x.n||x.u):`<div class="end"><div class="p none">${us?'About '+about$(us.v):'None for sale'}</div>${us?'<div class="s">None for sale</div>':''}</div>`}${why}</a>`)}
 const rows=ids=>`<div class="group">${ids.map(row).join('')}</div>`;
 /* In Ken's own order the list keeps its headings. Any other order is one run, so it can be compared. */
 function grouped(a){const by=new Map();for(const id of a){const g=S.products[id].group||'';if(!by.has(g))by.set(g,[]);by.get(g).push(id)}
   return by.size<2?rows(a):[...by].map(([g,l],i)=>`<div class="sech"${i?'':' style="margin-top:6px"'}><h2>${esc(g||'More')}</h2></div>${rows(l)}`).join('')}
-function ids(want='mine'){const a=Object.keys(S.products).filter(okId).filter(id=>want==='all'||isIdea(id)===(want==='ideas')).sort((x,y)=>(S.products[x].order??99)-(S.products[y].order??99)),k=S.sort;if(k==='order')return a;
+function ids(want='mine'){const a=Object.keys(S.products).filter(okId).filter(id=>want==='all'||(want==='fav'?isFav(id):isIdea(id)===(want==='ideas'))).sort((x,y)=>(S.products[x].order??99)-(S.products[y].order??99)),k=S.sort;if(k==='order')return a;
   const v=new Map(a.map(id=>[id,k==='name'?S.products[id].brand+' '+S.products[id].name:k==='gap'?pair(id).gap:pair(id).low]));
   return a.sort((x,y)=>{const p=v.get(x),q=v.get(y);if(p==null||q==null)return(p==null)-(q==null);return k==='name'?p.localeCompare(q):k==='gap'?q-p:p-q})}
-function home(){const mineN=ids().length,ideas=ids('ideas').length,J=japan(),L=S.list==='japan'&&J.length?'japan':S.list==='ideas'&&ideas?'ideas':'mine',full=L==='japan'?[]:ids(L),onSale=full.filter(id=>pair(id).low!=null),a=S.sale?onSale:full,d=S.meta.lastRun?new Date(S.meta.lastRun):null,un=Array.isArray(S.meta.unread)?S.meta.unread:[];
+function home(){const mineN=ids().length,ideas=ids('ideas').length,J=japan(),L=S.list==='fav'?'fav':S.list==='japan'&&J.length?'japan':S.list==='ideas'&&ideas?'ideas':'mine',full=L==='japan'?[]:ids(L),onSale=full.filter(id=>pair(id).low!=null),a=S.sale&&full.length>3?onSale:full,d=S.meta.lastRun?new Date(S.meta.lastRun):null,un=Array.isArray(S.meta.unread)?S.meta.unread:[];
   const body=!S.loaded?App.waiting('watches/data.json'):!mineN&&!ideas?App.empty('No watches yet','Tell Claude which watches you want, by model name or reference number, and their new and second-hand prices show here.')
-    :(ideas||J.length?App.seg('wlist',[['mine','My list'],...(ideas?[['ideas','Ideas']]:[]),...(J.length?[['japan','In Japan']]:[])],L):'')+(L==='japan'?App.sorter('wjsort',[['deal','Best deal'],['price','Price: low to high']],S.jsort,`<span class="s">${J.length} watches for sale</span>`)+`<div class="group">${J.map(jrow).join('')}</div><p class="fine">Prices in Japan, without Australian GST. "Less" compares with what the same watch usually goes for, or with other sellers when few have sold. Mercari and Yahoo sellers post within Japan, so you need a Japanese account and address, or a buying service such as Buyee. Photos here show the model, and the one for sale can have another dial colour, so check the seller's photos and condition before you buy.</p>`:(full.length>3?App.sorter('wsort',SORTS,S.sort,`<button type="button" class="wsale" id="wsale" aria-pressed="${S.sale}">For sale now (${onSale.length})</button>`):'')+(a.length?S.sort==='order'?grouped(a):rows(a):App.empty('None for sale right now','Stores are checked every day, and Chrono24 once a week.'))+`<p class="fine">Grey prices are what it usually goes for second-hand, when none is for sale. Overseas prices are in Australian dollars with 10% GST added, before shipping.${un.length?` Couldn't read ${esc(un.join(', '))} last time.`:''}</p>`);
+    :App.seg('wlist',[['mine','My list'],...(ideas?[['ideas','Ideas']]:[]),...(J.length?[['japan','In Japan']]:[]),['fav','Favourites']],L)+(L==='fav'&&!full.length?App.empty('No favourites yet','Tap the bookmark under any watch to keep it here.'):L==='japan'?App.sorter('wjsort',[['deal','Best deal'],['price','Price: low to high']],S.jsort,`<span class="s">${J.length} watches for sale</span>`)+`<div class="group">${J.map(jrow).join('')}</div><p class="fine">Prices in Japan, without Australian GST. "Less" compares with what the same watch usually goes for, or with other sellers when few have sold. Mercari and Yahoo sellers post within Japan, so you need a Japanese account and address, or a buying service such as Buyee. Photos here show the model, and the one for sale can have another dial colour, so check the seller's photos and condition before you buy.</p>`:(full.length>3?App.sorter('wsort',SORTS,S.sort,`<button type="button" class="wsale" id="wsale" aria-pressed="${S.sale}">For sale now (${onSale.length})</button>`):'')+(a.length?S.sort==='order'&&L!=='fav'?grouped(a):rows(a):App.empty('None for sale right now','Stores are checked every day, and Chrono24 once a week.'))+`<p class="fine">Grey prices are what it usually goes for second-hand, when none is for sale. Overseas prices are in Australian dollars with 10% GST added, before shipping.${un.length?` Couldn't read ${esc(un.join(', '))} last time.`:''}</p>`);
   return App.wrap(App.head('Watches',App.off()||(d&&!isNaN(d)?'Prices checked '+esc(fmtD(d.getTime())):''))+body)}
 
 /* ---------- one watch ---------- */
@@ -96,7 +101,7 @@ function detail(pid){const p=Object.hasOwn(S.products,pid)?S.products[pid]:null;
   <div class="row"><div class="main"><div class="t">Link</div><div class="s">Optional</div></div><input name="url" type="url" inputmode="url" placeholder="https://" autocomplete="off" style="width:58%;text-align:left" aria-label="Link to the watch"></div>
   <div class="row"><button class="btn" type="submit">Save price</button></div></form><p class="tmsg" id="wmmsg">${esc(S.mmsg)}</p>
   ${added.length?`<div class="label">Prices you added</div><div class="group">${added.map(m=>`<div class="row"><div class="main"><div class="t">${esc(m.store)}</div><div class="s">${KN[m.kind]}, ${esc(fmtD(m.date))}</div></div><div class="end"><div class="p">${money(m.price)}</div></div><button class="btn link" type="button" data-wdel="${esc(m.id)}" aria-label="Delete this price">Delete</button></div>`).join('')}</div>`:''}`;
-  return`<div class="wrap item">${App.navBar()}
+  return`<div class="wrap item">${App.navBar(mark(pid))}
   <button type="button" class="ph pic" style="--c:${App.okHex(p.color)}" data-zoom aria-label="View photo">${photo(p,'watches','',900,false).replace(/^<span[^>]*>|<\/span>$/g,'')}</button>
   <div class="dh"><div class="brand">${esc([p.brand,p.ref].filter(Boolean).join(', '))}</div><h1>${esc(p.name)}</h1>${p.look?`<div class="look">${esc(p.look)}</div>`:''}</div>
   ${idea||p.why?`<section class="card">${p.why?`<p class="whyt">${esc(p.why)}</p>`:''}${idea?'<button type="button" class="btn" id="wtadd">Add to my list</button>':''}</section>`:''}
@@ -113,12 +118,12 @@ function detail(pid){const p=Object.hasOwn(S.products,pid)?S.products[pid]:null;
 /* ---------- events ---------- */
 const on=(t,f)=>App.on('watches',t,f);
 const saveMan=()=>ls$('wt-manual',JSON.stringify(MAN));
-const setTarget=(id,t)=>{LOCAL[id]=Object.assign({},LOCAL[id],{target:t});if(!t)delete LOCAL[id].target;ls$('wt-local',JSON.stringify(LOCAL))};
+const setTarget=(id,t)=>setLocal(id,'target',t);
 on('click',e=>{const k=e.target.closest('[data-wkind]');if(k){S.kind=k.dataset.wkind==='used'?'used':'new';const y=scrollY;render();scrollTo(0,y);return}
   const del=e.target.closest('[data-wdel]');if(del){const was=MAN;MAN=MAN.filter(m=>String(m.id)!==del.dataset.wdel);saveMan();S.mmsg='';render();toast('Price deleted',()=>{MAN=was;saveMan()});return}
-  const wl=e.target.closest('[data-wlist]');if(wl){S.list=['ideas','japan'].includes(wl.dataset.wlist)?wl.dataset.wlist:'mine';S.sale=false;render();return}
+  const wl=e.target.closest('[data-wlist]');if(wl){S.list=['ideas','japan','fav'].includes(wl.dataset.wlist)?wl.dataset.wlist:'mine';S.sale=false;render();return}
   if(e.target.id==='wsale'){S.sale=!S.sale;render();return}
-  if(e.target.id==='wtadd'||e.target.id==='wtdrop'){const id=App.id(),add=e.target.id==='wtadd',y=scrollY,put=v=>{LOCAL[id]=Object.assign({},LOCAL[id],{add:v});if(!v)delete LOCAL[id].add;ls$('wt-local',JSON.stringify(LOCAL))};put(add);render();scrollTo(0,y);toast(add?'Added to your list':'Back in Ideas',()=>put(!add));return}
+  if(e.target.id==='wtadd'||e.target.id==='wtdrop'){const id=App.id(),add=e.target.id==='wtadd',y=scrollY,put=v=>setLocal(id,'add',v);put(add);render();scrollTo(0,y);toast(add?'Added to your list':'Back in Ideas',()=>put(!add));return}
   if(e.target.id==='wtclear'){setTarget(App.id(),null);S.tmsg='Target cleared.';render()}});
 on('change',e=>{if(e.target.id==='wjsort'){S.jsort=e.target.value==='price'?'price':'deal';render();return}if(e.target.id==='wsort'){S.sort=e.target.value;ls$('wt-sort',S.sort);render()}});
 on('submit',e=>{const f=e.target,id=App.id();if(!Object.hasOwn(S.products,id))return;
@@ -133,7 +138,10 @@ App.source('watches/data.json',null,take);
 function search(q){const ws=fold(q).trim().split(/\s+/).filter(Boolean);return ws.length?ids('all').filter(id=>{const p=S.products[id];return ws.every(w=>fold([p.brand,p.name,p.ref,p.look,...(p.refs||[]),'watch'].join(' ')).includes(w))}):[]}
 function about(){const l=k=>Object.values(S.retailers).filter(r=>r.kind===k).map(r=>r.name).sort().map(esc).join(', ');
   return`<p class="note"><b>Watches.</b> Matched by reference number, so only the exact watch counts. Prices from overseas stores have 10% GST added and leave out shipping. Second-hand prices are what sellers are asking, which can be more than a watch sells for.</p>${Object.keys(S.retailers).length?`<p class="note">New: ${l('new')}. Second-hand: ${l('used')}.</p>`:''}`}
-App.MODS.watches={home,item:detail,about,rows,search,leave(){S.tmsg='';S.mmsg='';S.kindFor=null},ready:()=>S.loaded,
-  priced:()=>ids().filter(id=>pair(id).low!=null).sort((a,b)=>!!(hitOf(b)||{}).hit-!!(hitOf(a)||{}).hit),
+App.MODS.watches={home,item:detail,about,rows,search,
+  says:['Favourite','Added to favourites','Removed from favourites'],watching:isFav,watch:(id,v)=>setLocal(id,'fav',!!v),watched:()=>ids('fav'),redraw:()=>S.list==='fav',
+  leave(){S.tmsg='';S.mmsg='';S.kindFor=null},ready:()=>S.loaded,
+  /* For Today: targets hit first, then favourites, wherever they are kept. */
+  priced(){const n=id=>((hitOf(id)||{}).hit?2:0)+(isFav(id)?1:0);return[...new Set([...ids(),...ids('fav')])].filter(id=>pair(id).low!=null).sort((a,b)=>n(b)-n(a))},
   zoom(id){const p=S.products[id];return p&&{p,name:p.name,sub:label(p)+(p.imgFrom?'. Photo from '+rname(p.imgFrom):'')}}};
 })();

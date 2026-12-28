@@ -11,7 +11,7 @@ Fragrance, drinks, watch and flight prices, brand sales and a price converter in
 | Flights | The watched trip, Melbourne and Auckland fares by day, cheapest trips | `travel/data.json`, `travel/routes.json` |
 | Sales | On now, coming up, offers at the fragrance stores, Travel (Melbourne and Japan) | `sales/data.json`, `data.json`, `sales/overseas/data.json` |
 | Convert | What a price costs in 12 countries with Wise and card fees | open.er-api.com, api.wise.com, with saved rates in `app/convert.js` |
-| Saved (bookmark at the top) | Watching, owned, want, tried | saved on the phone |
+| Saved (bookmark at the top) | Watching (with favourite watches), owned, want, tried | saved on the phone |
 
 Files: `index.html` (the shell), `app/core.js` (tabs, tiles, charts, loading), `app/fragrance.js`, `app/drinks.js`, `app/watches.js`, `app/flights.js` (uses `travel/lib/`), `app/sales.js`, `app/convert.js`, `app/move.js` (copies saved things to another icon), `app/today.js` (Today, Saved and Search), `app/style.css`, `sw.js` (offline), `icon.svg` (the icon the three PNGs are rendered from). When a file in `app/` changes, bump `CACHE` in `sw.js`.
 
