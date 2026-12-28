@@ -61,8 +61,8 @@ function inRegion(l){const g=S.region;if(!g||g==='all'||l.mine)return true;const
 const isDF=rid=>!!(S.retailers[rid]&&S.retailers[rid].dutyFree);const dfTag=rid=>isDF(rid)?' <span class="tag df">'+PLANE+'Duty free</span>':'';
 const byPid=()=>{if(!BYP){BYP=new Map();for(const[id,l]of Object.entries(S.listings))if(l&&num(l.ml)!=null){const k=BYP.get(l.pid);k?k.push(Object.assign({id},l)):BYP.set(l.pid,[Object.assign({id},l)])}}return BYP};
 function listingsOf(pid){return(byPid().get(pid)||[]).filter(inRegion)}
-/* A price is old when its store hasn't been read for 10 days while others have. Old prices only count if there's nothing newer. */
-const isOld=l=>!l.mine&&!!l.checked&&tOf(latestDay())-tOf(l.checked)>10*864e5;
+/* A price is old when its store hasn't been read for 21 days while others have (prices are checked twice a week, and a full round takes about two weeks). Old prices only count if there's nothing newer. */
+const isOld=l=>!l.mine&&!!l.checked&&tOf(latestDay())-tOf(l.checked)>21*864e5;
 const current=ls=>{const f=ls.filter(l=>l.stock!=='out'&&aud(l)!=null&&!isOld(l));return f.length?f:ls};
 function sizesOf(p,ls){return[...new Set([...(Array.isArray(p.sizes)?p.sizes.filter(n=>num(n)!=null):[]),...ls.map(l=>l.ml)])].sort((a,b)=>a-b)}
 function mainMl(p,ls){if(num(p.mainMl)!=null)return p.mainMl;const c={};ls.forEach(l=>c[l.ml]=(c[l.ml]||0)+1);return Number(Object.keys(c).sort((a,b)=>c[b]-c[a])[0])||100}

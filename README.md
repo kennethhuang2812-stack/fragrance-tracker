@@ -31,7 +31,7 @@ Past purchases (`fpt-bought`: `{id: [{d, ml, store, p}]}`) are saved on the phon
 3. It opens full screen with its own icon and works offline with the last prices it saw.
 
 ## Keeping prices fresh
-The scheduled checks edit the data files on `main`; the app reads them each time it opens. A price is treated as old when its store was last read more than 10 days before the newest check, and is then only used if nothing newer exists.
+The scheduled checks edit the data files on `main`; the app reads them each time it opens. A price is treated as old when its store was last read more than 10 days before the newest check (21 days for fragrances, which are checked on Mondays and Thursdays), and is then only used if nothing newer exists.
 
 Stars, alerts, prices added by hand and notes are saved on the phone only, separately for each Home Screen icon. Settings, Move saved things copies them from one icon to another. A new saved setting has to be added to the lists at the top of `app/move.js`. Test: `node --test tests/*.test.mjs`.
 
