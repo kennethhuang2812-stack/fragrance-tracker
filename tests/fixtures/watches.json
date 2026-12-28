@@ -2020,6 +2020,12 @@
    "kind": "used",
    "country": "AU",
    "site": "https://wristies.com.au"
+  },
+  "mercari": {
+   "name": "Mercari",
+   "kind": "used",
+   "country": "JP",
+   "site": "https://jp.mercari.com"
   }
  },
  "listings": {
@@ -2188,10 +2194,31 @@
     }
    ],
    "gone": "2026-12-22"
+  },
+  "seiko-vanac-jp": {
+   "pid": "seiko-vanac",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "x",
+   "price": 60000,
+   "cur": "JPY",
+   "aud": 627,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m1",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 627
+    }
+   ]
   }
  },
  "meta": {
   "lastRun": "2026-12-28T06:39:46+00:00",
-  "unread": []
+  "unread": [],
+  "jpy": 0.0095
  }
 }

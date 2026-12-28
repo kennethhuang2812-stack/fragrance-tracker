@@ -67,6 +67,41 @@ class Matching(unittest.TestCase):
         self.assertEqual(W.dial("Red strap."), "")
 
 
+class Marketplaces(unittest.TestCase):
+    def test_parts_are_not_watches(self):
+        for t in ("セイコー LMスペシャル カットガラス 5216-6020 未使用 187", "KING SEIKO 純正部品 5626-5050 文字盤パーツ", "SEIKO 5216-6010 不動", "ケース付 セイコー 5606 5140 純正文字盤 AT/自動巻"):
+            self.assertFalse(W.a_watch(t), t)
+        for t in ("SEIKO LM SPECIAL 5216-6020 自動巻き", "セイコー アドバン 6106-7660 カットガラス 自動巻き"):
+            self.assertTrue(W.a_watch(t), t)
+
+    def test_mercari_page(self):
+        cell = lambda i, n, p, sold="": f'<li data-testid="item-cell"><a href="/item/{i}">{sold}<span>¥</span><span class="a">{p}</span><p data-testid="thumbnail-item-name" class="b">{n}</p></a></li>'
+        got = W.mercari_items(cell("m1", "SEIKO 5216-6020", "25,000") + cell("m2", "SEIKO 5216-6020 自動巻き", "20,000", "売り切れ"))
+        self.assertEqual([(x["price"], x["in"], x["url"]) for x in got], [(25000, True, "https://jp.mercari.com/item/m1"), (20000, False, "https://jp.mercari.com/item/m2")])
+
+    def test_instagram_price_already_includes_tax_and_sold_posts_are_skipped(self):
+        post = lambda price: {"url": "https://www.instagram.com/p/A/", "caption": f"Tudor Ref. 79030N\n\nPrice:\n\n{price} shipped (Tax & Duty Covered)"}
+        self.assertEqual(W.instagram_items([post("SOLDOUT $900 USD")]), [])
+        l = next(iter(W.found({"bb": {**TUDOR}}, {"goldenepoch": W.instagram_items([post("$1,100 USD")])}, {"USD": 1.5}).values()))
+        self.assertEqual((l["aud"], l["landed"]), (1650, True))
+
+    def test_chrono24_adds_gst_from_overseas_only(self):
+        row = lambda c: {"brand": "Tudor", "subtitle": "Black Bay 79030N", "price": 1000, "currency": "AUD", "listingUrl": f"https://www.chrono24.com/x--id{c}.htm", "location": {"countryCode": c}}
+        got = W.found({"bb": {**TUDOR}}, {"chrono24": W.chrono24_items([row("JP"), row("AU")])}, {})
+        self.assertEqual(sorted(l["aud"] for l in got.values()), [1000, 1100])
+
+    def test_japanese_dial_and_year(self):
+        self.assertEqual(W.dial("1973年製 グリーングラデーション文字盤"), "Green")
+        self.assertEqual(W.details("1973年製/自動巻き 新品ガラス"), {"year": 1973})
+
+    def test_a_watch_not_looked_up_keeps_its_listings(self):
+        d = {"products": {"bb": {**TUDOR, "id": "bb", "market": {"new": [], "used": []}}}, "listings": {"k": {"pid": "bb", "rid": "chrono24", "kind": "used", "stock": "in", "aud": 5, "checked": "2026-12-01", "hist": []}}}
+        W.save(d, {"chrono24": []}, "2026-12-02", {}, looked={"chrono24": set()})
+        self.assertEqual(d["listings"]["k"]["stock"], "in")
+        W.save(d, {"chrono24": []}, "2026-12-02", {}, looked={"chrono24": {"bb"}})
+        self.assertEqual(d["listings"]["k"]["stock"], "out")
+
+
 class Saving(unittest.TestCase):
     def setUp(self):
         self.d = {"products": {"bb": dict(TUDOR)}, "listings": {}, "meta": {}}
