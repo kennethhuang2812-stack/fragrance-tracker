@@ -5024,8 +5024,8 @@
     ]
    },
    "imgBg": "#b9bbbf",
-   "group": "Latest finds",
-   "order": -95
+   "group": "Worldtimers",
+   "order": -188.5
   },
   "seiko-bell-matic-4006-7012": {
    "brand": "Seiko",
@@ -6480,6 +6480,1146 @@
    "imgBg": null,
    "idea": true,
    "order": 55
+  },
+  "omega-aqua-terra-worldtimer-220-10-43-22-03-001": {
+   "brand": "Omega",
+   "name": "Aqua Terra Worldtimer",
+   "ref": "220.10.43.22.03.001",
+   "jp": true,
+   "img": "https://www.watchswiss.com/wp-content/uploads/2024/03/SEAMASTER-AQUA-TERRA-150M-220.10.43.22.03.001-soldier.png",
+   "imgFrom": "Watches of Switzerland Australia",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 12322,
+     "price": 7300,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/omega-seamaster-aqua-terra-150m-gmt-world-timer-43mm-on-bracelet-220-10-43-22-03-001-210000035636",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 13926,
+     "price": 8250,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/omega-seamaster-aqua-terra-150m-gmt-world-timer-43mm-on-bracelet-220-10-43-22-03-001-210000015640",
+     "seen": true
+    }
+   ],
+   "why": "A laser-made titanium world map sits in the middle of the navy dial.",
+   "group": "Worldtimers",
+   "id": "omega-aqua-terra-worldtimer-220-10-43-22-03-001",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 5
+  },
+  "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002": {
+   "brand": "Omega",
+   "name": "Aqua Terra Worldtimer Summer Blue",
+   "ref": "220.10.43.22.03.002",
+   "jp": true,
+   "look": "Summer blue dial",
+   "img": "https://cdn.shopify.com/s/files/1/0716/2783/3515/files/3704138781.jpg",
+   "imgFrom": "exquisite",
+   "pages": {
+    "exquisite": "https://www.exquisitetimepieces.com/products/omega-22010432203002-seamaster-aqua-terra-150m-worldtimer-summer-blue-on-bracelet",
+    "exquisiteused": "https://www.exquisitetimepieces.com/products/omega-220-10-43-22-03-002-seamaster-aqua-terra-150m-worldtimer-summer-blue-on-bracelet-210009n43295"
+   },
+   "why": "The same world map watch in a lighter blue that fades towards the edge.",
+   "group": "Worldtimers",
+   "id": "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 19243,
+      "at": "exquisite",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 16036,
+      "at": "exquisiteused",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#f1f1f1",
+   "idea": true,
+   "order": 6
+  },
+  "frederique-constant-highlife-worldtimer-fc-718n4nh6b": {
+   "brand": "Frédérique Constant",
+   "name": "Highlife Worldtimer",
+   "ref": "FC-718N4NH6B",
+   "jp": true,
+   "img": "https://cdn.shopify.com/s/files/1/0716/2783/3515/files/4230346304.jpg",
+   "imgFrom": "exquisite",
+   "pages": {
+    "exquisite": "https://www.exquisitetimepieces.com/products/frederique-constant-highlife-worldtimer-manufacture-fc-718n4nh6b"
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 6583,
+     "price": 3900,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/frederique-constant-highlife-worldtimer-fc-718n4nh6b-210009n43631",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 5908,
+     "price": 3500,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/frederique-constant-fc718n4nh6b-210009n41323",
+     "seen": true
+    }
+   ],
+   "why": "City names and a blue globe dial on an integrated steel bracelet.",
+   "group": "Worldtimers",
+   "id": "frederique-constant-highlife-worldtimer-fc-718n4nh6b",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 10120,
+      "at": "exquisite",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 4829,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#f6f6f6",
+   "order": -198
+  },
+  "frederique-constant-classic-worldtimer-40-fc-719nn3h6b": {
+   "brand": "Frédérique Constant",
+   "name": "Classic Worldtimer 40",
+   "ref": "FC-719NN3H6B",
+   "jp": true,
+   "why": "The new 40 mm version: raised navy continents, a five-link bracelet and three days of power.",
+   "group": "Worldtimers",
+   "id": "frederique-constant-classic-worldtimer-40-fc-719nn3h6b",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 10595.0,
+      "at": "monards",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/files/FRCFC719NN3H6B-one.png?width=900",
+   "imgFrom": "monards",
+   "imgBg": null,
+   "idea": true,
+   "order": 8
+  },
+  "montblanc-orbis-terrarum-112309": {
+   "brand": "Montblanc",
+   "name": "Orbis Terrarum",
+   "ref": "112309",
+   "jp": "モンブラン 112309",
+   "img": "https://www.ashford.com/cdn/shop/files/112309_F.jpg",
+   "imgFrom": "Ashford",
+   "why": "A layered blue world map that changes colour between day and night.",
+   "group": "Worldtimers",
+   "id": "montblanc-orbis-terrarum-112309",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 9
+  },
+  "vacheron-constantin-overseas-world-time-7700v-110a-b172": {
+   "brand": "Vacheron Constantin",
+   "name": "Overseas World Time",
+   "ref": "7700V/110A-B172",
+   "jp": "ヴァシュロン 7700V",
+   "img": "https://images.europeanwatch.com/images/35/35211-1.jpg",
+   "imgFrom": "European Watch Co.",
+   "why": "A blue world map with 37 time zones, on an integrated bracelet.",
+   "group": "Worldtimers",
+   "id": "vacheron-constantin-overseas-world-time-7700v-110a-b172",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#3f424b",
+   "idea": true,
+   "order": 10
+  },
+  "farer-roche-ii-world-timer": {
+   "brand": "Farer",
+   "name": "Roché II World Timer",
+   "words": [
+    [
+     "roche"
+    ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1004/6504/files/ROCHE-MSTV-navy_d8f11dd2-e3aa-45a3-bd58-c7e16085c999.png",
+   "imgFrom": "farer",
+   "pages": {
+    "farer": "https://farer.com/products/roche",
+    "exquisiteused": "https://www.exquisitetimepieces.com/products/farer-roche-wt-ii-210009n45608"
+   },
+   "why": "Midnight blue with a colourful city ring that glows in the dark.",
+   "group": "Worldtimers",
+   "id": "farer-roche-ii-world-timer",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 3342,
+      "at": "farer",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 2701,
+      "at": "exquisiteused",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 11
+  },
+  "orient-star-world-time-wz0071jc": {
+   "brand": "Orient Star",
+   "name": "World Time",
+   "ref": "WZ0071JC",
+   "jp": true,
+   "img": "https://www.jackroad.co.jp/img/goods/S/on037.jpg",
+   "imgFrom": "Jackroad",
+   "why": "Only sold in Japan: a blue dial with a power gauge. One sold online for about US$475 around 2024.",
+   "group": "Worldtimers",
+   "id": "orient-star-world-time-wz0071jc",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#f7f6f6",
+   "order": -193
+  },
+  "ball-engineer-master-ii-diver-worldtime-dg2232a-sc-be": {
+   "brand": "Ball",
+   "name": "Engineer Master II Diver Worldtime",
+   "ref": "DG2232A-SC-BE",
+   "jp": "BALL DG2232A",
+   "why": "A blue dive watch with city names and tiny gas tubes that glow for years.",
+   "group": "Worldtimers",
+   "id": "ball-engineer-master-ii-diver-worldtime-dg2232a-sc-be",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 5900.0,
+      "at": "monards",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/products/BALDG2232ASCBE.png?width=900",
+   "imgFrom": "monards",
+   "imgBg": null,
+   "idea": true,
+   "order": 13
+  },
+  "carl-f-bucherer-heritage-worldtimer-00-10805-08-53-98": {
+   "brand": "Carl F. Bucherer",
+   "name": "Heritage Worldtimer",
+   "ref": "00.10805.08.53.98",
+   "refs": [
+    "10805.08.53.98"
+   ],
+   "jp": "00.10805.08.53.98",
+   "img": "https://i0.wp.com/cdn.dtmg.xyz/uploads/sites/9/2024/07/SOLDIER-BRACELET-CARLFBUCHERER_b9be77de-d043-4207-850a-82ba4bc340f4.jpg",
+   "imgFrom": "The Manual",
+   "why": "A vintage-style 39 mm worldtimer in blue. Only 150 were made.",
+   "group": "Worldtimers",
+   "id": "carl-f-bucherer-heritage-worldtimer-00-10805-08-53-98",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#e3e3e3",
+   "idea": true,
+   "order": 14
+  },
+  "nomos-club-sport-neomatik-worldtimer-790": {
+   "brand": "Nomos",
+   "name": "Club Sport neomatik Worldtimer",
+   "ref": "790",
+   "jp": "ノモス ワールドタイマー 790",
+   "need": [
+    [
+     "worldtimer",
+     "world timer",
+     "weltzeit",
+     "ワールドタイマー"
+    ]
+   ],
+   "avoid": [
+    "dune",
+    "791",
+    "limited edition"
+   ],
+   "look": "Blue dial",
+   "why": "Slim and simple, with city codes and a small dial for the time at home.",
+   "group": "Worldtimers",
+   "id": "nomos-club-sport-neomatik-worldtimer-790",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 6742,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/files/blue-one.png?width=900",
+   "imgFrom": "monards",
+   "imgBg": null,
+   "idea": true,
+   "order": 15
+  },
+  "mido-ocean-star-decompression-worldtimer-m026-829-17-041-00": {
+   "brand": "Mido",
+   "name": "Ocean Star Decompression Worldtimer",
+   "ref": "M026.829.17.041.00",
+   "jp": true,
+   "img": "https://cdn.shopify.com/s/files/1/0278/9723/3501/products/M026.829.17.041.00_0_front_2_clipped_rev_1.jpg",
+   "imgFrom": "teddy",
+   "pages": {
+    "teddy": "https://teddybaldassarre.com/products/mido-ocean-star-decompression-worldtimer-405mm-blue-on-rubber-strap-and-extra-strap"
+   },
+   "why": "A colourful retro dive dial with city names on the bezel. Strictly it's a GMT.",
+   "group": "Worldtimers",
+   "id": "mido-ocean-star-decompression-worldtimer-m026-829-17-041-00",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 2515,
+      "at": "teddy",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 16
+  },
+  "citizen-series-8-880-gmt-nb6030-59l": {
+   "brand": "Citizen",
+   "name": "Series 8 880 GMT",
+   "ref": "NB6030-59L",
+   "img": "https://watchdirect.com.au/cdn/shop/files/NB6030-59L_F_shot_1200x_49c06bab-30d1-44fd-890f-adc5d27628a3.png",
+   "imgFrom": "watchdirect",
+   "pages": {
+    "scarce": "https://scarce.co/products/citizen-series-8-gmt-nb6030-59l"
+   },
+   "why": "A checked blue dial, a blue and red bezel and an integrated bracelet, for far less than its rivals.",
+   "group": "GMT",
+   "id": "citizen-series-8-880-gmt-nb6030-59l",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 1575.0,
+      "at": "scarce",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1135,
+      "at": "yahoojp",
+      "n": 17
+     }
+    ]
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 17,
+   "avoid": [
+    "NB6034"
+   ]
+  },
+  "seiko-presage-sharp-edged-gmt-spb217j1": {
+   "brand": "Seiko",
+   "name": "Presage Sharp Edged GMT",
+   "ref": "SPB217J1",
+   "refs": [
+    "SPB217",
+    "SARF001"
+   ],
+   "jp": "SARF001",
+   "img": "https://www.watchoutz.com/cdn/shop/products/SPB217J1SARF001_1200x1200.png",
+   "imgFrom": "Watchoutz",
+   "why": "An indigo dial with a hemp-leaf pattern. Sold in Japan as SARF001.",
+   "group": "GMT",
+   "id": "seiko-presage-sharp-edged-gmt-spb217j1",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 1021,
+      "at": "yahoojp",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#f4f4f5",
+   "idea": true,
+   "order": 18
+  },
+  "seiko-5-sports-gmt-ssk003k1": {
+   "brand": "Seiko",
+   "name": "5 Sports GMT",
+   "ref": "SSK003K1",
+   "refs": [
+    "SSK003",
+    "SBSC003"
+   ],
+   "jp": "SBSC003",
+   "why": "The affordable blue and black GMT. Sold in Japan as SBSC003.",
+   "group": "GMT",
+   "id": "seiko-5-sports-gmt-ssk003k1",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 490,
+     "price": 47000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m36289110498",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 417,
+     "price": 39999.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m17984224164",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 479,
+     "price": 45980.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JZibHX4RJ5at8LAyharDn",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 433,
+     "price": 41500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65874462786",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 469,
+     "price": 45000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m58420551939",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 427,
+     "price": 41000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m45148860701",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 655,
+     "price": 62800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m12520983433",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 396,
+     "price": 38000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m87570977982",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 470,
+     "price": 45100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65571253736",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 484,
+     "price": 46400.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m90789600379",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 494,
+     "price": 47400.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m89134185602",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 490,
+     "price": 47000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m36604829140",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 625.0,
+      "at": "watchdepot",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 519,
+      "at": "mercari",
+      "n": 6
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0550/0272/6575/products/SSK003K1.png?width=900",
+   "imgFrom": "watchdirect",
+   "imgBg": null,
+   "order": -186
+  },
+  "bulova-oceanographer-gmt-96b405": {
+   "brand": "Bulova",
+   "name": "Oceanographer GMT",
+   "ref": "96B405",
+   "jp": "ブローバ 96B405",
+   "img": "https://cdn.shopify.com/s/files/1/2465/1381/files/96B405.jpg",
+   "imgFrom": "scarce",
+   "why": "A 1970s cushion shape with a blue and red bezel.",
+   "group": "GMT",
+   "id": "bulova-oceanographer-gmt-96b405",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 20
+  },
+  "lorier-hyperion-gmt": {
+   "brand": "Lorier",
+   "name": "Hyperion GMT",
+   "words": [
+    [
+     "hyperion"
+    ]
+   ],
+   "avoid": [
+    "skyward"
+   ],
+   "img": "https://www.lorierwatches.com/cdn/shop/files/lorier-hyperion-gmt-watch-soldier-4x5.jpg",
+   "imgFrom": "Lorier",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 1402,
+     "price": 650,
+     "cur": "GBP",
+     "rid": "kibble",
+     "url": "https://kibblewatches.co.uk/products/2023-lorier-hyperion-sii-gmt-pepsi-automatic-39mm",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 1137,
+     "price": 1250,
+     "cur": "NZD",
+     "rid": "fivefortyfive",
+     "url": "https://fivefortyfive.nz/products/lorier-2020s-hyperion-gmt",
+     "seen": true
+    }
+   ],
+   "why": "A small-brand take on 1950s pilot GMTs, with a burgundy and blue bezel.",
+   "group": "GMT",
+   "id": "lorier-hyperion-gmt",
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#f7f7f7",
+   "order": -184
+  },
+  "longines-spirit-zulu-time-39-l3-802-4-93-6": {
+   "brand": "Longines",
+   "name": "Spirit Zulu Time 39",
+   "ref": "L3.802.4.93.6",
+   "jp": true,
+   "img": "https://cdn.shopify.com/s/files/1/0716/2783/3515/files/4441178123.jpg",
+   "imgFrom": "exquisite",
+   "pages": {
+    "exquisite": "https://www.exquisitetimepieces.com/products/longines-l38024936-spirit-zulu-time-39mm"
+   },
+   "why": "A blue sunray dial and ceramic bezel in a 39 mm size.",
+   "group": "GMT",
+   "id": "longines-spirit-zulu-time-39-l3-802-4-93-6",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 3898,
+     "price": 374000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m92159866403",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 5992,
+      "at": "exquisite",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "imgBg": "#f7f7f7",
+   "order": -183
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010": {
+   "brand": "Tudor",
+   "name": "Black Bay GMT Opaline",
+   "ref": "M79830RB-0010",
+   "refs": [
+    "79830RB"
+   ],
+   "need": [
+    [
+     "opaline",
+     "opalin",
+     "0010",
+     "tdrm79830rb0010",
+     "オパリン",
+     "ホワイト文字盤",
+     "白文字盤",
+     "ホワイト"
+    ]
+   ],
+   "jp": true,
+   "look": "Opaline white dial",
+   "why": "A silvery white dial with a blue and burgundy bezel.",
+   "group": "GMT",
+   "id": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 6248,
+     "price": 599500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JatdgvQHqe9v6rxmyoC9L",
+     "seen": true,
+     "dial": "White"
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 6497,
+     "price": 623400.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JXoFMgkwzKmK2m7ZeMoKj",
+     "seen": true
+    },
+    {
+     "d": "2026-09-13",
+     "aud": 5850.0,
+     "price": 5850.0,
+     "cur": "AUD",
+     "rid": "micaaz",
+     "url": "https://micaazwatches.com.au/products/tudor-black-bay-gmt-pepsi-opaline-41mm-ref-m79830rb-0010-2025",
+     "dial": "Black"
+    }
+   ],
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 7430.0,
+      "at": "jfarren",
+      "n": 2
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 5853,
+      "at": "yahoojp",
+      "n": 10
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M79830RB-0010_20Front_20800x800_125ba979-eb8a-4dd4-9c0c-1818cd4aaa3b.jpg?width=900",
+   "imgFrom": "jfarren",
+   "imgBg": null,
+   "order": -182
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003": {
+   "brand": "Tudor",
+   "name": "Black Bay 58 GMT",
+   "ref": "M7939G1A0NRU-0003",
+   "refs": [
+    "7939G1A0NRU"
+   ],
+   "avoid": [
+    "M7939G1A0NRU-0001",
+    "M7939G1A0NRU-0002",
+    "0001",
+    "0002",
+    "rubber",
+    "ラバー"
+   ],
+   "jp": "7939G1A0NRU",
+   "look": "Five-link bracelet",
+   "why": "A burgundy and black bezel with gold-toned details, in a slim 39 mm case.",
+   "group": "GMT",
+   "id": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 6139,
+     "price": 589000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m13345434418",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 8511,
+     "price": 816600.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JYeDhgpuH4jY3yoKjgcWD",
+     "seen": true
+    },
+    {
+     "d": "2026-10-27",
+     "aud": 7427,
+     "price": 4400.0,
+     "cur": "USD",
+     "rid": "belmont",
+     "url": "https://belmontwatches.com/products/tudor-black-bay-58-gmt-coke-7939g1a0nru-oyster"
+    },
+    {
+     "d": "2026-03-28",
+     "aud": 5999.0,
+     "price": 5999.0,
+     "cur": "AUD",
+     "rid": "wristory",
+     "url": "https://wristory.com.au/products/2024-tudor-black-bay-58-gmt-coke-black-and-burgundy-bezel",
+     "year": 2024,
+     "dial": "Black"
+    }
+   ],
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 7950.0,
+      "at": "jfarren",
+      "n": 2
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 5750.0,
+      "at": "watchvault",
+      "n": 37
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M7939G1A0NRU-0003_20Img1_20800.jpg?width=900",
+   "imgFrom": "jfarren",
+   "imgBg": null,
+   "order": -181
+  },
+  "monta-skyquest-opalin-gmt": {
+   "brand": "Monta",
+   "name": "Skyquest Opalin GMT",
+   "words": [
+    [
+     "skyquest"
+    ],
+    [
+     "opalin"
+    ]
+   ],
+   "img": "https://cdn.shopify.com/s/files/1/1292/0465/files/product-skyquest-neuch-red-blue-silver_530.png",
+   "imgFrom": "monta",
+   "pages": {
+    "monta": "https://montawatch.com/products/monta-skyquest-opalin-dial-bi-color-aluminum-bezel"
+   },
+   "why": "A white dial and a red and blue bezel, from a small American brand.",
+   "group": "GMT",
+   "id": "monta-skyquest-opalin-gmt",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 4195,
+      "at": "monta",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 25
+  },
+  "grand-seiko-sea-of-clouds-gmt-sbgj275": {
+   "brand": "Grand Seiko",
+   "name": "Sea of Clouds GMT",
+   "ref": "SBGJ275",
+   "refs": [
+    "SBGJ275G"
+   ],
+   "jp": true,
+   "img": "https://cdn.shopify.com/s/files/1/0716/2783/3515/files/3819162542.jpg",
+   "imgFrom": "exquisite",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 13335,
+     "price": 7900,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/grand-seiko-sbgj275-sport-gmt-limited-edition-ns21000933131",
+     "seen": true
+    }
+   ],
+   "why": "A pale blue dial textured like a sea of clouds. Limited to 2,000.",
+   "group": "GMT",
+   "id": "grand-seiko-sea-of-clouds-gmt-sbgj275",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 10944,
+      "at": "yahoojp",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#f0f0f0",
+   "idea": true,
+   "order": 26
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237": {
+   "brand": "Grand Seiko",
+   "name": "Hi-Beat GMT Midnight Blue",
+   "ref": "SBGJ237",
+   "refs": [
+    "SBGJ237G"
+   ],
+   "jp": true,
+   "why": "A deep midnight blue dial with a glossy blue and white sapphire bezel.",
+   "group": "GMT",
+   "id": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 6397,
+     "price": 613800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/tCHFnXeYiQNXVKmi33v369",
+     "seen": true,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 6983,
+     "price": 670000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m97172830741",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 10800.0,
+      "at": "kennedy",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 7483,
+      "at": "mercari",
+      "n": 9
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/SBGJ237.jpg?width=900",
+   "imgFrom": "kennedy",
+   "imgBg": null,
+   "order": -178
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249": {
+   "brand": "Grand Seiko",
+   "name": "Hi-Beat GMT Shosho",
+   "ref": "SBGJ249",
+   "refs": [
+    "SBGJ249G"
+   ],
+   "jp": true,
+   "why": "A pale blue dial that ripples like water in a summer breeze.",
+   "group": "GMT",
+   "id": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 8025,
+     "price": 770000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m50904438154",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 8734,
+     "price": 838000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JPGXDKipaCXrKBsHBwdSP",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 9505,
+     "price": 912000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JNm3JjedVgyE9giKvzLCA",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 9574,
+      "at": "yahoojp",
+      "n": 7
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/SBGJ249_20front.jpg?width=900",
+   "imgFrom": "jfarren",
+   "imgBg": null,
+   "order": -177
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285": {
+   "brand": "Grand Seiko",
+   "name": "Spring Drive GMT Mist Flake",
+   "ref": "SBGE285",
+   "refs": [
+    "SBGE285G"
+   ],
+   "jp": true,
+   "why": "A misty silver dial, a second hand that glides, and a light titanium bracelet.",
+   "group": "GMT",
+   "id": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 12900.0,
+      "at": "kennedy",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 10066,
+      "at": "mercari",
+      "n": 7
+     }
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/SBGE285.jpg?width=900",
+   "imgFrom": "kennedy",
+   "imgBg": null,
+   "idea": true,
+   "order": 29
+  },
+  "bulgari-octo-finissimo-chronograph-gmt-103068": {
+   "brand": "Bulgari",
+   "name": "Octo Finissimo Chronograph GMT",
+   "ref": "103068",
+   "jp": "ブルガリ 103068",
+   "img": "https://cdn.shopify.com/s/files/1/0716/2783/3515/files/bulgari-octo-finissimo-titanium-chronograph-103068-00932677-176.jpg",
+   "imgFrom": "exquisiteused",
+   "pages": {
+    "exquisiteused": "https://www.exquisitetimepieces.com/products/bulgari-103068-octo-finissimo-210000079183"
+   },
+   "why": "A sharp-angled titanium chronograph only 6.9 mm thick.",
+   "group": "GMT",
+   "id": "bulgari-octo-finissimo-chronograph-gmt-103068",
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 25320,
+      "at": "exquisiteused",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#0c0c0d",
+   "idea": true,
+   "order": 30
+  },
+  "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001-": {
+   "brand": "Parmigiani Fleurier",
+   "name": "Tonda PF GMT Rattrapante",
+   "ref": "PFC905-1020001-100182",
+   "jp": "PFC905",
+   "img": "https://cdn.shopify.com/s/files/1/0585/2721/9918/files/PFC905-1020001-100182_06caf6e7-ff0a-43e7-a774-79f86d9f1941.jpg",
+   "imgFrom": "CD Peacock",
+   "pages": {
+    "exquisite": "https://www.exquisitetimepieces.com/products/parmigiani-fleuirer-tonda-pf-gmt-rattrapante"
+   },
+   "past": [
+    {
+     "d": "2026-12-28",
+     "aud": 43888,
+     "price": 26000,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/parmigiani-fleuirer-pfc905-1020001-100182-tonda-pf-gmt-rattrapante-210000056032",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 40681,
+     "price": 24100,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/parmigiani-pfc905-1020001-100182-tonda-pf-gmt-rattrapante-210000079804",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 32072,
+     "price": 19000,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/parmigiani-fleuirer-pfc905-1020001-100182-tonda-pf-gmt-rattrapante-ns21000930715",
+     "seen": true
+    },
+    {
+     "d": "2026-12-28",
+     "aud": 37980,
+     "price": 22500,
+     "cur": "USD",
+     "rid": "exquisiteused",
+     "url": "https://www.exquisitetimepieces.com/products/parmigiani-fleurier-pfc905-1020001-100182-tonda-pf-gmt-rattrapante-210000071027",
+     "seen": true
+    }
+   ],
+   "why": "A second hour hand hides under the first until you travel.",
+   "group": "GMT",
+   "id": "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001-",
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-28",
+      "a": 59755,
+      "at": "exquisite",
+      "n": 1
+     }
+    ],
+    "used": []
+   },
+   "imgBg": null,
+   "idea": true,
+   "order": 31
   }
  },
  "retailers": {
@@ -6560,6 +7700,30 @@
    "kind": "new",
    "country": "US",
    "site": "https://hannoush.com"
+  },
+  "scarce": {
+   "name": "Scarce",
+   "kind": "new",
+   "country": "AU",
+   "site": "https://scarce.co"
+  },
+  "farer": {
+   "name": "Farer",
+   "kind": "new",
+   "country": "GB",
+   "site": "https://farer.com"
+  },
+  "teddy": {
+   "name": "Teddy Baldassarre",
+   "kind": "new",
+   "country": "US",
+   "site": "https://teddybaldassarre.com"
+  },
+  "monta": {
+   "name": "Monta",
+   "kind": "new",
+   "country": "US",
+   "site": "https://montawatch.com"
   },
   "watchcraze": {
    "name": "WatchCraze",
@@ -6675,6 +7839,12 @@
    "country": "US",
    "site": "https://www.hairspring.com"
   },
+  "exquisiteused": {
+   "name": "Exquisite Timepieces pre-owned",
+   "kind": "used",
+   "country": "US",
+   "site": "https://www.exquisitetimepieces.com"
+  },
   "yahoojp": {
    "name": "Yahoo Auctions",
    "kind": "used",
@@ -6710,6 +7880,18 @@
    "kind": "past",
    "country": "DK",
    "site": "https://secondvintage.com"
+  },
+  "kibble": {
+   "name": "Kibble Watches",
+   "kind": "past",
+   "country": "GB",
+   "site": "https://kibblewatches.co.uk"
+  },
+  "fivefortyfive": {
+   "name": "Five Forty Five",
+   "kind": "past",
+   "country": "NZ",
+   "site": "https://fivefortyfive.nz"
   }
  },
  "listings": {
@@ -13986,6 +15168,2533 @@
     {
      "d": "2026-12-28",
      "a": 2241
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-kennedy-grand-seiko-evolution-9-spring-drive-g-m-t-sbge285": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "kennedy",
+   "kind": "new",
+   "title": "Grand Seiko Evolution 9 Spring Drive G.M.T SBGE285",
+   "price": 12900.0,
+   "cur": "AUD",
+   "aud": 12900.0,
+   "stock": "in",
+   "url": "https://www.kennedy.com.au/products/grand-seiko-evolution-9-spring-drive-g-m-t-sbge285",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 12900.0
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-kennedy-grand-seiko-sport-automatic-hi-beat-g-m-t-sbgj237": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "kennedy",
+   "kind": "new",
+   "title": "Grand Seiko Sport Automatic Hi-Beat G.M.T SBGJ237",
+   "price": 10800.0,
+   "cur": "AUD",
+   "aud": 10800.0,
+   "stock": "in",
+   "url": "https://www.kennedy.com.au/products/grand-seiko-sport-automatic-hi-beat-g-m-t-sbgj237",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10800.0
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-jfarren-tudor-black-bay-58-gmt-39mm-m7939g1a0nru-0003": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "TUDOR BLACK BAY 58 GMT 39MM",
+   "price": 7950.0,
+   "cur": "AUD",
+   "aud": 7950.0,
+   "stock": "in",
+   "url": "https://www.jfarrenprice.com.au/products/tudor-black-bay-58-gmt-39mm-m7939g1a0nru-0003",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7950.0
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-jfarren-tudor-black-bay-gmt-41mm-m79830rb-0010": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "TUDOR BLACK BAY GMT 41MM",
+   "price": 7430.0,
+   "cur": "AUD",
+   "aud": 7430.0,
+   "stock": "in",
+   "url": "https://www.jfarrenprice.com.au/products/tudor-black-bay-gmt-41mm-m79830rb-0010",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7430.0
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-jfarren-sbgj237-grand-seiko-sport-midnight-blue-mechanical-hi-beat-gmt-sbgj237": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "SBGJ237 - GRAND SEIKO SPORT MIDNIGHT BLUE MECHANICAL HI-BEAT GMT",
+   "price": 10800.0,
+   "cur": "AUD",
+   "aud": 10800.0,
+   "stock": "out",
+   "url": "https://www.jfarrenprice.com.au/products/sbgj237-grand-seiko-sport-midnight-blue-mechanical-hi-beat-gmt-sbgj237",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-jfarren-sbgj249-grand-seiko-elegance-sh-sho-hi-beat-gmt-sbgj249": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "SBGJ249 - GRAND SEIKO ELEGANCE SHŌSHO HI-BEAT GMT",
+   "price": 10900.0,
+   "cur": "AUD",
+   "aud": 10900.0,
+   "stock": "out",
+   "url": "https://www.jfarrenprice.com.au/products/sbgj249-grand-seiko-elegance-sh-sho-hi-beat-gmt-sbgj249",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001--jfarren-parmigiani-fleurier-tonda-pf-gmt-rattrapante-steel-platinum-pfc905-1020001-100182": {
+   "pid": "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001-",
+   "rid": "jfarren",
+   "kind": "new",
+   "title": "PARMIGIANI FLEURIER TONDA PF GMT RATTRAPANTE STEEL PLATINUM",
+   "price": 56700.0,
+   "cur": "AUD",
+   "aud": 56700.0,
+   "stock": "out",
+   "url": "https://www.jfarrenprice.com.au/products/parmigiani-fleurier-tonda-pf-gmt-rattrapante-steel-platinum-pfc905-1020001-100182",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-watchvault-tudor-black-bay-fifty-eight-bb58-gmt-7939g1a0nru-2024": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "watchvault",
+   "kind": "used",
+   "title": "Tudor Black Bay Fifty Eight BB58 GMT 7939G1A0NRU - 2024",
+   "price": 5750.0,
+   "cur": "AUD",
+   "aud": 5750.0,
+   "stock": "in",
+   "url": "https://www.watchvault.com.au/products/tudor-black-bay-fifty-eight-bb58-gmt-7939g1a0nru-2024",
+   "year": 2024,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5750.0
+    }
+   ]
+  },
+  "frederique-constant-classic-worldtimer-40-fc-719nn3h6b-monards-frederique-constant-fc719nn3h6b": {
+   "pid": "frederique-constant-classic-worldtimer-40-fc-719nn3h6b",
+   "rid": "monards",
+   "kind": "new",
+   "title": "Manufacture Classic Worldtimer, Blue Dial, Bracelet",
+   "price": 10595.0,
+   "cur": "AUD",
+   "aud": 10595.0,
+   "stock": "in",
+   "url": "https://www.monards.com.au/products/frederique-constant-fc719nn3h6b",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10595.0
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-monards-tudor-black-bay-m7939g1a0nru-0003": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "monards",
+   "kind": "new",
+   "title": "TUDOR Black Bay 58 GMT 39mm",
+   "price": 7950.0,
+   "cur": "AUD",
+   "aud": 7950.0,
+   "stock": "in",
+   "url": "https://www.monards.com.au/products/tudor-black-bay-m7939g1a0nru-0003",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7950.0
+    }
+   ]
+  },
+  "nomos-club-sport-neomatik-worldtimer-790-monards-nomos-club-sport-neomatik-worldtimer-790": {
+   "pid": "nomos-club-sport-neomatik-worldtimer-790",
+   "rid": "monards",
+   "kind": "new",
+   "title": "Club Sport Neomatik Worldtimer Blue Ref. 790",
+   "price": 8730.0,
+   "cur": "AUD",
+   "aud": 8730.0,
+   "stock": "out",
+   "url": "https://www.monards.com.au/products/nomos-club-sport-neomatik-worldtimer-790",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "omega-aqua-terra-worldtimer-220-10-43-22-03-001-monards-omg22010432203001": {
+   "pid": "omega-aqua-terra-worldtimer-220-10-43-22-03-001",
+   "rid": "monards",
+   "kind": "new",
+   "title": "Seamaster Aqua Terra 150m Co-Axial Master Chronometer GMT Worldtimer 43mm",
+   "price": 17625.0,
+   "cur": "AUD",
+   "aud": 17625.0,
+   "stock": "out",
+   "url": "https://www.monards.com.au/products/omg22010432203001",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-monards-tudor-black-bay-gmt-automatic-watch-41-mm-ss-case-with-bidirectional-rotatable-48-notches-steel-burgundy-blue-bezel-opaline-dial-on-black-fabric-strap": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "monards",
+   "kind": "new",
+   "title": "TUDOR Black Bay GMT 41mm",
+   "price": 6910.0,
+   "cur": "AUD",
+   "aud": 6910.0,
+   "stock": "out",
+   "url": "https://www.monards.com.au/products/tudor-black-bay-gmt-automatic-watch-41-mm-ss-case-with-bidirectional-rotatable-48-notches-steel-burgundy-blue-bezel-opaline-dial-on-black-fabric-strap",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-monards-tudor-heritage-black-bay-gmt-automatic-watch-41mm-steel-case-opaline-dial-matt-burg-blue-alum-bezel-steel-bracelet-manuf-cal-mt5652": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "monards",
+   "kind": "new",
+   "title": "TUDOR Black Bay GMT 41mm",
+   "price": 7430.0,
+   "cur": "AUD",
+   "aud": 7430.0,
+   "stock": "in",
+   "url": "https://www.monards.com.au/products/tudor-heritage-black-bay-gmt-automatic-watch-41mm-steel-case-opaline-dial-matt-burg-blue-alum-bezel-steel-bracelet-manuf-cal-mt5652",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7430.0
+    }
+   ]
+  },
+  "ball-engineer-master-ii-diver-worldtime-dg2232a-sc-be-monards-baldg2232ascbe": {
+   "pid": "ball-engineer-master-ii-diver-worldtime-dg2232a-sc-be",
+   "rid": "monards",
+   "kind": "new",
+   "title": "Diver Worldtime",
+   "price": 5900.0,
+   "cur": "AUD",
+   "aud": 5900.0,
+   "stock": "in",
+   "url": "https://www.monards.com.au/products/baldg2232ascbe",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5900.0
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-belmont-tudor-black-bay-gmt-pepsi-opaline-79830rb-5-link": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "belmont",
+   "kind": "used",
+   "title": "Tudor Black Bay GMT Pepsi Opaline 79830RB 5-Link",
+   "price": 4650.0,
+   "cur": "USD",
+   "aud": 7849,
+   "stock": "in",
+   "url": "https://belmontwatches.com/products/tudor-black-bay-gmt-pepsi-opaline-79830rb-5-link",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7849
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-watchdepot-citizen-series-8-automatic-gmt-nb6030-59l-30272416": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "watchdepot",
+   "kind": "new",
+   "title": "Citizen Series 8 Automatic GMT NB6030-59L",
+   "price": 1299.0,
+   "cur": "AUD",
+   "aud": 1299.0,
+   "stock": "out",
+   "url": "https://www.watchdepot.com.au/products/citizen-series-8-automatic-gmt-nb6030-59l-30272416",
+   "was": 2250.0,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "seiko-5-sports-gmt-ssk003k1-watchdepot-seiko-5-sports-skx-series-ssk003k-automatic-gmt-30264311": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "watchdepot",
+   "kind": "new",
+   "title": "Seiko 5 Sports SKX Series SSK003K Automatic GMT",
+   "price": 625.0,
+   "cur": "AUD",
+   "aud": 625.0,
+   "stock": "in",
+   "url": "https://www.watchdepot.com.au/products/seiko-5-sports-skx-series-ssk003k-automatic-gmt-30264311",
+   "was": 875.0,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 625.0
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-watchdirect-seiko-skx-sports-gmt-series-ssk003": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "watchdirect",
+   "kind": "new",
+   "title": "Seiko 5 Sports GMT \"SKX\" Blueberry Dial SSK003K",
+   "price": 739.0,
+   "cur": "AUD",
+   "aud": 739.0,
+   "stock": "out",
+   "url": "https://www.watchdirect.com.au/products/seiko-skx-sports-gmt-series-ssk003",
+   "was": 875.0,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-watchdirect-citizen-series-8-gmt-nb6030-59l-watch": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "watchdirect",
+   "kind": "new",
+   "title": "Citizen Series 8 Mechanical GMT Blue Dial NB6030-59L",
+   "price": 1149.0,
+   "cur": "AUD",
+   "aud": 1149.0,
+   "stock": "out",
+   "url": "https://www.watchdirect.com.au/products/citizen-series-8-gmt-nb6030-59l-watch",
+   "was": 2250.0,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "bulova-oceanographer-gmt-96b405-watchdirect-bulova-automatic-oceanographer-devil-diver-stainless-steel-blue-dial-watch-96b405": {
+   "pid": "bulova-oceanographer-gmt-96b405",
+   "rid": "watchdirect",
+   "kind": "new",
+   "title": "Bulova Automatic Oceanographer Devil Diver Stainless Steel Blue Dial Watch 96B405",
+   "price": 999.0,
+   "cur": "AUD",
+   "aud": 999.0,
+   "stock": "out",
+   "url": "https://www.watchdirect.com.au/products/bulova-automatic-oceanographer-devil-diver-stainless-steel-blue-dial-watch-96b405",
+   "was": 1950.0,
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": []
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-ookura-2300046969490": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スポーツコレクション メカニカルハイビート 36000 GMT SBGJ237(9S86-00K0) ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 792000.0,
+   "cur": "JPY",
+   "aud": 8255,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046969490",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8255
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-ookura-2300046992016": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ GMT 79830RB ホワイト ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 594000.0,
+   "cur": "JPY",
+   "aud": 6191,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046992016",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6191
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2300046969575": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 715000.0,
+   "cur": "JPY",
+   "aud": 7452,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046969575",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7452
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2300046906143": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 682000.0,
+   "cur": "JPY",
+   "aud": 7108,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046906143",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7108
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-ookura-2300046711433": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko エボリューション9 コレクション スプリングドライブ GMT SBGE285(9R66-0BJ0) ホワイト(朝霧ダイヤル) チタン 自動巻き メンズ 腕時計",
+   "price": 1078000.0,
+   "cur": "JPY",
+   "aud": 11236,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046711433",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 11236
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-ookura-2300046710849": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スポーツコレクション メカニカルハイビート 36000 GMT SBGJ237(9S86-00K0) ブルー ステンレススチール 自動巻き レディース 腕時計",
+   "price": 792000.0,
+   "cur": "JPY",
+   "aud": 8255,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046710849",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8255
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2351050008460": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 682000.0,
+   "cur": "JPY",
+   "aud": 7108,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2351050008460",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7108
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2300046018709": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 704000.0,
+   "cur": "JPY",
+   "aud": 7338,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046018709",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7338
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2300046208155": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 693000.0,
+   "cur": "JPY",
+   "aud": 7223,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046208155",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7223
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2351050005032": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 715000.0,
+   "cur": "JPY",
+   "aud": 7452,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2351050005032",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7452
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2300045885715": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 682000.0,
+   "cur": "JPY",
+   "aud": 7108,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300045885715",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7108
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-ookura-2300046344600": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 638000.0,
+   "cur": "JPY",
+   "aud": 6650,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046344600",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6650
+    }
+   ]
+  },
+  "frederique-constant-highlife-worldtimer-fc-718n4nh6b-yahoojp-p1256780731": {
+   "pid": "frederique-constant-highlife-worldtimer-fc-718n4nh6b",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "◆ミウラ◆ フレデリックコンスタント ハイライフ ワールドタイマー マニュファクチュール メンズ SS 自動巻 裏スケ 新品 FC-718N4NH6B",
+   "price": 467500.0,
+   "cur": "JPY",
+   "aud": 4873,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1256780731",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4873
+    }
+   ]
+  },
+  "nomos-club-sport-neomatik-worldtimer-790-yahoojp-j1257130835": {
+   "pid": "nomos-club-sport-neomatik-worldtimer-790",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "[未使用]ノモス クラブ スポーツ ネオマティック ワールドタイマー ブルー 790(NM790) ブルー メンズ 腕時計",
+   "price": 646900.0,
+   "cur": "JPY",
+   "aud": 6742,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1257130835",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6742
+    }
+   ]
+  },
+  "nomos-club-sport-neomatik-worldtimer-790-yahoojp-m1256416115": {
+   "pid": "nomos-club-sport-neomatik-worldtimer-790",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "[新品]ノモス クラブ スポーツ ネオマティック ワールドタイマー ブルー 790(NM790) ブルー メンズ 腕時計 送料無料",
+   "price": 677800.0,
+   "cur": "JPY",
+   "aud": 7064,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1256416115",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7064
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-m1257997841": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー ブラックベイ58 GMT ウォッチ ジュビリー M7939G1A0NRU-0003 箱 保証書 SS メンズ時計 ブラ",
+   "price": 771000.0,
+   "cur": "JPY",
+   "aud": 8036,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/m1257997841",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8036
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-j1258013123": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー ブラックベイ 58 GMT 7939G1A0NRU 自動巻き ステンレススティール メンズ TUDOR 中古 【時計】",
+   "price": 672980.0,
+   "cur": "JPY",
+   "aud": 7014,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1258013123",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7014
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-r1254488358": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【新品】チューダー TUDOR ブラックベイ 58 GMT 7939G1A0NRU メンズ",
+   "price": 746800.0,
+   "cur": "JPY",
+   "aud": 7784,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1254488358",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7784
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-c1257728826": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【新品】チューダー TUDOR ブラックベイ 58 GMT 7939G1A0NRU メンズ",
+   "price": 709800.0,
+   "cur": "JPY",
+   "aud": 7398,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1257728826",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7398
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-q1255691599": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 703000.0,
+   "cur": "JPY",
+   "aud": 7327,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1255691599",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7327
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-c1245863317": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 737000.0,
+   "cur": "JPY",
+   "aud": 7681,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1245863317",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7681
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-o1256775975": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 737000.0,
+   "cur": "JPY",
+   "aud": 7681,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1256775975",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7681
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-1256956565": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "[WS][新品]チューダー ブラックベイ 58 GMT M7939G1A0NRU-0003 ブラック メンズ 腕時計 送料無料",
+   "price": 772500.0,
+   "cur": "JPY",
+   "aud": 8051,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1256956565",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8051
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-t1252575496": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 658000.0,
+   "cur": "JPY",
+   "aud": 6858,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1252575496",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6858
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-e1236219794": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 703000.0,
+   "cur": "JPY",
+   "aud": 7327,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1236219794",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7327
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-k1246896359": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チュードル ブラックベイ 58 GMT M7939G1A0NRU-0003 TUDOR 腕時計 チューダー 黒文字盤 中古 【返品保証】",
+   "price": 771100.0,
+   "cur": "JPY",
+   "aud": 8037,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1246896359",
+   "dial": "Black",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8037
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-d1252219739": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー ブラックベイ 58 GMT 7939G1A0NRU-0003 中古 メンズ 腕時計 130JTUAU0001",
+   "price": 789000.0,
+   "cur": "JPY",
+   "aud": 8223,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1252219739",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8223
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-k1253585603": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 703000.0,
+   "cur": "JPY",
+   "aud": 7327,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1253585603",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7327
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-x1253575927": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 737000.0,
+   "cur": "JPY",
+   "aud": 7681,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1253575927",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7681
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-yahoojp-p1238767426": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 腕時計 メンズ 中古",
+   "price": 726000.0,
+   "cur": "JPY",
+   "aud": 7567,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1238767426",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7567
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-yahoojp-o1255709632": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル ブラックベイ GMT 腕時計 79830RB-0010 ホワイト メンズ 中古A品",
+   "price": 634000.0,
+   "cur": "JPY",
+   "aud": 6608,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1255709632",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6608
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-yahoojp-e1257281127": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ GMT 79830RB ホワイト ステンレススチール 腕時計 メンズ 中古",
+   "price": 612000.0,
+   "cur": "JPY",
+   "aud": 6379,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1257281127",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6379
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-yahoojp-1257809789": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【ノーメンテナンス還元価格】チューダー/チュードル ブラックベイGMT M79830RB-0010 SS 自動巻",
+   "price": 561600.0,
+   "cur": "JPY",
+   "aud": 5853,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1257809789",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5853
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-1257851810": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "美品 CITIZEN シチズン NB6030-59L 市松模様文字盤 シリーズ8 メカニカル880 GMT デイト 自動巻き 腕時計 メンズ",
+   "price": 108900.0,
+   "cur": "JPY",
+   "aud": 1135,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1257851810",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1135
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-e1256317386": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【6wob0132】シチズン シリーズエイト GMT 9054-0065X02/NB6030-59L 青文字盤【中古】腕時計 メンズ",
+   "price": 121330.0,
+   "cur": "JPY",
+   "aud": 1265,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1256317386",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1265
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-c1165132783": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン シリーズ8 880メカニカル(NB6030-59L)メンズ 腕時計",
+   "price": 153700.0,
+   "cur": "JPY",
+   "aud": 1602,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1165132783",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1602
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-k1238654417": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン シリーズ8 シリーズエイト Series8 メカニカル 880 NB6030-59L 9054-00695X02 メンズ",
+   "price": 152400.0,
+   "cur": "JPY",
+   "aud": 1588,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1238654417",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1588
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-e1252655956": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン 腕時計 メンズ シリーズ8 自動巻き 880 Mechanical SS NB6030-59L 9054-0065X02 CITIZEN 美品",
+   "price": 148000.0,
+   "cur": "JPY",
+   "aud": 1543,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1252655956",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1543
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-s1180947854": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン 8 メカニカル880 自動巻き 腕時計 ブランド GMT 耐磁2種 CITIZEN NB6030-59L ブルー 日本製",
+   "price": 220000.0,
+   "cur": "JPY",
+   "aud": 2293,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1180947854",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2293
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-yahoojp-j1222181382": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "☆★シチズン シリーズ8【メカニカル880】自動巻き GMT NB6030-59L☆★",
+   "price": 220000.0,
+   "cur": "JPY",
+   "aud": 2293,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1222181382",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2293
+    }
+   ]
+  },
+  "seiko-presage-sharp-edged-gmt-spb217j1-yahoojp-w1234470889": {
+   "pid": "seiko-presage-sharp-edged-gmt-spb217j1",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "『VRW-1948』☆時計☆SEIKO (セイコー)☆SARF001☆プレザージュ プレステージライン☆BL文字盤 メンズ 自動巻き 腕時計 稼働品☆",
+   "price": 99000.0,
+   "cur": "JPY",
+   "aud": 1032,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1234470889",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1032
+    }
+   ]
+  },
+  "seiko-presage-sharp-edged-gmt-spb217j1-yahoojp-h1195297384": {
+   "pid": "seiko-presage-sharp-edged-gmt-spb217j1",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー PRESAGE プレザージュ Sharp Edged Series GMT SARF001 6R64-00C0 【丸万質舗】",
+   "price": 98000.0,
+   "cur": "JPY",
+   "aud": 1021,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1195297384",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1021
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-yahoojp-o1254101460": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "中古 美品 グランドセイコー エボリューション9 朝霧 スプリングドライブ GMT チタン SBGE285",
+   "price": 1027660.0,
+   "cur": "JPY",
+   "aud": 10711,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/o1254101460",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10711
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-yahoojp-c1255411384": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko エボリューション9 コレクション スプリングドライブ GMT SBGE285(9R66-0BJ0) ホワイト チタン 中古",
+   "price": 1111000.0,
+   "cur": "JPY",
+   "aud": 11579,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1255411384",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 11579
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-yahoojp-1254101280": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー グランドセイコー スポーツコレクション SBGJ237 SEIKO 腕時計 ミッドナイトブルー文字盤 中古 【返品保証】",
+   "price": 724200.0,
+   "cur": "JPY",
+   "aud": 7548,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1254101280",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7548
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-yahoojp-g1258022936": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スポーツコレクション メカニカルハイビート 36000 GMT SBGJ237(9S86-00K0) ブルー ステンレススチール 中古",
+   "price": 816000.0,
+   "cur": "JPY",
+   "aud": 8505,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/g1258022936",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8505
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-yahoojp-t1257323095": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー グランドセイコー・エレガンスコレクション 9S86-00N0/SBGJ249 SS 自動巻",
+   "price": 918600.0,
+   "cur": "JPY",
+   "aud": 9574,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1257323095",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 9574
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-yahoojp-1248422780": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー グランドセイコー メカニカル ハイビート36000 GMT 39.5mm 白南風 エレガンスコレクション SBGJ249",
+   "price": 991000.0,
+   "cur": "JPY",
+   "aud": 10329,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1248422780",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10329
+    }
+   ]
+  },
+  "grand-seiko-sea-of-clouds-gmt-sbgj275-yahoojp-q1252879110": {
+   "pid": "grand-seiko-sea-of-clouds-gmt-sbgj275",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "激レア、新品、世界限定2000本　雲海　　　　　　　Grand Seiko グランドセイコー SBGJ275 雲海",
+   "price": 1050000.0,
+   "cur": "JPY",
+   "aud": 10944,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1252879110",
+   "year": 2000,
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10944
+    }
+   ]
+  },
+  "grand-seiko-sea-of-clouds-gmt-sbgj275-yahoojp-t1255714773": {
+   "pid": "grand-seiko-sea-of-clouds-gmt-sbgj275",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "新品同様 セイコー グランドセイコー スポーツコレクション GMT SBGJ275 9S86-00W0 SS ブルー 自動巻き 腕時計 青文字盤 0154 中古 SEIKO",
+   "price": 1232000.0,
+   "cur": "JPY",
+   "aud": 12841,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1255714773",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 12841
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-yahooflea-z740202556": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "Grand Seiko グランドセイコー エレガンス　SBGJ249",
+   "price": 930000.0,
+   "cur": "JPY",
+   "aud": 9693,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z740202556",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 9693
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-yahooflea-z753751932": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO GMT 腕時計 SBSC003 セイコー5スポーツ 自動巻 自動巻き Sports セイコー ブルー",
+   "price": 58200.0,
+   "cur": "JPY",
+   "aud": 607,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z753751932",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 607
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-yahooflea-z689673650": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "新品 SEIKO セイコー SBSC003 セイコー5スポーツ 5Sports GMT SEIKO SKX 限定 腕時計 自動巻き",
+   "price": 69300.0,
+   "cur": "JPY",
+   "aud": 722,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z689673650",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 722
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-yahooflea-z737721722": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "新品 SEIKO セイコー5スポーツ 自動巻きGMTメンズ腕時計 SBSC003",
+   "price": 62000.0,
+   "cur": "JPY",
+   "aud": 646,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z737721722",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 646
+    }
+   ]
+  },
+  "frederique-constant-highlife-worldtimer-fc-718n4nh6b-mercari-2jbk247qvj3ujsfjhhdzms": {
+   "pid": "frederique-constant-highlife-worldtimer-fc-718n4nh6b",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "レデリック コンスタント FREDERIQUE CONSTANT ハイライフ ワールドタイマー マニュファクチュール メンズ SS 自動巻 裏スケ 新品 FC-718N4NH6B",
+   "price": 463300.0,
+   "cur": "JPY",
+   "aud": 4829,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbK247qVj3UjSfJhhDzMs",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4829
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-m51846373846": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "TUDOR Black Bay GMT 7939G1A0NRU",
+   "price": 750000.0,
+   "cur": "JPY",
+   "aud": 7817,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m51846373846",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7817
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jutgnvez4xwejkymuiazp": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー ブラックベイ 58 GMT 7939G1A0NRU 自動巻き ステンレススティール メンズ TUDOR【中古】 【時計】",
+   "price": 672980.0,
+   "cur": "JPY",
+   "aud": 7014,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JUtGnVez4xWejkYMUiaZp",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7014
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-m23979239650": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "TUDOR ブラックベイ58 GMT 7939G1A0NRU",
+   "price": 704000.0,
+   "cur": "JPY",
+   "aud": 7338,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m23979239650",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7338
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jbvp92pd8vyietvhfgrrd": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【名古屋】チューダー ブラックベイ 58 GMT 7939G1A0NRU ブラック SS 自動巻 チュードル メンズ腕時計 男",
+   "price": 704620.0,
+   "cur": "JPY",
+   "aud": 7344,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbVp92pd8vyieTVHFgRRD",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7344
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-m77403565999": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働美品】チューダー ブラックベイ58 GMT 7939G1A0NRU 完品",
+   "price": 676900.0,
+   "cur": "JPY",
+   "aud": 7055,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m77403565999",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7055
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jz8kcuzzzqaqtyc4rzgmb": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "152256 TUDOR チュードル 7939G1A0NRU ブラック ステンレス 自動巻き 純正ボックス",
+   "price": 815360.0,
+   "cur": "JPY",
+   "aud": 8498,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZ8KcUzZZQaQtYc4rzGmb",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8498
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jxm92ahuakgoxzdlm9tcm": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 670000.0,
+   "cur": "JPY",
+   "aud": 6983,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXm92ahUakGoXZDLm9tCm",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6983
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jz4wvnt3ccp6hnurq5fvm": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー/チュードル ブラックベイ58GMT M7939G1A0NRU-0003 SS 自動巻",
+   "price": 765600.0,
+   "cur": "JPY",
+   "aud": 7980,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZ4WvnT3CCP6hnuRQ5fVm",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7980
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jzm5th7fnt7kc5cmzcgdz": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "152306 TUDOR チュードル 7939G1A0NRU ブラック ステンレス 自動巻き 純正ボックス",
+   "price": 860160.0,
+   "cur": "JPY",
+   "aud": 8965,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZm5tH7fNt7Kc5CMzcGDz",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8965
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jzzddpprgjyvjhyn9pngn": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ 58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 717000.0,
+   "cur": "JPY",
+   "aud": 7473,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZzDDpprGJyVjHyn9PnGn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7473
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jymqvuphpgudoru5sjbxx": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー ブラックベイ 58 GMT 7939G1A0NRU-0003 中古 メンズ",
+   "price": 830000.0,
+   "cur": "JPY",
+   "aud": 8651,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYMQVUphPgudoRu5SjbxX",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8651
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jb6cjwjkqgr4xheqz6hje": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ58 GMT 7939G1A0NRU ブラック ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 751000.0,
+   "cur": "JPY",
+   "aud": 7827,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb6CjwJKqgR4XHEQZ6hJE",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7827
+    }
+   ]
+  },
+  "tudor-black-bay-58-gmt-m7939g1a0nru-0003-mercari-2jaq4jubfuzad3tkiltsvn": {
+   "pid": "tudor-black-bay-58-gmt-m7939g1a0nru-0003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー ブラックベイ58 GMT ウォッチ ジュビリー M7939G1A0NRU-0003 箱 保証書 SS メンズ時計 ブラ",
+   "price": 769000.0,
+   "cur": "JPY",
+   "aud": 8015,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaQ4jubFuzad3tKiLTSvN",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8015
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-mercari-2jaisqmeju5uwcb5nes4wn": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "TUDOR チューダー/チュードル 腕時計 ブラックベイ GMT 79830RB-0010",
+   "price": 696000.0,
+   "cur": "JPY",
+   "aud": 7254,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiSQmejU5UwCb5NEs4WN",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7254
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-mercari-2jbgyal8kztamcuaka29kg": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー/チュードル TUDOR ブラックベイ GMT 79830RB ホワイト ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 624000.0,
+   "cur": "JPY",
+   "aud": 6504,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbGYAL8kzTAMCUaKA29KG",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6504
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-mercari-2jlnqxeudrukuguachjfrh": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー TUDOR ブラックベイ GMT M79830RB-0010 【新品】メンズ 腕時計 送料無料",
+   "price": 679000.0,
+   "cur": "JPY",
+   "aud": 7077,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JLnQxeUDrUkUGuAChjFRh",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7077
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-mercari-2jayxnjo3qwgbra7x8dvz4": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【ノーメンテナンス還元価格】チューダー/チュードル ブラックベイGMT M79830RB-0010 SS 自動巻",
+   "price": 561600.0,
+   "cur": "JPY",
+   "aud": 5853,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaYxNjo3QwGBRA7X8Dvz4",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5853
+    }
+   ]
+  },
+  "tudor-black-bay-gmt-opaline-m79830rb-0010-mercari-2jbnzzc2nkre5rm6tca7ba": {
+   "pid": "tudor-black-bay-gmt-opaline-m79830rb-0010",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "チューダー/チュードル ブラックベイGMT M79830RB-0010 SS 自動巻",
+   "price": 612600.0,
+   "cur": "JPY",
+   "aud": 6385,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbNZzC2nkRe5Rm6TCa7BA",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 6385
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jav4ozq7eqqosyzzgj7mi": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN　シチズン　美品 NB6030-59L 市松模様文字盤 シリーズ8 メカニカル880 GMT デイト 自動巻き",
+   "price": 108901.0,
+   "cur": "JPY",
+   "aud": 1135,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaV4ozQ7EqqosYZZgj7mi",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1135
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-m88709742359": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "Citizen Series 8 NB6030-59L GMT ブルー文字盤",
+   "price": 169367.0,
+   "cur": "JPY",
+   "aud": 1765,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m88709742359",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1765
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2juesrfuynsev6dqm3b8es": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン シリーズ8 シリーズエイト Series8 メカニカル 880 NB6030-59L 9054-00695X02 メンズ",
+   "price": 150700.0,
+   "cur": "JPY",
+   "aud": 1571,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JUESrfUYnsEV6dQM3b8es",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1571
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jb3qmbjxebxgfegfhk7mm": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン シリーズエイト GMT 9054-0065X02 NB6030-59L 青文字盤腕時計 メンズ",
+   "price": 132225.0,
+   "cur": "JPY",
+   "aud": 1378,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb3QmBJxEbxGFegFhk7mm",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1378
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jvaqvokjod2dnr22qwota": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン CITIZEN 9054-0065X02/NB6030-59L シリーズ8 デイト GMT 自動巻き メンズ 良品 箱・保証書付き_975117",
+   "price": 140400.0,
+   "cur": "JPY",
+   "aud": 1463,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVAqVokjoD2DNr22QwoTA",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1463
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jwtntz3egyeue6jykxnsv": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "腕時計 CITIZEN シチズン シリーズエイト 880 メカニカル NB6030-59L",
+   "price": 182628.0,
+   "cur": "JPY",
+   "aud": 1903,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JWtnTz3EGYEuE6JyKxNSv",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1903
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jbmcy8ddnajppbmvuglit": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN CITIZEN シリーズエイト・880メカニカル／自動巻 NB6030-59L Aランク 75",
+   "price": 129000.0,
+   "cur": "JPY",
+   "aud": 1345,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbMcY8DdNAjppBMVuGLiT",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1345
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2javxdb8kj7uclqwmq6n4y": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【6wob0132】シチズン シリーズエイト GMT 9054-0065X02/NB6030-59L 青文字盤【中古】腕時計 メンズ",
+   "price": 122330.0,
+   "cur": "JPY",
+   "aud": 1275,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Javxdb8Kj7ucLqWMq6N4Y",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1275
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jxwfni98xrjynxmprbz63": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン NB6030-59L Series8 10気圧防水 メカニカル 自動巻(手巻付)",
+   "price": 220000.0,
+   "cur": "JPY",
+   "aud": 2293,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXWfNi98XrJynXmprbZ63",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2293
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-mercari-2jzm2l94uukngcjuk4ogov": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN シリーズ8 880 メカニカル GMT ブルーダイアル 腕時計 NB6030-59L",
+   "price": 249519.0,
+   "cur": "JPY",
+   "aud": 2601,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZm2L94UuKnGcJuK4oGoV",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2601
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-mercari-m15117487768": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー　３６０００ＧＭＴ　ＳＢＧＪ２３７　ミッドナイトブルー　超美品",
+   "price": 800000.0,
+   "cur": "JPY",
+   "aud": 8338,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m15117487768",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8338
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-mercari-m98869323636": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "新品 SEIKO 5 SPORTS SBSC003 GMT フルセット",
+   "price": 65555.0,
+   "cur": "JPY",
+   "aud": 683,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m98869323636",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 683
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-mercari-2jarhuy5yyuxdnyi8euzmp": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー エボリューション9コレクションGMT SBGE285 TI シルバー スプリングドライブ メンズ 241100111106【中古】【アラモード】",
+   "price": 965800.0,
+   "cur": "JPY",
+   "aud": 10066,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JarHuy5yYUXdNyi8Euzmp",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10066
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-mercari-2jzujzyopqxzawd3usauuc": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー エボリューション9 コレクション スプリングドライブ GMT SBGE285G SEIKO 腕時計 ライトグレー文字盤 朝霧",
+   "price": 1071000.0,
+   "cur": "JPY",
+   "aud": 11163,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZUjzyoPqxzAwd3usAUuC",
+   "dial": "Grey",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 11163
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-mercari-2jad4uzv3pcbvgackfcdyz": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko エボリューション9 コレクション スプリングドライブ GMT  SBGE285(9R66-0BJ0) ホワイト(朝霧ダイヤル)  チタン 自動巻き メンズ 腕時計",
+   "price": 1132000.0,
+   "cur": "JPY",
+   "aud": 11798,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jad4uZV3PCbVgACkFcDyZ",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 11798
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-gmt-mist-flake-sbge285-mercari-2jzyd2fg4zjf2txx8cqcyt": {
+   "pid": "grand-seiko-spring-drive-gmt-mist-flake-sbge285",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO 腕時計 メンズ SBGE285 グランドセイコー エボリューション9 朝霧 スプリングドライブ GMT チタン ミストフレーク SBGE285",
+   "price": 1074480.0,
+   "cur": "JPY",
+   "aud": 11199,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZyd2fG4ZJF2tXX8CQcyt",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 11199
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-mercari-m98049501305": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコーSBGJ237 メカニカルハイビートGMT 新品同様 付属品完備",
+   "price": 718000.0,
+   "cur": "JPY",
+   "aud": 7483,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m98049501305",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7483
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-mercari-2jbycmendzkuzccy2qr3mm": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "Grand Seiko グランドセイコー 腕時計 メカニカルハイビート36000 GMT SBGJ237",
+   "price": 875000.0,
+   "cur": "JPY",
+   "aud": 9120,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbYCmenDzKUzCcy2qR3mm",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 9120
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-mercari-2jzyehajubdmqenyjscf95": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー スポーツコレクション SBGJ237 SEIKO 腕時計 ミッドナイトブルー文字盤",
+   "price": 724200.0,
+   "cur": "JPY",
+   "aud": 7548,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZyEHajUBDmQENyjsCF95",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 7548
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-mercari-m17887304346": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "Grand Seiko グランドセイコー エレガンス　SBGJ249",
+   "price": 938888.0,
+   "cur": "JPY",
+   "aud": 9786,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m17887304346",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 9786
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237-mercari-2jbxsvhjcdvuwezacywrrz": {
+   "pid": "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スポーツコレクション メカニカルハイビート 36000 GMT SBGJ237(9S86-00K0) ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 832000.0,
+   "cur": "JPY",
+   "aud": 8672,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbXsVhjCDVuwEZACywrrZ",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 8672
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-mercari-2jb5dsrdsxdvfzkiapynch": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー グランドセイコー エレガンスコレクション GMT 小暑 SBGJ249 腕時計 ステンレススチール シルバー文字盤 自動巻き メンズ【中古】472",
+   "price": 976956.0,
+   "cur": "JPY",
+   "aud": 10182,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb5dsrDsxdVFzkiAPYncH",
+   "dial": "Silver",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10182
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-mercari-2jybckxs4xzaeh78engnu5": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー メカニカル ハイビート36000 GMT 39.5mm 白南風 エレガンスコレクション SBGJ249",
+   "price": 989000.0,
+   "cur": "JPY",
+   "aud": 10308,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYBCkXs4XZaeh78ENgnu5",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10308
+    }
+   ]
+  },
+  "grand-seiko-hi-beat-gmt-shosho-sbgj249-mercari-2jarcp4ssdjt3a529wa7v9": {
+   "pid": "grand-seiko-hi-beat-gmt-shosho-sbgj249",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー･エレガンスコレクション 9S86-00N0/SBGJ249 SS 自動巻",
+   "price": 918600.0,
+   "cur": "JPY",
+   "aud": 9574,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaRCp4sSdjT3A529WA7v9",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 9574
+    }
+   ]
+  },
+  "grand-seiko-sea-of-clouds-gmt-sbgj275-mercari-2jz76xdmjwjkwvaqktzvsc": {
+   "pid": "grand-seiko-sea-of-clouds-gmt-sbgj275",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー･スポーツコレクション GMT LIMITED 9S86-00W0/SBGJ275 SS 自動巻",
+   "price": 1275600.0,
+   "cur": "JPY",
+   "aud": 13295,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZ76xDmjWJkwvaqktzvsc",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 13295
+    }
+   ]
+  },
+  "grand-seiko-sea-of-clouds-gmt-sbgj275-mercari-2jbw6nr3guquppyuhfjwup": {
+   "pid": "grand-seiko-sea-of-clouds-gmt-sbgj275",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "GRANDSEIKO スポーツコレクション SBGJ275 限定モデル 出品",
+   "price": 1328095.0,
+   "cur": "JPY",
+   "aud": 13842,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbW6nR3GuqUpPyUHFjWup",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 13842
+    }
+   ]
+  },
+  "grand-seiko-sea-of-clouds-gmt-sbgj275-mercari-2jaicquj97zw87sthfxkkf": {
+   "pid": "grand-seiko-sea-of-clouds-gmt-sbgj275",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "新品同様 セイコー グランドセイコー スポーツコレクション GMT SBGJ275 9S86-00W0 SS ブルー 自動巻き 腕時計 青文字盤 0154【中古】SEIKO",
+   "price": 1232000.0,
+   "cur": "JPY",
+   "aud": 12841,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaicqUj97ZW87sThfXKKf",
+   "dial": "Blue",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 12841
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-mercari-m17134022481": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "新品 SEIKO セイコー5スポーツ 自動巻きGMTメンズ腕時計 SBSC003",
+   "price": 62000.0,
+   "cur": "JPY",
+   "aud": 646,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m17134022481",
+   "cond": "Unworn",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 646
+    }
+   ]
+  },
+  "seiko-5-sports-gmt-ssk003k1-mercari-m39865916941": {
+   "pid": "seiko-5-sports-gmt-ssk003k1",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO 5スポーツ GMT SBSC003 自動巻 ブルー 美品",
+   "price": 49800.0,
+   "cur": "JPY",
+   "aud": 519,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m39865916941",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 519
+    }
+   ]
+  },
+  "frederique-constant-highlife-worldtimer-fc-718n4nh6b-exquisite-frederique-constant-highlife-worldtimer-manufacture-fc-718n4nh6b": {
+   "pid": "frederique-constant-highlife-worldtimer-fc-718n4nh6b",
+   "rid": "exquisite",
+   "kind": "new",
+   "title": "Frederique Constant Highlife Worldtimer Manufacture FC-718N4NH6B Blue Dial",
+   "price": 5995.0,
+   "cur": "USD",
+   "aud": 10120,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/frederique-constant-highlife-worldtimer-manufacture-fc-718n4nh6b",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 10120
+    }
+   ]
+  },
+  "longines-spirit-zulu-time-39-l3-802-4-93-6-exquisite-longines-l38024936-spirit-zulu-time-39mm": {
+   "pid": "longines-spirit-zulu-time-39-l3-802-4-93-6",
+   "rid": "exquisite",
+   "kind": "new",
+   "title": "Longines L3.802.4.93.6 Spirit Zulu Time 39mm",
+   "price": 3550.0,
+   "cur": "USD",
+   "aud": 5992,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/longines-l38024936-spirit-zulu-time-39mm",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 5992
+    }
+   ]
+  },
+  "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002-exquisite-omega-22010432203002-seamaster-aqua-terra-150m-worldtimer-summer-blue-on-bracelet": {
+   "pid": "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002",
+   "rid": "exquisite",
+   "kind": "new",
+   "title": "Omega 220.10.43.22.03.002 Seamaster Aqua Terra 150M Worldtimer Summer Blue on Bracelet",
+   "price": 11400.0,
+   "cur": "USD",
+   "aud": 19243,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/omega-22010432203002-seamaster-aqua-terra-150m-worldtimer-summer-blue-on-bracelet",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 19243
+    }
+   ]
+  },
+  "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001--exquisite-parmigiani-fleuirer-tonda-pf-gmt-rattrapante": {
+   "pid": "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001-",
+   "rid": "exquisite",
+   "kind": "new",
+   "title": "Parmigiani Fleurier PFC905-1020001-100182 Tonda PF GMT Rattrapante",
+   "price": 35400.0,
+   "cur": "USD",
+   "aud": 59755,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/parmigiani-fleuirer-tonda-pf-gmt-rattrapante",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 59755
+    }
+   ]
+  },
+  "citizen-series-8-880-gmt-nb6030-59l-scarce-citizen-series-8-gmt-nb6030-59l": {
+   "pid": "citizen-series-8-880-gmt-nb6030-59l",
+   "rid": "scarce",
+   "kind": "new",
+   "title": "Citizen Series 8 GMT NB6030-59L",
+   "price": 1575.0,
+   "cur": "AUD",
+   "aud": 1575.0,
+   "stock": "in",
+   "url": "https://scarce.co/products/citizen-series-8-gmt-nb6030-59l",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 1575.0
+    }
+   ]
+  },
+  "farer-roche-ii-world-timer-farer-roche": {
+   "pid": "farer-roche-ii-world-timer",
+   "rid": "farer",
+   "kind": "new",
+   "title": "Roché II",
+   "price": 1550.0,
+   "cur": "GBP",
+   "aud": 3342,
+   "stock": "in",
+   "url": "https://farer.com/products/roche",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 3342
+    }
+   ]
+  },
+  "mido-ocean-star-decompression-worldtimer-m026-829-17-041-00-teddy-mido-ocean-star-decompression-worldtimer-405mm-blue-on-rubber-strap-and-extra-strap": {
+   "pid": "mido-ocean-star-decompression-worldtimer-m026-829-17-041-00",
+   "rid": "teddy",
+   "kind": "new",
+   "title": "Ocean Star Decompression Worldtimer 40.5mm - Blue on Rubber Strap and Extra Strap",
+   "price": 1490.0,
+   "cur": "USD",
+   "aud": 2515,
+   "stock": "in",
+   "url": "https://teddybaldassarre.com/products/mido-ocean-star-decompression-worldtimer-405mm-blue-on-rubber-strap-and-extra-strap",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2515
+    }
+   ]
+  },
+  "monta-skyquest-opalin-gmt-monta-monta-skyquest-opalin-dial-bi-color-aluminum-bezel": {
+   "pid": "monta-skyquest-opalin-gmt",
+   "rid": "monta",
+   "kind": "new",
+   "title": "Monta Skyquest, Opalin Dial, Bi-Color Aluminum Bezel",
+   "price": 2485.0,
+   "cur": "USD",
+   "aud": 4195,
+   "stock": "in",
+   "url": "https://montawatch.com/products/monta-skyquest-opalin-dial-bi-color-aluminum-bezel",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 4195
+    }
+   ]
+  },
+  "bulgari-octo-finissimo-chronograph-gmt-103068-exquisiteused-bulgari-103068-octo-finissimo-210000079183": {
+   "pid": "bulgari-octo-finissimo-chronograph-gmt-103068",
+   "rid": "exquisiteused",
+   "kind": "used",
+   "title": "Bulgari 103068 Octo Finissimo",
+   "price": 15000.0,
+   "cur": "USD",
+   "aud": 25320,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/bulgari-103068-octo-finissimo-210000079183",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 25320
+    }
+   ]
+  },
+  "farer-roche-ii-world-timer-exquisiteused-farer-roche-wt-ii-210009n45608": {
+   "pid": "farer-roche-ii-world-timer",
+   "rid": "exquisiteused",
+   "kind": "used",
+   "title": "Farer Roche-WT II",
+   "price": 1600.0,
+   "cur": "USD",
+   "aud": 2701,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/farer-roche-wt-ii-210009n45608",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 2701
+    }
+   ]
+  },
+  "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002-exquisiteused-omega-220-10-43-22-03-002-seamaster-aqua-terra-150m-worldtimer-summer-blue-on-bracelet-210009n43295": {
+   "pid": "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002",
+   "rid": "exquisiteused",
+   "kind": "used",
+   "title": "Omega Seamaster Aqua Terra 150M Worldtimer Summer Blue on Bracelet 220.10.43.22.03.002",
+   "price": 9500.0,
+   "cur": "USD",
+   "aud": 16036,
+   "stock": "in",
+   "url": "https://www.exquisitetimepieces.com/products/omega-220-10-43-22-03-002-seamaster-aqua-terra-150m-worldtimer-summer-blue-on-bracelet-210009n43295",
+   "first": "2026-12-28",
+   "checked": "2026-12-28",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 16036
     }
    ]
   }
