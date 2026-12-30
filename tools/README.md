@@ -1,6 +1,6 @@
 # Price tools
 
-Helpers the daily price check can run in its cloud session.
+Helpers the fragrance price check can run in its cloud session.
 
 - `render_page.js` reads a store page with Playwright (a real headless browser), for stores
   whose prices only appear after JavaScript runs. It checks robots.txt first and stops on a
@@ -23,7 +23,7 @@ Helpers the daily price check can run in its cloud session.
   store's whole fragrance catalogue from `/products.json` (about 125 page reads, 3 minutes) and matches
   tracked fragrances by brand, name, concentration and size, skipping testers, sets and flankers.
   `python3 tools/nzshops.py add data.json` adds new matches and refreshes prices;
-  `python3 tools/nzshops.py res data.json out.json` only reads today's prices (the daily check uses this).
+  `python3 tools/nzshops.py res data.json out.json` only reads today's prices (the price check uses this).
   Farmers, Chemist Warehouse NZ, The Warehouse, Adore Beauty NZ and Sephora NZ refuse cloud servers,
   so they need Ken's browser or hand prices. Smith & Caughey's closed in 2025.
 - `watches.py` reads new and second-hand prices for the watches in `watches/data.json`, matched by
