@@ -101,7 +101,7 @@ PER_WATCH = 3  # Chrono24 listings read for each watch
 JP_BRANDS = ("seiko", "credor", "citizen")  # looked up on the Japanese marketplaces, where Swiss names draw too many fakes
 ABROAD = {"yahoojp": ("JP", "JPY"), "yahooflea": ("JP", "JPY"), "mercari": ("JP", "JPY"), "ookura": ("JP", "JPY"), "tokeimedic": ("JP", "JPY"), "regalo": ("JP", "JPY"), "paleh": ("SG", "SGD"), "ateliervictor": ("AE", "AED"), "bulang": ("NL", "EUR"), "sabi": ("FR", "EUR"),
           **{r: ("US", "USD") for r in ("belmont", "craftandtailored", "oliverclarke", "analogshift", "hairspring", "exquisite", "exquisiteused", "hannoush", "teddy", "monta")}, "bandiera": ("CA", "CAD"), "farer": ("GB", "GBP")}
-SOLD_ONLY = {"secondvintage": ("Second Vintage", "DK", "https://secondvintage.com"), "kibble": ("Kibble Watches", "GB", "https://kibblewatches.co.uk"), "fivefortyfive": ("Five Forty Five", "NZ", "https://fivefortyfive.nz")}  # past sales added by hand
+SOLD_ONLY = {"itsabouttime": ("It's About Time", "CA", "https://itsabouttime.ca"), "secondvintage": ("Second Vintage", "DK", "https://secondvintage.com"), "kibble": ("Kibble Watches", "GB", "https://kibblewatches.co.uk"), "fivefortyfive": ("Five Forty Five", "NZ", "https://fivefortyfive.nz")}  # past sales added by hand
 PAST = 3 * 365  # days back that a sold listing still says something about the price
 KEEP_GONE = 90  # days a second-hand watch stays in the file after its listing goes
 
@@ -117,7 +117,7 @@ def squash(s):
 # ---------- matching ----------
 ALIAS = {"tagheuer": ["tagheuer", "heuer"], "iwc": ["iwc"], "iwcschaffhausen": ["iwc"], "jaegerlecoultre": ["jaegerlecoultre", "jlc"], "grandseiko": ["grandseiko"],
          "baume&mercier": ["baume"], "a.lange&sohne": ["lange"], "alange&sohne": ["lange"], "gshock": ["gshock", "casio"], "casio": ["casio", "gshock"],
-         "credor": ["credor", "seiko"], "kingseiko": ["kingseiko", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
+         "credor": ["credor", "seiko"], "orientstar": ["orient"], "kingseiko": ["kingseiko", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
 # Things sold beside watches that quote the same reference.
 NOT_A_WATCH = re.compile(r"\b(straps?|bracelet|band|links?|buckle|clasp|bezel|insert|crystal|winder|box|booklet|manual|card) (only|for|to suit|to fit)\b|\b(replacement|spare|aftermarket|custom|modded|replica|homage)\b", re.I)
 PARTS = re.compile("(?i:holder|spacer)|部品|パーツ|ジャンク|のみ|不動|説明書|カタログ|広告|リダン|まとめ|純正文字盤|腕時計用|巻真|難あり|要修理|動作未確認|未稼働|訳あり|不良|レディース")
@@ -216,7 +216,7 @@ COLOURS = "silver white blue green brown purple red gold black grey teal orange"
 
 
 JP_COLOURS = {"シルバー": "silver", "ホワイト": "white", "白": "white", "ブルー": "blue", "青": "blue", "グリーン": "green", "緑": "green", "ブラウン": "brown", "茶": "brown", "パープル": "purple", "紫": "purple",
-              "ボルドー": "red", "レッド": "red", "赤": "red", "ゴールド": "gold", "ブラック": "black", "黒": "black", "グレー": "grey", "オレンジ": "orange"}
+              "ボルドー": "red", "レッド": "red", "赤": "red", "ゴールド": "gold", "ブラック": "black", "黒": "black", "グレー": "grey", "オレンジ": "orange", "ネイビー": "blue", "アイボリー": "cream", "クリーム": "cream"}
 
 
 def dial(text):
@@ -226,6 +226,12 @@ def dial(text):
         return JP_COLOURS[jp.group(1)].capitalize()
     s = next((s for s in re.split(r"[.!;\n]", fold(text)) if re.search(r"\bdials?\b", s)), "")
     return " and ".join([c for c in COLOURS if re.search(r"\b" + c, s)][:2]).capitalize()
+
+
+def page_dial(about):
+    """The dial colour from a Japanese listing's own page, where shops give it on a line of its own."""
+    m = re.search("文字盤(?:色|カラー)?[ 　]*[:：][ 　]*(" + "|".join(JP_COLOURS) + ")", about)
+    return JP_COLOURS[m.group(1)].capitalize() if m else ""
 
 
 # ---------- reading the stores ----------
@@ -397,7 +403,7 @@ def next_data(page):
     return json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))["props"]
 
 
-KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ロレックス": "Rolex", "オリス": "Oris", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre", "オリエントスター": "Orient Star",
+KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ロレックス": "Rolex", "オリス": "Oris", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre", "オリエントスター": "Orient Star", "オリエント": "Orient", "カシオ": "Casio",
         "ハミルトン": "Hamilton", "ブローバ": "Bulova", "ラドー": "Rado", "ピアジェ": "Piaget", "モーリスラクロア": "Maurice Lacroix", "モーリス・ラクロア": "Maurice Lacroix",
         "フレデリックコンスタント": "Frederique Constant", "フレデリック・コンスタント": "Frederique Constant", "ボーム": "Baume & Mercier", "ユリスナルダン": "Ulysse Nardin", "ユリス・ナルダン": "Ulysse Nardin", "ロンジン": "Longines", "チューダー": "Tudor", "チュードル": "Tudor", "ブルガリ": "Bulgari",
         "パルミジャーニ": "Parmigiani Fleurier", "モンブラン": "Montblanc", "ヴァシュロン": "Vacheron Constantin", "ノモス": "Nomos", "ミドー": "Mido", "ブヘラ": "Carl F. Bucherer", "ミナセ": "Minase", "大塚ローテック": "Otsuka Lotec", "スウォッチ": "Swatch", "キワメ": "Kiwame Tokyo"}
@@ -526,6 +532,10 @@ def look_closer(d, got, fx, read=None):
     for rid in PAGE:
         if got.get(rid):
             got[rid] = [it for it in got[rid] if it["url"] not in broken]
+            for it in got[rid]:  # titles seldom say which dial it has
+                c = pages.get(it["url"]) and not dial(it["title"]) and page_dial(pages[it["url"]]["about"])
+                if c:
+                    it["dial"] = c
     for k in [k for k, l in L.items() if l["url"] in broken]:
         del L[k]  # it was never a price for a working watch, so it isn't a sale either
     back = {}
@@ -738,6 +748,8 @@ def save(d, got, today=TODAY, fx=None, looked=None, ok=None):
             if not h or h[-1]["a"] != l["aud"] or l["kind"] == "new":
                 h.append({"d": today, "a": l["aud"]})
         l.update(first=(old or {}).get("first", today), checked=today, hist=h[-400:])
+        if l["rid"] in PAGE and not l.get("dial") and (old or {}).get("dial"):
+            l["dial"] = old["dial"]  # read from its page the first time
         if (old or {}).get("ok") or k in (ok or ()):
             l["ok"] = True
         if l["kind"] == "used" and l["stock"] == "out":

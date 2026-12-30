@@ -196,6 +196,12 @@ class Saving(unittest.TestCase):
         self.assertEqual(self.japan_day("2026-12-01", ["m1"], {"m1": page}), {})
         self.assertEqual(self.japan_day("2026-12-02", ["m1"], {"m1": page}), {})
 
+    def test_the_dial_colour_on_a_listings_page_is_kept(self):
+        page = "¥ 100,000 購入手続きへ 商品の説明 文字盤色：ブルー 稼働品 商品の情報"
+        self.japan_day("2026-12-01", ["m1"], {"m1": page})
+        self.japan_day("2026-12-02", ["m1"], {})
+        self.assertEqual([l["dial"] for l in self.d["listings"].values()], ["Blue"])
+
     def test_a_store_that_cannot_be_read_keeps_its_listings(self):
         self.run_day("2026-12-01", [], [item("Tudor 79030N a", price=4000)])
         m = self.run_day("2026-12-02", [], None)
