@@ -38,7 +38,7 @@ Optional fields for a watch:
   pages  the watch's own page at a store that isn't read in full, such as {"timetide": "https://shop.timeandtidewatches.com/products/..."}
   min    the lowest price in AUD to believe, for a watch that really goes for under $100
   dial   dial colours that count towards its usual second-hand price, such as ["blue", "purple"]
-  look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet; jp  look a watch that isn't Japanese up on the Japanese sites too, or the reference it has in Japan
+  spec   what the list is filtered by, needed on every watch (words in app/watches.js, FACETS); look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet; jp  look a watch that isn't Japanese up on the Japanese sites too, or the reference it has in Japan
 """
 import collections, datetime, functools, html, json, os, re, sys, threading, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor

@@ -196,7 +196,7 @@ const SHEETS={settings:()=>`<h2>Settings</h2>
   <button type="button" class="btn" data-close style="margin-top:22px">Done</button>`};
 const modePick=()=>`<div class="pick" role="group" aria-label="Fragrance price shown"><button type="button" data-mode="del" aria-pressed="${P.mode==='del'}">Delivered</button><button type="button" data-mode="list" aria-pressed="${P.mode==='list'}">Listed</button></div>`;
 function sheet(k){let d=$('dialog.sheet');if(!d){d=document.createElement('dialog');d.className='sheet';document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
-  d.setAttribute('aria-label',{brands:'My brands',move:'Move saved things',flight:'Flights that day',sale:'Sale'}[k]||'Settings');d.innerHTML='<div class="grab" tabindex="-1" autofocus></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
+  d.setAttribute('aria-label',{wfilter:'Filter watches',brands:'My brands',move:'Move saved things',flight:'Flights that day',sale:'Sale'}[k]||'Settings');d.innerHTML='<div class="grab" tabindex="-1" autofocus></div>'+SHEETS[k]();if(!d.open)d.showModal();d.scrollTop=0}
 
 document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;if(q('[data-reload]')){loadAll();render();return}if((b=q('[data-reg]'))){P.region=b.dataset.reg;ls('fpt-reg',P.region);render();return}if(q('[data-more]')){ALL=true;render();return}
   if(q('.seg button,.tabs button,.tabbar button'))ALL=false;

@@ -745,7 +745,33 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/files/OMG21030422003001.png?width=900",
-   "imgFrom": "monards"
+   "imgFrom": "monards",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-58-79030n": {
    "order": 1,
@@ -756,6 +782,30 @@
    "market": {
     "new": [],
     "used": []
+   },
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
    }
   },
   "rolex-submariner-date-126610ln": {
@@ -1136,7 +1186,33 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_6299_c4f195f7-ff36-4ab6-9c09-087810bc6ca1.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "cartier-santos-medium-wssa0029": {
    "order": 3,
@@ -1883,7 +1959,31 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/WSSA0029.jpg?width=900",
-   "imgFrom": "kennedy"
+   "imgFrom": "kennedy",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [],
+    "size": [
+     35
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-vanac": {
    "id": "seiko-vanac",
@@ -1939,7 +2039,34 @@
      "url": "https://x.com/1900",
      "dial": "Blue and purple"
     }
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   }
  },
  "retailers": {

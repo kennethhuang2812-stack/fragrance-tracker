@@ -231,6 +231,19 @@ class Saving(unittest.TestCase):
             W.past({"r": p}, got, {"JPY": 0.01}, "2026-12-01")
             self.assertEqual(len(p.get("past") or []), n)
 
+    def test_every_watch_says_what_it_can_be_filtered_by(self):
+        root = os.path.join(os.path.dirname(__file__), "..")
+        app = open(os.path.join(root, "app", "watches.js"), encoding="utf8").read()
+        words = {k: W.re.findall(r"'([^']+)'", o) for k, o in W.re.findall(r"\{k:'(\w+)'[^\n]*?o:\[([^\]]+)\]", app)}
+        products = json.load(open(os.path.join(root, "watches", "data.json"), encoding="utf8"))["products"]
+        for p in products.values():
+            s = p.get("spec") or {}
+            for k in ("type", "move", "dial", "extra", "age", "metal", "shape"):
+                self.assertIn(k, s, p["id"])
+                self.assertLessEqual(set(s[k]), set(words[k]), (p["id"], k))
+                self.assertTrue(s[k] or k == "extra", (p["id"], k))
+            self.assertTrue(all(20 < n < 60 for n in s["size"]), p["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -21,7 +21,33 @@
     "used": []
    },
    "imgBg": "#bfc1c3",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "credor-locomotive-black-gccr999": {
    "brand": "Credor",
@@ -57,7 +83,33 @@
     ]
    },
    "imgBg": "#323338",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "credor-locomotive-green-gccr997": {
    "brand": "Credor",
@@ -102,7 +154,33 @@
      "seen": true
     }
    ],
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "credor-locomotive-dawn-blue-gccr995": {
    "brand": "Credor",
@@ -136,7 +214,34 @@
     ]
    },
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "iwc-ingenieur-sl-1976-1832": {
    "brand": "IWC",
@@ -158,7 +263,33 @@
     "used": []
    },
    "imgBg": "#292a33",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "iwc-ingenieur-sl-3506": {
    "brand": "IWC",
@@ -184,7 +315,33 @@
     "used": []
    },
    "imgBg": "#e4d7cc",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "iwc-ingenieur-automatic-40-black-iw328901": {
    "brand": "IWC",
@@ -200,7 +357,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/Artboard19.jpg?width=900",
    "imgFrom": "watchcraze",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "iwc-ingenieur-automatic-40-aqua-iw328903": {
    "brand": "IWC",
@@ -235,7 +418,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046850644_1.jpg?width=900",
    "imgFrom": "ookura",
    "imgBg": "#e1e1e0",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "universal-geneve-polerouter-20217-4": {
    "brand": "Universal Genève",
@@ -277,7 +486,31 @@
    "img": "https://cdn.shopify.com/s/files/1/0765/6138/3741/files/UG_POLE_ROUTER_BLK_STRAP_WEB_1_a2793242-9670-4a06-a8d1-19c73d3e6564.jpg?width=900",
    "imgFrom": "oliverclarke",
    "imgBg": "#897a69",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     35
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-constellation-c-shape-168-017": {
    "brand": "Omega",
@@ -307,7 +540,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/montre-omega-constellation-vintage-168-017-sp-c-shape-g-genta-1970-atelier-victor-1.jpg?width=900",
    "imgFrom": "ateliervictor",
-   "imgBg": "#716a64"
+   "imgBg": "#716a64",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     34.5
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Barrel"
+    ]
+   }
   },
   "omega-constellation-c-shape-linen-168-027": {
    "brand": "Omega",
@@ -332,7 +591,33 @@
     "used": []
    },
    "imgBg": "#c7c6c9",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     34.5
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Barrel"
+    ]
+   }
   },
   "bulgari-bulgari-bulgari-33mm-bb33ss": {
    "brand": "Bulgari",
@@ -377,7 +662,33 @@
      "url": "https://jp.mercari.com/item/m68861511128",
      "seen": true
     }
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     33
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "bulgari-bulgari-bulgari-38mm-bb38ss": {
    "brand": "Bulgari",
@@ -429,7 +740,34 @@
      "url": "https://jp.mercari.com/shops/product/2JVXVsvibsHuDWi7eYD79F",
      "seen": true
     }
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "1980s and 90s",
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "cartier-pasha-35mm-2324": {
    "brand": "Cartier",
@@ -498,7 +836,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20231112_204248.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "imgBg": "#e0e0e0"
+   "imgBg": "#e0e0e0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black",
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "gerald-genta-retro-fantasy-mickey-mouse-g-3632": {
    "brand": "Gérald Genta",
@@ -514,7 +879,31 @@
     "used": []
    },
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Sweep-back hands"
+    ],
+    "size": [],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "universal-geneve-white-shadow-866101": {
    "brand": "Universal Genève",
@@ -536,7 +925,30 @@
     "used": []
    },
    "imgBg": "#d2d5da",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [],
+    "size": [],
+    "age": [
+     "1960s",
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "gerald-genta-success-perpetual-calendar-g-3404-7": {
    "brand": "Gérald Genta",
@@ -553,7 +965,34 @@
     "used": []
    },
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Moonphase",
+     "Perpetual calendar",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "gerald-genta-success-automatic-perpetual-g-3374-7": {
    "brand": "Gérald Genta",
@@ -569,7 +1008,34 @@
     "used": []
    },
    "imgBg": "#e0dedc",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Moonphase",
+     "Perpetual calendar",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "gerald-genta-gefica-bi-retro-safari-gbs-y-98": {
    "brand": "Gérald Genta",
@@ -586,7 +1052,33 @@
     "used": []
    },
    "imgBg": "#e7e8ec",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black",
+     "Brown"
+    ],
+    "extra": [
+     "Sweep-back hands",
+     "Date"
+    ],
+    "size": [],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bronze"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "patek-philippe-nautilus-1976-3700-1a": {
    "brand": "Patek Philippe",
@@ -647,7 +1139,33 @@
     ]
    },
    "imgBg": "#323132",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "patek-philippe-nautilus-blue-steel-5711-1a-010": {
    "brand": "Patek Philippe",
@@ -701,7 +1219,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_3180.jpg?width=900",
    "imgFrom": "watchcraze",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "patek-philippe-nautilus-blue-white-gold-5811-1g-001": {
    "brand": "Patek Philippe",
@@ -720,7 +1264,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/5811_1G_001_1_20Front_20800x800_59f77379-c974-4f44-95da-79bb9ef3e8d1.jpg?width=900",
    "imgFrom": "jfarren",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Gold"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "rolex-king-midas-9630": {
    "brand": "Rolex",
@@ -742,7 +1312,29 @@
     "used": []
    },
    "imgBg": "#47434d",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Gold"
+    ],
+    "extra": [],
+    "size": [],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Gold"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "vacheron-constantin-historiques-222-steel-4200h-222a-b934": {
    "brand": "Vacheron Constantin",
@@ -761,7 +1353,33 @@
     "used": []
    },
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "vacheron-constantin-overseas-blue-4520v-210a-b128": {
    "brand": "Vacheron Constantin",
@@ -796,7 +1414,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046682467_2.jpg?width=900",
    "imgFrom": "ookura",
    "imgBg": "#edeeec",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "girard-perregaux-laureato-38-copper-81005-11-3154-1cm": {
    "brand": "Girard-Perregaux",
@@ -812,7 +1456,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/GirardPerregauxLaureatoCopperDial38mm81005-11-3154-1CM-2023WatchVault01.jpg?width=900",
    "imgFrom": "watchvault",
    "imgBg": "#85878a",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Brown"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "bulgari-octo-finissimo-black-steel-103297": {
    "brand": "Bulgari",
@@ -828,7 +1498,33 @@
     "used": []
    },
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "chopard-alpine-eagle-41-blue-298600-3001": {
    "brand": "Chopard",
@@ -883,7 +1579,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/WAG298600-3001_20Front.jpg?width=900",
    "imgFrom": "jfarren",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "zenith-defy-skyline-blue-03-9300-3620-51-i001": {
    "brand": "Zenith",
@@ -899,7 +1621,34 @@
     "used": []
    },
    "imgBg": "#ececec",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Small seconds"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "h-moser-cie-streamliner-centre-seconds-6201-1200": {
    "brand": "H. Moser & Cie",
@@ -916,7 +1665,31 @@
     "used": []
    },
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "parmigiani-fleurier-tonda-pf-micro-rotor-pfc914-1020001-1001": {
    "brand": "Parmigiani Fleurier",
@@ -952,7 +1725,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/pfc914-1020001-100182-1.jpg?width=900",
    "imgFrom": "kennedy",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "czapek-antarctique-passage-de-drake": {
    "brand": "Czapek",
@@ -977,7 +1776,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/CzapekAntarctiquePassageDeDrakeGlacierBlue-2022WatchVault01.jpg?width=900",
    "imgFrom": "watchvault",
    "imgBg": "#656462",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-prince-oysterdate-74000n": {
    "brand": "Tudor",
@@ -1002,7 +1827,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/b_s_w513_tudor_prince_oysterdate_base_1.jpg?width=900",
    "imgFrom": "bulang",
    "imgBg": "#b5b5b5",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver",
+     "Cream"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-prince-date-day-94500": {
    "brand": "Tudor",
@@ -1024,7 +1876,34 @@
     "used": []
    },
    "imgBg": "#6d4a52",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "rolex-gmt-master-ii-meteorite-pepsi-126719blro-0002": {
    "brand": "Rolex",
@@ -1049,7 +1928,36 @@
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_9964.jpg?width=900",
    "imgFrom": "watchcraze",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Travel",
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White",
+     "Silver"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Gold"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "rolex-land-dweller-36-127234-0001": {
    "brand": "Rolex",
@@ -1084,7 +1992,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_8987_e271804a-951c-438e-ac7d-746b4f83cee8.jpg?width=900",
    "imgFrom": "watchcraze",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "rolex-land-dweller-40-127334-0001": {
    "brand": "Rolex",
@@ -1126,7 +2061,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_4406_f671575f-1e33-48a4-99b4-a0ba43894e67.jpg?width=900",
    "imgFrom": "watchcraze",
    "imgBg": null,
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "rolex-oysterquartz-datejust-17014": {
    "brand": "Rolex",
@@ -1153,7 +2115,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-1688RolexOysterquartzBlueDialref17014_006_1x1_d89f9277-824e-4fc1-b9bf-b7360d0bee8f.jpg?width=900",
    "imgFrom": "bulang",
-   "imgBg": "#7e786e"
+   "imgBg": "#7e786e",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s",
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-5626-5050": {
    "brand": "Seiko",
@@ -1266,7 +2255,35 @@
      }
     ]
    },
-   "imgBg": "#cccdcf"
+   "imgBg": "#cccdcf",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-advan-6106-7660": {
    "brand": "Seiko",
@@ -1305,7 +2322,32 @@
     ]
    },
    "imgBg": "#dee0e0",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-7019-7220": {
    "brand": "Seiko",
@@ -1377,7 +2419,33 @@
      }
     ]
    },
-   "imgBg": "#493c37"
+   "imgBg": "#493c37",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-6106-7570": {
    "brand": "Seiko",
@@ -1459,7 +2527,37 @@
      }
     ]
    },
-   "imgBg": "#3d322e"
+   "imgBg": "#3d322e",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Gold",
+     "Teal",
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-7019-7310": {
    "brand": "Seiko",
@@ -1509,7 +2607,32 @@
      }
     ]
    },
-   "imgBg": "#312621"
+   "imgBg": "#312621",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-5626-7120": {
    "brand": "Seiko",
@@ -1534,7 +2657,34 @@
     "used": []
    },
    "imgBg": "#a1a2a1",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-special-5246-6030": {
    "brand": "Seiko",
@@ -1630,7 +2780,34 @@
      }
     ]
    },
-   "imgBg": "#271f1b"
+   "imgBg": "#271f1b",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7300": {
    "brand": "Seiko",
@@ -1747,7 +2924,34 @@
      }
     ]
    },
-   "imgBg": "#302420"
+   "imgBg": "#302420",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Brown",
+     "Green",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-6010": {
    "brand": "Seiko",
@@ -1837,7 +3041,32 @@
      }
     ]
    },
-   "imgBg": "#342a28"
+   "imgBg": "#342a28",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-6020": {
    "brand": "Seiko",
@@ -1940,7 +3169,34 @@
      }
     ]
    },
-   "imgBg": "#493933"
+   "imgBg": "#493933",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-7040": {
    "brand": "Seiko",
@@ -2023,7 +3279,35 @@
      }
     ]
    },
-   "imgBg": "#949495"
+   "imgBg": "#949495",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Brown",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-actus-7019-7350": {
    "brand": "Seiko",
@@ -2105,7 +3389,35 @@
      }
     ]
    },
-   "imgBg": "#958680"
+   "imgBg": "#958680",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-5626-7150": {
    "brand": "Seiko",
@@ -2186,7 +3498,34 @@
      }
     ]
    },
-   "imgBg": "#bdc2c2"
+   "imgBg": "#bdc2c2",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7330": {
    "brand": "Seiko",
@@ -2228,7 +3567,34 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#b0afaf"
+   "imgBg": "#b0afaf",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-5626-7180": {
    "brand": "Seiko",
@@ -2427,7 +3793,35 @@
      }
     ]
    },
-   "imgBg": "#97a1a5"
+   "imgBg": "#97a1a5",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Brown"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-special-5256-6010": {
    "brand": "Seiko",
@@ -2525,7 +3919,34 @@
      }
     ]
    },
-   "imgBg": "#acacb0"
+   "imgBg": "#acacb0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-special-5256-6000": {
    "brand": "Seiko",
@@ -2628,7 +4049,35 @@
      }
     ]
    },
-   "imgBg": "#b2b2b3"
+   "imgBg": "#b2b2b3",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Brown"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-special-5256-5000": {
    "brand": "Seiko",
@@ -2696,7 +4145,34 @@
      }
     ]
    },
-   "imgBg": "#bebcbe"
+   "imgBg": "#bebcbe",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-king-seiko-vanac-5626-7190": {
    "brand": "Seiko",
@@ -2758,7 +4234,35 @@
      }
     ]
    },
-   "imgBg": "#acabb0"
+   "imgBg": "#acabb0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-6030": {
    "brand": "Seiko",
@@ -2869,7 +4373,34 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#a3a7a9"
+   "imgBg": "#a3a7a9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-7070": {
    "brand": "Seiko",
@@ -2939,7 +4470,34 @@
      }
     ]
    },
-   "imgBg": "#b9b9b9"
+   "imgBg": "#b9b9b9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5206-5050": {
    "brand": "Seiko",
@@ -2993,7 +4551,37 @@
      }
     ]
    },
-   "imgBg": "#b9bec0"
+   "imgBg": "#b9bec0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple",
+     "Blue",
+     "Silver",
+     "White"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-6000": {
    "brand": "Seiko",
@@ -3055,7 +4643,35 @@
      }
     ]
    },
-   "imgBg": "#a8acac"
+   "imgBg": "#a8acac",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-6106-7710": {
    "brand": "Seiko",
@@ -3135,7 +4751,35 @@
      }
     ]
    },
-   "imgBg": "#b7b7b9"
+   "imgBg": "#b7b7b9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Red"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-advan-7019-7290": {
    "brand": "Seiko",
@@ -3206,7 +4850,36 @@
      }
     ]
    },
-   "imgBg": "#989797"
+   "imgBg": "#989797",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal",
+     "Green",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-7019-7240": {
    "brand": "Seiko",
@@ -3246,7 +4919,34 @@
      }
     ]
    },
-   "imgBg": "#bdbcbd"
+   "imgBg": "#bdbcbd",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7340": {
    "brand": "Seiko",
@@ -3327,7 +5027,34 @@
      }
     ]
    },
-   "imgBg": "#c5c4c4"
+   "imgBg": "#c5c4c4",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-king-quartz-5856-5000": {
    "brand": "Seiko",
@@ -3428,7 +5155,35 @@
      }
     ]
    },
-   "imgBg": "#a9a7a8"
+   "imgBg": "#a9a7a8",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue",
+     "White"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "citizen-cosmotron-special-7800-870026": {
    "brand": "Citizen",
@@ -3478,7 +5233,35 @@
      }
     ]
    },
-   "imgBg": "#c4c8c8"
+   "imgBg": "#c4c8c8",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Electronic"
+    ],
+    "dial": [
+     "Purple",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "audemars-piguet-royal-oak-36-14790st": {
    "brand": "Audemars Piguet",
@@ -3582,7 +5365,37 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0641/1524/5169/files/circa-1993-audemars-piguet-royal-oak-tropical-mk2-dial-ref-14790st-7258026.jpg?width=900",
    "imgFrom": "wristory",
-   "imgBg": "#996f51"
+   "imgBg": "#996f51",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Black",
+     "White",
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1980s and 90s",
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "audemars-piguet-cobra": {
    "brand": "Audemars Piguet",
@@ -3622,7 +5435,33 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#364d5f"
+   "imgBg": "#364d5f",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound",
+     "Automatic"
+    ],
+    "dial": [
+     "Gold",
+     "Silver"
+    ],
+    "extra": [],
+    "size": [
+     34
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Gold"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "patek-philippe-golden-ellipse-3738": {
    "brand": "Patek Philippe",
@@ -3714,7 +5553,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-3595PatekPhilippeGreysoleildialGoldenElipsein18kwhitegoldref3738_08_1x1_fdd68acd-793d-4520-badc-deadf94dafec.jpg?width=900",
    "imgFrom": "bulang",
-   "imgBg": "#574b44"
+   "imgBg": "#574b44",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Gold",
+     "Grey"
+    ],
+    "extra": [],
+    "size": [
+     31
+    ],
+    "age": [
+     "1970s",
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Gold"
+    ],
+    "shape": [
+     "Oval"
+    ]
+   }
   },
   "iwc-ingenieur-automatic-2005-iw322701": {
    "brand": "IWC",
@@ -3750,7 +5616,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/IWCIngenieurIW3227013227-01WatchVault01_0615b8ed-47b9-489e-99f4-b43043fae8fa.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#7d7d7e"
+   "imgBg": "#7d7d7e",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     42.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-constellation-c-shape-day-date-168-019": {
    "brand": "Omega",
@@ -3785,7 +5677,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-43AF_1.jpg?width=900",
    "imgFrom": "bulang",
-   "imgBg": "#978e87"
+   "imgBg": "#978e87",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Barrel"
+    ]
+   }
   },
   "rolex-datejust-linen-dial-1601": {
    "brand": "Rolex",
@@ -3903,7 +5822,35 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0900/8670/3383/files/Rolex-Datejust-1601-Two-Tone-Linen-Dial-36mm-1978-1.jpg?width=900",
    "imgFrom": "crownvintage",
-   "imgBg": "#2b2018"
+   "imgBg": "#2b2018",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Gold",
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1960s",
+     "1970s"
+    ],
+    "metal": [
+     "Steel and gold"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "rolex-date-with-integrated-bracelet-1530": {
    "brand": "Rolex",
@@ -3940,7 +5887,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/RolexOysterPerpetualDate1530-1978WatchVault01.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#6a6c72"
+   "imgBg": "#6a6c72",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver",
+     "Cream"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "chopard-st-moritz": {
    "brand": "Chopard",
@@ -3968,7 +5942,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/chopard-st-moritz-8023-luc-acier-diamants-32mm-1990s-atelier-victor-1.jpg?width=900",
    "imgFrom": "ateliervictor",
-   "imgBg": "#98a190"
+   "imgBg": "#98a190",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery",
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     32
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7230": {
    "id": "seiko-lord-matic-5606-7230",
@@ -4032,7 +6033,34 @@
      "seen": true
     }
    ],
-   "imgBg": "#786d62"
+   "imgBg": "#786d62",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey",
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-8110": {
    "id": "seiko-lord-matic-5606-8110",
@@ -4068,7 +6096,33 @@
      }
     ]
    },
-   "imgBg": "#8a8a84"
+   "imgBg": "#8a8a84",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Gold",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-emblem-5606-5190": {
    "id": "seiko-emblem-5606-5190",
@@ -4085,7 +6139,34 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#ebeeec"
+   "imgBg": "#ebeeec",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     33
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7360": {
    "id": "seiko-lord-matic-5606-7360",
@@ -4150,7 +6231,35 @@
      "dial": "Red"
     }
    ],
-   "imgBg": "#bac2c4"
+   "imgBg": "#bac2c4",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Brown"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-6040": {
    "id": "seiko-lord-matic-special-5216-6040",
@@ -4226,7 +6335,35 @@
      "dial": "Green"
     }
    ],
-   "imgBg": "#b9b9ba"
+   "imgBg": "#b9b9ba",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Brown"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-8020": {
    "id": "seiko-lord-matic-special-5216-8020",
@@ -4341,7 +6478,35 @@
      "year": 1976
     }
    ],
-   "imgBg": "#c1c5c6"
+   "imgBg": "#c1c5c6",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White",
+     "Silver"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-quartz-stone-dial-0842-7000": {
    "id": "seiko-quartz-stone-dial-0842-7000",
@@ -4358,7 +6523,33 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#bdbcbc"
+   "imgBg": "#bdbcbc",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7270": {
    "id": "seiko-lord-matic-5606-7270",
@@ -4423,7 +6614,35 @@
      "dial": "Blue"
     }
    ],
-   "imgBg": "#b3b8b9"
+   "imgBg": "#b3b8b9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-7019-7300": {
    "id": "seiko-advan-7019-7300",
@@ -4470,7 +6689,35 @@
      "dial": "Purple"
     }
    ],
-   "imgBg": "#b8b8b9"
+   "imgBg": "#b8b8b9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7310": {
    "id": "seiko-lord-matic-5606-7310",
@@ -4534,7 +6781,35 @@
      "year": 1973
     }
    ],
-   "imgBg": "#d8dde0"
+   "imgBg": "#d8dde0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "Brown"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-6040": {
    "id": "seiko-lord-matic-5606-6040",
@@ -4601,7 +6876,34 @@
      "dial": "Gold"
     }
    ],
-   "imgBg": "#989898"
+   "imgBg": "#989898",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-7019-7230": {
    "id": "seiko-advan-7019-7230",
@@ -4666,7 +6968,34 @@
      "dial": "Green"
     }
    ],
-   "imgBg": "#9e9ca2"
+   "imgBg": "#9e9ca2",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-7019-7250": {
    "id": "seiko-advan-7019-7250",
@@ -4712,7 +7041,34 @@
      "seen": true
     }
    ],
-   "imgBg": "#b2b7bb"
+   "imgBg": "#b2b7bb",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-sports-5126-6010": {
    "id": "seiko-5-sports-5126-6010",
@@ -4769,7 +7125,35 @@
      "dial": "Orange"
     }
    ],
-   "imgBg": "#babcc0"
+   "imgBg": "#babcc0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Orange",
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7190": {
    "id": "seiko-lord-matic-5606-7190",
@@ -4843,7 +7227,35 @@
      "seen": true
     }
    ],
-   "imgBg": "#afafb0"
+   "imgBg": "#afafb0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-7020": {
    "id": "seiko-lord-matic-special-5216-7020",
@@ -4879,7 +7291,33 @@
      }
     ]
    },
-   "imgBg": "#d3d4d0"
+   "imgBg": "#d3d4d0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Orange",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-advan-6106-7670": {
    "id": "seiko-advan-6106-7670",
@@ -4926,7 +7364,32 @@
      "seen": true,
      "year": 1973
     }
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7320": {
    "id": "seiko-lord-matic-5606-7320",
@@ -5002,7 +7465,35 @@
      "dial": "Red"
     }
    ],
-   "imgBg": "#b6b8b9"
+   "imgBg": "#b6b8b9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Red",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5206-5080": {
    "id": "seiko-lord-matic-special-5206-5080",
@@ -5069,7 +7560,35 @@
      "dial": "Green and black"
     }
    ],
-   "imgBg": "#a8a7a9"
+   "imgBg": "#a8a7a9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     34.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-lord-matic-5606-5180": {
    "id": "seiko-lord-matic-5606-5180",
@@ -5097,7 +7616,35 @@
      "dial": "Blue"
     }
    ],
-   "imgBg": "#b6b4b6"
+   "imgBg": "#b6b4b6",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-lord-matic-special-5216-5000": {
    "id": "seiko-lord-matic-special-5216-5000",
@@ -5154,7 +7701,35 @@
      "dial": "Red and gold"
     }
    ],
-   "imgBg": "#c3c2c4"
+   "imgBg": "#c3c2c4",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-advan-7019-7320": {
    "id": "seiko-advan-7019-7320",
@@ -5190,7 +7765,35 @@
      "seen": true
     }
    ],
-   "imgBg": "#e0e6e3"
+   "imgBg": "#e0e6e3",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple",
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-actus-ss-6106-7740": {
    "id": "seiko-5-actus-ss-6106-7740",
@@ -5226,7 +7829,32 @@
      }
     ]
    },
-   "imgBg": "#d6d7d1"
+   "imgBg": "#d6d7d1",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-5606-7280": {
    "id": "seiko-lord-matic-5606-7280",
@@ -5273,7 +7901,34 @@
      "dial": "Blue"
     }
    ],
-   "imgBg": "#8b898b"
+   "imgBg": "#8b898b",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-lord-matic-special-5206-6100": {
    "id": "seiko-lord-matic-special-5206-6100",
@@ -5320,7 +7975,35 @@
      "dial": "Blue"
     }
    ],
-   "imgBg": "#cacac9"
+   "imgBg": "#cacac9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-speedtimer-bullhead-6138-0040": {
    "brand": "Seiko",
@@ -5476,7 +8159,35 @@
    },
    "imgBg": "#bdbdbf",
    "group": "Latest finds",
-   "order": -100
+   "order": -100,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Brown"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     44
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-speedtimer-pogue-6139-6002": {
    "brand": "Seiko",
@@ -5575,7 +8286,35 @@
    },
    "imgBg": "#b8b8ba",
    "group": "Latest finds",
-   "order": -99
+   "order": -99,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Gold"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-speedtimer-kakume-6138-0030": {
    "brand": "Seiko",
@@ -5658,7 +8397,35 @@
    },
    "imgBg": "#a3a1a1",
    "group": "Latest finds",
-   "order": -98
+   "order": -98,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     43
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-speedtimer-helmet-6139-7100": {
    "brand": "Seiko",
@@ -5704,7 +8471,33 @@
    },
    "imgBg": "#ececec",
    "group": "Latest finds",
-   "order": -97
+   "order": -97,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-flyback-chronograph-7018-7000": {
    "brand": "Seiko",
@@ -5780,7 +8573,36 @@
    },
    "imgBg": "#bdbdbe",
    "group": "Latest finds",
-   "order": -96
+   "order": -96,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black",
+     "Grey"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-world-time-6117-6400": {
    "brand": "Seiko",
@@ -5847,7 +8669,34 @@
    },
    "imgBg": "#b9bbbf",
    "group": "Worldtimers",
-   "order": -188.5
+   "order": -188.5,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "World time",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-bell-matic-4006-7012": {
    "brand": "Seiko",
@@ -5920,7 +8769,36 @@
    },
    "imgBg": "#acaaac",
    "group": "Latest finds",
-   "order": -94
+   "order": -94,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black",
+     "Grey"
+    ],
+    "extra": [
+     "Alarm",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-quartz-v-f-a-3823-7001": {
    "brand": "Seiko",
@@ -6002,7 +8880,34 @@
    },
    "imgBg": "#b6b8b8",
    "group": "Latest finds",
-   "order": -93
+   "order": -93,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-grand-quartz-9943-8030": {
    "brand": "Seiko",
@@ -6137,7 +9042,35 @@
    },
    "imgBg": "#b6b9bd",
    "group": "Latest finds",
-   "order": -92
+   "order": -92,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Gold",
+     "Orange"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     35.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "credor-pacifique-8j82-6a00": {
    "brand": "Credor",
@@ -6201,7 +9134,34 @@
    },
    "imgBg": "#b1afb2",
    "group": "Latest finds",
-   "order": -91
+   "order": -91,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1980s and 90s",
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "credor-quartz-5932-5040-5932-5040": {
    "brand": "Credor",
@@ -6258,7 +9218,34 @@
    },
    "imgBg": "#b3b3b5",
    "group": "Latest finds",
-   "order": -90
+   "order": -90,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     33
+    ],
+    "age": [
+     "1970s",
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "citizen-leopard-28800-4-770382": {
    "brand": "Citizen",
@@ -6325,7 +9312,34 @@
    },
    "imgBg": "#c2c0c3",
    "group": "Latest finds",
-   "order": -89
+   "order": -89,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-challenge-timer-bullhead-67-9011": {
    "brand": "Citizen",
@@ -6371,7 +9385,33 @@
    },
    "imgBg": "#c3c4c3",
    "group": "Latest finds",
-   "order": -88
+   "order": -88,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-dynamic-166-039": {
    "brand": "Omega",
@@ -6419,7 +9459,34 @@
    },
    "imgBg": "#101217",
    "group": "Latest finds",
-   "order": -87
+   "order": -87,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Gold"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Oval"
+    ]
+   }
   },
   "omega-flightmaster-145-026": {
    "brand": "Omega",
@@ -6531,7 +9598,37 @@
    },
    "imgBg": "#232323",
    "group": "Latest finds",
-   "order": -86
+   "order": -86,
+   "spec": {
+    "type": [
+     "Chronograph",
+     "Travel",
+     "Field and pilot"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Chronograph",
+     "Second time zone"
+    ],
+    "size": [
+     43
+    ],
+    "age": [
+     "1960s",
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Barrel"
+    ]
+   }
   },
   "omega-seamaster-memomatic-166-072": {
    "brand": "Omega",
@@ -6579,7 +9676,32 @@
    },
    "imgBg": "#231d1c",
    "group": "Latest finds",
-   "order": -85
+   "order": -85,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Alarm",
+     "Date"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "omega-seamaster-f300-198-001": {
    "brand": "Omega",
@@ -6616,7 +9738,31 @@
    "imgBg": "#948d89",
    "idea": true,
    "group": "Latest finds",
-   "order": 81
+   "order": 81,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Tuning fork"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-chronostop-driver": {
    "brand": "Omega",
@@ -6676,7 +9822,33 @@
    },
    "imgBg": "#eca030",
    "group": "Latest finds",
-   "order": -84
+   "order": -84,
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Chronograph"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "zenith-defy-a3642": {
    "brand": "Zenith",
@@ -6709,7 +9881,33 @@
    },
    "imgBg": "#f9f9f9",
    "group": "Latest finds",
-   "order": -83
+   "order": -83,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "iwc-golf-club-sl-1830": {
    "brand": "IWC",
@@ -6745,7 +9943,33 @@
    "imgBg": "#394958",
    "idea": true,
    "group": "Latest finds",
-   "order": 82
+   "order": 82,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Barrel"
+    ]
+   }
   },
   "cartier-santos-galbee-987901": {
    "brand": "Cartier",
@@ -6781,7 +10005,34 @@
    "imgBg": "#a3a3a3",
    "idea": true,
    "group": "Latest finds",
-   "order": 83
+   "order": 83,
+   "spec": {
+    "type": [
+     "Dress",
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     29
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "jaeger-lecoultre-memovox-speed-beat-875-42": {
    "brand": "Jaeger-LeCoultre",
@@ -6818,7 +10069,34 @@
    "imgBg": "#f9f9f9",
    "idea": true,
    "group": "Latest finds",
-   "order": 84
+   "order": 84,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Alarm",
+     "Date"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tissot-prx-powermatic-80-t137-407": {
    "brand": "Tissot",
@@ -6887,7 +10165,33 @@
    },
    "imgBg": "#162330",
    "group": "Latest finds",
-   "order": -82
+   "order": -82,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "longines-comet-mystery-dial": {
    "brand": "Longines",
@@ -6925,7 +10229,31 @@
    },
    "imgBg": "#e8e9ed",
    "group": "Latest finds",
-   "order": -81
+   "order": -81,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     35
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "zodiac-astro-ii-mystery-dial": {
    "brand": "Zodiac",
@@ -6970,7 +10298,31 @@
    "imgBg": "#365656",
    "idea": true,
    "group": "Latest finds",
-   "order": 85
+   "order": 85,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     38
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "bulova-accutron-spaceview": {
    "brand": "Bulova",
@@ -7070,7 +10422,30 @@
    },
    "imgBg": "#be802c",
    "group": "Latest finds",
-   "order": -80
+   "order": -80,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Tuning fork"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [],
+    "age": [
+     "1960s",
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "credor-art-piece-skeleton-gbbd985": {
    "brand": "Credor",
@@ -7117,7 +10492,30 @@
      "url": "https://jp.mercari.com/shops/product/7cCMVczvLXSPUWmmiakXEA",
      "seen": true
     }
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Platinum"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "credor-tonneau-skeleton-gbbd981": {
    "brand": "Credor",
@@ -7134,7 +10532,30 @@
    },
    "idea": true,
    "order": 41,
-   "imgBg": null
+   "imgBg": null,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Platinum"
+    ],
+    "shape": [
+     "Barrel"
+    ]
+   }
   },
   "orient-star-m45-f8-skeleton-re-az0004s": {
    "brand": "Orient Star",
@@ -7187,7 +10608,36 @@
      "url": "https://jp.mercari.com/shops/product/2JTcoZaCgp82DG3RAARQeG",
      "seen": true
     }
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "See-through",
+     "Gold"
+    ],
+    "extra": [
+     "Power gauge",
+     "Small seconds"
+    ],
+    "size": [
+     38.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tissot-t-complication-squelette-t070-405-16-411-00": {
    "brand": "Tissot",
@@ -7240,7 +10690,31 @@
     "used": []
    },
    "imgBg": null,
-   "order": -127
+   "order": -127,
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     43
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "hamilton-jazzmaster-skeleton-h42535180": {
    "brand": "Hamilton",
@@ -7258,7 +10732,31 @@
    },
    "idea": true,
    "order": 44,
-   "imgBg": null
+   "imgBg": null,
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "bulova-sutton-skeleton-96a187": {
    "brand": "Bulova",
@@ -7308,7 +10806,31 @@
     "used": []
    },
    "imgBg": "#f9f8f6",
-   "order": -125
+   "order": -125,
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     43
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "christopher-ward-the-twelve-x": {
    "brand": "Christopher Ward",
@@ -7365,7 +10887,32 @@
     "used": []
    },
    "imgBg": null,
-   "order": -124
+   "order": -124,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "maurice-lacroix-aikon-skeleton-39-ai6007-ss002-030-1": {
    "brand": "Maurice Lacroix",
@@ -7402,7 +10949,32 @@
    "imgFrom": "monards",
    "idea": true,
    "order": 47,
-   "imgBg": null
+   "imgBg": null,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "frederique-constant-highlife-skeleton-fc-310nskt4nh6b": {
    "brand": "Frédérique Constant",
@@ -7420,7 +10992,30 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 48
+   "order": 48,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "baume-mercier-riviera-skeleton-10721": {
    "brand": "Baume & Mercier",
@@ -7457,7 +11052,32 @@
    "imgFrom": "kennedy",
    "idea": true,
    "order": 49,
-   "imgBg": null
+   "imgBg": null,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "zenith-defy-skyline-skeleton-03-9300-3620-80-i001": {
    "brand": "Zenith",
@@ -7497,7 +11117,34 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 50
+   "order": 50,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "piaget-polo-skeleton-g0a45001": {
    "brand": "Piaget",
@@ -7534,7 +11181,32 @@
    "imgFrom": "kennedy",
    "idea": true,
    "order": 51,
-   "imgBg": null
+   "imgBg": null,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "rado-diastar-skeleton-r12162153": {
    "brand": "Rado",
@@ -7584,7 +11256,31 @@
     "used": []
    },
    "imgBg": null,
-   "order": -118
+   "order": -118,
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Oval"
+    ]
+   }
   },
   "rado-true-square-skeleton-r27178205": {
    "brand": "Rado",
@@ -7602,7 +11298,31 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 53
+   "order": 53,
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Ceramic"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "arnold-son-nebula-38-1necs-b03a-c180a": {
    "brand": "Arnold & Son",
@@ -7641,7 +11361,34 @@
    },
    "imgBg": "#f4f4f5",
    "idea": true,
-   "order": 54
+   "order": 54,
+   "spec": {
+    "type": [
+     "Skeleton",
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "ulysse-nardin-skeleton-x-magma-3713-260-magma": {
    "brand": "Ulysse Nardin",
@@ -7659,7 +11406,31 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 55
+   "order": 55,
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Carbon"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-aqua-terra-worldtimer-220-10-43-22-03-001": {
    "brand": "Omega",
@@ -7697,7 +11468,34 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 5
+   "order": 5,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Date"
+    ],
+    "size": [
+     43
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-aqua-terra-worldtimer-summer-blue-220-10-43-22-03-002": {
    "brand": "Omega",
@@ -7758,7 +11556,34 @@
    },
    "imgBg": "#f1f1f1",
    "idea": true,
-   "order": 6
+   "order": 6,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Date"
+    ],
+    "size": [
+     43
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "frederique-constant-highlife-worldtimer-fc-718n4nh6b": {
    "brand": "Frédérique Constant",
@@ -7836,7 +11661,35 @@
     ]
    },
    "imgBg": "#f6f6f6",
-   "order": -198
+   "order": -198,
+   "spec": {
+    "type": [
+     "Sports",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "frederique-constant-classic-worldtimer-40-fc-719nn3h6b": {
    "brand": "Frédérique Constant",
@@ -7873,7 +11726,34 @@
    "imgFrom": "monards",
    "imgBg": null,
    "idea": true,
-   "order": 8
+   "order": 8,
+   "spec": {
+    "type": [
+     "Travel",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "montblanc-orbis-terrarum-112309": {
    "brand": "Montblanc",
@@ -7891,7 +11771,34 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 9
+   "order": 9,
+   "spec": {
+    "type": [
+     "Travel",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "vacheron-constantin-overseas-world-time-7700v-110a-b172": {
    "brand": "Vacheron Constantin",
@@ -7909,7 +11816,34 @@
    },
    "imgBg": "#3f424b",
    "idea": true,
-   "order": 10
+   "order": 10,
+   "spec": {
+    "type": [
+     "Sports",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time"
+    ],
+    "size": [
+     43.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "farer-roche-ii-world-timer": {
    "brand": "Farer",
@@ -7972,7 +11906,34 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 11
+   "order": 11,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "orient-star-world-time-wz0071jc": {
    "brand": "Orient Star",
@@ -7989,7 +11950,33 @@
     "used": []
    },
    "imgBg": "#f7f6f6",
-   "order": -193
+   "order": -193,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Power gauge",
+     "Small seconds"
+    ],
+    "size": [],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "ball-engineer-master-ii-diver-worldtime-dg2232a-sc-be": {
    "brand": "Ball",
@@ -8026,7 +12013,36 @@
    "imgFrom": "monards",
    "imgBg": null,
    "idea": true,
-   "order": 13
+   "order": 13,
+   "spec": {
+    "type": [
+     "Travel",
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "carl-f-bucherer-heritage-worldtimer-00-10805-08-53-98": {
    "brand": "Carl F. Bucherer",
@@ -8047,7 +12063,34 @@
    },
    "imgBg": "#e3e3e3",
    "idea": true,
-   "order": 14
+   "order": 14,
+   "spec": {
+    "type": [
+     "Travel",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "nomos-club-sport-neomatik-worldtimer-790": {
    "brand": "Nomos",
@@ -8098,7 +12141,34 @@
    "imgFrom": "monards",
    "imgBg": null,
    "idea": true,
-   "order": 15
+   "order": 15,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "World time",
+     "Small seconds"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "mido-ocean-star-decompression-worldtimer-m026-829-17-041-00": {
    "brand": "Mido",
@@ -8138,7 +12208,35 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 16
+   "order": 16,
+   "spec": {
+    "type": [
+     "Diver",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-series-8-880-gmt-nb6030-59l": {
    "brand": "Citizen",
@@ -8199,7 +12297,35 @@
    "order": 17,
    "avoid": [
     "NB6034"
-   ]
+   ],
+   "spec": {
+    "type": [
+     "Sports",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-sharp-edged-gmt-spb217j1": {
    "brand": "Seiko",
@@ -8240,7 +12366,36 @@
    },
    "imgBg": "#f4f4f5",
    "idea": true,
-   "order": 18
+   "order": 18,
+   "spec": {
+    "type": [
+     "Travel",
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     42.2
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-sports-gmt-ssk003k1": {
    "brand": "Seiko",
@@ -8409,7 +12564,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0550/0272/6575/products/SSK003K1.png?width=900",
    "imgFrom": "watchdirect",
    "imgBg": null,
-   "order": -186
+   "order": -186,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     42.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "bulova-oceanographer-gmt-96b405": {
    "brand": "Bulova",
@@ -8427,7 +12609,35 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 20
+   "order": 20,
+   "spec": {
+    "type": [
+     "Travel",
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "lorier-hyperion-gmt": {
    "brand": "Lorier",
@@ -8470,7 +12680,34 @@
     "used": []
    },
    "imgBg": "#f7f7f7",
-   "order": -184
+   "order": -184,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "longines-spirit-zulu-time-39-l3-802-4-93-6": {
    "brand": "Longines",
@@ -8520,7 +12757,35 @@
     "used": []
    },
    "imgBg": "#f7f7f7",
-   "order": -183
+   "order": -183,
+   "spec": {
+    "type": [
+     "Field and pilot",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-gmt-opaline-m79830rb-0010": {
    "brand": "Tudor",
@@ -8621,7 +12886,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M79830RB-0010_20Front_20800x800_125ba979-eb8a-4dd4-9c0c-1818cd4aaa3b.jpg?width=900",
    "imgFrom": "jfarren",
    "imgBg": null,
-   "order": -182
+   "order": -182,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-58-gmt-m7939g1a0nru-0003": {
    "brand": "Tudor",
@@ -8717,7 +13009,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M7939G1A0NRU-0003_20Img1_20800.jpg?width=900",
    "imgFrom": "jfarren",
    "imgBg": null,
-   "order": -181
+   "order": -181,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "monta-skyquest-opalin-gmt": {
    "brand": "Monta",
@@ -8763,7 +13082,34 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 25
+   "order": 25,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     40.7
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-sea-of-clouds-gmt-sbgj275": {
    "brand": "Grand Seiko",
@@ -8814,7 +13160,34 @@
    },
    "imgBg": "#f0f0f0",
    "idea": true,
-   "order": 26
+   "order": 26,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     44.2
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237": {
    "brand": "Grand Seiko",
@@ -8893,7 +13266,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/SBGJ237.jpg?width=900",
    "imgFrom": "kennedy",
    "imgBg": null,
-   "order": -178
+   "order": -178,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     44.2
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-hi-beat-gmt-shosho-sbgj249": {
    "brand": "Grand Seiko",
@@ -8961,7 +13361,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/SBGJ249_20front.jpg?width=900",
    "imgFrom": "jfarren",
    "imgBg": null,
-   "order": -177
+   "order": -177,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-spring-drive-gmt-mist-flake-sbge285": {
    "brand": "Grand Seiko",
@@ -9020,7 +13447,36 @@
    "imgFrom": "kennedy",
    "imgBg": null,
    "idea": true,
-   "order": 29
+   "order": 29,
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "White",
+     "Silver"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "bulgari-octo-finissimo-chronograph-gmt-103068": {
    "brand": "Bulgari",
@@ -9060,7 +13516,37 @@
    },
    "imgBg": "#0c0c0d",
    "idea": true,
-   "order": 30
+   "order": 30,
+   "spec": {
+    "type": [
+     "Chronograph",
+     "Travel",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Chronograph",
+     "Second time zone",
+     "Small seconds"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "parmigiani-fleurier-tonda-pf-gmt-rattrapante-pfc905-1020001-": {
    "brand": "Parmigiani Fleurier",
@@ -9138,7 +13624,34 @@
    },
    "imgBg": null,
    "idea": true,
-   "order": 31
+   "order": 31,
+   "spec": {
+    "type": [
+     "Sports",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-royal-40-m2840d1a0-0003": {
    "brand": "Tudor",
@@ -9182,7 +13695,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M2840D1A0-0003_20front.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-58-burgundy-m7939a1a0ru-0001": {
    "brand": "Tudor",
@@ -9245,7 +13785,31 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/m7939a1a0ru-0001_20front.jpg?width=900",
-   "imgFrom": "jfarren"
+   "imgFrom": "jfarren",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Red"
+    ],
+    "extra": [],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-54-blue-m79000b-0001": {
    "brand": "Tudor",
@@ -9286,7 +13850,31 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M79000B-0001_20Img1_20800.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     37
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-68-silver-m7943a1a0nu-0002": {
    "brand": "Tudor",
@@ -9319,7 +13907,31 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/m7943a1a0nu-0002_20front.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [],
+    "size": [
+     43
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-58-m7939a1a0nu-0001": {
    "brand": "Tudor",
@@ -9362,7 +13974,31 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M7939A1A0NU-0001_20front.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-prince-oysterdate-ranger-ii-9111-0": {
    "brand": "Tudor",
@@ -9388,7 +14024,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0961/8613/8969/files/W-956-Tudor-Ranger-2-blue-dial-ref-9111_0_001.jpg?width=900",
    "imgFrom": "bulang",
    "idea": true,
-   "imgBg": "#e4e4e3"
+   "imgBg": "#e4e4e3",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-heritage-black-bay-burgundy-79230r": {
    "brand": "Tudor",
@@ -9474,7 +14137,31 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/Artboard4_82b784ea-a8b6-42cb-935d-5f4de145e19a.png?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-heritage-black-bay-first-version-79220r": {
    "brand": "Tudor",
@@ -9536,7 +14223,31 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_5105.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-58-navy-blue-79030b": {
    "brand": "Tudor",
@@ -9659,7 +14370,31 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/M79030B-0001_20front.jpg?width=900",
-   "imgFrom": "jfarren"
+   "imgFrom": "jfarren",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-royal-41-m28600-0005": {
    "brand": "Tudor",
@@ -9696,7 +14431,34 @@
     ]
    },
    "idea": true,
-   "imgBg": "#dddedb"
+   "imgBg": "#dddedb",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-royal-38-m28500-0005": {
    "brand": "Tudor",
@@ -9743,7 +14505,33 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/Artboard7_a4777f83-ec30-4ba8-8a82-c049e89d881c.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tudor-black-bay-gmt-s-g-79833mn": {
    "brand": "Tudor",
@@ -9785,7 +14573,35 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/79833MN-0001_20Front_20800x800_57faec69-0305-49de-ade2-fad4ec431209.jpg?width=900",
-   "imgFrom": "jfarren"
+   "imgFrom": "jfarren",
+   "spec": {
+    "type": [
+     "Travel",
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel and gold"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1968-diver-s-gmt-300-m-hbc002": {
    "brand": "Seiko",
@@ -9810,7 +14626,35 @@
      }
     ]
    },
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1968-diver-s-gmt-spb383": {
    "brand": "Seiko",
@@ -9985,7 +14829,35 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046851023_2.jpg?width=900",
    "imgFrom": "ookura",
-   "imgBg": "#d7d7d5"
+   "imgBg": "#d7d7d5",
+   "spec": {
+    "type": [
+     "Diver",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1968-diver-s-gmt-rough-sea-spb509": {
    "brand": "Seiko",
@@ -10051,7 +14923,35 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/SeikoProspexSeaGMT60thAnniversaryLimitedEditionSPB509.jpg?width=900",
    "imgFrom": "belmont",
-   "imgBg": "#d9d1ca"
+   "imgBg": "#d9d1ca",
+   "spec": {
+    "type": [
+     "Diver",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     42
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-samurai-red-srpl11": {
    "brand": "Seiko",
@@ -10108,7 +15008,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/seiko-shog-urai-417mm-srpl11k-8856458.png?width=900",
    "imgFrom": "starbuy",
-   "imgBg": "#eceded"
+   "imgBg": "#eceded",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Red"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41.7
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1965-diver-100th-anniversary-spb455": {
    "brand": "Seiko",
@@ -10207,7 +15133,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/Seiko_Prospex_SPB455_100th_Anniversary_1965_Heritage.jpg?width=900",
    "imgFrom": "belmont",
-   "imgBg": "#c7b7aa"
+   "imgBg": "#c7b7aa",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey",
+     "Brown"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "longines-hydroconquest-gmt-brown-l3-790-4-66-6": {
    "brand": "Longines",
@@ -10236,7 +15189,35 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/WLG37904666_20Front_20800.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Brown"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "longines-hydroconquest-green-l3-779-4-06-6": {
    "brand": "Longines",
@@ -10282,7 +15263,33 @@
     "used": []
    },
    "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/files/LGSL37794066-one.png?width=900",
-   "imgFrom": "monards"
+   "imgFrom": "monards",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "longines-hydroconquest-green-older-l3-781-4-06-6": {
    "brand": "Longines",
@@ -10311,7 +15318,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/L3.781.4.06.6--longines-Hydroconquest-green-dial_l37814066_608_20x_20608_20Watches.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1965-diver-sbdc101": {
    "brand": "Seiko",
@@ -10485,7 +15518,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/SeikoSLA051J1ProspexDiverUemura44mm-2023WatchVault01_7bc98c00-0a70-48b6-a105-2c63f5eeedd9.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#838283"
+   "imgBg": "#838283",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "oris-divers-sixty-five-blue-01-733-7707-4055": {
    "brand": "Oris",
@@ -10513,7 +15572,33 @@
      }
     ]
    },
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-alpinist-edo-purple-hbc006": {
    "brand": "Seiko",
@@ -10661,6 +15746,32 @@
       "n": 6
      }
     ]
+   },
+   "spec": {
+    "type": [
+     "Field and pilot"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
    }
   },
   "seiko-speedtimer-edo-purple-hbj005": {
@@ -10773,7 +15884,35 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/f49da0155d9c4d64c76697601b0878bcf2680979/i-img1200x1166-1793775072343mo0pt1.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahooflea",
-   "imgBg": "#e8e8e8"
+   "imgBg": "#e8e8e8",
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-sports-skx-edo-purple-hdb003": {
    "brand": "Seiko",
@@ -10946,6 +16085,33 @@
       "at": "yahooflea",
       "n": 1
      }
+    ]
+   },
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     42.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
     ]
    }
   },
@@ -11121,6 +16287,34 @@
       "n": 4
      }
     ]
+   },
+   "spec": {
+    "type": [
+     "Dress",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
    }
   },
   "king-seiko-vanac-purple-sdkv001": {
@@ -11154,7 +16348,33 @@
     ]
    },
    "idea": true,
-   "imgBg": "#adacab"
+   "imgBg": "#adacab",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "king-seiko-ksk-140th-anniversary-sdka001": {
    "brand": "King Seiko",
@@ -11194,7 +16414,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0268/0930/3084/products/2021_0701_16433800.jpg?width=900",
    "imgFrom": "paleh",
-   "imgBg": "#9f9f9f"
+   "imgBg": "#9f9f9f",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-60th-anniversary-quartz-sbgp015": {
    "brand": "Grand Seiko",
@@ -11230,7 +16476,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/products/Grand_Seiko_Sport_Collection_Quartz_SBGP015_Limited_Edition_-_2020_Watch_Vault_01.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#828383"
+   "imgBg": "#828383",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1965-diver-55th-anniversary-sbdc107": {
    "brand": "Seiko",
@@ -11272,7 +16544,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/SeikoProspex55thAnniversarySPB149DSC00482.jpg?width=900",
    "imgFrom": "belmont",
-   "imgBg": "#b8b7b7"
+   "imgBg": "#b8b7b7",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-shippo-enamel-spb073": {
    "brand": "Seiko",
@@ -11301,7 +16599,34 @@
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/products/Seiko_Presage_Shippo_Enamel_SPB073J1_-_2019_Watch_Vault_01.jpg?width=900",
    "imgFrom": "watchvault",
    "idea": true,
-   "imgBg": "#a4a29b"
+   "imgBg": "#a4a29b",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-sports-heritage-re-creation-sbsa271": {
    "brand": "Seiko",
@@ -11349,7 +16674,34 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/ec06597620b94171731c062f0a34cd3b2f8a66a97094e80c0930c1e9dc569785/i-img900x1200-17925822738390dppwth4581.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#c0c6c8"
+   "imgBg": "#c0c6c8",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "seiko-speedtimer-datsun-240z-sbdl121": {
    "brand": "Seiko",
@@ -11378,7 +16730,35 @@
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/6d46e3ddfd84453743f4f962ca15fb2850614e1f206e20d4c15252e2f45de96d/i-img1200x675-17981646196722x05l2f755.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
    "idea": true,
-   "imgBg": "#eaeaea"
+   "imgBg": "#eaeaea",
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-series-8-880-gmt-100th-anniversary-nb6036-52n": {
    "brand": "Citizen",
@@ -11415,7 +16795,35 @@
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-8-gmt-41mm-nb6036-52n-7478481.png?width=900",
    "imgFrom": "starbuy",
    "idea": true,
-   "imgBg": "#d3d4d6"
+   "imgBg": "#d3d4d6",
+   "spec": {
+    "type": [
+     "Sports",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "citizen-tsuyosa-shore-time-slip-nj0238-57e": {
    "brand": "Citizen",
@@ -11503,7 +16911,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-tsuyosa-shore-limited-edition-40mm-nj0238-57e-7535301.png?width=900",
    "imgFrom": "starbuy",
-   "imgBg": "#f5f5f5"
+   "imgBg": "#f5f5f5",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black",
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-kinetic-auto-relay-5j21-0a10": {
    "brand": "Seiko",
@@ -11587,7 +17022,32 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/dac7eeb03afa312315c311fef29f2c41fb2441a4/i-img1080x1080-1793688962923uqirz1.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahooflea",
-   "imgBg": "#e7e8e7"
+   "imgBg": "#e7e8e7",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Kinetic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [],
+    "size": [
+     38.5
+    ],
+    "age": [
+     "1980s and 90s",
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-brightz-kinetic-auto-relay-5j22-0d40": {
    "brand": "Seiko",
@@ -11618,7 +17078,31 @@
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/9e18c583a5d99071f9a81da9e94e7c1b20ca4a27/i-img900x1200-1789773730959s1spaq.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahooflea",
    "idea": true,
-   "imgBg": "#a2928c"
+   "imgBg": "#a2928c",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Kinetic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-tsuyosa-green-nj0150-56x": {
    "brand": "Citizen",
@@ -11644,7 +17128,33 @@
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/user/179bcf12e8f951e456c17ea62b2634bc661c0c88abff0a65cc1c0ef78d8e18cf/i-img1200x1200-17827896417188bthr0v34.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
    "idea": true,
-   "imgBg": "#cccbca"
+   "imgBg": "#cccbca",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tissot-ballade-39-mm-blue-t156-408-11-043-00": {
    "brand": "Tissot",
@@ -11692,7 +17202,33 @@
      }
     ]
    },
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tissot-ballade-39-mm-silver-t156-408-11-033-00": {
    "brand": "Tissot",
@@ -11757,6 +17293,32 @@
       "n": 1
      }
     ]
+   },
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
    }
   },
   "tissot-ballade-39-mm-green-t156-408-11-093-00": {
@@ -11804,7 +17366,33 @@
      }
     ]
    },
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tissot-ballade-quartz-40-mm-t156-410": {
    "brand": "Tissot",
@@ -11861,6 +17449,32 @@
       "n": 3
      }
     ]
+   },
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
    }
   },
   "omega-constellation-globemaster-130-30-39-21-03-001": {
@@ -11900,7 +17514,33 @@
      }
     ]
    },
-   "imgBg": "#1d1d1d"
+   "imgBg": "#1d1d1d",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "tissot-prx-powermatic-80-blue-gradient-t137-407-11-041-03": {
    "brand": "Tissot",
@@ -11945,7 +17585,33 @@
     ]
    },
    "idea": true,
-   "imgBg": "#b7bcc0"
+   "imgBg": "#b7bcc0",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-zenshin-60-small-seconds-blue-nk5020-58m": {
    "brand": "Citizen",
@@ -11981,7 +17647,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-zenshin-405mm-nk5020-58m-7313494.png?width=900",
    "imgFrom": "starbuy",
-   "imgBg": "#e2e2e2"
+   "imgBg": "#e2e2e2",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "cartier-santos-de-cartier-medium-wssa0029": {
    "brand": "Cartier",
@@ -12044,7 +17736,32 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/WSSA0029.jpg?width=900",
    "imgFrom": "kennedy",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [],
+    "size": [
+     35
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "cartier-santos-100-large-w20073x8": {
    "brand": "Cartier",
@@ -12115,7 +17832,31 @@
     ]
    },
    "img": "https://cdn.shopify.com/s/files/1/0397/2638/3257/files/IMG_6140_18ce8d7b-a568-4ede-a8be-f8e314a9743e.jpg?width=900",
-   "imgFrom": "watchcraze"
+   "imgFrom": "watchcraze",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "atelier-wen-perception-v3-piao-perception-v3": {
    "brand": "Atelier Wen",
@@ -12144,7 +17885,31 @@
     "used": []
    },
    "idea": true,
-   "imgBg": "#7e8081"
+   "imgBg": "#7e8081",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "maurice-lacroix-aikon-automatic-39-blue-ai6007-ss002-430-1": {
    "brand": "Maurice Lacroix",
@@ -12201,7 +17966,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0628/5456/2051/files/2300046971110_8.jpg?width=900",
    "imgFrom": "ookura",
-   "imgBg": "#dfe0dd"
+   "imgBg": "#dfe0dd",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-lan-ba-ssx03l100n": {
    "brand": "Swatch",
@@ -12383,7 +18174,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/419a076dc5e4d2b13f61c9eacc7000f4f17944732fac44c0240e0ae71a4423ea/i-img1200x1200-17935869079864pyus1v34.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#cbcfd9"
+   "imgBg": "#cbcfd9",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "longines-hydroconquest-blue-bezel-l3-779-4-90-6": {
    "brand": "Longines",
@@ -12412,7 +18229,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0619/8562/0168/files/LGSL37794906-one.png?width=900",
    "imgFrom": "monards",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-king-turtle-green-srpe05": {
    "brand": "Seiko",
@@ -12444,6 +18287,33 @@
    "market": {
     "new": [],
     "used": []
+   },
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     45
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
    }
   },
   "citizen-promaster-diver-bn0261-51e": {
@@ -12489,7 +18359,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-divers-4055mm-bn0261-51e-7222218.png?width=900",
    "imgFrom": "starbuy",
-   "imgBg": "#ebeaea"
+   "imgBg": "#ebeaea",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "minase-divido-gradient-blue-vm14-m01gbl-ssb": {
    "brand": "Minase",
@@ -12520,6 +18416,32 @@
    "market": {
     "new": [],
     "used": []
+   },
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
    }
   },
   "minase-divido-older-vm04": {
@@ -12604,7 +18526,33 @@
      }
     ]
    },
-   "imgBg": "#827f80"
+   "imgBg": "#827f80",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "minase-master-craft-j3-white-j3-nblnwh-ssd": {
    "brand": "Minase",
@@ -12626,7 +18574,31 @@
     "new": [],
     "used": []
    },
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [],
+    "size": [
+     37
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "kuoe-sombrero-90-011": {
    "brand": "Kuoe",
@@ -12684,6 +18656,31 @@
       "at": "mercari",
       "n": 1
      }
+    ]
+   },
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Pink",
+     "Orange"
+    ],
+    "extra": [],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
     ]
    }
   },
@@ -12769,7 +18766,34 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#7b7872"
+   "imgBg": "#7b7872",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Cream"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     35,
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "otsuka-lotec-no-6-no-6": {
    "brand": "Otsuka Lotec",
@@ -12849,7 +18873,34 @@
     ]
    },
    "idea": true,
-   "imgBg": "#fafafa"
+   "imgBg": "#fafafa",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Sweep-back hands",
+     "Date"
+    ],
+    "size": [
+     42.6
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "otsuka-lotec-no-5-kai-no-5-kai": {
    "brand": "Otsuka Lotec",
@@ -12890,7 +18941,31 @@
     ]
    },
    "idea": true,
-   "imgBg": "#f7f7f7"
+   "imgBg": "#f7f7f7",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "See-through"
+    ],
+    "extra": [],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "naoya-hida-nh-type-1e-nh-type1e": {
    "brand": "Naoya Hida",
@@ -12913,7 +18988,33 @@
     "used": []
    },
    "idea": true,
-   "imgBg": "#385169"
+   "imgBg": "#385169",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "naoya-hida-nh-type-6a-perpetual-calendar-nh-type6a": {
    "brand": "Naoya Hida",
@@ -12933,7 +19034,35 @@
     "new": [],
     "used": []
    },
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Perpetual calendar",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "kikuchi-nakagawa-murakumo-murakumo": {
    "brand": "Kikuchi Nakagawa",
@@ -12956,7 +19085,34 @@
     "used": []
    },
    "idea": true,
-   "imgBg": "#000000"
+   "imgBg": "#000000",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Cream",
+     "Black"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     36.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "kiwame-tokyo-kubo-usuki-kubo-usuki": {
    "brand": "Kiwame Tokyo",
@@ -12996,7 +19152,31 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#9b7966"
+   "imgBg": "#9b7966",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Cream"
+    ],
+    "extra": [],
+    "size": [
+     37
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "kiwame-tokyo-mune-usuki-mune-usuki": {
    "brand": "Kiwame Tokyo",
@@ -13045,7 +19225,32 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#3c3c3d"
+   "imgBg": "#3c3c3d",
+   "spec": {
+    "type": [
+     "Field and pilot"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Cream",
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-alpinist-perpetual-calendar-sbcj031": {
    "brand": "Seiko",
@@ -13094,7 +19299,37 @@
      "dial": "Cream"
     }
    ],
-   "imgBg": "#918e8d"
+   "imgBg": "#918e8d",
+   "spec": {
+    "type": [
+     "Field and pilot",
+     "Travel"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Cream",
+     "Black"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date",
+     "Perpetual calendar"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-superior-gold-7s36-5000": {
    "brand": "Seiko",
@@ -13123,7 +19358,34 @@
    },
    "img": "https://static.mercdn.net/item/detail/orig/photos/m43699793614_1.jpg",
    "imgFrom": "mercari",
-   "imgBg": "#e2e0dc"
+   "imgBg": "#e2e0dc",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel and gold"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-advan-purple-7019-7300": {
    "brand": "Seiko",
@@ -13137,7 +19399,7 @@
     ]
    ],
    "jp": "7019-7300 アドバン",
-   "look": "Purple dial, cut glass, about 38 mm",
+   "look": "Purple dial, cut glass, about 37 mm",
    "why": "From the 10 Seikos you sent. Its dial fades from blue to purple. Ask the seller if the dial is original.",
    "group": "Seikos you sent",
    "id": "seiko-advan-purple-7019-7300",
@@ -13167,7 +19429,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0595/0885/0885/files/PSX-20250614_224753.jpg?width=900",
    "imgFrom": "tokeimedic",
-   "imgBg": "#b8b8b9"
+   "imgBg": "#b8b8b9",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-speedmaster-chronograph-7a28-7040": {
    "brand": "Seiko",
@@ -13224,7 +19513,34 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/bb9ac70255c1688f8c9b01d77450da0464a9009c21880cf17fe69ac3fd7c0a51/i-img1200x1200-17963654892690grg0bm35.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#bcbfbd"
+   "imgBg": "#bcbfbd",
+   "spec": {
+    "type": [
+     "Chronograph",
+     "Diver"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Chronograph"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "glashutte-original-seventies-vinyl-record-1-36-10-04-02-86": {
    "brand": "Glashütte Original",
@@ -13250,7 +19566,33 @@
     "used": []
    },
    "idea": true,
-   "imgBg": "#282a2a"
+   "imgBg": "#282a2a",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   }
   },
   "citizen-tsuyosa-seconde-seconde-nj0157-81l": {
    "brand": "Citizen",
@@ -13286,7 +19628,33 @@
      }
     ]
    },
-   "imgBg": "#36a4e6"
+   "imgBg": "#36a4e6",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-ushio-300-diver-blue-slgb023": {
    "brand": "Grand Seiko",
@@ -13318,7 +19686,31 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/SLGB023.jpg?width=900",
    "imgFrom": "kennedy",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     40.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-promaster-mechanical-diver-blue-nb6021-68l": {
    "brand": "Citizen",
@@ -13391,7 +19783,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-promaster-fujitsubo-suer-titanium-41mm-nb6021-68l-7146354.png?width=900",
    "imgFrom": "starbuy",
-   "imgBg": "#f1f1f1"
+   "imgBg": "#f1f1f1",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "longines-hydroconquest-blue-l3-779-4-96-6": {
    "brand": "Longines",
@@ -13423,7 +19841,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/L37794966.jpg?width=900",
    "imgFrom": "kennedy",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-61gs-hi-beat-gold-cap-6146-8000": {
    "brand": "Grand Seiko",
@@ -13467,7 +19911,35 @@
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/bb9ac70255c1688f8c9b01d77450da0464a9009c21880cf17fe69ac3fd7c0a51/i-img1200x1200-17978373975564pbcvlt1305.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
    "idea": true,
-   "imgBg": "#888b8c"
+   "imgBg": "#888b8c",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Gold",
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "omega-constellation-pie-pan-date-168-005": {
    "brand": "Omega",
@@ -13593,7 +20065,35 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0900/8670/3383/files/Omega-Constellation-Automatic-Pie-Pan-Ref168.005-Circa-1960s-1_c9ebef51-5ade-4b43-8330-2e290dba6c2b.jpg?width=900",
    "imgFrom": "crownvintage",
-   "imgBg": "#1b1c1c"
+   "imgBg": "#1b1c1c",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Cream",
+     "Silver",
+     "Gold"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1960s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-silver-wave-two-tone-6030-5630": {
    "brand": "Seiko",
@@ -13623,7 +20123,32 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#8f6d59"
+   "imgBg": "#8f6d59",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Cream",
+     "Gold"
+    ],
+    "extra": [],
+    "size": [
+     29
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel and gold"
+    ],
+    "shape": [
+     "Square"
+    ]
+   }
   },
   "seiko-sports-100-octagonal-sports-100-royal": {
    "brand": "Seiko",
@@ -13661,7 +20186,35 @@
     "used": []
    },
    "idea": true,
-   "imgBg": "#efefee"
+   "imgBg": "#efefee",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Grey",
+     "Silver"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel and gold"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-moonphase-calendar-7f38-6180": {
    "brand": "Seiko",
@@ -13681,7 +20234,35 @@
    "img": "https://cdn.shopify.com/s/files/1/0703/8576/2597/files/montre-seiko-vintage-or-triple-calendrier-phase-de-lune-1988-atelier-victor-1.jpg?width=900",
    "imgFrom": "ateliervictor",
    "idea": true,
-   "imgBg": "#5e4f48"
+   "imgBg": "#5e4f48",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Gold"
+    ],
+    "extra": [
+     "Moonphase",
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     34
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-moonphase-chronograph-7a48-7020": {
    "brand": "Seiko",
@@ -13711,7 +20292,35 @@
     ]
    },
    "idea": true,
-   "imgBg": "#909194"
+   "imgBg": "#909194",
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Gold",
+     "White"
+    ],
+    "extra": [
+     "Chronograph",
+     "Moonphase"
+    ],
+    "size": [
+     35
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-otto-rosso-ssx03r100n": {
    "brand": "Swatch",
@@ -13782,7 +20391,31 @@
     ]
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/68f3db4276bff001d90e117aa8ebafdec71dd38b9c76bc59996bc1f4d6ff0867/i-img1200x1200-17986093248327bbbs2q18866.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-   "imgFrom": "yahoojp"
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Pink"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-huit-blanc-ssx03w100n": {
    "brand": "Swatch",
@@ -13845,7 +20478,31 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/1f9f333f3898052125b6e19b5850ffc8fa7ae39e2efc65a12c15f353a93e1d5f/i-img1200x1200-17953687892401fy3ysb36.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#0b0b0e"
+   "imgBg": "#0b0b0e",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-green-eight-ssx03g100n": {
    "brand": "Swatch",
@@ -13917,7 +20574,31 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/213f90253f32fef5969da40439f810fd35ff69bf3156f3a633b64a64bce5b126/i-img800x800-17975850182403raltjy34.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#f0f6f3"
+   "imgBg": "#f0f6f3",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-blaue-acht-ssx03l101n": {
    "brand": "Swatch",
@@ -13999,7 +20680,31 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/1fd43365f4be7af74d50e491e3a42c4a9339d5c4fe763835fe64f1c992cd5e41/i-img600x600-17924823360424xjhuab49054.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#fbfcfa"
+   "imgBg": "#fbfcfa",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-orenji-hachi-ssx03l103n": {
    "brand": "Swatch",
@@ -14071,7 +20776,31 @@
      }
     ]
    },
-   "imgBg": "#c4c3c6"
+   "imgBg": "#c4c3c6",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-ocho-negro-ssx03w101n": {
    "brand": "Swatch",
@@ -14269,7 +20998,31 @@
      }
     ]
    },
-   "imgBg": "#8d9199"
+   "imgBg": "#8d9199",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "swatch-ap-x-swatch-royal-pop-otg-roz-ssx03j100n": {
    "brand": "Swatch",
@@ -14332,7 +21085,33 @@
      }
     ]
    },
-   "imgBg": "#a5acb6"
+   "imgBg": "#a5acb6",
+   "spec": {
+    "type": [
+     "Pocket watch"
+    ],
+    "move": [
+     "Hand-wound"
+    ],
+    "dial": [
+     "Teal"
+    ],
+    "extra": [
+     "Small seconds"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Bioceramic"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   }
   },
   "seiko-mechanical-sarb033-sarb033": {
    "brand": "Seiko",
@@ -14517,7 +21296,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/SeikoBlackSarb033.jpg?width=900",
    "imgFrom": "belmont",
-   "imgBg": "#c2bbb4"
+   "imgBg": "#c2bbb4",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-mechanical-sarb035-sarb035": {
    "brand": "Seiko",
@@ -14655,7 +21460,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/SeikoIvorySarb035.jpg?width=900",
    "imgFrom": "belmont",
-   "imgBg": "#b9b2ac"
+   "imgBg": "#b9b2ac",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Cream"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-alpinist-sarb017-sarb017": {
    "brand": "Seiko",
@@ -14767,7 +21598,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/products/Seiko_Alpinist_SARB017_Watch_Vault_281_29.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#9fa6b1"
+   "imgBg": "#9fa6b1",
+   "spec": {
+    "type": [
+     "Field and pilot"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-alpinist-sbdc091-sbdc091": {
    "brand": "Seiko",
@@ -14892,7 +21749,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/SeikoProspexAlpinistSBDC091SPB121.jpg?width=900",
    "imgFrom": "belmont",
-   "imgBg": "#c2c0be"
+   "imgBg": "#c2c0be",
+   "spec": {
+    "type": [
+     "Field and pilot"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-sharp-edged-blue-sarx077": {
    "brand": "Seiko",
@@ -14953,7 +21836,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/219b3518a5fcc2ba420295b301df7feda4a1d3ff4a626811c412bfc3081c08bc/i-img640x640-17977524316666nduylk4453.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#f9f9f9"
+   "imgBg": "#f9f9f9",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-sharp-edged-green-sarx079": {
    "brand": "Seiko",
@@ -15005,7 +21914,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/user/b95be0348a75c5e38e99f3303538971ac73b820facaeb558fb545c312f02a0af/i-img1200x1200-17889442252505zy61ao34.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#f0efee"
+   "imgBg": "#f0efee",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-white-enamel-sarx049": {
    "brand": "Seiko",
@@ -15188,7 +22123,33 @@
     ]
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/1d4d5ff6a3fede84305f3a1aa79f8bf9de4edf7047f277ce69f18f063a945123/i-img1200x1200-179600168323928dsltf606.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-   "imgFrom": "yahoojp"
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-urushi-sarx029": {
    "brand": "Seiko",
@@ -15248,7 +22209,33 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#b5b0ac"
+   "imgBg": "#b5b0ac",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-titanium-sarx055": {
    "brand": "Seiko",
@@ -15290,7 +22277,33 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#695130"
+   "imgBg": "#695130",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-presage-cocktail-time-sky-diving-sary075": {
    "brand": "Seiko",
@@ -15360,7 +22373,33 @@
      }
     ]
    },
-   "imgBg": "#6e6963"
+   "imgBg": "#6e6963",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-solar-diver-blue-sbdn079": {
    "brand": "Seiko",
@@ -15411,7 +22450,33 @@
     ]
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0207/users/586d0a28a3b3f3d8f13fd73fbd5fbb99d5aa1f00/i-img900x900-178381901100609hp9u.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-   "imgFrom": "yahooflea"
+   "imgFrom": "yahooflea",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-solar-diver-black-sbdn075": {
    "brand": "Seiko",
@@ -15595,7 +22660,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/9c90df407661dfb911598c7f1a4e64dcc6043374bb7d5bb08285a6d87ba39afe/i-img600x600-17984216197113ih5wf8275.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#1d1d1b"
+   "imgBg": "#1d1d1b",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-prospex-1965-heritage-diver-navy-sbdc195": {
    "brand": "Seiko",
@@ -15663,7 +22754,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/c33c089d058613dcf2948a62bdfe6242426f2c5e37157ac37be7cb466a97c105/i-img1200x1200-17968583608764rbqyhk3753.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#f3f2f1"
+   "imgBg": "#f3f2f1",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-5-sports-field-gmt-sbsc011": {
    "brand": "Seiko",
@@ -15721,7 +22838,35 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/815208c7223503e5d9bbc7b3882bdc14c3f8023534d1213d38f0922e64cb4d4c/i-img512x455-17924851374508wtnrmp299627.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#8c8c8b"
+   "imgBg": "#8c8c8b",
+   "spec": {
+    "type": [
+     "Field and pilot",
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     39.4
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-skx013-diver-skx013": {
    "brand": "Seiko",
@@ -15862,7 +23007,34 @@
      }
     ]
    },
-   "imgBg": "#cec3ae"
+   "imgBg": "#cec3ae",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "seiko-7002-diver-7002-7000": {
    "brand": "Seiko",
@@ -15924,7 +23096,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/bb9ac70255c1688f8c9b01d77450da0464a9009c21880cf17fe69ac3fd7c0a51/i-img1200x1200-17933304392764nslznh28.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#949798"
+   "imgBg": "#949798",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "1980s and 90s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-quartz-gmt-blue-sbgn005": {
    "brand": "Grand Seiko",
@@ -15963,7 +23161,34 @@
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/68f3db4276bff001d90e117aa8ebafdec71dd38b9c76bc59996bc1f4d6ff0867/i-img1200x1200-17986056090348sexhl3387.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
    "idea": true,
-   "imgBg": "#f2f1f2"
+   "imgBg": "#f2f1f2",
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-quartz-gmt-black-sbgn003": {
    "brand": "Grand Seiko",
@@ -16020,7 +23245,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0423/7934/6084/files/GrandSeikoGMTSBGN0039F86-2019WatchVault01.jpg?width=900",
    "imgFrom": "watchvault",
-   "imgBg": "#7a7979"
+   "imgBg": "#7a7979",
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Second time zone"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-snowflake-sbga211": {
    "brand": "Grand Seiko",
@@ -16058,7 +23310,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/SBGA211.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-skyflake-sbga407": {
    "brand": "Grand Seiko",
@@ -16096,7 +23375,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/SBGA407_20front_201.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     40.2
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-spring-drive-midnight-blue-sbga375": {
    "brand": "Grand Seiko",
@@ -16141,7 +23447,34 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0652/0022/6365/files/SBGA375_254aea20-e0e0-4c92-9320-4b6552f27dfb.jpg?width=900",
    "imgFrom": "kennedy",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "grand-seiko-white-birch-slgh005": {
    "brand": "Grand Seiko",
@@ -16216,7 +23549,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0276/3672/7894/files/SLGH005_20front.jpg?width=900",
    "imgFrom": "jfarren",
-   "idea": true
+   "idea": true,
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-series-8-831-blue-nb6010-81l": {
    "brand": "Citizen",
@@ -16272,7 +23631,33 @@
    },
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-series-8-40mm-nb6010-81l-2987194.png?width=900",
    "imgFrom": "starbuy",
-   "imgBg": "#ebebeb"
+   "imgBg": "#ebebeb",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-series-8-870-black-na1004-87e": {
    "brand": "Citizen",
@@ -16318,7 +23703,33 @@
    "img": "https://cdn.shopify.com/s/files/1/0698/3781/5994/files/citizen-series-8-automatic-408mm-na1004-87e-8140766.png?width=900",
    "imgFrom": "starbuy",
    "idea": true,
-   "imgBg": "#e9e9e9"
+   "imgBg": "#e9e9e9",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-collection-mechanical-royal-blue-nb1050-59l": {
    "brand": "Citizen",
@@ -16431,7 +23842,33 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/8907d767f93d1feba89ea1633ae9846f34d97cabd432a46cb92594b472afd372/i-img700x700-17954948151356uesh6w74734.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#ebeceb"
+   "imgBg": "#ebeceb",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-silver-leaf-lacquer-blue-nb1060-12l": {
    "brand": "Citizen",
@@ -16518,7 +23955,34 @@
     "new": [],
     "used": []
    },
-   "imgBg": "#eaedee"
+   "imgBg": "#eaedee",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal",
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.2
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "citizen-the-citizen-indigo-paper-aq4091-56m": {
    "brand": "Citizen",
@@ -16567,7 +24031,34 @@
    },
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/b95be0348a75c5e38e99f3303538971ac73b820facaeb558fb545c312f02a0af/i-img1200x1200-17931740682482di8rfq28.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
-   "imgBg": "#ececed"
+   "imgBg": "#ececed",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date",
+     "Perpetual calendar"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   },
   "orient-star-diver-1964-2nd-edition-rk-au0601b": {
    "brand": "Orient Star",
@@ -16609,7 +24100,34 @@
    "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/aad96efda47f6a2465029e4dc3e215c735015a98dd1fd2a4ffdd41a148bafa44/i-img1200x1200-17972243182307zi6rzi37.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
    "imgFrom": "yahoojp",
    "idea": true,
-   "imgBg": "#f5f5f4"
+   "imgBg": "#f5f5f4",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   }
   }
  },
  "retailers": {
