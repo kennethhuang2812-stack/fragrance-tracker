@@ -20,9 +20,14 @@ const DAY=864e5,OLD=10,MINE=30;/* days before a store's price, or one typed in, 
 /* ---------- prices ---------- */
 const rname=id=>(S.retailers[id]&&S.retailers[id].name)||id;
 const mine=pid=>MAN.filter(m=>m&&m.pid===pid&&okKind(m.kind)&&m.price>0&&/^\d{4}-\d\d-\d\d$/.test(m.date||'')&&m.store);
-const latest=()=>Object.values(S.listings).reduce((m,l)=>l&&l.checked>m&&l.checked<=today()?l.checked:m,'')||today();
+/* Every row asks for its watch's listings and the last check date, so both are worked out once per load, not once per ask. */
+let INDEX={};
+function index(){if(INDEX.from===S.listings&&INDEX.day===today())return INDEX;const by=new Map();let last='';
+  for(const [id,l] of Object.entries(S.listings)){if(!l)continue;if(l.checked>last&&l.checked<=today())last=l.checked;if(!by.has(l.pid))by.set(l.pid,[]);by.get(l.pid).push([id,l])}
+  return INDEX={from:S.listings,day:today(),last,by}}
+const latest=()=>index().last||today();
 const isOld=l=>l.mine?Date.now()-tOf(l.checked)>MINE*DAY:tOf(latest())-tOf(l.checked)>OLD*DAY;
-function listingsOf(pid,kind){return[...Object.entries(S.listings).filter(([,l])=>l&&l.pid===pid&&l.kind===kind&&num(l.aud)!=null).map(([id,l])=>Object.assign({id,at:rname(l.rid)},l)),
+function listingsOf(pid,kind){return[...(index().by.get(pid)||[]).filter(([,l])=>l.kind===kind&&num(l.aud)!=null).map(([id,l])=>Object.assign({id,at:rname(l.rid)},l)),
   ...mine(pid).filter(m=>m.kind===kind).map(m=>({id:'my-'+m.id,pid,kind,at:m.store,aud:m.price,url:m.url,checked:m.date,stock:'in',mine:true}))]}
 const live=ls=>ls.filter(l=>l.stock!=='out'&&!isOld(l)).sort((a,b)=>a.aud-b.aud);
 const best=(pid,kind)=>live(listingsOf(pid,kind))[0]||null;
@@ -60,8 +65,10 @@ function hitOf(pid){const t=(LOCAL[pid]||{}).target;if(!t||!okKind(t.kind)||!(t.
 const bar=(b,l,top,on)=>`<span class="vs${on?' on':''}">${b?`<i style="width:${Math.round(b.aud/top*100)}%"></i>`:''}<span>${l}</span><b>${b?money(b.aud):'None'}</b></span>`;
 const one=b=>`<div class="end"><div class="p">${money(b.aud)}</div><div class="s">${b.kind==='used'?'Second-hand':'New'}</div></div>`;
 const bars=({n,u})=>{const top=Math.max(n?n.aud:0,u?u.aud:0);return bar(n,'New',top,!!(n&&u&&n.aud<u.aud))+bar(u,'Second-hand',top,!!(n&&u&&u.aud<n.aud))};
+/* Headings whose rows show both the version (with its size) and why the watch is here, on every list. */
+const SAY_WHY=['Latest finds','Skeleton','Worldtimers','GMT','Tudor','Divers','Limited editions','Kinetic Auto Relay','Fluted bezels','Sports watches with bracelets','Small Japanese makers','Seikos you sent','More Japanese finds','Golden Season watches','Royal Pop pocket watches'];
 function row(pid){const p=S.products[pid],x=pair(pid),h=hitOf(pid),pc=x.pct==null?0:Math.round(Math.abs(x.pct)*100);
-  const both=x.n&&x.u,us=both||x.n||x.u?null:usualOf(pid),idea=isIdea(pid),hit=h&&h.hit?'<span class="tag hit">Target hit</span>':'',sub=`<div class="s">${esc(label(p))}</div>${(!idea||!p.why)&&p.look?`<div class="s">${esc(p.look)}</div>`:''}`,why=p.why&&(idea||['Latest finds','Skeleton','Worldtimers','GMT'].includes(p.group))?`<div class="why">${esc(p.why)}</div>`:'';
+  const both=x.n&&x.u,us=both||x.n||x.u?null:usualOf(pid),idea=isIdea(pid),hit=h&&h.hit?'<span class="tag hit">Target hit</span>':'',sub=`<div class="s">${esc(label(p))}</div>${(!idea||!p.why||SAY_WHY.includes(p.group))&&p.look?`<div class="s">${esc(p.look)}</div>`:''}`,why=p.why&&(idea||SAY_WHY.includes(p.group))?`<div class="why">${esc(p.why)}</div>`:'';
   if(both)return faved(pid,`<a class="row li duty" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="top"><div class="t">${esc(p.name)}</div>${hit||(pc&&x.gap>0?`<div class="best">${pc}% less</div>`:'')}</div>${sub}${bars(x)}</div>${why}</a>`);
   return faved(pid,`<a class="row li wt" href="#w/${esc(pid)}">${photo(p,'watches','th',200)}<div class="main"><div class="t">${esc(p.name)}</div>${sub}${hit}</div>${x.n||x.u?one(x.n||x.u):`<div class="end"><div class="p none">${us?'About '+about$(us.v):'None for sale'}</div>${us?'<div class="s">None for sale</div>':''}</div>`}${why}</a>`)}
 const rows=ids=>`<div class="group">${ids.map(row).join('')}</div>`;
