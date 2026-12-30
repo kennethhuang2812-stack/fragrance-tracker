@@ -15,13 +15,14 @@ A watch is matched by its reference number, never by its name alone, because one
                 addresses in a watch's "pages", because their whole catalogue isn't worth reading for one watch
 
   Marketplaces: Yahoo Auctions (buy-now only), Yahoo Flea Market and Mercari in Japan, daily, for the Japanese watches.
+                A listing's own page is opened once when it is new, to leave out watches that don't run, and when it goes missing
                 Once a week through Apify, which Ken asked for on 2026-12-28: Chrono24 and the Instagram seller _goldenepoch_
 
 robots.txt of each store allows these pages (checked 2026-12-28), and it is checked again on every run.
 Not read: eBay, Subdial, WatchBox and Bob's Watches (robots.txt bars AI agents), WatchCharts (bot check).
 
 Usage:
-  python3 tools/watches.py check watches/data.json     read the stores and save today's prices (about 2 min)
+  python3 tools/watches.py check watches/data.json     read the stores and save today's prices (about 5 min)
   python3 tools/watches.py market watches/data.json    read Chrono24 and Instagram through Apify (needs APIFY_TOKEN, at most
                                                        US$0.40 a run, skipped when the month's credit is mostly used)
   python3 tools/watches.py find "Tudor" "79030N" ...   look up a brand and its reference numbers, change nothing
@@ -143,7 +144,8 @@ def refs_of(p):
 def has(word, text, raw):
     """text is folded, raw is as the store wrote it: Japanese words are only found there."""
     w = fold(word).strip()
-    return bool(re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", text)) if w else word in raw
+    same = lambda s: s.replace("ォ", "オ")  # quartz is written both クォーツ and クオーツ
+    return bool(re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", text)) if w else same(word) in same(raw)
 
 
 def says(groups, text, raw=""):
@@ -424,11 +426,14 @@ def flea_items(page):
 
 
 def mercari_items(page):
+    """Fixed prices only: an auction's price is the current bid (現在), which nobody can pay yet."""
     out = []
     for c in page.split('data-testid="item-cell"')[1:]:
+        c = c.partition("</li>")[0]  # what follows the last one is the rest of the page, whose filters say 売り切れ (sold)
         url, name, price = re.search(r'href="(/(?:item|shops/product)/[^"?]+)', c), re.search(r'thumbnail-item-name"[^>]*>([^<]*)', c), re.search(r">([\d,]+)</span>", c)
-        if url and name and price:
-            out.append({"title": html.unescape(name.group(1)), "price": float(price.group(1).replace(",", "")), "in": "売り切れ" not in c, "url": "https://jp.mercari.com" + url.group(1)})
+        live = "売り切れ" not in c
+        if url and name and price and not (live and re.search(r">\s*現在[\s¥<]", c)):
+            out.append({"title": html.unescape(name.group(1)), "price": float(price.group(1).replace(",", "")), "in": live, "url": "https://jp.mercari.com" + url.group(1)})
     return out
 
 
@@ -453,6 +458,84 @@ def read_japan(host, products):
     with ThreadPoolExecutor(3) as pool:
         out = {it["url"]: {**it, "brand": kana_brand(it["title"]), "extra": "", "was": None, "cur": "JPY"} for got in pool.map(look, refs) for it in got if a_watch(it["title"])}
     return list(out.values())
+
+
+# What sellers write about a watch that doesn't run. Many also explain their grades (【F】ジャンク品 不動), which says nothing about this watch.
+GRADES = re.compile(r"(?:【[A-FSN][+＋]?】|(?<![A-Za-z0-9])[A-FS] ?[:：=＝])[^【※]{0,45}")
+BROKEN = re.compile("動いていません|動いておりません|動いてません|動きません|稼働していません|稼働しておりません|稼働しません|不動品|不動です|止まってい(?:ます|る状態)|部品取り(?:等|など|用|として|の)|ジャンク(?:品)?(?:です|として|扱い|での出品)")
+
+
+def doesnt_run(about):
+    return bool(BROKEN.search(GRADES.sub(" ", about)))
+
+
+def words_of(markup):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<(script|style)\b.*?</\1>|<[^>]+>", " ", markup or "", flags=re.S)))
+
+
+def yahoo_page(page):
+    x = next_data(page)["pageProps"]["initialState"]["item"]["detail"]["item"]
+    buy = x.get("taxinBidorbuy") or x.get("bidorbuy")
+    return {"in": x["status"] == "open" and bool(buy), "price": buy, "about": words_of(x.get("descriptionHtml"))}
+
+
+def flea_page(page):
+    x = next_data(page)["initialState"]["itemsState"]["items"]["item"]
+    return {"in": x["status"] == "OPEN", "price": x["price"], "about": x.get("description") or ""}
+
+
+def mercari_page(page):
+    top, _, rest = words_of(page).partition("商品の説明")
+    if not rest or not re.search("購入手続きへ|売り切れ|入札", top):
+        raise ValueError("the page has changed")
+    price = re.search(r"¥ ?([\d,]+)", top)
+    return {"in": "購入手続きへ" in top and "売り切れ" not in top, "price": price and float(price.group(1).replace(",", "")), "about": rest.partition("商品の情報")[0]}
+
+
+PAGE = {"yahoojp": yahoo_page, "yahooflea": flea_page, "mercari": mercari_page}
+
+
+def look_closer(d, got, fx, read=None):
+    """Open the pages of Japanese listings where the search results aren't enough, and correct got to match:
+    a listing seen for the first time may say in its description that the watch doesn't run, and one missing from
+    the results may still be for sale, because a search doesn't show everything. Returns the ids that were read and are fine."""
+    L, read = d.setdefault("listings", {}), read or get
+    now = {k: l for k, l in found(d["products"], got, fx).items() if l["rid"] in PAGE}
+    new = {k: l for k, l in now.items() if l["stock"] == "in" and not (L.get(k) or {}).get("ok")}
+    lost = {k: l for k, l in L.items() if l["rid"] in PAGE and l["pid"] in d["products"] and k not in now and l["stock"] == "in" and got.get(l["rid"]) is not None}
+
+    def look(rid):
+        def one(url):
+            try:
+                x = PAGE[rid](read(url))
+                time.sleep(0.3 if read is get else 0)
+                return url, x
+            except urllib.error.HTTPError as e:
+                return url, {"in": False, "price": None, "about": ""} if e.code in (404, 410) else None
+            except Exception:
+                return url, None  # unknown: leave the listing as it was
+        with ThreadPoolExecutor(3) as pool:
+            return dict(pool.map(one, sorted({l["url"] for l in [*new.values(), *lost.values()] if l["rid"] == rid})))
+    with ThreadPoolExecutor(len(PAGE)) as pool:
+        pages = {u: x for part in pool.map(look, PAGE) for u, x in part.items()}
+    failed = sum(x is None for x in pages.values())
+    if failed:
+        print(f"{failed} of {len(pages)} listing pages in Japan couldn't be read", file=sys.stderr)
+    broken = {u for u, x in pages.items() if x and doesnt_run(x["about"])}
+    for rid in PAGE:
+        if got.get(rid):
+            got[rid] = [it for it in got[rid] if it["url"] not in broken]
+    for k in [k for k, l in L.items() if l["url"] in broken]:
+        del L[k]  # it was never a price for a working watch, so it isn't a sale either
+    back = {}
+    for l in lost.values():
+        x = pages[l["url"]]
+        if l["url"] not in broken and (x is None or x["in"]):
+            back[l["url"]] = {"title": l["title"], "brand": next(p["brand"] for i, p in d["products"].items() if i == l["pid"]), "extra": "", "was": None, "cur": l["cur"], "in": True,
+                              "price": float((x or {}).get("price") or l["price"]), "url": l["url"], "rid": l["rid"]}
+    for it in back.values():
+        got[it.pop("rid")].append(it)
+    return {k for k, l in {**new, **lost}.items() if pages[l["url"]] and l["url"] not in broken}
 
 
 # ---------- marketplaces, through Apify ----------
@@ -612,6 +695,8 @@ def past(products, got, fx, today=TODAY):
                 cur = it.get("cur") or ABROAD.get(rid, ("AU", "AUD"))[1]
                 if cur != "AUD" and not fx.get(cur):
                     continue
+                if STORES[rid][1] == "japan" and it["in"] and (seen.get(it["url"]) or {}).get("seen"):  # it was taken for sold, but it's for sale
+                    del seen[it["url"]]
                 if STORES[rid][1] == "japan" and not it["in"] and it["url"] not in seen and matches(p, it):  # the day it sold isn't given
                     seen[it["url"]] = {"d": today, "aud": round(it["price"] * fx[cur] * 1.1), "price": it["price"], "cur": cur, "rid": rid, "url": it["url"], "seen": True,
                                        **({"dial": dial(it["title"])} if dial(it["title"]) else {}), **({"year": details(it["title"])["year"]} if details(it["title"]).get("year") else {})}
@@ -629,10 +714,13 @@ def past(products, got, fx, today=TODAY):
         if seen:
             mid = sorted(x["aud"] for x in seen.values())[len(seen) // 2]
             p["past"] = sorted((x for x in seen.values() if x.get("auction") or x["aud"] > mid * 0.5), key=lambda x: x["d"], reverse=True)[:16]  # under half is a deposit
+        else:
+            p.pop("past", None)
 
 
-def save(d, got, today=TODAY, fx=None, looked=None):
-    """looked: {store: watches it was asked about}, for a marketplace that was only searched for some of them."""
+def save(d, got, today=TODAY, fx=None, looked=None, ok=None):
+    """looked: {store: watches it was asked about}, for a marketplace that was only searched for some of them.
+    ok: listings whose own page was read and is fine, so it isn't opened again."""
     P, L = d["products"], d.setdefault("listings", {})
     past(P, got, fx or {}, today)
     now = found(P, got, fx)
@@ -651,6 +739,8 @@ def save(d, got, today=TODAY, fx=None, looked=None):
             if not h or h[-1]["a"] != l["aud"] or l["kind"] == "new":
                 h.append({"d": today, "a": l["aud"]})
         l.update(first=(old or {}).get("first", today), checked=today, hist=h[-400:])
+        if (old or {}).get("ok") or k in (ok or ()):
+            l["ok"] = True
         if l["kind"] == "used" and l["stock"] == "out":
             l["gone"] = (old or {}).get("gone") or today
         L[k] = l
@@ -718,7 +808,8 @@ def main():
         got = read_all(list(d["products"].values()))
         if not any(v is not None for v in got.values()):
             sys.exit("No store could be read, so nothing was saved.")
-        save(d, got, fx=rates())
+        fx = rates()
+        save(d, got, fx=fx, ok=look_closer(d, got, fx))
         import images
         photos(d["products"], got, images.edge_colour)
         for pid, p in d["products"].items():

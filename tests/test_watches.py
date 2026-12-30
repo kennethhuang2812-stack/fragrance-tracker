@@ -108,6 +108,22 @@ class Marketplaces(unittest.TestCase):
         got = W.mercari_items(cell("m1", "SEIKO 5216-6020", "25,000") + cell("m2", "SEIKO 5216-6020 自動巻き", "20,000", "売り切れ"))
         self.assertEqual([(x["price"], x["in"], x["url"]) for x in got], [(25000, True, "https://jp.mercari.com/item/m1"), (20000, False, "https://jp.mercari.com/item/m2")])
 
+    def test_a_mercari_auction_bid_is_not_a_price(self):
+        cell = lambda i, before: f'<li data-testid="item-cell"><a href="/item/{i}">{before}<span>¥</span><span>50,000</span><p data-testid="thumbnail-item-name">キングセイコー 5626-5050</p></a></li>'
+        got = W.mercari_items(cell("m1", "<span>現在 ¥</span>") + cell("m2", "") + "<label>売り切れ</label>")
+        self.assertEqual([(x["url"][-2:], x["in"]) for x in got], [("m2", True)], "the word for sold after the last listing is a search filter")
+
+    def test_both_spellings_of_quartz_are_avoided(self):
+        p = {"brand": "Bulgari", "name": "x", "ref": "BB33SS", "avoid": ["クオーツ"]}
+        for word, ok in (("クォーツ", False), ("クオーツ", False), ("自動巻き", True)):
+            self.assertEqual(W.matches(p, item(f"BVLGARI ブルガリ BB33SS {word}", "Bulgari")), ok, word)
+
+    def test_a_description_that_says_it_does_not_run(self):
+        for text, broken in (("現状、動いていません。部品取り等の前提でお願いします。", True), ("不動品です", True), ("ジャンク品として出品します", True),
+                             ("問題なく稼働しています。【E】動作未確認 【F】ジャンク品・使用不可", False), ("稼働品 / Working well", False),
+                             ("【D】難あり 【F】ジャンク品 不動・動作未確認・部品取り等、現状渡しの商品", False), ("D :難アリ(ジャンク品・不動品)", False), ("【ランク】C ※現状不動品。", True)):
+            self.assertEqual(bool(W.doesnt_run(text)), broken, text)
+
     def test_instagram_price_already_includes_tax_and_sold_posts_are_skipped(self):
         post = lambda price: {"url": "https://www.instagram.com/p/A/", "caption": f"Tudor Ref. 79030N\n\nPrice:\n\n{price} shipped (Tax & Duty Covered)"}
         self.assertEqual(W.instagram_items([post("SOLDOUT $900 USD")]), [])
@@ -150,6 +166,35 @@ class Saving(unittest.TestCase):
         self.assertEqual([(l["aud"], l["gone"]) for l in gone], [(4000, "2026-12-02")])
         self.run_day("2027-04-01", [n], [b])
         self.assertFalse([l for l in self.d["listings"].values() if l.get("gone")])
+
+    def japan_day(self, day, items, pages):
+        """pages: {address: page}. A page that is an error is raised."""
+        def read(url):
+            self.opened.append(url[-2:])
+            if isinstance(pages[url[-2:]], Exception):
+                raise pages[url[-2:]]
+            return pages[url[-2:]]
+        got, self.opened = {"mercari": [{"title": f"Tudor 79030N {i}", "price": 100000.0, "in": True, "url": f"https://jp.mercari.com/item/{i}", "brand": "Tudor", "extra": "", "was": None, "cur": "JPY"} for i in items]}, []
+        W.save(self.d, got, day, {"JPY": 0.01}, ok=W.look_closer(self.d, got, {"JPY": 0.01}, read))
+        return {l["url"][-2:]: (l["stock"], l["price"]) for l in self.d["listings"].values()}
+
+    def test_a_listing_missing_from_the_search_is_sold_only_if_its_page_says_so(self):
+        page = lambda state, price="100,000", about="稼働品": f"<h1>Tudor</h1> ¥ {price} {state} 商品の説明 {about} 商品の情報"
+        fine, gone = page("購入手続きへ"), W.urllib.error.HTTPError("", 404, "", {}, None)
+        self.japan_day("2026-12-01", ["m1", "m2", "m3", "m4", "m5"], dict.fromkeys(["m1", "m2", "m3", "m4", "m5"], fine))
+        got = self.japan_day("2026-12-02", ["m5"], {"m1": page("購入手続きへ", "90,000"), "m2": page("売り切れ 購入手続きへ"), "m3": gone, "m4": "a new design"})
+        self.assertEqual(got, {"m1": ("in", 90000), "m2": ("out", 100000), "m3": ("out", 100000), "m4": ("in", 100000), "m5": ("in", 100000)})
+        self.assertNotIn("m5", self.opened, "a page that was read once isn't opened again while the search shows it")
+
+    def test_a_listing_taken_for_sold_but_still_for_sale_is_no_past_sale(self):
+        self.d["products"]["bb"]["past"] = [{"d": "2026-12-01", "aud": 1100, "price": 100000.0, "cur": "JPY", "rid": "mercari", "url": "https://jp.mercari.com/item/m1", "seen": True}]
+        self.japan_day("2026-12-02", ["m1"], {"m1": "¥ 100,000 購入手続きへ 商品の説明 稼働品"})
+        self.assertFalse(self.d["products"]["bb"].get("past"))
+
+    def test_a_watch_that_does_not_run_is_left_out(self):
+        page = "¥ 100,000 購入手続きへ 商品の説明 現状、動いていません 商品の情報"
+        self.assertEqual(self.japan_day("2026-12-01", ["m1"], {"m1": page}), {})
+        self.assertEqual(self.japan_day("2026-12-02", ["m1"], {"m1": page}), {})
 
     def test_a_store_that_cannot_be_read_keeps_its_listings(self):
         self.run_day("2026-12-01", [], [item("Tudor 79030N a", price=4000)])
