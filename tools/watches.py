@@ -36,6 +36,7 @@ Optional fields for a watch:
   avoid  words in a title that mean a different watch (need and avoid can be Japanese)
   past   what it went for before: filled in from dealers' sold listings, plus auction results added by hand (auction: true)
   pages  the watch's own page at a store that isn't read in full, such as {"timetide": "https://shop.timeandtidewatches.com/products/..."}
+  min    the lowest price in AUD to believe, for a watch that really goes for under $100
   dial   dial colours that count towards its usual second-hand price, such as ["blue", "purple"]
   look   the version Ken wants, shown in the app; group  the heading it sits under; idea + why  a suggestion, not on the list yet; jp  look a watch that isn't Japanese up on the Japanese sites too, or the reference it has in Japan
 """
@@ -116,7 +117,7 @@ def squash(s):
 # ---------- matching ----------
 ALIAS = {"tagheuer": ["tagheuer", "heuer"], "iwc": ["iwc"], "iwcschaffhausen": ["iwc"], "jaegerlecoultre": ["jaegerlecoultre", "jlc"], "grandseiko": ["grandseiko"],
          "baume&mercier": ["baume"], "a.lange&sohne": ["lange"], "alange&sohne": ["lange"], "gshock": ["gshock", "casio"], "casio": ["casio", "gshock"],
-         "credor": ["credor", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
+         "credor": ["credor", "seiko"], "kingseiko": ["kingseiko", "seiko"], "bulgari": ["bulgari", "bvlgari"], "h.moser&cie": ["moser"], "hmoser&cie": ["moser"], "parmigianifleurier": ["parmigiani"]}
 # Things sold beside watches that quote the same reference.
 NOT_A_WATCH = re.compile(r"\b(straps?|bracelet|band|links?|buckle|clasp|bezel|insert|crystal|winder|box|booklet|manual|card) (only|for|to suit|to fit)\b|\b(replacement|spare|aftermarket|custom|modded|replica|homage)\b", re.I)
 PARTS = re.compile("(?i:holder|spacer)|部品|パーツ|ジャンク|のみ|不動|説明書|カタログ|広告|リダン|まとめ|純正文字盤|腕時計用|巻真|難あり|要修理|動作未確認|未稼働|訳あり|不良|レディース")
@@ -396,10 +397,10 @@ def next_data(page):
     return json.loads(re.search(r'__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S).group(1))["props"]
 
 
-KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre", "オリエントスター": "Orient Star",
+KANA = {"グランドセイコー": "Grand Seiko", "セイコー": "Seiko", "クレドール": "Credor", "シチズン": "Citizen", "オメガ": "Omega", "ロレックス": "Rolex", "オリス": "Oris", "ゼニス": "Zenith", "ティソ": "Tissot", "カルティエ": "Cartier", "ジャガー": "Jaeger-LeCoultre", "オリエントスター": "Orient Star",
         "ハミルトン": "Hamilton", "ブローバ": "Bulova", "ラドー": "Rado", "ピアジェ": "Piaget", "モーリスラクロア": "Maurice Lacroix", "モーリス・ラクロア": "Maurice Lacroix",
         "フレデリックコンスタント": "Frederique Constant", "フレデリック・コンスタント": "Frederique Constant", "ボーム": "Baume & Mercier", "ユリスナルダン": "Ulysse Nardin", "ユリス・ナルダン": "Ulysse Nardin", "ロンジン": "Longines", "チューダー": "Tudor", "チュードル": "Tudor", "ブルガリ": "Bulgari",
-        "パルミジャーニ": "Parmigiani Fleurier", "モンブラン": "Montblanc", "ヴァシュロン": "Vacheron Constantin", "ノモス": "Nomos", "ミドー": "Mido", "ブヘラ": "Carl F. Bucherer"}
+        "パルミジャーニ": "Parmigiani Fleurier", "モンブラン": "Montblanc", "ヴァシュロン": "Vacheron Constantin", "ノモス": "Nomos", "ミドー": "Mido", "ブヘラ": "Carl F. Bucherer", "ミナセ": "Minase", "大塚ローテック": "Otsuka Lotec", "スウォッチ": "Swatch", "キワメ": "Kiwame Tokyo"}
 
 
 def kana_brand(title):
@@ -639,10 +640,8 @@ def found(products, got, fx=None):
             if cur != "AUD" and not fx.get(cur):
                 continue
             aud = lambda v: v if not abroad and cur == "AUD" else round(v * (fx[cur] if cur != "AUD" else 1) * (1.1 if abroad else 1))  # 1.1: GST on import
-            if aud(it["price"]) < MIN:
-                continue
             for pid, p in products.items():
-                if not matches(p, it):
+                if aud(it["price"]) < p.get("min", MIN) or not matches(p, it):
                     continue
                 key = re.sub(r"[^a-z0-9]+", "-", fold(urllib.parse.urlsplit(it["url"]).path.rstrip("/").rsplit("/", 1)[-1] + (it["url"].split("variant=")[1] if "variant=" in it["url"] else ""))).strip("-")
                 l = {"pid": pid, "rid": rid, "kind": kind, "title": it["title"][:120], "price": it["price"], "cur": cur, "aud": aud(it["price"]),
@@ -704,10 +703,10 @@ def past(products, got, fx, today=TODAY):
                 if it["in"] or not it.get("listed") or not it["price"] or not matches(p, it) or not 0 <= days(it["listed"], today) <= PAST:
                     continue
                 a = it["price"] if rid not in ABROAD else round(it["price"] * (fx[cur] if cur != "AUD" else 1) * 1.1)
-                if a >= MIN:
+                if a >= p.get("min", MIN):
                     y, c = details(it["title"]).get("year"), dial(it["title"] + ". " + (it.get("body") or ""))
                     seen[it["url"]] = {"d": it["listed"], "aud": a, "price": it["price"], "cur": cur, "rid": rid, "url": it["url"], **({"year": y} if y else {}), **({"dial": c} if c else {})}
-        seen = {u: x for u, x in seen.items() if x["aud"] >= MIN}
+        seen = {u: x for u, x in seen.items() if x["aud"] >= p.get("min", MIN)}
         for x in seen.values():  # auction results were entered in their own currency
             if x.get("auction") and fx.get(x["cur"]):
                 x["aud"] = round(x["price"] * fx[x["cur"]] * 1.1)

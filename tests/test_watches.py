@@ -223,6 +223,14 @@ class Saving(unittest.TestCase):
         m = self.run_day("2026-12-01", [], [item("Tudor 79030N a", price=4000)], wristies=[item("Tudor Black Bay 79030N", price=4000), item("Tudor 79030N other", price=4100)])
         self.assertEqual(m["used"][-1]["n"], 2)
 
+    def test_a_watch_can_go_for_less_than_the_lowest_believed_price(self):
+        got = {"tokeimedic": [item("Seiko 5J21-0A10", price=8000), {**item("Seiko 5J21-0A10 sold", price=7000, listed="2026-10-01"), "in": False}]}
+        for low, n in ((None, 0), (60, 1)):
+            p = {"brand": "Seiko", "name": "Auto Relay", "ref": "5J21-0A10", **({"min": low} if low else {})}
+            self.assertEqual(len([l for l in W.found({"r": p}, got, {"JPY": 0.01}).values() if l["stock"] == "in"]), n)
+            W.past({"r": p}, got, {"JPY": 0.01}, "2026-12-01")
+            self.assertEqual(len(p.get("past") or []), n)
+
 
 if __name__ == "__main__":
     unittest.main()
