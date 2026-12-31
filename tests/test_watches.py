@@ -26,6 +26,11 @@ class Matching(unittest.TestCase):
         self.yes({"brand": "Longines", "name": "Spirit", "ref": "L3.810.4.53.6"}, "Longines Spirit L38104536")
         self.yes({"brand": "Seiko", "name": "Alpinist", "ref": "SPB121"}, "Seiko Prospex SPB121J Automatic")
 
+    def test_a_seiko_reference_with_its_movement_number_behind(self):
+        p = {"brand": "Grand Seiko", "ref": "SBGR321"}
+        self.yes(p, "Grand Seiko SBGR321/9S65-00V0", "Grand Seiko")
+        self.no(p, "Grand Seiko SBGR321/2", "Grand Seiko")
+
     def test_near_misses(self):
         self.no(TUDOR, "Tudor Black Bay 58 Blue 79030B")
         self.no(TUDOR, "Tudor Black Bay 58")
@@ -196,6 +201,12 @@ class Saving(unittest.TestCase):
         self.assertEqual(self.japan_day("2026-12-01", ["m1"], {"m1": page}), {})
         self.assertEqual(self.japan_day("2026-12-02", ["m1"], {"m1": page}), {})
 
+    def test_the_dial_colour_on_a_listings_page_is_kept(self):
+        page = "¥ 100,000 購入手続きへ 商品の説明 文字盤色：ブルー 稼働品 商品の情報"
+        self.japan_day("2026-12-01", ["m1"], {"m1": page})
+        self.japan_day("2026-12-02", ["m1"], {})
+        self.assertEqual([l["dial"] for l in self.d["listings"].values()], ["Blue"])
+
     def test_a_store_that_cannot_be_read_keeps_its_listings(self):
         self.run_day("2026-12-01", [], [item("Tudor 79030N a", price=4000)])
         m = self.run_day("2026-12-02", [], None)
@@ -230,6 +241,19 @@ class Saving(unittest.TestCase):
             self.assertEqual(len([l for l in W.found({"r": p}, got, {"JPY": 0.01}).values() if l["stock"] == "in"]), n)
             W.past({"r": p}, got, {"JPY": 0.01}, "2026-12-01")
             self.assertEqual(len(p.get("past") or []), n)
+
+    def test_every_watch_says_what_it_can_be_filtered_by(self):
+        root = os.path.join(os.path.dirname(__file__), "..")
+        app = open(os.path.join(root, "app", "watches.js"), encoding="utf8").read()
+        words = {k: W.re.findall(r"'([^']+)'", o) for k, o in W.re.findall(r"\{k:'(\w+)'[^\n]*?o:\[([^\]]+)\]", app)}
+        products = json.load(open(os.path.join(root, "watches", "data.json"), encoding="utf8"))["products"]
+        for p in products.values():
+            s = p.get("spec") or {}
+            for k in ("type", "move", "dial", "extra", "age", "metal", "shape"):
+                self.assertIn(k, s, p["id"])
+                self.assertLessEqual(set(s[k]), set(words[k]), (p["id"], k))
+                self.assertTrue(s[k] or k == "extra", (p["id"], k))
+            self.assertTrue(all(20 < n < 60 for n in s["size"]), p["id"])
 
 
 if __name__ == "__main__":

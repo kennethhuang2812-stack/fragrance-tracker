@@ -272,3 +272,16 @@ dialog.sheet[open]{animation:up .3s var(--ease)}dialog.sheet::backdrop{backgroun
 .look{color:var(--muted);font-size:15px;margin-top:4px}.whyt{font-size:17px;line-height:1.4;margin:0 0 14px}
 /* A watch row with its bookmark under the photo. */
 .lw{position:relative}.lw+.lw{border-top:.5px solid var(--line)}.lw>.row{border-top:0;min-height:124px;align-items:flex-start}.lw>.star{left:7px;right:auto;top:80px;color:var(--ink)}
+/* Watch filters: a sheet of choices with how many watches each leaves, and what is switched on above the list. */
+.wsale b{font-weight:inherit}@media (max-width:374px){.wsale b{display:none}}
+.sortbar>select{min-width:0;text-overflow:ellipsis}.sortbar>#count{display:flex;gap:16px}
+.fhead{display:flex;align-items:center;justify-content:space-between;min-height:44px}.fhead h2{margin:0}
+#wfilter h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin:22px 0 10px}
+.fset{display:flex;flex-wrap:wrap;gap:8px}.fset button{border:0;border-radius:999px;background:var(--fill);min-height:44px;padding:0 15px;font-size:15px;font-weight:500}
+.fset button span{margin-left:6px;color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums}.fset button:disabled{opacity:.38}
+.fset button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.fset button[aria-pressed=true] span{color:inherit;opacity:.7}.fset .more{background:none;font-weight:600;padding:0 6px}
+.ffoot{position:sticky;bottom:calc(-24px - env(safe-area-inset-bottom));margin:24px calc(-1*var(--gut)) calc(-24px - env(safe-area-inset-bottom));padding:12px var(--gut) calc(16px + env(safe-area-inset-bottom));background:var(--card)}
+.fon{align-items:center}.fon>span{flex:none;font-size:15px;color:var(--muted)}.fon button:not(.txt){display:flex;align-items:center;gap:8px}.fon .txt{background:none;padding:0 4px}
+.fon i{width:10px;height:10px;background:linear-gradient(45deg,transparent 45%,currentColor 45% 55%,transparent 55%),linear-gradient(-45deg,transparent 45%,currentColor 45% 55%,transparent 55%);opacity:.6}
+.fv{text-align:right;color:var(--muted);font-size:15px;max-width:60%}
+.wsale.wfil{color:var(--ink);font-weight:600}
