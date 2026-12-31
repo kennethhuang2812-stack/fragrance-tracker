@@ -33615,6 +33615,439 @@
    },
    "imgBg": "#c0c0c1",
    "idea": true
+  },
+  "casio-g-shock-2500-black-gmc-2500d-1a": {
+   "brand": "Casio",
+   "name": "G-Shock 2500 Black",
+   "ref": "GMC-2500D-1A",
+   "refs": [
+    "GMC-2500D-1AJF"
+   ],
+   "jp": true,
+   "look": "Black dial, steel bezel and bracelet, 44 mm",
+   "why": "One of the two you sent, from the first G-Shocks with only hands. New in November 2026 at ¥49,500, and unworn ones sell for about ¥48,000 on Mercari.",
+   "group": "Sports watches with bracelets",
+   "min": 300,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Chronograph",
+     "Small seconds",
+     "Day of the week",
+     "Date"
+    ],
+    "size": [
+     43.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GMC-2500D-1A.png",
+   "imgFrom": "Casio",
+   "id": "casio-g-shock-2500-black-gmc-2500d-1a",
+   "order": -502,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 601,
+     "price": 57499.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m18410214538",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 476,
+     "price": 45500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m21736900113",
+     "seen": true,
+     "dial": "Black"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 729,
+     "price": 69700.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m94887848997",
+     "seen": true,
+     "dial": "Black"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 606,
+     "price": 58000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m54394956163",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 510,
+     "price": 48800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m39906479625",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 497,
+     "price": 47500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m52975221963",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 507,
+     "price": 48500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m64786676139",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 481,
+     "price": 46000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m56133326069",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 501,
+     "price": 47900.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m77382925872",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 465,
+     "price": 44500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m75078359181",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 502,
+     "price": 48000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m52008594076",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 502,
+     "price": 48000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m83558537567",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 521,
+     "price": 49800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m47578593639",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 465,
+     "price": 44499.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m92504329516",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 497,
+     "price": 47500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m85341393319",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 528,
+     "price": 50500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m74506447730",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 575,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   }
+  },
+  "casio-g-shock-2500-blue-gmc-2500d-1a2": {
+   "brand": "Casio",
+   "name": "G-Shock 2500 Blue",
+   "ref": "GMC-2500D-1A2",
+   "refs": [
+    "GMC-2500D-1A2JF"
+   ],
+   "jp": true,
+   "look": "Blue-grey dial, steel bezel and bracelet, 44 mm",
+   "why": "The other one you sent. It costs more than the black: ¥49,500 new, but about ¥55,000 on Mercari, so try the shops first.",
+   "group": "Sports watches with bracelets",
+   "min": 300,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Chronograph",
+     "Small seconds",
+     "Day of the week",
+     "Date"
+    ],
+    "size": [
+     43.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GMC-2500D-1A2.png",
+   "imgFrom": "Casio",
+   "id": "casio-g-shock-2500-blue-gmc-2500d-1a2",
+   "order": -501,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 577,
+     "price": 55150.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m51378847725",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 564,
+     "price": 53900.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m14771319496",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 573,
+     "price": 54800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m11884461297",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 594,
+     "price": 56800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m95117889720",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 585,
+     "price": 56000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m89724579946",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 585,
+     "price": 56000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m88127624130",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 554,
+     "price": 53000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m68523550257",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 573,
+     "price": 54800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m20954636801",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 573,
+     "price": 54800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65507211195",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 596,
+     "price": 56999.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m56115179822",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 554,
+     "price": 53000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m41632446462",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 625,
+     "price": 59800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m50224197893",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 574,
+     "price": 54900.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m55348139781",
+     "seen": true,
+     "dial": "Blue"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 575,
+     "price": 55000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m69929386511",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 575,
+     "price": 55000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m26682718693",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 596,
+     "price": 57000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m98071343512",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 648,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   }
   }
  },
  "retailers": {
@@ -76164,6 +76597,110 @@
     }
    ],
    "ok": true
+  },
+  "casio-g-shock-2500-black-gmc-2500d-1a-mercari-m45075819102": {
+   "pid": "casio-g-shock-2500-black-gmc-2500d-1a",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【未使用新品】G-SHOCK Gショック GMC-2500D-1AJF クォーツ",
+   "price": 55000.0,
+   "cur": "JPY",
+   "aud": 575,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m45075819102",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 575
+    }
+   ],
+   "ok": true
+  },
+  "casio-g-shock-2500-black-gmc-2500d-1a-mercari-m35499530177": {
+   "pid": "casio-g-shock-2500-black-gmc-2500d-1a",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【極美品】G-SHOCK GMC-2500D-1AJF",
+   "price": 69800.0,
+   "cur": "JPY",
+   "aud": 730,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m35499530177",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 730
+    }
+   ],
+   "ok": true
+  },
+  "casio-g-shock-2500-blue-gmc-2500d-1a2-mercari-m45100958672": {
+   "pid": "casio-g-shock-2500-blue-gmc-2500d-1a2",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品】CASIO カシオ G-SHOCK GMC-2500D-1A2JF",
+   "price": 62000.0,
+   "cur": "JPY",
+   "aud": 648,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m45100958672",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 648
+    }
+   ],
+   "ok": true
+  },
+  "casio-g-shock-2500-blue-gmc-2500d-1a2-watchdepot-g-shock-2500-series-gmc2500d-1a2-steel-casionaut-30272943": {
+   "pid": "casio-g-shock-2500-blue-gmc-2500d-1a2",
+   "rid": "watchdepot",
+   "kind": "new",
+   "title": "G-Shock 2500 Series GMC2500D-1A2 Steel \"CasioNaut\"",
+   "price": 559.0,
+   "cur": "AUD",
+   "aud": 559.0,
+   "stock": "out",
+   "url": "https://www.watchdepot.com.au/products/g-shock-2500-series-gmc2500d-1a2-steel-casionaut-30272943",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": []
+  },
+  "casio-g-shock-2500-blue-gmc-2500d-1a2-watchdirect-g-shock-2500-series-blue-grey-stainless-steel-analogue-watch-gmc2500d-1a2": {
+   "pid": "casio-g-shock-2500-blue-gmc-2500d-1a2",
+   "rid": "watchdirect",
+   "kind": "new",
+   "title": "G-Shock 2500 Series Blue Grey Stainless Steel Analogue Watch GMC2500D-1A2",
+   "price": 559.0,
+   "cur": "AUD",
+   "aud": 559.0,
+   "stock": "out",
+   "url": "https://www.watchdirect.com.au/products/g-shock-2500-series-blue-grey-stainless-steel-analogue-watch-gmc2500d-1a2",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": []
+  },
+  "casio-g-shock-2500-black-gmc-2500d-1a-watchdirect-g-shock-2500-series-black-stainless-steel-analogue-watch-gmc2500d-1a": {
+   "pid": "casio-g-shock-2500-black-gmc-2500d-1a",
+   "rid": "watchdirect",
+   "kind": "new",
+   "title": "G-Shock 2500 Series Black Stainless Steel Analogue Watch GMC2500D-1A",
+   "price": 559.0,
+   "cur": "AUD",
+   "aud": 559.0,
+   "stock": "out",
+   "url": "https://www.watchdirect.com.au/products/g-shock-2500-series-black-stainless-steel-analogue-watch-gmc2500d-1a",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": []
   }
  },
  "meta": {
