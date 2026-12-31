@@ -26,6 +26,11 @@ class Matching(unittest.TestCase):
         self.yes({"brand": "Longines", "name": "Spirit", "ref": "L3.810.4.53.6"}, "Longines Spirit L38104536")
         self.yes({"brand": "Seiko", "name": "Alpinist", "ref": "SPB121"}, "Seiko Prospex SPB121J Automatic")
 
+    def test_a_seiko_reference_with_its_movement_number_behind(self):
+        p = {"brand": "Grand Seiko", "ref": "SBGR321"}
+        self.yes(p, "Grand Seiko SBGR321/9S65-00V0", "Grand Seiko")
+        self.no(p, "Grand Seiko SBGR321/2", "Grand Seiko")
+
     def test_near_misses(self):
         self.no(TUDOR, "Tudor Black Bay 58 Blue 79030B")
         self.no(TUDOR, "Tudor Black Bay 58")

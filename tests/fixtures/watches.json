@@ -774,6 +774,7 @@
    }
   },
   "tudor-black-bay-58-79030n": {
+   "group": "Limited editions",
    "order": 1,
    "brand": "Tudor",
    "name": "Black Bay 58",
@@ -1986,6 +1987,7 @@
    }
   },
   "seiko-vanac": {
+   "limited": true,
    "id": "seiko-vanac",
    "brand": "Seiko",
    "name": "King Seiko Vanac",

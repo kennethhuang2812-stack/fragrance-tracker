@@ -115,7 +115,8 @@
     "shape": [
      "Angular"
     ]
-   }
+   },
+   "limited": true
   },
   "credor-locomotive-green-gccr997": {
    "brand": "Credor",
@@ -11511,7 +11512,8 @@
     "shape": [
      "Round"
     ]
-   }
+   },
+   "limited": true
   },
   "baume-mercier-riviera-skeleton-10721": {
    "brand": "Baume & Mercier",
@@ -12654,7 +12656,8 @@
     "shape": [
      "Round"
     ]
-   }
+   },
+   "limited": true
   },
   "nomos-club-sport-neomatik-worldtimer-790": {
    "brand": "Nomos",
@@ -13831,7 +13834,8 @@
     "shape": [
      "Round"
     ]
-   }
+   },
+   "limited": true
   },
   "grand-seiko-hi-beat-gmt-midnight-blue-sbgj237": {
    "brand": "Grand Seiko",
@@ -15774,7 +15778,8 @@
     "shape": [
      "Round"
     ]
-   }
+   },
+   "limited": true
   },
   "seiko-prospex-samurai-red-srpl11": {
    "brand": "Seiko",
@@ -20187,7 +20192,8 @@
     "shape": [
      "Round"
     ]
-   }
+   },
+   "limited": true
   },
   "kikuchi-nakagawa-murakumo-murakumo": {
    "brand": "Kikuchi Nakagawa",
@@ -26630,7 +26636,8 @@
     ]
    },
    "imgBg": "#f1f1f1",
-   "idea": true
+   "idea": true,
+   "limited": true
   },
   "orient-star-moon-phase-black-rk-ay0001b": {
    "brand": "Orient Star",
@@ -27238,6 +27245,3157 @@
      }
     ]
    }
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221": {
+   "brand": "Seiko",
+   "name": "1965 Diver Save the Ocean",
+   "ref": "SBDC221",
+   "look": "Turquoise dial, 4,000 made, 40 mm",
+   "why": "Seiko's best-known diver shape in a bright turquoise. A good price in Japan is under ¥150,000.",
+   "group": "Limited editions",
+   "min": 624,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbaPSEUeay3DtLyWicxYJ.jpg@jpg",
+   "id": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "order": -500,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1966,
+     "price": 188000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JYVFCNEVcEdqghpTABEoR",
+     "seen": true,
+     "dial": "Blue",
+     "year": 2026
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1338,
+     "price": 128000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JaJeaVTXWVhhPBKc7cALV",
+     "seen": true,
+     "year": 1965
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1871,
+     "price": 179000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JQPyz7NB7CkvonshEUbBF",
+     "seen": true,
+     "year": 1965,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1556,
+      "at": "yahoojp",
+      "n": 14
+     }
+    ]
+   },
+   "imgBg": "#efeeed"
+  },
+  "seiko-speedtimer-datsun-automatic-sbdc219": {
+   "brand": "Seiko",
+   "name": "Speedtimer Datsun Automatic",
+   "ref": "SBDC219",
+   "look": "Black dial with the Datsun badge, 2,500 made, 39.5 mm",
+   "why": "The automatic sister of the Datsun chronograph on your list. Asking prices in Japan start around ¥150,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 624,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JYzWGGVWLLvm5tikPcomG.jpg@jpg",
+   "id": "seiko-speedtimer-datsun-automatic-sbdc219",
+   "order": -499,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1558,
+      "at": "mercari",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#c8cbc7",
+   "idea": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187": {
+   "brand": "Seiko",
+   "name": "Diver Save the Ocean Glacier",
+   "ref": "SBDC187",
+   "look": "Silver glacier-patterned dial, 5,000 made, 41 mm",
+   "why": "Made for 110 years of Seiko watches. Only 800 were for Japan. A good price in Japan is under ¥165,000.",
+   "group": "Limited editions",
+   "min": 686,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m86459156665_1.jpg",
+   "id": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "order": -498,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1307,
+     "price": 125000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m39159019080",
+     "seen": true,
+     "dial": "Silver"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1955,
+     "price": 187000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JZDYLdNyGtXJwszLY9KJa",
+     "seen": true,
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1756,
+      "at": "yahooflea",
+      "n": 6
+     }
+    ]
+   },
+   "imgBg": "#f1efee"
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191": {
+   "brand": "Seiko",
+   "name": "1965 Diver Ohtani 2023",
+   "ref": "SBDC191",
+   "look": "Grey dial, 1,700 made, 40.5 mm",
+   "why": "Made with the baseball player Shohei Ohtani and sold only in Japan. A good price in Japan is under ¥165,000.",
+   "group": "Limited editions",
+   "min": 686,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbMUp3KyMsDtXNdjUJHN2.jpg@jpg",
+   "id": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "order": -497,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1777,
+     "price": 169950.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JS8LRaNNuQMWCm7gYcK5U",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 2037,
+     "price": 194800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JPczCfwjoUF5k2UPgvEwi",
+     "seen": true,
+     "dial": "Grey"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1882,
+     "price": 180000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m34771636576",
+     "seen": true,
+     "year": 2023
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1553,
+      "at": "yahoojp",
+      "n": 10
+     }
+    ]
+   },
+   "imgBg": "#e3e3e2"
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222": {
+   "brand": "Seiko",
+   "name": "1965 Diver Ohtani 2026",
+   "ref": "SBDC222",
+   "look": "Grey dial, blue and gold bezel, 1,700 made, 40 mm",
+   "why": "The newest Ohtani one, sold only in Japan. It costs far more than the 2023 one. A good price in Japan is under ¥280,000.",
+   "group": "Limited editions",
+   "min": 1165,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Diver"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaiK2Ze7X48m4gm5xJYG8.jpg@jpg",
+   "id": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "order": -496,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 3105,
+     "price": 296999.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m49030141272",
+     "seen": true,
+     "year": 2026
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 3137,
+     "price": 300000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m24604665191",
+     "seen": true,
+     "year": 2026
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 2792,
+     "price": 267000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m56880802070",
+     "seen": true,
+     "year": 2026
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 2990,
+     "price": 286000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m29078428982",
+     "seen": true,
+     "year": 2026
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3137,
+      "at": "mercari",
+      "n": 10
+     }
+    ]
+   },
+   "imgBg": "#eae9e7"
+  },
+  "seiko-1959-alpinist-re-creation-sben001": {
+   "brand": "Seiko",
+   "name": "1959 Alpinist Re-creation",
+   "ref": "SBEN001",
+   "look": "Black dial, 1,959 made, 36 mm",
+   "why": "A copy of the very first Alpinist, and a small one. A good price in Japan is under ¥195,000.",
+   "group": "Limited editions",
+   "min": 811,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Field and pilot"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     36
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaQEfWfyG7ZgwsVBaeu8o.jpg@jpg",
+   "id": "seiko-1959-alpinist-re-creation-sben001",
+   "order": -495,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1621,
+     "price": 155000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m48676832092",
+     "seen": true,
+     "year": 1959
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 2248,
+     "price": 215000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JTcoXhzst9S7XqdKHzMo4",
+     "seen": true,
+     "year": 1959,
+     "dial": "Black"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 2143,
+     "price": 205000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JSErsLg5YHJWbWAArv2Yh",
+     "seen": true,
+     "year": 1959
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 2043,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#dad9d9"
+  },
+  "seiko-speedtimer-tokyo-2025-sbdl119": {
+   "brand": "Seiko",
+   "name": "Speedtimer Tokyo 2025",
+   "ref": "SBDL119",
+   "look": "Pale purple dial with black subdials, solar, 6,000 made, 39 mm",
+   "why": "Inspired by Edo purple, like the other purple Seikos here. Only 800 were for Japan. Asking prices in Japan start around ¥100,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 416,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Chronograph"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Purple"
+    ],
+    "extra": [
+     "Chronograph",
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbZwWwRzYVb6FVhZejaNM.jpg@jpg",
+   "id": "seiko-speedtimer-tokyo-2025-sbdl119",
+   "order": -494,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1182,
+      "at": "yahoojp",
+      "n": 3
+     }
+    ]
+   },
+   "idea": true
+  },
+  "seiko-presage-nausicaa-sarx119": {
+   "brand": "Seiko",
+   "name": "Presage Nausicaä",
+   "ref": "SARX119",
+   "refs": [
+    "SPB441J1"
+   ],
+   "look": "Blue enamel dial, 1,500 made, 40.5 mm",
+   "why": "Real enamel, made with Studio Ghibli. Asking prices in Japan start around ¥225,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 936,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/f49da0155d9c4d64c76697601b0878bcf2680979/i-img1200x1175-1792659890698meccqv.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "seiko-presage-nausicaa-sarx119",
+   "order": -493,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 2384,
+      "at": "yahooflea",
+      "n": 4
+     }
+    ]
+   },
+   "idea": true
+  },
+  "seiko-presage-1964-tribute-silver-sarx069": {
+   "brand": "Seiko",
+   "name": "Presage 1964 Tribute Silver",
+   "ref": "SARX069",
+   "look": "Silver dial, black turning bezel, 1,964 made, 41 mm",
+   "why": "Modelled on Seiko's 1964 chronograph, and one of the cheapest here. Asking prices in Japan start around ¥75,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 312,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JXdLbaKAABt6oQ8no749V.jpg@jpg",
+   "id": "seiko-presage-1964-tribute-silver-sarx069",
+   "order": -492,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 701,
+      "at": "mercari",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#dee0dc",
+   "idea": true
+  },
+  "seiko-presage-1964-tribute-black-sarx073": {
+   "brand": "Seiko",
+   "name": "Presage 1964 Tribute Black",
+   "ref": "SARX073",
+   "look": "Black dial, black turning bezel, 1,964 made, 41 mm",
+   "why": "The black version of the 1964 tribute. A good price in Japan is under ¥85,000.",
+   "group": "Limited editions",
+   "min": 354,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     41.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbSGTZg9fzdkyXcSsCedL.jpg@jpg",
+   "id": "seiko-presage-1964-tribute-black-sarx073",
+   "order": -491,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 836,
+     "price": 80000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m63222845373",
+     "seen": true,
+     "year": 1964,
+     "dial": "Black"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 975,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#b8b8ba"
+  },
+  "seiko-cocktail-time-winter-scene-sary103": {
+   "brand": "Seiko",
+   "name": "Cocktail Time Winter Scene",
+   "ref": "SARY103",
+   "look": "Pale pink dial, 7,000 made, 40.5 mm",
+   "why": "Named after a cocktail at Tokyo's Star Bar. Only 1,500 were for Japan. A good price in Japan is under ¥90,000.",
+   "group": "Limited editions",
+   "min": 374,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Pink"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m34698805790_1.jpg",
+   "id": "seiko-cocktail-time-winter-scene-sary103",
+   "order": -490,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 836,
+     "price": 80000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m76109548277",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#231c17"
+  },
+  "seiko-cocktail-time-star-bar-sary159": {
+   "brand": "Seiko",
+   "name": "Cocktail Time Star Bar",
+   "ref": "SARY159",
+   "look": "Cream honeycomb-patterned dial with a small window, 6,000 made, 40.5 mm",
+   "why": "Shows a little of the movement, like the skeleton watches on your list. Asking prices in Japan start around ¥90,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 374,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress",
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Cream"
+    ],
+    "extra": [],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2Jb627sScesnd7uTxQyWa6.jpg@jpg",
+   "id": "seiko-cocktail-time-star-bar-sary159",
+   "order": -489,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1013,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#a4a6a2",
+   "idea": true
+  },
+  "seiko-presage-style-60-s-gmt-110th-sary233": {
+   "brand": "Seiko",
+   "name": "Presage Style 60's GMT 110th",
+   "ref": "SARY233",
+   "refs": [
+    "SSK015J1"
+   ],
+   "look": "White dial, blue second time zone hand, 3,500 made, 41 mm",
+   "why": "Only 300 were for Japan. Asking prices in Japan start around ¥95,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 395,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     40.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/d44f884d28e7193a7c49abeadb0f3eb62cde54db/i-img834x1200-1790930302241kf0kcy.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "seiko-presage-style-60-s-gmt-110th-sary233",
+   "order": -488,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1046,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#6d6152",
+   "idea": true
+  },
+  "seiko-presage-crown-chronograph-60th-sary235": {
+   "brand": "Seiko",
+   "name": "Presage Crown Chronograph 60th",
+   "ref": "SARY235",
+   "look": "Cream-white dial, steel bracelet, 5,000 made, 39.5 mm",
+   "why": "A small nod to the 1964 chronograph, and the cheapest of the three 1964 tributes. A good price in Japan is under ¥65,000.",
+   "group": "Limited editions",
+   "min": 270,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m99571326402_1.jpg",
+   "id": "seiko-presage-crown-chronograph-60th-sary235",
+   "order": -487,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 678,
+     "price": 64800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m99571326402",
+     "seen": true,
+     "dial": "White"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": []
+   },
+   "imgBg": "#6e594f"
+  },
+  "seiko-presage-laurel-enamel-sarw065": {
+   "brand": "Seiko",
+   "name": "Presage Laurel Enamel",
+   "ref": "SARW065",
+   "look": "White enamel dial with a red 12, 2,500 made, 38 mm",
+   "why": "Copies Seiko's first wristwatch, from 1913. A good price in Japan is under ¥180,000.",
+   "group": "Limited editions",
+   "min": 749,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Small seconds",
+     "Power gauge"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/179411416396c1397656acfbfd5b4aedab5570e1/i-img1051x1200-179221528684911nc8a.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "seiko-presage-laurel-enamel-sarw065",
+   "order": -486,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1411,
+     "price": 135000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m64246042547",
+     "seen": true,
+     "dial": "White"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 2195,
+      "at": "yahooflea",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#c8c2b7"
+  },
+  "seiko-5-sports-1968-silver-sbsa311": {
+   "brand": "Seiko",
+   "name": "5 Sports 1968 Silver",
+   "ref": "SBSA311",
+   "look": "Silver dial and turning bezel, 9,999 made, 38 mm",
+   "why": "A copy of the original 1960s Seiko 5 Sports. Only 1,000 were for Japan. A good price in Japan is under ¥100,000.",
+   "group": "Limited editions",
+   "min": 416,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Day of the week",
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JYVJCViz77GVoJ9vPUwFg.jpg@jpg",
+   "id": "seiko-5-sports-1968-silver-sbsa311",
+   "order": -485,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 941,
+     "price": 90000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m24949434341",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1516,
+     "price": 145000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m94715653253",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1179,
+     "price": 112800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JYVJfp5JZcrNBcrGHbECh",
+     "seen": true,
+     "dial": "Silver"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 941,
+     "price": 90000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m55875498184",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1161,
+     "price": 111000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m69262445264",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1150,
+     "price": 110000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65059316257",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1411,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#efefee"
+  },
+  "seiko-5-sports-1968-gold-sbsa313": {
+   "brand": "Seiko",
+   "name": "5 Sports 1968 Gold",
+   "ref": "SBSA313",
+   "look": "Black dial, gold-coloured case, 9,999 made, 38 mm",
+   "why": "The gold version. It has sold for less than the silver one. A good price in Japan is under ¥80,000.",
+   "group": "Limited editions",
+   "min": 333,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Day of the week",
+     "Date"
+    ],
+    "size": [
+     38.2
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m65523632462_1.jpg",
+   "id": "seiko-5-sports-1968-gold-sbsa313",
+   "order": -484,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 784,
+     "price": 75000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m96515860469",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 836,
+     "price": 80000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m65797467599",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 931,
+     "price": 89000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m14272206772",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 615,
+     "price": 58800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m36918865165",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3137,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#504739"
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p": {
+   "brand": "Citizen",
+   "name": "Series 8 GMT Gold",
+   "ref": "NB6032-53P",
+   "look": "Sparkling gold dial, brown and gold bezel, 1,300 made, 41 mm",
+   "why": "A louder version of the Series 8 GMT you already track. Asking prices in Japan start around ¥240,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 998,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Travel",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Gold"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JUoRUN8dVZ7S4Bv3k92BJ.jpg@jpg",
+   "id": "citizen-series-8-gmt-gold-nb6032-53p",
+   "order": -483,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 2509,
+      "at": "mercari",
+      "n": 10
+     }
+    ]
+   },
+   "imgBg": "#fff7e8",
+   "idea": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h": {
+   "brand": "Citizen",
+   "name": "Series 8 GMT Grey Gradient",
+   "ref": "NB6035-55H",
+   "look": "Grey gradient dial, black and gold case, 1,600 made, 41 mm",
+   "why": "The kind of gradient dial you like, with a second time zone. Asking prices in Japan start around ¥175,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 728,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Travel",
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Grey"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbMQRo4xjPbn665XEsA2n.jpg@jpg",
+   "id": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "order": -482,
+   "market": {
+    "new": [
+     {
+      "d": "2026-12-31",
+      "a": 1650.0,
+      "at": "starbuy",
+      "n": 1
+     }
+    ],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1830,
+      "at": "yahoojp",
+      "n": 6
+     }
+    ]
+   },
+   "imgBg": "#cdcdcc",
+   "idea": true
+  },
+  "citizen-series-8-light-blue-nb6051-59l": {
+   "brand": "Citizen",
+   "name": "Series 8 Light Blue",
+   "ref": "NB6051-59L",
+   "look": "Light blue cut-pattern dial, 1,800 made, 40 mm",
+   "why": "An integrated bracelet and a textured blue dial for far less than a Swiss one. A good price in Japan is under ¥150,000.",
+   "group": "Limited editions",
+   "min": 624,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JarTTgpk3AgTWa9jFhRCx.jpg@jpg",
+   "id": "citizen-series-8-light-blue-nb6051-59l",
+   "order": -481,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1568,
+     "price": 150000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m96113025492",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 1464,
+     "price": 140000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m37819604927",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1610,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#f0efee"
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e": {
+   "brand": "Citizen",
+   "name": "Series 8 Carbon-Look Black",
+   "ref": "NB6086-54E",
+   "look": "Black marbled dial, black and gold case, 1,200 made, 39.5 mm",
+   "why": "One of the smaller Series 8 watches. A good price in Japan is under ¥150,000.",
+   "group": "Limited editions",
+   "min": 624,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Angular"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2Jb3eptWF9bRFUefJVXXd8.png@jpg",
+   "id": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "order": -480,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1537,
+     "price": 147000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JWJQDuBpabFVkLjyaLz7D",
+     "seen": true,
+     "dial": "Grey"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1547,
+      "at": "mercari",
+      "n": 7
+     }
+    ]
+   },
+   "imgBg": "#e5e6e6"
+  },
+  "citizen-series-8-green-and-gold-na1002-15w": {
+   "brand": "Citizen",
+   "name": "Series 8 Green and Gold",
+   "ref": "NA1002-15W",
+   "look": "Green dial, gold-coloured case, leather strap, 400 made, 41 mm",
+   "why": "The rarest Series 8 here, and one of the cheapest. A good price in Japan is under ¥120,000.",
+   "group": "Limited editions",
+   "min": 499,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Sports"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40.8
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Gold-plated"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaPbdXEi9oCt7FRrkY9Fc.jpg@jpg",
+   "id": "citizen-series-8-green-and-gold-na1002-15w",
+   "order": -479,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1338,
+     "price": 128000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m10848903624",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1202,
+      "at": "yahooflea",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#f6f3eb"
+  },
+  "citizen-kinpekishu-open-heart-nh9111-54l": {
+   "brand": "Citizen",
+   "name": "Kinpekishu Open Heart",
+   "ref": "NH9111-54L",
+   "look": "Blue-green gradient dial, rose gold-coloured markers, 2,000 made, 40 mm",
+   "why": "The cheapest limited edition here, and sold only in Japan. It cost ¥61,600 new. A good price in Japan is under ¥45,000.",
+   "group": "Limited editions",
+   "min": 187,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Dress",
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal"
+    ],
+    "extra": [],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/user/59fbaad1d67a5ce03032a7e0e88f8e807bf8965e0b7146881bfc0c85fed35a06/i-img960x960-17650731396606g6whnd3764.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "citizen-kinpekishu-open-heart-nh9111-54l",
+   "order": -478,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 349,
+     "price": 33333.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m61643380630",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 481,
+      "at": "mercari",
+      "n": 4
+     }
+    ]
+   },
+   "imgBg": "#66a2bd"
+  },
+  "citizen-the-citizen-rakusui-paper-aq4020-62y": {
+   "brand": "Citizen",
+   "name": "The Citizen Rakusui Paper",
+   "ref": "AQ4020-62Y",
+   "look": "White paper dial marked with water drops, solar, 200 made, 38 mm",
+   "why": "Handmade Japanese paper dial, and very few made. A good price in Japan is under ¥390,000.",
+   "group": "Limited editions",
+   "min": 1622,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "White"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m81248404019_1.jpg",
+   "id": "citizen-the-citizen-rakusui-paper-aq4020-62y",
+   "order": -477,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 4706,
+     "price": 450100.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m10648924599",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 3973,
+     "price": 380000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m98000035035",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 4078,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#3e3e3f"
+  },
+  "citizen-the-citizen-indigo-paper-100th-aq4100-65l": {
+   "brand": "Citizen",
+   "name": "The Citizen Indigo Paper 100th",
+   "ref": "AQ4100-65L",
+   "look": "Dark indigo-dyed paper dial, solar, 600 made, 38 mm",
+   "why": "The limited version of the indigo paper Citizen you already track. Asking prices in Japan start around ¥390,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 1622,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/d4fa328b414aae77f681a14e5f57f65e6780ba8328d79197809de508f1b60e29/i-img1200x1200-17923062358873muewae3038.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "citizen-the-citizen-indigo-paper-100th-aq4100-65l",
+   "order": -476,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 4161,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#ebebea",
+   "idea": true
+  },
+  "citizen-the-citizen-hazy-moon-aq4106-18x": {
+   "brand": "Citizen",
+   "name": "The Citizen Hazy Moon",
+   "ref": "AQ4106-18X",
+   "look": "Green-gold to black gradient paper dial, solar, 350 made, 38 mm",
+   "why": "A gradient dial made of thin Japanese paper. A good price in Japan is under ¥300,000.",
+   "group": "Limited editions",
+   "min": 1248,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Solar"
+    ],
+    "dial": [
+     "Green",
+     "Brown"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbMVtyMuKSv9ACWEqNPX5.jpg@jpg",
+   "id": "citizen-the-citizen-hazy-moon-aq4106-18x",
+   "order": -475,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 2697,
+     "price": 258000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m67667076358",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3766,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#dcdddd"
+  },
+  "orient-star-contemporary-copper-75th-rk-bq0004y": {
+   "brand": "Orient Star",
+   "name": "Contemporary Copper 75th",
+   "ref": "RK-BQ0004Y",
+   "jp": true,
+   "look": "Copper dial, steel bracelet, 900 made, 39 mm",
+   "why": "Only 300 were for Japan. Asking prices in Japan start around ¥140,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 582,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Pink"
+    ],
+    "extra": [],
+    "size": [
+     38.7
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaGgFPpDppH38Nk9Fbaf4.jpg@jpg",
+   "id": "orient-star-contemporary-copper-75th-rk-bq0004y",
+   "order": -474,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1495,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#b0aea7",
+   "idea": true
+  },
+  "orient-star-modern-skeleton-green-75th-rk-av0140e": {
+   "brand": "Orient Star",
+   "name": "Modern Skeleton Green 75th",
+   "ref": "RK-AV0140E",
+   "jp": true,
+   "look": "Green gradient open dial, 1,600 made, 41 mm",
+   "why": "Shows the movement through a green dial. A good price in Japan is under ¥95,000.",
+   "group": "Limited editions",
+   "min": 395,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green",
+     "See-through"
+    ],
+    "extra": [
+     "Power gauge",
+     "Small seconds"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaUyE8UjJu9Lho6DACD9M.jpg@jpg",
+   "id": "orient-star-modern-skeleton-green-75th-rk-av0140e",
+   "order": -473,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 659,
+     "price": 63000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m18817541954",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 1139,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#a5a3a3"
+  },
+  "orient-star-contemporary-date-aurora-75th-rk-au0114e": {
+   "brand": "Orient Star",
+   "name": "Contemporary Date Aurora 75th",
+   "ref": "RK-AU0114E",
+   "jp": true,
+   "look": "Turquoise-green gradient dial, 1,200 made, 38.5 mm",
+   "why": "A gradient dial based on the northern lights. Only 300 were for Japan. A good price in Japan is under ¥90,000.",
+   "group": "Limited editions",
+   "min": 374,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Teal",
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     38.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/c0ceb179f264a74712e722f0252bc4da9ada9f6f/i-img1200x1200-1788770341477yr2fen.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "orient-star-contemporary-date-aurora-75th-rk-au0114e",
+   "order": -472,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 857,
+     "price": 82000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m21437813444",
+     "seen": true,
+     "dial": "Blue"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 983,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#b0b0b0"
+  },
+  "orient-star-modern-skeleton-blue-and-rose-rk-av0121l": {
+   "brand": "Orient Star",
+   "name": "Modern Skeleton Blue and Rose",
+   "ref": "RK-AV0121L",
+   "jp": true,
+   "look": "Blue dial with a movement window, rose gold-coloured bezel, 250 made, 41 mm",
+   "why": "A rare version of a common Orient Star, so check the reference. Asking prices in Japan start around ¥80,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 333,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Power gauge",
+     "Small seconds"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaEBPKHzS9DyATVWzinEB.jpg@jpg",
+   "id": "orient-star-modern-skeleton-blue-and-rose-rk-av0121l",
+   "order": -471,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 863,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#f3f2f3",
+   "idea": true
+  },
+  "orient-star-moon-phase-autumn-pearl-rk-ay0120a": {
+   "brand": "Orient Star",
+   "name": "Moon Phase Autumn Pearl",
+   "ref": "RK-AY0120A",
+   "jp": true,
+   "look": "Orange-brown pearl dial, moonphase, 350 made, 41 mm",
+   "why": "Shop prices are now above its ¥220,000 price new, so go slowly. A good price in Japan is under ¥200,000.",
+   "group": "Limited editions",
+   "min": 832,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress",
+     "Skeleton"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Orange",
+     "Brown"
+    ],
+    "extra": [
+     "Moonphase",
+     "Power gauge",
+     "Date"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m15028408955_1.jpg",
+   "id": "orient-star-moon-phase-autumn-pearl-rk-ay0120a",
+   "order": -470,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 1777,
+     "price": 170000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m71079214891",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 2854,
+      "at": "mercari",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#2e2418"
+  },
+  "king-seiko-ksk-gold-markers-sdka003": {
+   "brand": "King Seiko",
+   "name": "KSK Gold Markers",
+   "ref": "SDKA003",
+   "jp": true,
+   "look": "Silver dial with gold markers, 1,700 made, 38 mm",
+   "why": "The warmer version of the KSK re-creation you already track. Asking prices in Japan start around ¥340,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 1414,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2Jb5tTBfqBtVp3bVVwkrRk.jpg@jpg",
+   "id": "king-seiko-ksk-gold-markers-sdka003",
+   "order": -469,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3450,
+      "at": "ookura",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#d8d9d9",
+   "idea": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025": {
+   "brand": "King Seiko",
+   "name": "KSK Beams 50th",
+   "ref": "SDKA025",
+   "jp": true,
+   "look": "Black dial with gold details, 300 made, 38.6 mm",
+   "why": "Made with the Tokyo clothing shop Beams. A good price in Japan is under ¥390,000.",
+   "group": "Limited editions",
+   "min": 1622,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Black"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.6
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JXrHhdu6K2cT2ZuPGj3Yj.jpg@jpg",
+   "id": "king-seiko-ksk-beams-50th-sdka025",
+   "order": -468,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 4596,
+     "price": 439600.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JUSXSFbeyHgNC5m5uHDgs",
+     "seen": true,
+     "dial": "Black"
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 4714,
+     "price": 450900.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JVG4QtV24n5FpZnDoN57u",
+     "seen": true,
+     "dial": "Black"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3983,
+      "at": "yahooflea",
+      "n": 13
+     }
+    ]
+   },
+   "imgBg": "#fcfcfc"
+  },
+  "king-seiko-ksk-chrysanthemum-110th-sdka009": {
+   "brand": "King Seiko",
+   "name": "KSK Chrysanthemum 110th",
+   "ref": "SDKA009",
+   "jp": true,
+   "look": "Silver chrysanthemum-patterned dial, 600 made, 38.6 mm",
+   "why": "Only 200 were for Japan, so it seldom turns up. Asking prices in Japan start around ¥430,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 1789,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "yahoojp",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Silver"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     38.6
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/a3229583d3a4f8f49a5fad673d87d2cc9399416e84e8d0ea54cf4762d620f14d/i-img1080x1080-1796215320125875xyq0288.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+   "id": "king-seiko-ksk-chrysanthemum-110th-sdka009",
+   "order": -467,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 4600,
+      "at": "yahoojp",
+      "n": 1
+     }
+    ]
+   },
+   "imgBg": "#000000",
+   "idea": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023": {
+   "brand": "King Seiko",
+   "name": "KS1969 Dragon Scale",
+   "ref": "SDKA023",
+   "jp": true,
+   "look": "Pale blue-green scale-patterned dial, 700 made, 39 mm",
+   "why": "Shaped like the 1969 King Seiko. Only 300 were for Japan. A good price in Japan is under ¥390,000.",
+   "group": "Limited editions",
+   "min": 1622,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue",
+     "Teal"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     39.3
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Cushion"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbL5qKR2uRnm6bRejX7Pe.jpg@jpg",
+   "id": "king-seiko-ks1969-dragon-scale-sdka023",
+   "order": -466,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 4172,
+     "price": 399000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JSVjMoxSqdjT4nte5BhSz",
+     "seen": true
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3764,
+      "at": "yahoojp",
+      "n": 7
+     }
+    ]
+   },
+   "imgBg": "#f9f9f8"
+  },
+  "grand-seiko-60th-anniversary-blue-sbgr321": {
+   "brand": "Grand Seiko",
+   "name": "60th Anniversary Blue",
+   "ref": "SBGR321",
+   "jp": true,
+   "look": "Deep blue dial, red seconds hand, 2,500 made, 40 mm",
+   "why": "The automatic version of Grand Seiko's 60th anniversary blue. Asking prices in Japan start around ¥530,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 2205,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaGSfYPevDDXAFuwfQCbK.jpg@jpg",
+   "id": "grand-seiko-60th-anniversary-blue-sbgr321",
+   "order": -465,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 5612,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#f0efef",
+   "idea": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325": {
+   "brand": "Grand Seiko",
+   "name": "Caliber 9S 25th Ice Blue",
+   "ref": "SBGR325",
+   "jp": true,
+   "look": "Ice blue dial, 1,200 made, 37 mm",
+   "why": "A pale sky-blue dial, on the small side. Asking prices in Japan start around ¥680,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 2829,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Dress"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Date"
+    ],
+    "size": [
+     37
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbJcH3WSrkpgQTLBeBwRR.jpg@jpg",
+   "id": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "order": -464,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 7015,
+      "at": "ookura",
+      "n": 11
+     }
+    ]
+   },
+   "imgBg": "#f5f4f3",
+   "idea": true
+  },
+  "grand-seiko-spring-drive-white-pattern-sbga111": {
+   "brand": "Grand Seiko",
+   "name": "Spring Drive White Pattern",
+   "ref": "SBGA111",
+   "jp": true,
+   "look": "Silver-white patterned dial, 1,500 made, 40 mm",
+   "why": "One of the cheaper limited Spring Drives. A good price in Japan is under ¥530,000.",
+   "group": "Limited editions",
+   "min": 2205,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "White",
+     "Silver"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     40
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaSERAStAumGVxXtGeLja.jpg@jpg",
+   "id": "grand-seiko-spring-drive-white-pattern-sbga111",
+   "order": -463,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 5662,
+     "price": 541500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JLmj8vuSe2hnRy9udbGwg",
+     "seen": true,
+     "dial": "Silver"
+    },
+    {
+     "d": "2024-09-17",
+     "aud": 5000.0,
+     "price": 5000.0,
+     "cur": "AUD",
+     "rid": "watchcraze",
+     "url": "https://watchcraze.com.au/products/2015-grand-seiko-tatami-40mm-sbga111",
+     "year": 2015
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 5496,
+      "at": "mercari",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#f5f5f5"
+  },
+  "grand-seiko-spring-drive-9r-10th-sbga109": {
+   "brand": "Grand Seiko",
+   "name": "Spring Drive 9R 10th",
+   "ref": "SBGA109",
+   "jp": true,
+   "look": "Silver-white patterned dial, titanium, 700 made, 41 mm",
+   "why": "A lighter titanium one with a specially tuned movement. A good price in Japan is under ¥515,000.",
+   "group": "Limited editions",
+   "min": 2142,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "White",
+     "Silver"
+    ],
+    "extra": [
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     41
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Titanium"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JaaqfjhxioQeFfymyTWVm.jpg@jpg",
+   "id": "grand-seiko-spring-drive-9r-10th-sbga109",
+   "order": -462,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 5306,
+     "price": 507500.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/shops/product/2JTMGxXCvD98XEF6eMcfZm",
+     "seen": true,
+     "dial": "Silver"
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 5377,
+      "at": "mercari",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#f0eeed"
+  },
+  "grand-seiko-quartz-gmt-50th-sbgn009": {
+   "brand": "Grand Seiko",
+   "name": "Quartz GMT 50th",
+   "ref": "SBGN009",
+   "jp": true,
+   "look": "Navy dial with gold details, 2,019 made, 39 mm",
+   "why": "Like the blue quartz GMT you already track, with gold hands. A good price in Japan is under ¥400,000.",
+   "group": "Limited editions",
+   "min": 1664,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Travel"
+    ],
+    "move": [
+     "Battery"
+    ],
+    "dial": [
+     "Blue"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date"
+    ],
+    "size": [
+     39
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://static.mercdn.net/item/detail/orig/photos/m28585508531_1.jpg",
+   "id": "grand-seiko-quartz-gmt-50th-sbgn009",
+   "order": -461,
+   "past": [
+    {
+     "d": "2026-12-31",
+     "aud": 4475,
+     "price": 428000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m69368744360",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 3973,
+     "price": 380000.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m55173928131",
+     "seen": true
+    },
+    {
+     "d": "2026-12-31",
+     "aud": 4180,
+     "price": 399800.0,
+     "cur": "JPY",
+     "rid": "mercari",
+     "url": "https://jp.mercari.com/item/m59760423957",
+     "seen": true,
+     "year": 2019
+    }
+   ],
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 3534,
+      "at": "mercari",
+      "n": 5
+     }
+    ]
+   },
+   "imgBg": "#f1f0ee"
+  },
+  "grand-seiko-spring-drive-gmt-red-sbge305": {
+   "brand": "Grand Seiko",
+   "name": "Spring Drive GMT Red",
+   "ref": "SBGE305",
+   "jp": true,
+   "look": "Dark red dial, black bezel, 1,300 made, 40.5 mm",
+   "why": "Grand Seiko seldom makes red dials. Asking prices in Japan start around ¥750,000; none seen sold yet.",
+   "group": "Limited editions",
+   "min": 3120,
+   "avoid": [
+    "対応",
+    "社外",
+    "交換用",
+    "カスタム",
+    "MOD",
+    "パーツ",
+    "純正コマ",
+    "バックル",
+    "純正ベルト",
+    "純正ブレス"
+   ],
+   "imgFrom": "mercari",
+   "spec": {
+    "type": [
+     "Travel",
+     "Sports"
+    ],
+    "move": [
+     "Spring Drive"
+    ],
+    "dial": [
+     "Red"
+    ],
+    "extra": [
+     "Second time zone",
+     "Date",
+     "Power gauge"
+    ],
+    "size": [
+     40.5
+    ],
+    "age": [
+     "2000s on"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "img": "https://assets.mercari-shops-static.com/-/large/plain/2JbVbsB4AkY95x7wgCYZFa.jpg@jpg",
+   "id": "grand-seiko-spring-drive-gmt-red-sbge305",
+   "order": -460,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-31",
+      "a": 7841,
+      "at": "yahoojp",
+      "n": 3
+     }
+    ]
+   },
+   "imgBg": "#f4f4f5",
+   "idea": true
   }
  },
  "retailers": {
@@ -63188,6 +66346,3434 @@
     {
      "d": "2026-12-30",
      "a": 380
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-starbuy-citizen-8-gmt-mens-automatic-watch-nb6035-55h": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "starbuy",
+   "kind": "new",
+   "title": "Citizen Series 8 GMT 41mm NB6035-55H",
+   "price": 1650.0,
+   "cur": "AUD",
+   "aud": 1650.0,
+   "stock": "in",
+   "url": "https://www.starbuy.com.au/products/citizen-8-gmt-mens-automatic-watch-nb6035-55h",
+   "was": 3300.0,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1650.0
+    }
+   ]
+  },
+  "king-seiko-ksk-gold-markers-sdka003-ookura-2300046905856": {
+   "pid": "king-seiko-ksk-gold-markers-sdka003",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "セイコー SEIKO キングセイコー KSK復刻デザイン限定モデル SDKA003(6L35-00P0) シルバー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 330000.0,
+   "cur": "JPY",
+   "aud": 3450,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046905856",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3450
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-9r-10th-sbga109-ookura-2300046712386": {
+   "pid": "grand-seiko-spring-drive-9r-10th-sbga109",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スプリングドライブ キャリバー9R誕生10周年記念モデル 世界700本限定 SBGA109(9R15-0AG0) シルバー チタン 自動巻き メンズ 腕時計",
+   "price": 605000.0,
+   "cur": "JPY",
+   "aud": 6325,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046712386",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 6325
+    }
+   ]
+  },
+  "grand-seiko-spring-drive-9r-10th-sbga109-ookura-2300046712577": {
+   "pid": "grand-seiko-spring-drive-9r-10th-sbga109",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スプリングドライブ 世界700本限定 SBGA109(9R15-0AG0) シルバー チタン 自動巻き メンズ 腕時計",
+   "price": 583000.0,
+   "cur": "JPY",
+   "aud": 6095,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2300046712577",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 6095
+    }
+   ]
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-ookura-2341950022888": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "ookura",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko ヘリテージコレクション 世界1200本限定(国内600本) SBGR325(9S65-00W0) ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 671000.0,
+   "cur": "JPY",
+   "aud": 7015,
+   "stock": "in",
+   "url": "https://ec.wb-ookura.com/products/2341950022888",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7015
+    }
+   ]
+  },
+  "king-seiko-ksk-chrysanthemum-110th-sdka009-yahoojp-r1254643246": {
+   "pid": "king-seiko-ksk-chrysanthemum-110th-sdka009",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【15%OFF】キングセイコー SDKA009 セイコー腕時計110周年記念限定モデル 数量限定600本（国内200本）今だけ超特価　お正月お祝い価格",
+   "price": 440000.0,
+   "cur": "JPY",
+   "aud": 4600,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1254643246",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4600
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-d1257251652": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス 大谷翔平2023限定モデル 腕時計 SBDC191 グレー メンズ 中古A品",
+   "price": 173000.0,
+   "cur": "JPY",
+   "aud": 1809,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1257251652",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1809
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-gmt-red-sbge305-yahoojp-u1257736088": {
+   "pid": "grand-seiko-spring-drive-gmt-red-sbge305",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "◆1円スタート！極美品◆ 限定モデル Grand Seiko グランドセイコー Spring Drive スプリングドライブ GMT SBGE305 赤文字盤 付属品付き",
+   "price": 750000.0,
+   "cur": "JPY",
+   "aud": 7841,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1257736088",
+   "dial": "Red",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7841
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-gmt-red-sbge305-yahoojp-k1256498547": {
+   "pid": "grand-seiko-spring-drive-gmt-red-sbge305",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー グランドセイコー キャリバー9R 20周年記念限定モデル 世界1300本 SBGE305 ダークレッド文字盤 中古 【返品保証】",
+   "price": 897600.0,
+   "cur": "JPY",
+   "aud": 9385,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1256498547",
+   "dial": "Red",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 9385
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-yahoojp-d1255427239": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "グランドセイコー ヘリテージコレクション 25周年記念限定モデル 腕時計 SBGR325 アイスブルー メンズ 中古A品",
+   "price": 713000.0,
+   "cur": "JPY",
+   "aud": 7455,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1255427239",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7455
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-9r-10th-sbga109-yahoojp-1254877695": {
+   "pid": "grand-seiko-spring-drive-9r-10th-sbga109",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スプリングドライブ キャリバー9R誕生10周年記念モデル 世界700本限定 SBGA109(9R15-0AG0) チタン 中古",
+   "price": 624000.0,
+   "cur": "JPY",
+   "aud": 6524,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1254877695",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 6524
+    }
+   ],
+   "ok": true
+  },
+  "citizen-kinpekishu-open-heart-nh9111-54l-yahoojp-q1211465989": {
+   "pid": "citizen-kinpekishu-open-heart-nh9111-54l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン自動巻きNH9111-54L「金碧珠」（きんぺきしゅ） 限定モデル",
+   "price": 46200.0,
+   "cur": "JPY",
+   "aud": 483,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1211465989",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 483
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-yahoojp-b1241678405": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "☆★シチズン シリーズエイト【限定モデル1600本】メカニカル 自動巻き NB6035-55H☆★",
+   "price": 242000.0,
+   "cur": "JPY",
+   "aud": 2530,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1241678405",
+   "dial": "Grey",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2530
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-yahoojp-h1251566702": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン シリーズ8 9051-00FPV04/NB6086-54E SS 自動巻",
+   "price": 174000.0,
+   "cur": "JPY",
+   "aud": 1819,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1251566702",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1819
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-yahoojp-w1241675246": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "☆★シチズン シリーズエイト【世界限定1200本】 メカニカル 自動巻き NB6086-54E☆★",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2070,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1241675246",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2070
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-nausicaa-sarx119-yahoojp-v1191852150": {
+   "pid": "seiko-presage-nausicaa-sarx119",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "質屋 未使用 腕時計 稼働 SEIKO セイコー プレサージュ SARX119 6R51-00A0 自動巻き スタジオジブリ 風の谷のナウシカ H12685 みいち質店",
+   "price": 328001.0,
+   "cur": "JPY",
+   "aud": 3429,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1191852150",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3429
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-nausicaa-sarx119-yahoojp-w1161490984": {
+   "pid": "seiko-presage-nausicaa-sarx119",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【新品/逸品】SEIKO セイコー プレザージュ 風の谷のナウシカ コラボレーション限定モデル SARX119 世界限定1500本(国内600本)付属品完備 ",
+   "price": 500000.0,
+   "cur": "JPY",
+   "aud": 5228,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1161490984",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5228
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-q1254397415": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "《Bargain》セイコー プロスペックス 大谷翔平2023限定モデル メンズ SBDC191 ステンレス 自動巻 6R35-02W0 箱 保証書",
+   "price": 148500.0,
+   "cur": "JPY",
+   "aud": 1553,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1254397415",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1553
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-yahoojp-x1255407117": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス 腕時計 ステンレススチール SBDC222(6R55-00V0) 自動巻き 1年保証 SEIKO 【中古】",
+   "price": 399300.0,
+   "cur": "JPY",
+   "aud": 4175,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1255407117",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4175
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahoojp-n1257507167": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス ダイバーズ 1965 ヘリテージ Save the Ocean SBDC221 腕時計 SS 沖縄の海ブルー文字盤 メンズ【中古】472",
+   "price": 177276.0,
+   "cur": "JPY",
+   "aud": 1853,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1257507167",
+   "dial": "Blue",
+   "year": 1965,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1853
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-u1197163669": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス 大谷翔平 2023 限定モデル SBDC191（6R35-02W0）SS × ダイヤシールド シルバー文字盤×ブラック ▼AC25600",
+   "price": 327800.0,
+   "cur": "JPY",
+   "aud": 3427,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1197163669",
+   "dial": "Silver",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3427
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-1224983715": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SBDC191 大谷翔平 2023 限定モデル プロスペックス セイコー ",
+   "price": 355000.0,
+   "cur": "JPY",
+   "aud": 3712,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1224983715",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3712
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-t1254361663": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックスダイバースキューバ 大谷翔平 2023限定モデル 1,700本限定 SBDC191 6R35-02W0 オートマチック",
+   "price": 179300.0,
+   "cur": "JPY",
+   "aud": 1875,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1254361663",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1875
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-1964-tribute-silver-sarx069-yahoojp-k1258178374": {
+   "pid": "seiko-presage-1964-tribute-silver-sarx069",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー SARX069/6R35-00J0 プレサージュ プレステージライン 2020年限定モデル 1964本限定 自動巻き メンズ 腕時計 正規品 / OG54",
+   "price": 108001.0,
+   "cur": "JPY",
+   "aud": 1129,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1258178374",
+   "year": 2020,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1129
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-x1246530160": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー × BEAMS 50周年記念モデル 型番 SDKA025 300本限定 腕時計 正規品 / 55881",
+   "price": 398002.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1246530160",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-u1236619398": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー × BEAMS 50周年記念モデル 型番 SDKA025 300本限定 腕時計 シルバー 正規品 / 41275",
+   "price": 398002.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1236619398",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-gold-markers-sdka003-yahoojp-w1256616089": {
+   "pid": "king-seiko-ksk-gold-markers-sdka003",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー SEIKO キングセイコー KSK復刻デザイン限定モデル SDKA003(6L35-00P0) シルバー ステンレススチール 腕時計 メンズ 中古",
+   "price": 340000.0,
+   "cur": "JPY",
+   "aud": 3555,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1256616089",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3555
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-yahoojp-d1246958873": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー キングセイコー LIMITED 6L35-00K0/SDKA023 SS 自動巻",
+   "price": 418800.0,
+   "cur": "JPY",
+   "aud": 4379,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/d1246958873",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4379
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-f1255571852": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー KING SEIKO BEAMS 50周年別注モデル 腕時計 SDKA025 ブラック メンズ 未使用品",
+   "price": 450000.0,
+   "cur": "JPY",
+   "aud": 4705,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1255571852",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4705
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-yahoojp-u1248084440": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "国内300本限定モデル、店舗限定、SEIKOブランド100周年キングセイコーKING SEIKO: SDKA023 キャリバー6L35-00K0（6L35）",
+   "price": 360000.0,
+   "cur": "JPY",
+   "aud": 3764,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1248084440",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3764
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-1964-tribute-silver-sarx069-yahoojp-n1255573883": {
+   "pid": "seiko-presage-1964-tribute-silver-sarx069",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "送料無料　中古美品　SEIKO PRESAGE SARX069 セイコー プレザージュ 2020限定モデル 数量限定 1,964本 Prestige Line プレステージライン",
+   "price": 78000.0,
+   "cur": "JPY",
+   "aud": 816,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/n1255573883",
+   "year": 2020,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 816
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1959-alpinist-re-creation-sben001-yahoojp-h1233055027": {
+   "pid": "seiko-1959-alpinist-re-creation-sben001",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー SEIKO プロスペックス 6L35-00E0 SBEN001 時計 メンズ ブランド アルピニスト復刻 世界1959本限定 デイト 自動巻き SS レザー",
+   "price": 217100.0,
+   "cur": "JPY",
+   "aud": 2270,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1233055027",
+   "year": 1959,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2270
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahoojp-w1255025406": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー　プロスペックス　Save the Oceen　4000本限定　SBDC221　6R55-00T0　腕時計　オートマ　メンズ",
+   "price": 158000.0,
+   "cur": "JPY",
+   "aud": 1652,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/w1255025406",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1652
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-datsun-automatic-sbdc219-yahoojp-q1232339913": {
+   "pid": "seiko-speedtimer-datsun-automatic-sbdc219",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO PROSPEX SBDC219 メカニカル ダットサン240Z コラボレーション限定モデル　新品　正規品",
+   "price": 170000.0,
+   "cur": "JPY",
+   "aud": 1777,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1232339913",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1777
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-v1241759168": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス 2023限定 大谷翔平モデル SBDC191 シルバー やや傷や汚れあり",
+   "price": 221100.0,
+   "cur": "JPY",
+   "aud": 2312,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/v1241759168",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2312
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahoojp-j1244279334": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス ダイバースキューバ Save the Ocean 限定モデル 自動巻き SS SBDC221 6R55-00T0 SEIKO 極美品",
+   "price": 175000.0,
+   "cur": "JPY",
+   "aud": 1830,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/j1244279334",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1830
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahoojp-q1246875823": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー　プロスペックス　ダイバーズ 1965 ヘリテージ　Save the Oceen　4000本限定　SBDC221　6R55-00T0　腕時計　オートマ　メンズ",
+   "price": 168000.0,
+   "cur": "JPY",
+   "aud": 1756,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1246875823",
+   "year": 1965,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1756
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-tokyo-2025-sbdl119-yahoojp-h1254278043": {
+   "pid": "seiko-speedtimer-tokyo-2025-sbdl119",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス スピードタイマー 世界陸上東京25大会 限定モデル SBDL119 ソーラー ステンレススティール メンズ 中古 【時計】",
+   "price": 113080.0,
+   "cur": "JPY",
+   "aud": 1182,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1254278043",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1182
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-yahoojp-1256710627": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【12%OFF】シチズン シリーズエイト880 Mechanical 限定モデル NB6032-53P 世界限定1,300本　超レア　今だけ超特価　お正月お祝い価格",
+   "price": 242000.0,
+   "cur": "JPY",
+   "aud": 2530,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1256710627",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2530
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-yahoojp-f1242388629": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "限定モデル　シチズン　シリーズエイト　メカニカルGMTゴールド色　世界限定1300本 NB6032-53P　シチズンオフィシャルサイトにて個人購入品",
+   "price": 280000.0,
+   "cur": "JPY",
+   "aud": 2927,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/f1242388629",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2927
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-contemporary-copper-75th-rk-bq0004y-yahoojp-l1250615519": {
+   "pid": "orient-star-contemporary-copper-75th-rk-bq0004y",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "超人気モデル　オリエントスター スリーハンド　RK-BQ0004Y",
+   "price": 152800.0,
+   "cur": "JPY",
+   "aud": 1598,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1250615519",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1598
+    }
+   ],
+   "ok": true
+  },
+  "citizen-the-citizen-indigo-paper-100th-aq4100-65l-yahoojp-1248796845": {
+   "pid": "citizen-the-citizen-indigo-paper-100th-aq4100-65l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン ザ・シチズン エコドライブ ソーラー メンズ 藍染和紙文字盤 デイト 世界限定600本 AQ4100-65L A060-A1CT403 CITIZEN 箱 保証書付",
+   "price": 398000.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1248796845",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-b1255422820": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー SEIKO キングセイコーBEAMSコラボ 50周年記念モデル SDKA025 腕時計 自動巻き AT ブラック文字盤 黒 メンズ【中古】【Aランク】",
+   "price": 484800.0,
+   "cur": "JPY",
+   "aud": 5069,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/b1255422820",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5069
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahoojp-p1246792649": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー SEIKO プロスペックス ダイバースキューバ SBDC221 メンズ USED 中古",
+   "price": 148800.0,
+   "cur": "JPY",
+   "aud": 1556,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1246792649",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1556
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahoojp-q1255241213": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー ダイバーズ 1965 ヘリテージ Save the Ocean 腕時計 ステンレススチール SBDC221 自動巻き 1年保証 SEIKO 【中古】",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2070,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/q1255241213",
+   "year": 1965,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2070
+    }
+   ],
+   "ok": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187-yahoojp-l1252211206": {
+   "pid": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス セイコー腕時計110周年記念 腕時計 SBDC187 シルバー メンズ 中古A品",
+   "price": 185000.0,
+   "cur": "JPY",
+   "aud": 1934,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1252211206",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1934
+    }
+   ],
+   "ok": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187-yahoojp-k1251273373": {
+   "pid": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス セイコー110周年記念 腕時計 SBDC187 シルバー メンズ 中古A品",
+   "price": 185000.0,
+   "cur": "JPY",
+   "aud": 1934,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/k1251273373",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1934
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahoojp-t1147678185": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー プロスペックス ダイバースキューバ(SBDC191)6R35-02W0/大谷翔平選手コラボ",
+   "price": 187600.0,
+   "cur": "JPY",
+   "aud": 1961,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1147678185",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1961
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-yahoojp-r1256730853": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン Series8 880 シリーズ8 メカニカル ウォッチ 世界限定1300本 NB6032-53P 箱 保証書 SS メ",
+   "price": 275000.0,
+   "cur": "JPY",
+   "aud": 2875,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1256730853",
+   "dial": "Gold",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2875
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-yahoojp-e1255711810": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン シリーズエイト880 メカニカルGMT 腕時計 NB6032-53P シルバー メンズ 中古AB品",
+   "price": 295000.0,
+   "cur": "JPY",
+   "aud": 3084,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1255711810",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3084
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-yahoojp-p1239140963": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン シリーズエイト 880 メカニカル GMT 腕時計 NB6032-53P シルバー メンズ 中古A品",
+   "price": 295000.0,
+   "cur": "JPY",
+   "aud": 3084,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/p1239140963",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3084
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-yahoojp-h1237077901": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン シリーズ8 9054-0065X03 NB6032-53P 箱・保証書付",
+   "price": 268000.0,
+   "cur": "JPY",
+   "aud": 2802,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1237077901",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2802
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-yahoojp-h1257522748": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "シチズン Series 8 GMT 880 メカニカル リミテッド ウォッチ 41mm 世界限定1600本 NB6035-55H/",
+   "price": 175000.0,
+   "cur": "JPY",
+   "aud": 1830,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1257522748",
+   "dial": "White",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1830
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-green-and-gold-na1002-15w-yahoojp-1179807621": {
+   "pid": "citizen-series-8-green-and-gold-na1002-15w",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "2025年4月OH・仕上済 400本限定 CITIZEN シチズン シリーズ8 870 Mechanical NA1002-15W グリーン 自動巻 メンズ 本物",
+   "price": 148000.0,
+   "cur": "JPY",
+   "aud": 1547,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/1179807621",
+   "year": 2025,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1547
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-green-and-gold-na1002-15w-yahoojp-u1161947568": {
+   "pid": "citizen-series-8-green-and-gold-na1002-15w",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "未使用に近い傷無し美品シチズンシリーズ８メカニカル８７０自動巻きメンズ グリーン 世界400本限定 NA1002-15W",
+   "price": 157999.0,
+   "cur": "JPY",
+   "aud": 1652,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/u1161947568",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1652
+    }
+   ],
+   "ok": true
+  },
+  "citizen-kinpekishu-open-heart-nh9111-54l-yahoojp-x1208141701": {
+   "pid": "citizen-kinpekishu-open-heart-nh9111-54l",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "★CITIZEN 　CITIZENコレクション NH9111-54L　「金碧珠」 限定モデル2,000本 　メカニカル　メンズ　正規品★新品",
+   "price": 49280.0,
+   "cur": "JPY",
+   "aud": 515,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/x1208141701",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 515
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-t1255959335": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "限定300本 SEIKO セイコー キングセイコー KSK BEAMS 50周年モデル 2026年5月印 中古美品 SDKA025",
+   "price": 420000.0,
+   "cur": "JPY",
+   "aud": 4391,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/t1255959335",
+   "year": 2026,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4391
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-l1237582017": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー × BEAMS 50周年記念モデル 型番 SDKA025 300本限定 腕時計 正規品 / 41323",
+   "price": 398002.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1237582017",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahoojp-e1247706454": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー KING SEIKO BEAMS 50周年別注モデル 腕時計 SDKA025 ブラック メンズ 中古A品",
+   "price": 448000.0,
+   "cur": "JPY",
+   "aud": 4684,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1247706454",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4684
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-yahoojp-r1258267028": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "★SALE 【6woc0191】セイコー キングセイコー SDKA023/6L35-00K0 青文字盤【中古】腕時計 メンズ",
+   "price": 403810.0,
+   "cur": "JPY",
+   "aud": 4222,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/r1258267028",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4222
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-yahoojp-e1258053758": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【保証書有り】セイコー SEIKO キングセイコー SDKA023 メンズ USED 中古",
+   "price": 409800.0,
+   "cur": "JPY",
+   "aud": 4285,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/e1258053758",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4285
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-yahoojp-c1257391957": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "グランドセイコー GRAND SEIKO ヘリテージコレクション 25周年記念モデル SBGR325 メンズ デイト 自動巻き Heritage Collection 90357394",
+   "price": 698000.0,
+   "cur": "JPY",
+   "aud": 7298,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/c1257391957",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7298
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-yahoojp-l1258265647": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "★SALE 【6woc0173】セイコー グランドセイコー ヘリテージコレクション SBGR325/9S65-00W0 青文字盤【中古】腕時計 メンズ",
+   "price": 740740.0,
+   "cur": "JPY",
+   "aud": 7745,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1258265647",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7745
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-yahoojp-l1252728499": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko ヘリテージコレクション 世界1200本限定(国内600本) SBGR325(9S65-00W0) ブルー SS 腕時計 メンズ 中古",
+   "price": 692000.0,
+   "cur": "JPY",
+   "aud": 7235,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/l1252728499",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7235
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-quartz-gmt-50th-sbgn009-yahoojp-h1257992690": {
+   "pid": "grand-seiko-quartz-gmt-50th-sbgn009",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "セイコー グランドセイコー・ヘリテージコレクション GMT・50th LIMITED 9F86-0AD0/SBGN009 SS クオーツ",
+   "price": 480000.0,
+   "cur": "JPY",
+   "aud": 5019,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/h1257992690",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5019
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-yahooflea-z692846862": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO プロスペックス SBDC222 大谷翔平 限定モデル 自動巻き　シリアルナンバー超希少",
+   "price": 312000.0,
+   "cur": "JPY",
+   "aud": 3262,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z692846862",
+   "dial": "White",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3262
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-nausicaa-sarx119-yahooflea-z709092222": {
+   "pid": "seiko-presage-nausicaa-sarx119",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "新品 セイコー seiko SARX119 スタジオジブリ風の谷のナウシカ コラボ　限定　モデル プレザージュ PRESAGE",
+   "price": 238800.0,
+   "cur": "JPY",
+   "aud": 2497,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z709092222",
+   "cond": "Unworn",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2497
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahooflea-z677922538": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "限定モデル 未使用 セイコー プロスペックス SBDC221 自動巻き メカニカル 1965ヘリテージ",
+   "price": 185000.0,
+   "cur": "JPY",
+   "aud": 1934,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z677922538",
+   "year": 1965,
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1934
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-nausicaa-sarx119-yahooflea-z715358082": {
+   "pid": "seiko-presage-nausicaa-sarx119",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "新品 セイコー seiko SARX119/スタジオジブリ 風の谷のナウシカ コラボ限定モデル プレザージュ PRESAGE",
+   "price": 228000.0,
+   "cur": "JPY",
+   "aud": 2384,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z715358082",
+   "cond": "Unworn",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2384
+    }
+   ],
+   "ok": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187-yahooflea-z758272114": {
+   "pid": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "セイコー プロスペックス SBDC187 110周年記念限定モデル 国内限定８００本",
+   "price": 168000.0,
+   "cur": "JPY",
+   "aud": 1756,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z758272114",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1756
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-laurel-enamel-sarw065-yahooflea-z705887862": {
+   "pid": "seiko-presage-laurel-enamel-sarw065",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "美品 限定 SEIKO セイコー 6R27-00W0 プレザージュ 2500本限定 SARW065 110周年記念 自動巻き 時計",
+   "price": 213000.0,
+   "cur": "JPY",
+   "aud": 2227,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z705887862",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2227
+    }
+   ],
+   "ok": true
+  },
+  "citizen-kinpekishu-open-heart-nh9111-54l-yahooflea-q1211465989": {
+   "pid": "citizen-kinpekishu-open-heart-nh9111-54l",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "シチズン自動巻きNH9111-54L「金碧珠」（きんぺきしゅ） 限定モデル",
+   "price": 46200.0,
+   "cur": "JPY",
+   "aud": 483,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/q1211465989",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 483
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-green-and-gold-na1002-15w-yahooflea-z703980328": {
+   "pid": "citizen-series-8-green-and-gold-na1002-15w",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "シチズン シリーズエイト NA1002-15W",
+   "price": 115000.0,
+   "cur": "JPY",
+   "aud": 1202,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z703980328",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1202
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-yahooflea-z658552558": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "PROSPEX(プロスペックス) [プロスペックス] SEIKO セイコー ダイバースキューバSBDC191 ＊＊ ＊＊",
+   "price": 225650.0,
+   "cur": "JPY",
+   "aud": 2359,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z658552558",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2359
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-yahooflea-z728714996": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "【美品・世界4000本限定】SEIKO プロスペックス SBDC221 青文字盤",
+   "price": 168700.0,
+   "cur": "JPY",
+   "aud": 1764,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z728714996",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1764
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-contemporary-date-aurora-75th-rk-au0114e-yahooflea-z677918948": {
+   "pid": "orient-star-contemporary-date-aurora-75th-rk-au0114e",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "75周年記念限定 未使用 オリエントスター コンテンポラリーデイト RK-AU0114E 自動巻き オーロラ",
+   "price": 125000.0,
+   "cur": "JPY",
+   "aud": 1307,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z677918948",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1307
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-yahooflea-z689318268": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "シチズン　NB6086-54E ",
+   "price": 158200.0,
+   "cur": "JPY",
+   "aud": 1654,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z689318268",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1654
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-yahooflea-z710984250": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO プロスペックス 大谷翔平 限定モデル SBDC222 ダイバーズ",
+   "price": 348000.0,
+   "cur": "JPY",
+   "aud": 3638,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z710984250",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3638
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-laurel-enamel-sarw065-yahooflea-z696440666": {
+   "pid": "seiko-presage-laurel-enamel-sarw065",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "新品　未使用　SARW065 プレザージュ PRESAGE PRESAGE（プレザージュ） セイコー腕時計110周年記念限定モデル",
+   "price": 209900.0,
+   "cur": "JPY",
+   "aud": 2195,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z696440666",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2195
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-green-and-gold-na1002-15w-yahooflea-1179807621": {
+   "pid": "citizen-series-8-green-and-gold-na1002-15w",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "2025年4月OH・仕上済 400本限定 CITIZEN シチズン シリーズ8 870 Mechanical NA1002-15W グリーン 自動巻 メンズ 本物",
+   "price": 148000.0,
+   "cur": "JPY",
+   "aud": 1547,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/1179807621",
+   "year": 2025,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1547
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-contemporary-copper-75th-rk-bq0004y-yahooflea-l1250615519": {
+   "pid": "orient-star-contemporary-copper-75th-rk-bq0004y",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "超人気モデル　オリエントスター スリーハンド　RK-BQ0004Y",
+   "price": 152800.0,
+   "cur": "JPY",
+   "aud": 1598,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/l1250615519",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1598
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-yahooflea-z665506748": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "yahooflea",
+   "kind": "used",
+   "title": "SEIKO KING SEIKO BEAMSコラボ　自動巻き 腕時計 未使用品　SDKA025 定価440.000円税込",
+   "price": 381000.0,
+   "cur": "JPY",
+   "aud": 3983,
+   "stock": "in",
+   "url": "https://paypayfleamarket.yahoo.co.jp/item/z665506748",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3983
+    }
+   ],
+   "ok": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187-mercari-m86459156665": {
+   "pid": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー　SBDC187 プロスペックス　メカニカル　　世界5000本限定",
+   "price": 196100.0,
+   "cur": "JPY",
+   "aud": 2050,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m86459156665",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2050
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-mercari-2jbmup4jxmfpdpeb3yznat": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO プロスペックス 大谷翔平モデル SBDC191 6R35-02W0 自動巻き 腕時計 (K2063)",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2070,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbMUp4jxMFPdPeB3yznAt",
+   "dial": "Grey",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2070
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-2jaik2becl5sycbtedcryh": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "153766 SEIKO セイコー SBDC222 6R55-00V0 グレー GP ステンレス 自動巻き 純正ボックス",
+   "price": 356160.0,
+   "cur": "JPY",
+   "aud": 3724,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiK2becL5syCBtEDCrYh",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3724
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-m16654712855": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO プロスペックス 大谷翔平2026限定 SBDC222 タグあり",
+   "price": 300000.0,
+   "cur": "JPY",
+   "aud": 3137,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m16654712855",
+   "year": 2026,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3137
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-quartz-gmt-50th-sbgn009-mercari-m28585508531": {
+   "pid": "grand-seiko-quartz-gmt-50th-sbgn009",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【希少】グランドセイコー ヘリテージコレクション SBGN009 クォーツ",
+   "price": 440000.0,
+   "cur": "JPY",
+   "aud": 4600,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m28585508531",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4600
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-mercari-2jbjch4aofpjpqa8kbs5aw": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー GRAND SEIKO ヘリテージコレクション 25周年記念モデル SBGR325 メンズ デイト 自動巻き Heritage Collection 90357394",
+   "price": 698000.0,
+   "cur": "JPY",
+   "aud": 7298,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbJcH4aofPJpqA8kBs5Aw",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7298
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-mercari-2ja3q6fnehnmofiwmgktf3": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko 腕時計 ヘリテージコレクション キャリバー9S 25周年記念モデル SBGR325/9S65-00W0 世界限定1200本（国内600本） サンレイ スカイブルー文字盤 SS 自動巻き 【箱・保付き",
+   "price": 682000.0,
+   "cur": "JPY",
+   "aud": 7131,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Ja3Q6fNEHnmofiwMGKTF3",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7131
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-style-60-s-gmt-110th-sary233-mercari-m88304064119": {
+   "pid": "seiko-presage-style-60-s-gmt-110th-sary233",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【美品】セイコー プレザージュ SARY233 GMT 自動巻き 限定モデル",
+   "price": 100000.0,
+   "cur": "JPY",
+   "aud": 1046,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m88304064119",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1046
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-1964-tribute-black-sarx073-mercari-2jbsghcvdm2v28rbe9iqw9": {
+   "pid": "seiko-presage-1964-tribute-black-sarx073",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO プレザージュ Presage 6R35-00L0 SARX073 自動巻き メンズ 1964本限定 デイト 黒文字盤 レザーベルト",
+   "price": 93300.0,
+   "cur": "JPY",
+   "aud": 975,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbSGhCVdm2v28rBE9iQw9",
+   "dial": "Black",
+   "year": 1964,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 975
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-1964-tribute-silver-sarx069-mercari-2jxdn4tu4tprh6fhxcn7pd": {
+   "pid": "seiko-presage-1964-tribute-silver-sarx069",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【中古】SEIKO　セイコー　プレサージュ　SARX069　1964本限定　アナログ時計 自動巻き",
+   "price": 67000.0,
+   "cur": "JPY",
+   "aud": 701,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXdN4Tu4TPrh6FhxcN7Pd",
+   "year": 1964,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 701
+    }
+   ],
+   "ok": true
+  },
+  "seiko-cocktail-time-star-bar-sary159-mercari-2jwusrvwvkamjbvralxxvj": {
+   "pid": "seiko-cocktail-time-star-bar-sary159",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー プレザージュカクテルタイム STAR BAR 4R38-01X0/SARY159 SS シルバー AT メンズ 6000本限定 腕時計 稼働品",
+   "price": 96900.0,
+   "cur": "JPY",
+   "aud": 1013,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JWusRVwvKamjbVraLXxVJ",
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1013
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-1964-tribute-silver-sarx069-mercari-m85091522416": {
+   "pid": "seiko-presage-1964-tribute-silver-sarx069",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【限定1964本・希少】SEIKO PRESAGE SARX069 腕時計",
+   "price": 79300.0,
+   "cur": "JPY",
+   "aud": 829,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m85091522416",
+   "year": 1964,
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 829
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-mercari-2jb3q3bohh2sykd8hczk4z": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン シリーズ8 NB6086-54E 世界限定1200本 自動巻き",
+   "price": 148000.0,
+   "cur": "JPY",
+   "aud": 1547,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb3q3BoHh2sYkD8Hczk4z",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1547
+    }
+   ],
+   "ok": true
+  },
+  "citizen-kinpekishu-open-heart-nh9111-54l-mercari-m49100718014": {
+   "pid": "citizen-kinpekishu-open-heart-nh9111-54l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン自動巻きNH9111-54L「金碧珠」（きんぺきしゅ） 限定モデル",
+   "price": 46000.0,
+   "cur": "JPY",
+   "aud": 481,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m49100718014",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 481
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-mercari-2jutl4mwyojg7olqgzsgzz": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN シチズン Series 8 世界限定1,200本モデル NB6086-54E ブラック文字盤 SS ステンレススチール 裏スケ 保証書付 約144.9g 腕時計 自動巻き メンズ 送料無料【未使用】241001035848",
+   "price": 204800.0,
+   "cur": "JPY",
+   "aud": 2141,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JUTL4MWyoJg7oLqGzSgZZ",
+   "dial": "Black",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2141
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-m34692811497": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO プロスペックス 大谷翔平2026限定 SBDC222 タグあり",
+   "price": 300000.0,
+   "cur": "JPY",
+   "aud": 3137,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m34692811497",
+   "year": 2026,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3137
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-modern-skeleton-green-75th-rk-av0140e-mercari-2jauyjsfmtnccfvhnwk9yg": {
+   "pid": "orient-star-modern-skeleton-green-75th-rk-av0140e",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "ORIENT STAR オリエントスター コンテンポラリー モダンスケルトン グリーングラデーション文字盤 腕時計 メンズ 自動巻き 日本製 75周年限定1600本 （国内750本) RK-AV0140E 国内正規品",
+   "price": 108900.0,
+   "cur": "JPY",
+   "aud": 1139,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaUyJSFmtnCcFvHnWk9yG",
+   "dial": "Green",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1139
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-moon-phase-autumn-pearl-rk-ay0120a-mercari-m15028408955": {
+   "pid": "orient-star-moon-phase-autumn-pearl-rk-ay0120a",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "極美品 RK-AY0120A オリエントスター ムーンフェイズ 350本限定",
+   "price": 273000.0,
+   "cur": "JPY",
+   "aud": 2854,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m15028408955",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2854
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-modern-skeleton-blue-and-rose-rk-av0121l-mercari-2jaebplunserwvrwxwjdxt": {
+   "pid": "orient-star-modern-skeleton-blue-and-rose-rk-av0121l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "オリエントスター ORIENT STAR モダン スケルトン RK-AV0121L ブルーxシルバーxピンクゴールド SS パワーリザーブ シースルーバック 250本限定 腕時計 メンズ 自動巻 101912124",
+   "price": 82500.0,
+   "cur": "JPY",
+   "aud": 863,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaEBPLuNsERwVRWXwjDxt",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 863
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-contemporary-date-aurora-75th-rk-au0114e-mercari-m53148337900": {
+   "pid": "orient-star-contemporary-date-aurora-75th-rk-au0114e",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働・極美品】オリエントスター 75周年 自動巻 箱付 RK-AU0114E",
+   "price": 94000.0,
+   "cur": "JPY",
+   "aud": 983,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m53148337900",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 983
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-mercari-2jyevgstpqwoenjdbgqste": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン シリーズ8 9051-00FPV04/NB6086-54E SS 自動巻",
+   "price": 174000.0,
+   "cur": "JPY",
+   "aud": 1819,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYEvGSTpQWoENjdbgqstE",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1819
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-carbon-look-black-nb6086-54e-mercari-2jplr8jnxvdw79zqx2mzup": {
+   "pid": "citizen-series-8-carbon-look-black-nb6086-54e",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品】シチズン シリーズエイト LTD 9051-00FPV04/NB6086-54E SS 自動巻",
+   "price": 202560.0,
+   "cur": "JPY",
+   "aud": 2118,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JPLR8JnxVdw79zQX2mZUP",
+   "cond": "Unworn",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2118
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-1964-tribute-silver-sarx069-mercari-2jywda45hse8sys9y8mwb7": {
+   "pid": "seiko-presage-1964-tribute-silver-sarx069",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー SARX069/6R35-00J0 プレサージュ プレステージライン 2020年限定モデル 1964本限定 自動巻き メンズ 腕時計 正規品 / OG54",
+   "price": 108000.0,
+   "cur": "JPY",
+   "aud": 1129,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYWdA45hSe8Sys9Y8mWB7",
+   "year": 2020,
+   "dial": "White",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1129
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-green-and-gold-na1002-15w-mercari-m95933353697": {
+   "pid": "citizen-series-8-green-and-gold-na1002-15w",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン シリーズエイト NA1002-15W",
+   "price": 120000.0,
+   "cur": "JPY",
+   "aud": 1255,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m95933353697",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1255
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1959-alpinist-re-creation-sben001-mercari-2jsvy2ixmw6dubmdi7p5gf": {
+   "pid": "seiko-1959-alpinist-re-creation-sben001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO SBEN001/6L35-00E0 プロスペックス 1959 初代アルピニスト 復刻デザイン 自動巻き メンズ 良品 _964221",
+   "price": 206200.0,
+   "cur": "JPY",
+   "aud": 2156,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JSvy2ixmw6dUBmdi7P5gF",
+   "year": 1959,
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2156
+    }
+   ],
+   "ok": true
+  },
+  "citizen-the-citizen-rakusui-paper-aq4020-62y-mercari-m81248404019": {
+   "pid": "citizen-the-citizen-rakusui-paper-aq4020-62y",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "ザ・シチズン AQ4020-62Y 「落水」 限定200本",
+   "price": 390000.0,
+   "cur": "JPY",
+   "aud": 4078,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m81248404019",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4078
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-mercari-2jbmdiywweugqpz42ewdeh": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス ダイバーズ 1965 ヘリテージ Save the Ocean 限定4000本モデル SBDC221 腕時計 ステンレススチール 沖縄の海ブルー文字盤 自動巻き メンズ【中古】472",
+   "price": 177276.0,
+   "cur": "JPY",
+   "aud": 1853,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbMDiywweuGQPz42EWDeH",
+   "dial": "Blue",
+   "year": 1965,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1853
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-mercari-2jvy3ihm4trtgikjokr7fp": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー ダイバーズ 1965 ヘリテージ Save the Ocean 4000本限定モデル SBDC221 6R55-00T0 ブルー文字盤 SS 約174.2g 腕時計 自動巻き メンズ 送料無料【未使用】24100103",
+   "price": 188000.0,
+   "cur": "JPY",
+   "aud": 1966,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JVY3iHm4TrtGikjoKR7Fp",
+   "dial": "Blue",
+   "year": 1965,
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1966
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-mercari-2jaa5q3inhcrhgkawafcmg": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー ダイバーズ 1965 ヘリテージ Save the Ocean 腕時計 時計 ステンレススチール SBDC221 自動巻き メンズ 1年保証  SEIKO  中古 セイコー",
+   "price": 198000.0,
+   "cur": "JPY",
+   "aud": 2070,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jaa5q3inHCrHGkawaFCMG",
+   "year": 1965,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2070
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-60th-anniversary-blue-sbgr321-mercari-2jxymppgto2bgaz782eew5": {
+   "pid": "grand-seiko-60th-anniversary-blue-sbgr321",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO SBGR321/9S65-00V0 グランドセイコー ヘリテージコレクション 世界限定 2,500本 自動巻 メンズ 美品 腕時計 K#150829",
+   "price": 591700.0,
+   "cur": "JPY",
+   "aud": 6186,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXYMPpgto2Bgaz782eeW5",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 6186
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-mercari-m31240189569": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【美品・世界4000本限定】SEIKO プロスペックス SBDC221 青文字盤",
+   "price": 178500.0,
+   "cur": "JPY",
+   "aud": 1866,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m31240189569",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1866
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-datsun-automatic-sbdc219-mercari-2jyksz4ezya27x3raafpkd": {
+   "pid": "seiko-speedtimer-datsun-automatic-sbdc219",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス SBDC219 SS ブラック AT メンズ 腕時計 稼働品",
+   "price": 151500.0,
+   "cur": "JPY",
+   "aud": 1584,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYksZ4ezya27x3raaFpkD",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1584
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-60th-anniversary-blue-sbgr321-mercari-2ja3q7e6aeus5th6ayds3v": {
+   "pid": "grand-seiko-60th-anniversary-blue-sbgr321",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko 腕時計 ヘリテージコレクション メカニカル 60周年記念モデル SBGR321/9S65-00V0 世界限定2500本 裏スケ サンレイ グランドセイコーブルー文字盤 裏スケ SS 自動巻き 【中古",
+   "price": 536800.0,
+   "cur": "JPY",
+   "aud": 5612,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Ja3Q7e6aEuS5th6aYDS3v",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5612
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-mercari-2jqompntaz57xxkryjjgzw": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko ヘリテージコレクション 世界1200本限定(国内600本) SBGR325(9S65-00W0) ブルー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 705000.0,
+   "cur": "JPY",
+   "aud": 7371,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JQompntaz57xxkrYJJGzw",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7371
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-white-pattern-sbga111-mercari-2jmtav66cvjfkrt5qnzqkx": {
+   "pid": "grand-seiko-spring-drive-white-pattern-sbga111",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO SBGA111/9R65-0BP0 グランドセイコー スプリングドライブ 10周年記念 1500本限定 メンズ 内箱・保証書付き_945198",
+   "price": 525700.0,
+   "cur": "JPY",
+   "aud": 5496,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JMtav66CvjFKrT5qNZQkX",
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5496
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-white-pattern-sbga111-mercari-2jmq6eyvucy9ycr75izwl9": {
+   "pid": "grand-seiko-spring-drive-white-pattern-sbga111",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO SBGA111/9R65-0BP0 グランドセイコー スプリングドライブ 10周年記念 1500本限定 メンズ 箱・保証書付き_939638",
+   "price": 525700.0,
+   "cur": "JPY",
+   "aud": 5496,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JMQ6EyvuCY9yCr75izWL9",
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5496
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-9r-10th-sbga109-mercari-mphdaqqjg3aze6zamxpvuc": {
+   "pid": "grand-seiko-spring-drive-9r-10th-sbga109",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO SBGA109/9R15-0AG0 GS グランドセイコー 10周年記念700本限定 スプリングドライブ メンズ 保証書付き_881039",
+   "price": 514300.0,
+   "cur": "JPY",
+   "aud": 5377,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/MphDAqQjg3AZE6ZamxpVUc",
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5377
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-gmt-red-sbge305-mercari-2jbvbschqfddpg3e9fxeeb": {
+   "pid": "grand-seiko-spring-drive-gmt-red-sbge305",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー キャリバー9R 20周年記念限定モデル 世界1300本 SBGE305 ダークレッド文字盤",
+   "price": 897600.0,
+   "cur": "JPY",
+   "aud": 9385,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbVbsCHQFdDPg3e9FXEeb",
+   "dial": "Red",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 9385
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-mercari-2jxwemhyk3sw82vvd9otbv": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー × BEAMS 50周年記念モデル 型番 SDKA025 300本限定 腕時計 正規品 / 55881",
+   "price": 398000.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JXWEMhYk3SW82VVD9oTBv",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-mercari-2jtmqjoshjdxfdqiqj52iu": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー × BEAMS 50周年記念モデル 型番 SDKA025 300本限定 腕時計 シルバー 正規品 / 41275",
+   "price": 398000.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JTmQjoShJdxfdQiQJ52iu",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-mercari-2ju9cduuwsw496zytirevs": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "KING SEIKO キングセイコー × BEAMS 50周年記念モデル 型番 SDKA025 300本限定 腕時計 正規品 / 41323",
+   "price": 398000.0,
+   "cur": "JPY",
+   "aud": 4161,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JU9CduUwsw496zytiReVS",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4161
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-mercari-2jbl5qlkajyxrvhzvz8vug": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー キングセイコー SDKA023 6L35-00K0 青文字盤腕時計 メンズ",
+   "price": 437422.0,
+   "cur": "JPY",
+   "aud": 4573,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbL5qLkajYxRvhZvZ8VUG",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4573
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-gold-markers-sdka003-mercari-2jb3x2sq64byqzzaugebdz": {
+   "pid": "king-seiko-ksk-gold-markers-sdka003",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO キングセイコー KSK復刻デザイン限定モデル SDKA003(6L35-00P0) シルバー ステンレススチール 自動巻き メンズ 腕時計",
+   "price": 347000.0,
+   "cur": "JPY",
+   "aud": 3628,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb3X2sq64byqzzAugEbdz",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3628
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-mercari-2jap6b48y3kvy8hgbc8py5": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "限定300本 SEIKO セイコー キングセイコー KSK BEAMS 50周年モデル 2026年5月印 中古美品 SDKA025",
+   "price": 420000.0,
+   "cur": "JPY",
+   "aud": 4391,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jap6b48Y3kVy8HGbC8Py5",
+   "year": 2026,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4391
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-mercari-2jbgbciq9vayevkowmfvzp": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー キングセイコー SDKA023/6L35-00K0 青文字盤【中古】腕時計 メンズ",
+   "price": 404810.0,
+   "cur": "JPY",
+   "aud": 4232,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbGBCiq9vayEvkowmfVzP",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4232
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ks1969-dragon-scale-sdka023-mercari-2jwjuab38cg5srnpc6k2vh": {
+   "pid": "king-seiko-ks1969-dragon-scale-sdka023",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー キングセイコー LIMITED 6L35-00K0/SDKA023 SS 自動巻",
+   "price": 418800.0,
+   "cur": "JPY",
+   "aud": 4379,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JWjUAB38Cg5srNPC6k2vh",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4379
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1959-alpinist-re-creation-sben001-mercari-2jsqizxxahsfivmmo9szrt": {
+   "pid": "seiko-1959-alpinist-re-creation-sben001",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO プロスペックス 6L35-00E0 SBEN001 時計 メンズ ブランド アルピニスト復刻 世界1959本限定 デイト 自動巻き AT ステンレス SS レザー【中古】",
+   "price": 195390.0,
+   "cur": "JPY",
+   "aud": 2043,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JSQizxxAHsFiVMMo9SZRt",
+   "year": 1959,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2043
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-mercari-m28226777643": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー プロスペックス Save the Ocean SBDC221 限定",
+   "price": 200000.0,
+   "cur": "JPY",
+   "aud": 2091,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m28226777643",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2091
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2023-sbdc191-mercari-2jrjbb7ubsg9ynjnnvgkyn": {
+   "pid": "seiko-1965-diver-ohtani-2023-sbdc191",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー 腕時計 プロスペックス 大谷翔平2023限定モデル SBDC191",
+   "price": 190000.0,
+   "cur": "JPY",
+   "aud": 1987,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JRjBb7uBsG9YNJnnVGKyn",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1987
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-datsun-automatic-sbdc219-mercari-2javcyun6tddj22lp5pyhe": {
+   "pid": "seiko-speedtimer-datsun-automatic-sbdc219",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー (SEIKO) プロスペックス スピードタイマー ダットサン 限定 ステンレススチール 自動巻き メンズ 時計 SBDC219(6R55-00M0)",
+   "price": 157999.0,
+   "cur": "JPY",
+   "aud": 1652,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaVCyUn6TDdJ22LP5PyHE",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1652
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-datsun-automatic-sbdc219-mercari-2jypryy4qt75yx9wtwgbx2": {
+   "pid": "seiko-speedtimer-datsun-automatic-sbdc219",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO 腕時計 プロスペックス スピードタイマー SBDC219/6R55-00M0 ダットサン240Zコラボ2500本限定モデル デイト ブラック文字盤 SS ブラックカーフレザー 自動巻き 【箱・保付き】 【中古】",
+   "price": 187000.0,
+   "cur": "JPY",
+   "aud": 1955,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYPrYY4QT75yx9WTwGbx2",
+   "dial": "Black",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1955
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-2jqasqhgflbjramugg3v59": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品】【数量限定1700本】 SEIKO プロスペックス PROSPEX 大谷翔平 2026 SBDC222 セイコーウオッチ 腕時計 メンズ 贈り物 セイコー",
+   "price": 358399.0,
+   "cur": "JPY",
+   "aud": 3747,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JQasqhgFLBjRAMuGG3V59",
+   "year": 2026,
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3747
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-2javghdpnerbqa46afh3zd": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO プロスペックス SBDC222 6R55-00V0 シルバー スキューバ ダイバーズ 1965 ヘリテージ 大谷翔平 2026限定 箱付き 腕時計 メンズ 自動巻 101916530",
+   "price": 346500.0,
+   "cur": "JPY",
+   "aud": 3623,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JavghDpNERBqA46aFH3zD",
+   "year": 1965,
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3623
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-datsun-automatic-sbdc219-mercari-2jzfzhfwpcnzydsxdbdect": {
+   "pid": "seiko-speedtimer-datsun-automatic-sbdc219",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO プロスペックス・ダットサン240Zコラボ限定モデル／自動巻き SBDC219 Aランク 69",
+   "price": 149000.0,
+   "cur": "JPY",
+   "aud": 1558,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZfzHfWpCnzyDsxDbDecT",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1558
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-tokyo-2025-sbdl119-mercari-2jzlzrsfs2xmmgyxvggmk2": {
+   "pid": "seiko-speedtimer-tokyo-2025-sbdl119",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー プロスペックス スピードタイマー 世界陸上東京25大会 限定モデル SBDL119 ソーラー ステンレススティール メンズ SEIKO【中古】 【時計】",
+   "price": 113080.0,
+   "cur": "JPY",
+   "aud": 1182,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZLzrSfs2xmMGyXvggMk2",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1182
+    }
+   ],
+   "ok": true
+  },
+  "seiko-speedtimer-tokyo-2025-sbdl119-mercari-2jyvrf8xq5nfehv9ehl5ri": {
+   "pid": "seiko-speedtimer-tokyo-2025-sbdl119",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO プロスペックス スピードタイマー SBDL119 V192-0AP0 パープル ステンレススチール 東京2025世界陸上 6000本限定 腕時計 メンズ ソーラー 101906055",
+   "price": 121000.0,
+   "cur": "JPY",
+   "aud": 1265,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYVrF8Xq5nfeHV9eHL5Ri",
+   "year": 2025,
+   "dial": "Purple",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1265
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-mercari-m39859343810": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズンNB6032-53P 世界限定1,300本 GMT 自動巻　シリーズ8",
+   "price": 240000.0,
+   "cur": "JPY",
+   "aud": 2509,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m39859343810",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2509
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-mercari-2juj5b8spmrnuefbslrrws": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN シチズン 腕時計 シリーズエイト 880 メカニカル GMT NB6032-53P",
+   "price": 324000.0,
+   "cur": "JPY",
+   "aud": 3388,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JUj5b8SpMrNuEfbSLRrwS",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3388
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-light-blue-nb6051-59l-mercari-2jarttig6qurruhffdutns": {
+   "pid": "citizen-series-8-light-blue-nb6051-59l",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン CITIZEN シリーズ8 831メカニカル NB6051-59L 9051-006V503 アイスブルー SS 腕時計 メンズ 自動巻 101914446",
+   "price": 154000.0,
+   "cur": "JPY",
+   "aud": 1610,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JarTTig6qurRuhFFDuTns",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1610
+    }
+   ],
+   "ok": true
+  },
+  "citizen-the-citizen-hazy-moon-aq4106-18x-mercari-2jbmvtzj4elkl7kh9kvtym": {
+   "pid": "citizen-the-citizen-hazy-moon-aq4106-18x",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン ザ・シチズン アイコニック ネイチャー コレクション 朧月 メンズ エコドライブ AQ4106-18X 世界限定350本 箱・保付 J2884",
+   "price": 360200.0,
+   "cur": "JPY",
+   "aud": 3766,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbMVtzJ4eLKL7kh9kVTyM",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3766
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-mercari-2jbmqrpt4fcjwsse9ukhxl": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン Series 8 GMT 880 メカニカル リミテッド ウォッチ 41mm 世界限定1600本 NB6035-55H/",
+   "price": 175000.0,
+   "cur": "JPY",
+   "aud": 1830,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbMQRpt4FcjwssE9uKHxL",
+   "dial": "White",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1830
+    }
+   ],
+   "ok": true
+  },
+  "orient-star-contemporary-copper-75th-rk-bq0004y-mercari-2jagglcxro2txuw4v6ndfy": {
+   "pid": "orient-star-contemporary-copper-75th-rk-bq0004y",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "ORIENT STAR オリエントスター コンテンポラリー スリーハンド カッパー文字盤 75周年限定900本（国内300本） 腕時計 メンズ 自動巻き 日本製 RK-BQ0004Y 国内正規品",
+   "price": 143000.0,
+   "cur": "JPY",
+   "aud": 1495,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaGgLcXro2TXuW4v6ndFY",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1495
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-mercari-2jgfvqks6ypivddllsu7v4": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【新品】シチズン シリーズ8 LIMITED 9054-0065X0B/NB6035-55H SS 自動巻",
+   "price": 247440.0,
+   "cur": "JPY",
+   "aud": 2587,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JGFVqks6YpivddLLsu7v4",
+   "cond": "Unworn",
+   "dial": "White",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2587
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-save-the-ocean-sbdc221-mercari-2jwnbdmdsguengbn3jkslq": {
+   "pid": "seiko-1965-diver-save-the-ocean-sbdc221",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス ダイバーズ 1965 ヘリテージ 世界限定4,000本 SBDC221 6R55-00T0 ブルー文字盤 SS ステンレススチール 約174.9g 腕時計 自動巻き メンズ 送料無料 241001036",
+   "price": 188000.0,
+   "cur": "JPY",
+   "aud": 1966,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JWNBDmDsGueNGbn3JkSLQ",
+   "dial": "Blue",
+   "year": 1965,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1966
+    }
+   ],
+   "ok": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187-mercari-2jzin9ruq36rl4hmewzfsp": {
+   "pid": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー 腕時計 プロスペックス セイコー腕時計110周年記念 SBDC187",
+   "price": 203000.0,
+   "cur": "JPY",
+   "aud": 2122,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JZiN9ruq36rL4HmEwzfsP",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2122
+    }
+   ],
+   "ok": true
+  },
+  "seiko-diver-save-the-ocean-glacier-sbdc187-mercari-2jarux89nho5pe88wadsxn": {
+   "pid": "seiko-diver-save-the-ocean-glacier-sbdc187",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【2023年保証書付】セイコー プロスペックス SBDC187 SS シルバー 自動巻き メンズ 240802191990【中古】【アラモード】",
+   "price": 173800.0,
+   "cur": "JPY",
+   "aud": 1817,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JarUx89nho5PE88wadSXn",
+   "year": 2023,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1817
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-2jb5efhahnsdzokajeedkr": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー プロスペックス Diver Scuba ダイバーズ 1965ヘリテージ大谷翔平2026限定モデル 国内限定1700本 SBDC222 腕時計 ステンレススチール グレー文字盤 自動巻き 2026年正規品【中古】472",
+   "price": 347596.0,
+   "cur": "JPY",
+   "aud": 3634,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jb5efHahNSdzoKaJeeDKR",
+   "dial": "Grey",
+   "year": 2026,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3634
+    }
+   ],
+   "ok": true
+  },
+  "seiko-1965-diver-ohtani-2026-sbdc222-mercari-2jad2nib7mdyceeha8lghr": {
+   "pid": "seiko-1965-diver-ohtani-2026-sbdc222",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー プロスペックス 腕時計 時計 ステンレススチール SBDC222(6R55-00V0) 自動巻き メンズ 1年保証  SEIKO  中古 セイコー",
+   "price": 399300.0,
+   "cur": "JPY",
+   "aud": 4175,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2Jad2niB7MdYcEEHA8LGHR",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4175
+    }
+   ],
+   "ok": true
+  },
+  "seiko-presage-laurel-enamel-sarw065-mercari-2jygwdgonetjk47u7hrzwd": {
+   "pid": "seiko-presage-laurel-enamel-sarw065",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "美品 限定 SEIKO セイコー 6R27-00W0 プレザージュ 2500本限定 SARW065 110周年記念 自動巻き 時計",
+   "price": 218000.0,
+   "cur": "JPY",
+   "aud": 2279,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYGWdgonETjk47U7hRzWd",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2279
+    }
+   ],
+   "ok": true
+  },
+  "seiko-5-sports-1968-silver-sbsa311-mercari-m71378499625": {
+   "pid": "seiko-5-sports-1968-silver-sbsa311",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SBSA311 SEIKO 5 自動巻き 腕時計 シルバー",
+   "price": 135000.0,
+   "cur": "JPY",
+   "aud": 1411,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m71378499625",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 1411
+    }
+   ],
+   "ok": true
+  },
+  "seiko-5-sports-1968-gold-sbsa313-mercari-m22066386253": {
+   "pid": "seiko-5-sports-1968-gold-sbsa313",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー　腕時計　SBSA313",
+   "price": 300000.0,
+   "cur": "JPY",
+   "aud": 3137,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m22066386253",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3137
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-mercari-2jatdnaipmpcxqhdsmctvj": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN シチズン シリーズ8 880 メカニカル GMT 世界限定1300本 NB6032-53P ゴールド文字盤 SS ステンレススチール ゴールドメッキ 約182.6g 腕時計 自動巻きメンズ 送料無料 241001039711",
+   "price": 298000.0,
+   "cur": "JPY",
+   "aud": 3116,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaTDNAiPMPCxqHDsMcTvj",
+   "dial": "Gold",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3116
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-gold-nb6032-53p-mercari-2jaisqkjr8ngvwlhvr64xg": {
+   "pid": "citizen-series-8-gmt-gold-nb6032-53p",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN シチズン 腕時計 シリーズエイト880 メカニカルGMT NB6032-53P",
+   "price": 324000.0,
+   "cur": "JPY",
+   "aud": 3388,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaiSQkjr8NGvwLHVr64xG",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3388
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-mercari-2jyvavibzu3mvlf3nhnqn2": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "CITIZEN シチズン Series 8 880メカニカル 世界限定1600本  9054-0065X0B/NB6035-55H グラデーション文字盤 SS 182.9g 腕時計 自動巻き メンズ 【長期保管未使用】 2410010378",
+   "price": 228000.0,
+   "cur": "JPY",
+   "aud": 2384,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYVAViBzU3mVLf3Nhnqn2",
+   "cond": "Unworn",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2384
+    }
+   ],
+   "ok": true
+  },
+  "citizen-series-8-gmt-grey-gradient-nb6035-55h-mercari-2jyviwqxk3hcwtrypbhsfe": {
+   "pid": "citizen-series-8-gmt-grey-gradient-nb6035-55h",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "シチズン CITIZEN NB6035-55H シリーズエイト GMT Cal.9054 ホワイトグラデーション 自動巻き メンズ 美品 箱付き 腕時計 N#151108",
+   "price": 199600.0,
+   "cur": "JPY",
+   "aud": 2087,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JYViWQxk3hcWtrypbhsFe",
+   "dial": "White",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 2087
+    }
+   ],
+   "ok": true
+  },
+  "king-seiko-ksk-beams-50th-sdka025-mercari-2jafrpaemthhumvbsqxehj": {
+   "pid": "king-seiko-ksk-beams-50th-sdka025",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "SEIKO セイコー 腕時計 KING SEIKO BEAMS 50周年別注モデル SDKA025",
+   "price": 494000.0,
+   "cur": "JPY",
+   "aud": 5165,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JafrpaemThhUmVbSqXEHJ",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5165
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-mercari-2jadfocn2c8bc5wnzxzqkg": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "Grand Seiko グランドセイコー 腕時計 ヘリテージコレクション 25周年記念限定モデル SBGR325",
+   "price": 783000.0,
+   "cur": "JPY",
+   "aud": 8186,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JadFoCn2c8bC5wNZxZQkG",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 8186
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-mercari-2jbl5sspfcbutgbbsaqsd4": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー ヘリテージコレクション SBGR325 9S65-00W0 青文字盤腕時計 メンズ",
+   "price": 801900.0,
+   "cur": "JPY",
+   "aud": 8384,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbL5sSpFcbuTGBBSaqsd4",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 8384
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-caliber-9s-25th-ice-blue-sbgr325-mercari-2jbgbavzydwapeu6pyldnj": {
+   "pid": "grand-seiko-caliber-9s-25th-ice-blue-sbgr325",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー ヘリテージコレクション SBGR325/9S65-00W0 青文字盤【中古】腕時計 メンズ",
+   "price": 741740.0,
+   "cur": "JPY",
+   "aud": 7755,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbGBAvZydwApEu6PyLdnJ",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 7755
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-white-pattern-sbga111-mercari-2jbmqdg5ztt8eozyf6fhmu": {
+   "pid": "grand-seiko-spring-drive-white-pattern-sbga111",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー SEIKO SBGA111/9R65-0BP0 グランドセイコー パワーリザーブ シルバー スプリングドライブ メンズ 良品 箱付き 腕時計 E#152256",
+   "price": 532300.0,
+   "cur": "JPY",
+   "aud": 5565,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JbMqDg5zTT8EoZyF6FHmu",
+   "dial": "Silver",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5565
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-spring-drive-9r-10th-sbga109-mercari-2jasv38qdsnagakmtwvuqz": {
+   "pid": "grand-seiko-spring-drive-9r-10th-sbga109",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "グランドセイコー Grand Seiko スプリングドライブ キャリバー9R誕生10周年記念モデル  世界700本限定 SBGA109(9R15-0AG0) シルバー チタン 自動巻き メンズ 腕時計",
+   "price": 636000.0,
+   "cur": "JPY",
+   "aud": 6650,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaSv38QdSNagaKMtWVuQZ",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 6650
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-quartz-gmt-50th-sbgn009-mercari-m75621814926": {
+   "pid": "grand-seiko-quartz-gmt-50th-sbgn009",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【値下】Grand Seiko SBGN009　2019本限定　　 電池交換済",
+   "price": 338000.0,
+   "cur": "JPY",
+   "aud": 3534,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m75621814926",
+   "year": 2019,
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 3534
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-quartz-gmt-50th-sbgn009-mercari-2jpkeuezch56lyqpm4dzag": {
+   "pid": "grand-seiko-quartz-gmt-50th-sbgn009",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【希少・電池交換済み】腕時計 メンズ セイコー SEIKO グランドセイコー GRAND SEIKO ヘリテージコレクション 50周年記念モデル SBGN009 9F86-0AD0 限定2019本 ネイビー クォーツ GMT デイト表示",
+   "price": 440000.0,
+   "cur": "JPY",
+   "aud": 4600,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JPKeuezCH56LyQpM4Dzag",
+   "year": 2019,
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 4600
+    }
+   ],
+   "ok": true
+  },
+  "grand-seiko-quartz-gmt-50th-sbgn009-mercari-2jaxhkiezkvaby7ctmp3q9": {
+   "pid": "grand-seiko-quartz-gmt-50th-sbgn009",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "セイコー グランドセイコー･ヘリテージコレクション GMT･50th LIMITED 9F86-0AD0/SBGN009 SS クオーツ",
+   "price": 480000.0,
+   "cur": "JPY",
+   "aud": 5019,
+   "stock": "in",
+   "url": "https://jp.mercari.com/shops/product/2JaxHKiEZkvaBY7cTMp3q9",
+   "dial": "Blue",
+   "first": "2026-12-31",
+   "checked": "2026-12-31",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "a": 5019
     }
    ],
    "ok": true

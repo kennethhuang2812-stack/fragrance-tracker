@@ -135,7 +135,9 @@ def ref_pattern(ref, brand=""):
     chars = [c for c in fold(ref) if c.isalnum()]
     b = squash(brand)
     tail = r"(?:[\s\-]?\d{4})?" if b in ("tudor", "rolex") else r"(?:[jkp]\d?)?" if b in ("seiko", "grandseiko") else ""
-    return re.compile(r"(?<![a-z0-9.])[a-z]{0,4}" + r"[\s.\-/]?".join(map(re.escape, chars)) + tail + r"(?![a-z0-9]|[.\-/]\d)")
+    # Japanese shops put a Seiko's movement number straight behind: SBGR321/9S65-00V0.
+    end = r"(?![a-z0-9]|[.\-]\d|/\d" + (r"(?![a-z]\d\d-)" if b in ("seiko", "grandseiko", "kingseiko") else "") + ")"
+    return re.compile(r"(?<![a-z0-9.])[a-z]{0,4}" + r"[\s.\-/]?".join(map(re.escape, chars)) + tail + end)
 
 
 def refs_of(p):
