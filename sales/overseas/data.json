@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2027-01-01",
  "places": [
   {
    "id": "mel",
@@ -31,7 +31,7 @@
    ],
    "start": "2026-12-23",
    "end": "2027-01-05",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": "In store at both outlet centres."
   },
   {
@@ -53,7 +53,7 @@
    ],
    "start": "2026-12-22",
    "end": "2027-01-06",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": "Comes off the outlet's already reduced price."
   },
   {
@@ -65,38 +65,17 @@
    "brands": [
     "Calvin Klein"
    ],
-   "title": "End of Season Sale",
-   "discount": "50 to 60% off storewide",
-   "maxPct": 60,
+   "title": "Summer sale",
+   "discount": "50% off storewide, plus a further 25% off clearance",
+   "maxPct": 50,
    "categories": [
     "Clothing",
     "Underwear"
    ],
-   "start": "2026-12-17",
-   "end": "2026-12-29",
-   "checked": "2026-12-24",
+   "start": "2026-12-30",
+   "end": "2027-01-12",
+   "checked": "2027-01-01",
    "notes": "In store at both outlet centres."
-  },
-  {
-   "id": "mel-guess-dfo",
-   "place": "mel",
-   "store": "Guess outlet",
-   "where": "DFO South Wharf and Essendon",
-   "url": "https://www.south-wharf.dfo.com.au/offers",
-   "brands": [
-    "Guess"
-   ],
-   "title": "Storewide sale",
-   "discount": "30% off storewide, sale styles included",
-   "maxPct": 30,
-   "categories": [
-    "Clothing",
-    "Bags"
-   ],
-   "start": "2026-12-15",
-   "end": "2026-12-27",
-   "checked": "2026-12-24",
-   "notes": ""
   },
   {
    "id": "mel-skechers-dfo",
@@ -115,7 +94,7 @@
    ],
    "start": "2026-12-24",
    "end": "2027-01-04",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": ""
   },
   {
@@ -136,7 +115,7 @@
    ],
    "start": "2026-12-22",
    "end": "2027-01-11",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": ""
   },
   {
@@ -157,7 +136,7 @@
    ],
    "start": "2026-12-17",
    "end": "2027-01-20",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": ""
   },
   {
@@ -177,7 +156,7 @@
    ],
    "start": "2026-12-08",
    "end": "2027-01-11",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": ""
   },
   {
@@ -190,7 +169,7 @@
     "adidas"
    ],
    "title": "Boxing Day Sale",
-   "discount": "Up to 50% off selected styles",
+   "discount": "Up to 50% off, plus an extra 10% at the cart for members",
    "maxPct": 50,
    "categories": [
     "Shoes",
@@ -199,8 +178,8 @@
    ],
    "start": null,
    "end": null,
-   "checked": "2026-12-24",
-   "notes": "On now, no end date on the store's own page. The Urban List says an extra 10% comes off online from 26 to 31 December."
+   "checked": "2027-01-01",
+   "notes": "No end date shown. Samba OG and Handball Spezial were A$126 (was A$180) before the extra 10%."
   },
   {
    "id": "mel-nike",
@@ -221,8 +200,8 @@
    ],
    "start": null,
    "end": null,
-   "checked": "2026-12-24",
-   "notes": "On now, no end date shown."
+   "checked": "2027-01-01",
+   "notes": "On now with new styles added, no end date shown."
   },
   {
    "id": "mel-diesel",
@@ -242,7 +221,7 @@
    ],
    "start": null,
    "end": null,
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": "On now, no end date shown."
   },
   {
@@ -254,17 +233,17 @@
    "brands": [
     "Tommy Hilfiger"
    ],
-   "title": "Boxing Day Sale",
-   "discount": "40% off sitewide, some exclusions",
+   "title": "End of season offers",
+   "discount": "40% off full price styles, or a further 30% off styles already reduced",
    "maxPct": 40,
    "categories": [
     "Clothing",
     "Shoes"
    ],
    "start": null,
-   "end": "2026-12-28",
-   "checked": "2026-12-24",
-   "notes": "The Urban List gives the end as 6:59am on 29 December, Melbourne time."
+   "end": null,
+   "checked": "2027-01-01",
+   "notes": "On now, no end date shown. Exclusions apply."
   },
   {
    "id": "mel-ck",
@@ -275,24 +254,24 @@
    "brands": [
     "Calvin Klein"
    ],
-   "title": "Boxing Day Sale",
-   "discount": "40% off sitewide, some exclusions",
-   "maxPct": 40,
+   "title": "End of Season Sale",
+   "discount": "30% off sitewide, plus a further 30% off styles already reduced",
+   "maxPct": 30,
    "categories": [
     "Clothing",
     "Underwear"
    ],
    "start": null,
-   "end": "2026-12-29",
-   "checked": "2026-12-24",
-   "notes": "The Urban List gives the end as 6:59am on 30 December, Melbourne time."
+   "end": null,
+   "checked": "2027-01-01",
+   "notes": "On now, no end date shown. Some exclusions apply."
   },
   {
    "id": "mel-puma",
    "place": "mel",
    "store": "Puma Australia",
    "where": "Online",
-   "url": "https://theurbanlist.com/shopping-and-gifting/boxing-day-sales/",
+   "url": "https://au.puma.com/",
    "brands": [
     "Puma"
    ],
@@ -305,8 +284,8 @@
    ],
    "start": "2026-12-24",
    "end": "2027-01-07",
-   "checked": "2026-12-24",
-   "notes": "From The Urban List's sale list. Exclusions apply to the code."
+   "checked": "2027-01-01",
+   "notes": "On now on the store’s own site. The end date is from The Urban List. Exclusions apply to the code."
   },
   {
    "id": "mel-culturekings",
@@ -320,17 +299,17 @@
     "adidas",
     "Jordan"
    ],
-   "title": "Boxing Day Sale",
-   "discount": "Up to 70% off",
-   "maxPct": 70,
+   "title": "Sale",
+   "discount": "Extra 20% off sale styles",
+   "maxPct": 0,
    "categories": [
     "Streetwear",
     "Sneakers"
    ],
    "start": null,
    "end": null,
-   "checked": "2026-12-24",
-   "notes": "On now, no end date shown. The home page doesn't say which brands are reduced."
+   "checked": "2027-01-01",
+   "notes": "Now an extra 20% off the sale section, no end date shown. The home page doesn't say which brands are reduced."
   },
   {
    "id": "mel-hypedc",
@@ -343,15 +322,15 @@
     "adidas",
     "New Balance"
    ],
-   "title": "Boxing Day Sale",
-   "discount": "Up to 50% off",
+   "title": "Sale",
+   "discount": "New Balance up to 50% off, Nike Air Force 1 20% off",
    "maxPct": 50,
    "categories": [
     "Sneakers"
    ],
    "start": null,
    "end": "2027-01-04",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": "End date from The Urban List's sale list."
   },
   {
@@ -361,21 +340,24 @@
    "where": "City store and online",
    "url": "https://www.myer.com.au/c/offers",
    "brands": [
+    "Coach",
     "Calvin Klein",
-    "Tommy Hilfiger"
+    "Tommy Hilfiger",
+    "Jean Paul Gaultier",
+    "Rabanne"
    ],
-   "title": "Boxing Day Sale",
+   "title": "Stocktake Sale",
    "discount": "Up to 50% off men's and women's fashion",
    "maxPct": 50,
    "categories": [
     "Clothing",
     "Watches",
-    "Beauty"
+    "Fragrance"
    ],
-   "start": "2026-12-26",
-   "end": "2027-01-01",
-   "checked": "2026-12-24",
-   "notes": "Men's formals by Calvin Klein and Tommy Hilfiger are up to 30% off, men's watches 25% off. Dates from The Urban List."
+   "start": null,
+   "end": null,
+   "checked": "2027-01-01",
+   "notes": "Beauty offer: up to 30% off a selected range of Coach, Jean Paul Gaultier and Rabanne. Men's formals by Calvin Klein and Tommy Hilfiger are up to 30% off and men's watches 25% off. No end date shown."
   },
   {
    "id": "mel-sephora",
@@ -396,7 +378,7 @@
    ],
    "start": null,
    "end": "2027-01-31",
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "notes": "Kayali fragrances are up to 30% off. End date from Marie Claire's sale list."
   },
   {
@@ -404,11 +386,11 @@
    "place": "mel",
    "store": "Under Armour Australia",
    "where": "Online",
-   "url": "https://www.ozbargain.com.au/pages/boxing-day",
+   "url": "https://www.underarmour.com.au/",
    "brands": [
     "Under Armour"
    ],
-   "title": "Boxing Day Sale",
+   "title": "Last chance sale",
    "discount": "40% off sitewide",
    "maxPct": 40,
    "categories": [
@@ -416,9 +398,72 @@
     "Shoes"
    ],
    "start": null,
+   "end": "2027-01-03",
+   "checked": "2027-01-01",
+   "notes": "Ends at 11:59pm on 3 January, says the store. Some new arrivals, shoes and clothing are left out."
+  },
+  {
+   "id": "mel-nb-dfo",
+   "place": "mel",
+   "store": "New Balance outlet",
+   "where": "DFO South Wharf",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "New Balance"
+   ],
+   "title": "Outlet sale",
+   "discount": "A further 30% off",
+   "maxPct": 30,
+   "categories": [
+    "Shoes",
+    "Clothing"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-10",
+   "checked": "2027-01-01",
+   "notes": "Comes off the outlet's price."
+  },
+  {
+   "id": "mel-tnf-dfo",
+   "place": "mel",
+   "store": "The North Face outlet",
+   "where": "DFO South Wharf and Essendon",
+   "url": "https://www.south-wharf.dfo.com.au/offers",
+   "brands": [
+    "The North Face"
+   ],
+   "title": "Outlet Summer Sale",
+   "discount": "A further 20% off",
+   "maxPct": 20,
+   "categories": [
+    "Outdoor",
+    "Jackets"
+   ],
+   "start": "2026-12-26",
+   "end": "2027-01-18",
+   "checked": "2027-01-01",
+   "notes": "Comes off the outlet's price."
+  },
+  {
+   "id": "mel-nb",
+   "place": "mel",
+   "store": "New Balance Australia",
+   "where": "Online",
+   "url": "https://www.newbalance.com.au/",
+   "brands": [
+    "New Balance"
+   ],
+   "title": "Boxing Day Sale",
+   "discount": "A further 20% off clearance styles",
+   "maxPct": 20,
+   "categories": [
+    "Shoes",
+    "Clothing"
+   ],
+   "start": null,
    "end": null,
-   "checked": "2026-12-24",
-   "notes": "From OzBargain's Boxing Day list, no end date given."
+   "checked": "2027-01-01",
+   "notes": "No end date shown. 204L was A$95 (was A$190) and 530 was A$112 (was A$160)."
   },
   {
    "id": "jp-outlets-bargain",

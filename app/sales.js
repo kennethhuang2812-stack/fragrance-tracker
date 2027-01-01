@@ -49,6 +49,8 @@ function away(){const ps=O.places||[],pl=ps.find(p=>p.id===place)||ps[0];if(!pl)
   const at=(O.sales||[]).filter(s=>s.place===pl.id),live=ranked('live',at),soon=ranked('soon',at).sort((a,b)=>a.s.start.localeCompare(b.s.start)||b.r.sc-a.r.sc);
   const part=(n,xs)=>xs.length?`<div class="sech"><h2>${n}</h2><span class="s">${xs.length}</span></div>${rows(xs)}`:'';
   return App.chips('sp',ps.map(p=>[p.id,p.name]),pl.id)+(part('On now',live)+part('Starts later',soon)||App.empty('No sales listed','The ones found here have finished.'))+(pl.note?`<div class="sech"><h2>Getting the tax back</h2></div><p class="note">${esc(pl.note)}</p>`:'')}
+/* Melbourne and Japan are rechecked on different days, so Travel shows the date for the place on screen. */
+const checkedOn=()=>{if(sec!=='away')return D.updated;const ps=O.places||[],pl=ps.find(p=>p.id===place)||ps[0];return pl?(O.sales||[]).filter(s=>s.place===pl.id).map(s=>s.checked).sort().pop():''};
 function home(){let body;
   if(sec==='frag'){const o=App.MODS.fragrance.offers();body=o.length?`<div class="group">${o.map(offerRow).join('')}</div>`:App.empty('No offers right now','Nothing on at the fragrance stores you track.')}
   else if(sec==='away')body=away();
@@ -58,7 +60,7 @@ function home(){let body;
     if(sec==='soon')body+=calendar();
     if(sec==='live'&&filt==='gym'&&(D.gymTips||[]).length)body+=`<div class="sech"><h2>Tees that stay down on pull-ups</h2></div>${D.gymTips.map(x=>`<p class="note">${esc(x)}</p>`).join('')}`;
     const ac=(D.alsoCheck||[]).filter(a=>okUrl(a.url));if(sec==='live'&&filt!=='gym'&&ac.length)body+=App.acc('also','Stores to check yourself',`<p class="note" style="margin:0 0 8px">Their sites can't be read automatically.</p><div class="group">${ac.map(a=>`<a class="row" href="${esc(a.url)}" target="_blank" rel="noopener"><div class="main"><div class="t">${esc(a.store)}</div><div class="s">${esc(a.brands.join(', '))}</div></div>${App.CHEV}</a>`).join('')}</div>`)}
-  return App.wrap(App.head('Sales',App.off()||((sec==='away'?O:D).updated?'Checked '+esc(fmt((sec==='away'?O:D).updated,{day:'numeric',month:'short'})):''))+App.seg('ss',SECS,sec)+body)}
+  return App.wrap(App.head('Sales',App.off()||(checkedOn()?'Checked '+esc(fmt(checkedOn(),{day:'numeric',month:'short'})):''))+App.seg('ss',SECS,sec)+body)}
 
 document.addEventListener('click',e=>{const b=e.target.closest('[data-sale]');if(!b)return;picked=(D.sales||[]).concat(O.sales||[]).find(s=>s.id===b.dataset.sale);if(picked)App.sheet('sale')});
 App.on('sales','click',e=>{let b=e.target.closest('[data-ss]');if(b){sec=b.dataset.ss;ls('sr-sec',sec);render();scrollTo(0,0);return}
