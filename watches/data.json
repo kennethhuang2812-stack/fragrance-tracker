@@ -2473,9 +2473,9 @@
   },
   "seiko-advan-6106-7660": {
    "brand": "Seiko",
-   "name": "Advan",
+   "name": "Advan Chameleon",
    "ref": "6106-7660",
-   "look": "Iridescent dial, 1973",
+   "look": "Checkerboard dial that changes colour, 1973",
    "dial": [
     "blue"
    ],
@@ -2483,41 +2483,10 @@
    "imgFrom": "Seikata",
    "group": "1970s Japanese",
    "id": "seiko-advan-6106-7660",
-   "order": 135,
+   "order": -561,
    "market": {
     "new": [],
-    "used": [
-     {
-      "d": "2026-12-28",
-      "a": 905,
-      "at": "yahoojp",
-      "n": 1
-     },
-     {
-      "d": "2026-12-29",
-      "a": 903,
-      "at": "yahoojp",
-      "n": 1
-     },
-     {
-      "d": "2026-12-30",
-      "a": 903,
-      "at": "yahoojp",
-      "n": 1
-     },
-     {
-      "d": "2026-12-31",
-      "a": 908,
-      "at": "yahoojp",
-      "n": 1
-     },
-     {
-      "d": "2027-01-01",
-      "a": 908,
-      "at": "yahoojp",
-      "n": 1
-     }
-    ]
+    "used": []
    },
    "imgBg": "#dee0e0",
    "idea": true,
@@ -2535,7 +2504,9 @@
      "Date",
      "Day of the week"
     ],
-    "size": [],
+    "size": [
+     38.5
+    ],
     "age": [
      "1970s"
     ],
@@ -2545,7 +2516,12 @@
     "shape": [
      "Round"
     ]
-   }
+   },
+   "why": "The one in your screenshot. The same reference also came with a plain green dial, which is listed separately, so check the dial before you buy.",
+   "avoid": [
+    "green",
+    "グリーン"
+   ]
   },
   "seiko-advan-7019-7220": {
    "brand": "Seiko",
@@ -36900,6 +36876,102 @@
     ]
    },
    "imgBg": null
+  },
+  "seiko-advan-green-6106-7660": {
+   "brand": "Seiko",
+   "name": "Advan Green",
+   "ref": "6106-7660",
+   "look": "Green gradient dial, cut glass, 38.5 mm",
+   "dial": [
+    "green"
+   ],
+   "img": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/user/87742dca33d4a013987435a0c9f8a6f85b89fd4294267289ce96ed547fba52d8/i-img1200x1200-17955997570814x8d1d124995.jpg",
+   "imgFrom": "yahoojp",
+   "group": "Advan",
+   "id": "seiko-advan-green-6106-7660",
+   "order": 10.5,
+   "market": {
+    "new": [],
+    "used": [
+     {
+      "d": "2026-12-28",
+      "a": 905,
+      "at": "yahoojp",
+      "n": 1
+     },
+     {
+      "d": "2026-12-29",
+      "a": 903,
+      "at": "yahoojp",
+      "n": 1
+     },
+     {
+      "d": "2026-12-30",
+      "a": 903,
+      "at": "yahoojp",
+      "n": 1
+     },
+     {
+      "d": "2026-12-31",
+      "a": 908,
+      "at": "yahoojp",
+      "n": 1
+     },
+     {
+      "d": "2027-01-01",
+      "a": 811,
+      "at": "mercari",
+      "n": 2
+     }
+    ]
+   },
+   "imgBg": "#d9d5d0",
+   "spec": {
+    "type": [
+     "Everyday"
+    ],
+    "move": [
+     "Automatic"
+    ],
+    "dial": [
+     "Green"
+    ],
+    "extra": [
+     "Date",
+     "Day of the week"
+    ],
+    "size": [
+     38.5
+    ],
+    "age": [
+     "1970s"
+    ],
+    "metal": [
+     "Steel"
+    ],
+    "shape": [
+     "Round"
+    ]
+   },
+   "need": [
+    [
+     "green",
+     "グリーン"
+    ]
+   ],
+   "why": "Same reference as the Chameleon, but with a plain green dial. One sold for about $390 in Japan in 2022, so around $800 is not a bargain.",
+   "past": [
+    {
+     "d": "2022-10-08",
+     "aud": 387,
+     "price": 37000.0,
+     "cur": "JPY",
+     "rid": "yahoojp",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1065591800",
+     "auction": true,
+     "dial": "Green"
+    }
+   ]
   }
  },
  "retailers": {
@@ -38756,36 +38828,6 @@
     {
      "d": "2026-12-31",
      "a": 604
-    }
-   ],
-   "ok": true
-  },
-  "seiko-advan-6106-7660-yahoojp-s1253708484": {
-   "pid": "seiko-advan-6106-7660",
-   "rid": "yahoojp",
-   "kind": "used",
-   "title": "【稼働/1973年製】SEIKO セイコー advan アドバン 6106-7660 自動巻き グリーングラデーション文字盤 カットガラス ヴィンテージ メンズ",
-   "price": 86800.0,
-   "cur": "JPY",
-   "aud": 908,
-   "stock": "in",
-   "url": "https://auctions.yahoo.co.jp/jp/auction/s1253708484",
-   "dial": "Green",
-   "year": 1973,
-   "first": "2026-12-28",
-   "checked": "2027-01-01",
-   "hist": [
-    {
-     "d": "2026-12-28",
-     "a": 905
-    },
-    {
-     "d": "2026-12-29",
-     "a": 903
-    },
-    {
-     "d": "2026-12-31",
-     "a": 908
     }
    ],
    "ok": true
@@ -83068,6 +83110,58 @@
     {
      "d": "2027-01-01",
      "a": 1735
+    }
+   ],
+   "ok": true
+  },
+  "seiko-advan-green-6106-7660-yahoojp-s1253708484": {
+   "pid": "seiko-advan-green-6106-7660",
+   "rid": "yahoojp",
+   "kind": "used",
+   "title": "【稼働/1973年製】SEIKO セイコー advan アドバン 6106-7660 自動巻き グリーングラデーション文字盤 カットガラス ヴィンテージ メンズ",
+   "price": 86800.0,
+   "cur": "JPY",
+   "aud": 908,
+   "stock": "in",
+   "url": "https://auctions.yahoo.co.jp/jp/auction/s1253708484",
+   "dial": "Green",
+   "year": 1973,
+   "first": "2026-12-28",
+   "checked": "2027-01-01",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "a": 905
+    },
+    {
+     "d": "2026-12-29",
+     "a": 903
+    },
+    {
+     "d": "2026-12-31",
+     "a": 908
+    }
+   ],
+   "ok": true
+  },
+  "seiko-advan-green-6106-7660-mercari-m59558575301": {
+   "pid": "seiko-advan-green-6106-7660",
+   "rid": "mercari",
+   "kind": "used",
+   "title": "【稼働/1973年製】セイコー advan アドバン 自動巻き グリーン文字盤",
+   "price": 77600.0,
+   "cur": "JPY",
+   "aud": 811,
+   "stock": "in",
+   "url": "https://jp.mercari.com/item/m59558575301",
+   "dial": "Green",
+   "year": 1973,
+   "first": "2027-01-01",
+   "checked": "2027-01-01",
+   "hist": [
+    {
+     "d": "2027-01-01",
+     "a": 811
     }
    ],
    "ok": true
